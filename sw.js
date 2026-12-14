@@ -2,12 +2,13 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '123-feedback-contact-invite';
+const SERVICE_WORKER_VERSION = '124-grade8-term1-lesson-plans';
 
 const CORE_ASSETS = [
   '/universal-search.css',
   '/universal-search-index.js',
   '/universal-search.js',
+  '/lesson-plans-data.js',
   '/mayhub-app-share.css',
   '/mayhub-app-share.js',
   '/mayhub-app-qr.png',
@@ -118,6 +119,7 @@ const CORE_ASSETS = [
 const CORE_NETWORK_FIRST_PATHS = new Set([
   '/',
   '/index.html',
+  '/lesson-plans-data.js',
   '/Collab-Hub.html',
   '/signin.html',
   '/certificate-history.html',

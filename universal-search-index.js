@@ -10311,6 +10311,110 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 794,
+    "title": "Week 1: Maps and Atlases (Scales)",
+    "href": "Social-Sciences/Term-1/Grade-8/Lesson%20Plans/Geography/Week%201.pdf",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 1,
+    "category": "Lesson Plans",
+    "type": "Lesson Plan",
+    "topic": "Maps and Atlases (Scales)",
+    "description": "Geography lesson plan for Grade 8, Term 1. Line, word and ratio scales, measuring distances and locating places on maps.",
+    "keywords": "Week 1: Maps and Atlases (Scales) Geography lesson plan for Grade 8, Term 1. Line, word and ratio scales, measuring distances and locating places on maps. Social Sciences Maps and Atlases (Scales) Lesson Plan Lesson Plans grade 8 term 1 Social Sciences Term 1 Grade 8 Lesson Plans Geography Week 1"
+  },
+  {
+    "id": 795,
+    "title": "Week 2: Latitude, Longitude and Time Zones",
+    "href": "Social-Sciences/Term-1/Grade-8/Lesson%20Plans/Geography/Week%202.pdf",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 1,
+    "category": "Lesson Plans",
+    "type": "Lesson Plan",
+    "topic": "Latitude, Longitude and Time Zones",
+    "description": "Geography lesson plan for Grade 8, Term 1. Coordinates, atlas indexes, rotation, day and night, world time and South African Standard Time.",
+    "keywords": "Week 2: Latitude, Longitude and Time Zones Geography lesson plan for Grade 8, Term 1. Coordinates, atlas indexes, rotation, day and night, world time and South African Standard Time. Social Sciences Latitude, Longitude and Time Zones Lesson Plan Lesson Plans grade 8 term 1 Social Sciences Term 1 Grade 8 Lesson Plans Geography Week 2"
+  },
+  {
+    "id": 796,
+    "title": "Week 3: Earth’s Revolution and Seasons",
+    "href": "Social-Sciences/Term-1/Grade-8/Lesson%20Plans/Geography/Week%203.pdf",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 1,
+    "category": "Lesson Plans",
+    "type": "Lesson Plan",
+    "topic": "Earth’s Revolution and Seasons",
+    "description": "Geography lesson plan for Grade 8, Term 1. Revolution, axial tilt, equinoxes, solstices and seasonal changes in daylight and temperature.",
+    "keywords": "Week 3: Earth’s Revolution and Seasons Geography lesson plan for Grade 8, Term 1. Revolution, axial tilt, equinoxes, solstices and seasonal changes in daylight and temperature. Social Sciences Earth’s Revolution and Seasons Lesson Plan Lesson Plans grade 8 term 1 Social Sciences Term 1 Grade 8 Lesson Plans Geography Week 3"
+  },
+  {
+    "id": 797,
+    "title": "Week 4: Satellite Images",
+    "href": "Social-Sciences/Term-1/Grade-8/Lesson%20Plans/Geography/Week%204.pdf",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 1,
+    "category": "Lesson Plans",
+    "type": "Lesson Plan",
+    "topic": "Satellite Images",
+    "description": "Geography lesson plan for Grade 8, Term 1. Uses and interpretation of satellite images, including water, vegetation, land use and clouds.",
+    "keywords": "Week 4: Satellite Images Geography lesson plan for Grade 8, Term 1. Uses and interpretation of satellite images, including water, vegetation, land use and clouds. Social Sciences Satellite Images Lesson Plan Lesson Plans grade 8 term 1 Social Sciences Term 1 Grade 8 Lesson Plans Geography Week 4"
+  },
+  {
+    "id": 798,
+    "title": "Week 1: Industrial Revolution in Britain (Part 1)",
+    "href": "Social-Sciences/Term-1/Grade-8/Lesson%20Plans/History/Week%201.pdf",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 1,
+    "category": "Lesson Plans",
+    "type": "Lesson Plan",
+    "topic": "Industrial Revolution in Britain (Part 1)",
+    "description": "History lesson plan for Grade 8, Term 1. Life before industrialisation, machines, factories, steam power, transport and enclosure.",
+    "keywords": "Week 1: Industrial Revolution in Britain (Part 1) History lesson plan for Grade 8, Term 1. Life before industrialisation, machines, factories, steam power, transport and enclosure. Social Sciences Industrial Revolution in Britain (Part 1) Lesson Plan Lesson Plans grade 8 term 1 Social Sciences Term 1 Grade 8 Lesson Plans History Week 1"
+  },
+  {
+    "id": 799,
+    "title": "Week 2: Industrial Revolution in Britain (Part 2)",
+    "href": "Social-Sciences/Term-1/Grade-8/Lesson%20Plans/History/Week%202.pdf",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 1,
+    "category": "Lesson Plans",
+    "type": "Lesson Plan",
+    "topic": "Industrial Revolution in Britain (Part 2)",
+    "description": "History lesson plan for Grade 8, Term 1. Urbanisation, working conditions, child labour, worker resistance and trade unions.",
+    "keywords": "Week 2: Industrial Revolution in Britain (Part 2) History lesson plan for Grade 8, Term 1. Urbanisation, working conditions, child labour, worker resistance and trade unions. Social Sciences Industrial Revolution in Britain (Part 2) Lesson Plan Lesson Plans grade 8 term 1 Social Sciences Term 1 Grade 8 Lesson Plans History Week 2"
+  },
+  {
+    "id": 800,
+    "title": "Week 3: Southern Africa before 1860",
+    "href": "Social-Sciences/Term-1/Grade-8/Lesson%20Plans/History/Week%203.pdf",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 1,
+    "category": "Lesson Plans",
+    "type": "Lesson Plan",
+    "topic": "Southern Africa before 1860",
+    "description": "History lesson plan for Grade 8, Term 1. Political settlements, indentured labour in Natal and passenger Indians.",
+    "keywords": "Week 3: Southern Africa before 1860 History lesson plan for Grade 8, Term 1. Political settlements, indentured labour in Natal and passenger Indians. Social Sciences Southern Africa before 1860 Lesson Plan Lesson Plans grade 8 term 1 Social Sciences Term 1 Grade 8 Lesson Plans History Week 3"
+  },
+  {
+    "id": 801,
+    "title": "Week 4: Diamond Mining in Kimberley from 1867",
+    "href": "Social-Sciences/Term-1/Grade-8/Lesson%20Plans/History/Week%204.pdf",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 1,
+    "category": "Lesson Plans",
+    "type": "Lesson Plan",
+    "topic": "Diamond Mining in Kimberley from 1867",
+    "description": "History lesson plan for Grade 8, Term 1. Diamond discoveries, mining companies, De Beers and control of diamond supply.",
+    "keywords": "Week 4: Diamond Mining in Kimberley from 1867 History lesson plan for Grade 8, Term 1. Diamond discoveries, mining companies, De Beers and control of diamond supply. Social Sciences Diamond Mining in Kimberley from 1867 Lesson Plan Lesson Plans grade 8 term 1 Social Sciences Term 1 Grade 8 Lesson Plans History Week 4"
+  },
+  {
+    "id": 802,
     "title": "Social Sciences Grade 8 Term 1 Presentation",
     "href": "Social-Sciences/Term-1/Grade-8/Notes/notes.html",
     "subject": "Social Sciences",
@@ -10323,7 +10427,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 1 Presentation Social Sciences · Grade 8 · Term 1 · Presentation Social Sciences Presentation Notes grade 8 term 1 Social Sciences Term 1 Grade 8 Notes notes"
   },
   {
-    "id": 795,
+    "id": 803,
     "title": "Social Sciences Grade 9 Term 1 Activities Page",
     "href": "Social-Sciences/Term-1/Grade-9/Activities/activities.html",
     "subject": "Social Sciences",
@@ -10336,7 +10440,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 1 Activities Page Social Sciences · Grade 9 · Term 1 · Activities Page Social Sciences Activities Page Activities grade 9 term 1 Social Sciences Term 1 Grade 9 Activities activities"
   },
   {
-    "id": 796,
+    "id": 804,
     "title": "Social Sciences Grade 9 Term 1 Games Page",
     "href": "Social-Sciences/Term-1/Grade-9/Games/games.html",
     "subject": "Social Sciences",
@@ -10349,7 +10453,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 1 Games Page May Learning Hub Grade 9 Social Sciences Games - Interactive revision for History and Geography. Social Sciences Games Page Games grade 9 term 1 Grade 9 Social Sciences Games 📜 History 1. The Rise of Nazi Germany 2. World War II in Europe 3. World War II In The Pacific History Term 1 Revision 🧭 Geography 4. Contour Lines 5. Topographic Maps 6. Orthophoto Maps Geography Term 1 Revision May Learning Hub Social Sciences Term 1 Grade 9 Games games"
   },
   {
-    "id": 797,
+    "id": 805,
     "title": "4. Contour Lines Game Zone",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/ContourLines.html",
     "subject": "Social Sciences",
@@ -10362,7 +10466,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "4. Contour Lines Game Zone Social Sciences · Grade 9 · Term 1 · Contour Lines · Learning Game Social Sciences Contour Lines Learning Game Games grade 9 term 1 4. Contour Lines Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Contour Lines Contour Lines"
   },
   {
-    "id": 798,
+    "id": 806,
     "title": "Contour Lines: Drag and Drop",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/drag1.html",
     "subject": "Social Sciences",
@@ -10375,7 +10479,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Contour Lines: Drag and Drop Social Sciences · Grade 9 · Term 1 · Contour Lines · Drag and Drop Social Sciences Contour Lines Drag and Drop Games grade 9 term 1 Geography: Contour Lines Step 1: Choose a Topic Category: None Geography Terms Descriptions (Shuffled) Well done! Social Sciences Term 1 Grade 9 Games Geography Contour Lines drag1"
   },
   {
-    "id": 799,
+    "id": 807,
     "title": "Contour Lines: Jeopardy",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/jeopardy1.html",
     "subject": "Social Sciences",
@@ -10388,7 +10492,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Contour Lines: Jeopardy Social Sciences · Grade 9 · Term 1 · Contour Lines · Jeopardy Social Sciences Contour Lines Jeopardy Games grade 9 term 1 Grade 9 Geography Jeopardy Enter Player Names Social Sciences Term 1 Grade 9 Games Geography Contour Lines jeopardy1"
   },
   {
-    "id": 800,
+    "id": 808,
     "title": "Contour Lines: Memory Match",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/match1.html",
     "subject": "Social Sciences",
@@ -10401,7 +10505,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Contour Lines: Memory Match Social Sciences · Grade 9 · Term 1 · Contour Lines · Memory Match Social Sciences Contour Lines Memory Match Games grade 9 term 1 Grade 9 Geography: Contour Lines Social Sciences Term 1 Grade 9 Games Geography Contour Lines match1"
   },
   {
-    "id": 801,
+    "id": 809,
     "title": "Contour Lines: Millionaire Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/millionaire1.html",
     "subject": "Social Sciences",
@@ -10414,7 +10518,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Contour Lines: Millionaire Challenge Social Sciences · Grade 9 · Term 1 · Contour Lines · Millionaire Challenge Social Sciences Contour Lines Millionaire Challenge Games grade 9 term 1 R1,000,000 Geography Challenge Game Over! Social Sciences Term 1 Grade 9 Games Geography Contour Lines millionaire1"
   },
   {
-    "id": 802,
+    "id": 810,
     "title": "Contour Lines: Snake Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/snake1.html",
     "subject": "Social Sciences",
@@ -10427,7 +10531,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Contour Lines: Snake Challenge Social Sciences · Grade 9 · Term 1 · Contour Lines · Snake Challenge Social Sciences Contour Lines Snake Challenge Games grade 9 term 1 Smart Snake: Contour Lines Level Complete! Social Sciences Term 1 Grade 9 Games Geography Contour Lines snake1"
   },
   {
-    "id": 803,
+    "id": 811,
     "title": "Contour Lines: Spin the Wheel",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/spin1.html",
     "subject": "Social Sciences",
@@ -10440,7 +10544,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Contour Lines: Spin the Wheel Social Sciences · Grade 9 · Term 1 · Contour Lines · Spin the Wheel Social Sciences Contour Lines Spin the Wheel Games grade 9 term 1 Geography Quiz: Contour Lines Step 1: Choose a Category Category: None Social Sciences Term 1 Grade 9 Games Geography Contour Lines spin1"
   },
   {
-    "id": 804,
+    "id": 812,
     "title": "Topographic Maps: Drag and Drop",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/drag1.html",
     "subject": "Social Sciences",
@@ -10453,7 +10557,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Topographic Maps: Drag and Drop Social Sciences · Grade 9 · Term 1 · Topographic Maps · Drag and Drop Social Sciences Topographic Maps Drag and Drop Games grade 9 term 1 Geography: Topographical Maps Step 1: Choose a Topic Category: None Geography Terms Descriptions (Shuffled) Well done! Social Sciences Term 1 Grade 9 Games Geography Topographic Maps drag1"
   },
   {
-    "id": 805,
+    "id": 813,
     "title": "Topographic Maps: Jeopardy",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/jeopardy1.html",
     "subject": "Social Sciences",
@@ -10466,7 +10570,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Topographic Maps: Jeopardy Social Sciences · Grade 9 · Term 1 · Topographic Maps · Jeopardy Social Sciences Topographic Maps Jeopardy Games grade 9 term 1 Grade 9 Geography Jeopardy Enter Player Names Social Sciences Term 1 Grade 9 Games Geography Topographic Maps jeopardy1"
   },
   {
-    "id": 806,
+    "id": 814,
     "title": "Topographic Maps: Memory Match",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/match1.html",
     "subject": "Social Sciences",
@@ -10479,7 +10583,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Topographic Maps: Memory Match Social Sciences · Grade 9 · Term 1 · Topographic Maps · Memory Match Social Sciences Topographic Maps Memory Match Games grade 9 term 1 Grade 9 Geography: Topographical Maps Social Sciences Term 1 Grade 9 Games Geography Topographic Maps match1"
   },
   {
-    "id": 807,
+    "id": 815,
     "title": "Topographic Maps: Millionaire Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/millionaire1.html",
     "subject": "Social Sciences",
@@ -10492,7 +10596,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Topographic Maps: Millionaire Challenge Social Sciences · Grade 9 · Term 1 · Topographic Maps · Millionaire Challenge Social Sciences Topographic Maps Millionaire Challenge Games grade 9 term 1 R1,000,000 Geography Challenge Game Over! Social Sciences Term 1 Grade 9 Games Geography Topographic Maps millionaire1"
   },
   {
-    "id": 808,
+    "id": 816,
     "title": "Topographic Maps: Snake Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/snake1.html",
     "subject": "Social Sciences",
@@ -10505,7 +10609,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Topographic Maps: Snake Challenge Social Sciences · Grade 9 · Term 1 · Topographic Maps · Snake Challenge Social Sciences Topographic Maps Snake Challenge Games grade 9 term 1 Smart Snake: Topographical Maps Level Complete! Social Sciences Term 1 Grade 9 Games Geography Topographic Maps snake1"
   },
   {
-    "id": 809,
+    "id": 817,
     "title": "Topographic Maps: Spin the Wheel",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/spin1.html",
     "subject": "Social Sciences",
@@ -10518,7 +10622,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Topographic Maps: Spin the Wheel Social Sciences · Grade 9 · Term 1 · Topographic Maps · Spin the Wheel Social Sciences Topographic Maps Spin the Wheel Games grade 9 term 1 Geography Quiz: Topographical Maps Step 1: Choose a Category Category: None Social Sciences Term 1 Grade 9 Games Geography Topographic Maps spin1"
   },
   {
-    "id": 810,
+    "id": 818,
     "title": "5. Topographic Maps Game Zone",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/TopographicMaps.html",
     "subject": "Social Sciences",
@@ -10531,7 +10635,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "5. Topographic Maps Game Zone Social Sciences · Grade 9 · Term 1 · Topographic Maps · Learning Game Social Sciences Topographic Maps Learning Game Games grade 9 term 1 5. Topographic Maps Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Topographic Maps Topographic Maps"
   },
   {
-    "id": 811,
+    "id": 819,
     "title": "Orthophoto Maps: Drag and Drop",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/drag1.html",
     "subject": "Social Sciences",
@@ -10544,7 +10648,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Orthophoto Maps: Drag and Drop Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Drag and Drop Social Sciences Orthophoto Maps Drag and Drop Games grade 9 term 1 Geography: Orthophoto Maps Step 1: Choose a Topic Category: None Geography Terms Descriptions (Shuffled) Well done! Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps drag1"
   },
   {
-    "id": 812,
+    "id": 820,
     "title": "Orthophoto Maps: Jeopardy",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/jeopardy1.html",
     "subject": "Social Sciences",
@@ -10557,7 +10661,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Orthophoto Maps: Jeopardy Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Jeopardy Social Sciences Orthophoto Maps Jeopardy Games grade 9 term 1 Grade 9 Geography Jeopardy Enter Player Names Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps jeopardy1"
   },
   {
-    "id": 813,
+    "id": 821,
     "title": "Orthophoto Maps: Memory Match",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/match1.html",
     "subject": "Social Sciences",
@@ -10570,7 +10674,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Orthophoto Maps: Memory Match Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Memory Match Social Sciences Orthophoto Maps Memory Match Games grade 9 term 1 Grade 9 Geography: Orthophoto Maps Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps match1"
   },
   {
-    "id": 814,
+    "id": 822,
     "title": "Orthophoto Maps: Millionaire Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/millionaire1.html",
     "subject": "Social Sciences",
@@ -10583,7 +10687,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Orthophoto Maps: Millionaire Challenge Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Millionaire Challenge Social Sciences Orthophoto Maps Millionaire Challenge Games grade 9 term 1 R1,000,000 Geography Challenge Game Over! Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps millionaire1"
   },
   {
-    "id": 815,
+    "id": 823,
     "title": "6. Orthophoto Maps Game Zone",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/OrthophotoMaps.html",
     "subject": "Social Sciences",
@@ -10596,7 +10700,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "6. Orthophoto Maps Game Zone Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Learning Game Social Sciences Orthophoto Maps Learning Game Games grade 9 term 1 6. Orthophoto Maps Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps Orthophoto Maps"
   },
   {
-    "id": 816,
+    "id": 824,
     "title": "Orthophoto Maps: Snake Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/snake1.html",
     "subject": "Social Sciences",
@@ -10609,7 +10713,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Orthophoto Maps: Snake Challenge Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Snake Challenge Social Sciences Orthophoto Maps Snake Challenge Games grade 9 term 1 Smart Snake: Orthophoto Maps Level Complete! Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps snake1"
   },
   {
-    "id": 817,
+    "id": 825,
     "title": "Orthophoto Maps: Spin the Wheel",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/spin1.html",
     "subject": "Social Sciences",
@@ -10622,7 +10726,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Orthophoto Maps: Spin the Wheel Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Spin the Wheel Social Sciences Orthophoto Maps Spin the Wheel Games grade 9 term 1 Geography Quiz: Orthophoto Maps Step 1: Choose a Category Category: None Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps spin1"
   },
   {
-    "id": 818,
+    "id": 826,
     "title": "Term 1 Revision: Spin the Wheel",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/Term%201%20Revision/Spin%20the%20Wheel/SpinTheWheel.html",
     "subject": "Social Sciences",
@@ -10635,7 +10739,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Term 1 Revision: Spin the Wheel Social Sciences · Grade 9 · Term 1 · Term 1 Revision · Spin the Wheel Social Sciences Term 1 Revision Spin the Wheel Games grade 9 term 1 Social Sciences Term 1 Grade 9 Games Geography Term 1 Revision Spin the Wheel Spin The Wheel"
   },
   {
-    "id": 819,
+    "id": 827,
     "title": "The Rise of Nazi Germany: Drag and Drop",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/1.%20The%20Rise%20of%20Nazi%20Germany/drag1.html",
     "subject": "Social Sciences",
@@ -10648,7 +10752,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Rise of Nazi Germany: Drag and Drop Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Drag and Drop Social Sciences The Rise of Nazi Germany Drag and Drop Games grade 9 term 1 Grade 9 History: Nazi Germany Step 1: Choose a Topic Category: None History Terms Descriptions (Shuffled) Well done! Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany drag1"
   },
   {
-    "id": 820,
+    "id": 828,
     "title": "The Rise of Nazi Germany: Jeopardy",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/1.%20The%20Rise%20of%20Nazi%20Germany/jeopardy1.html",
     "subject": "Social Sciences",
@@ -10661,7 +10765,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Rise of Nazi Germany: Jeopardy Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Jeopardy Social Sciences The Rise of Nazi Germany Jeopardy Games grade 9 term 1 Grade 9 History Jeopardy Enter Player Names Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany jeopardy1"
   },
   {
-    "id": 821,
+    "id": 829,
     "title": "The Rise of Nazi Germany: Memory Match",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/1.%20The%20Rise%20of%20Nazi%20Germany/match1.html",
     "subject": "Social Sciences",
@@ -10674,7 +10778,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Rise of Nazi Germany: Memory Match Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Memory Match Social Sciences The Rise of Nazi Germany Memory Match Games grade 9 term 1 Grade 9 History: The Rise of Nazi Germany Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany match1"
   },
   {
-    "id": 822,
+    "id": 830,
     "title": "The Rise of Nazi Germany: Millionaire Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/1.%20The%20Rise%20of%20Nazi%20Germany/millionaire1.html",
     "subject": "Social Sciences",
@@ -10687,7 +10791,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Rise of Nazi Germany: Millionaire Challenge Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Millionaire Challenge Social Sciences The Rise of Nazi Germany Millionaire Challenge Games grade 9 term 1 R1,000,000 History Challenge Game Over! Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany millionaire1"
   },
   {
-    "id": 823,
+    "id": 831,
     "title": "1. The Rise of Nazi Germany Game Zone",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/1.%20The%20Rise%20of%20Nazi%20Germany/NaziGermany.html",
     "subject": "Social Sciences",
@@ -10700,7 +10804,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "1. The Rise of Nazi Germany Game Zone Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Learning Game Social Sciences The Rise of Nazi Germany Learning Game Games grade 9 term 1 1. The Rise of Nazi Germany Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany Nazi Germany"
   },
   {
-    "id": 824,
+    "id": 832,
     "title": "The Rise of Nazi Germany: Snake Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/1.%20The%20Rise%20of%20Nazi%20Germany/snake1.html",
     "subject": "Social Sciences",
@@ -10713,7 +10817,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Rise of Nazi Germany: Snake Challenge Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Snake Challenge Social Sciences The Rise of Nazi Germany Snake Challenge Games grade 9 term 1 Smart Snake: The Rise of Nazi Germany Level Complete! Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany snake1"
   },
   {
-    "id": 825,
+    "id": 833,
     "title": "The Rise of Nazi Germany: Spin the Wheel",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/1.%20The%20Rise%20of%20Nazi%20Germany/spin1.html",
     "subject": "Social Sciences",
@@ -10726,7 +10830,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Rise of Nazi Germany: Spin the Wheel Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Spin the Wheel Social Sciences The Rise of Nazi Germany Spin the Wheel Games grade 9 term 1 History Quiz: The Rise of Nazi Germany Step 1: Choose a Category Category: None Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany spin1"
   },
   {
-    "id": 826,
+    "id": 834,
     "title": "World War II in Europe: Drag and Drop",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/2.%20World%20War%20II%20in%20Europe/drag1.html",
     "subject": "Social Sciences",
@@ -10739,7 +10843,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II in Europe: Drag and Drop Social Sciences · Grade 9 · Term 1 · World War II in Europe · Drag and Drop Social Sciences World War II in Europe Drag and Drop Games grade 9 term 1 Grade 9 History: WWII in Europe Step 1: Choose a Topic Category: None History Terms Descriptions (Shuffled) Well done! Social Sciences Term 1 Grade 9 Games History World War II in Europe drag1"
   },
   {
-    "id": 827,
+    "id": 835,
     "title": "World War II in Europe: Jeopardy",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/2.%20World%20War%20II%20in%20Europe/jeopardy1.html",
     "subject": "Social Sciences",
@@ -10752,7 +10856,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II in Europe: Jeopardy Social Sciences · Grade 9 · Term 1 · World War II in Europe · Jeopardy Social Sciences World War II in Europe Jeopardy Games grade 9 term 1 Grade 9 History Jeopardy Enter Player Names Social Sciences Term 1 Grade 9 Games History World War II in Europe jeopardy1"
   },
   {
-    "id": 828,
+    "id": 836,
     "title": "World War II in Europe: Memory Match",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/2.%20World%20War%20II%20in%20Europe/match1.html",
     "subject": "Social Sciences",
@@ -10765,7 +10869,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II in Europe: Memory Match Social Sciences · Grade 9 · Term 1 · World War II in Europe · Memory Match Social Sciences World War II in Europe Memory Match Games grade 9 term 1 Grade 9 History: World War II in Europe Social Sciences Term 1 Grade 9 Games History World War II in Europe match1"
   },
   {
-    "id": 829,
+    "id": 837,
     "title": "World War II in Europe: Millionaire Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/2.%20World%20War%20II%20in%20Europe/millionaire1.html",
     "subject": "Social Sciences",
@@ -10778,7 +10882,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II in Europe: Millionaire Challenge Social Sciences · Grade 9 · Term 1 · World War II in Europe · Millionaire Challenge Social Sciences World War II in Europe Millionaire Challenge Games grade 9 term 1 R1,000,000 History Challenge Game Over! Social Sciences Term 1 Grade 9 Games History World War II in Europe millionaire1"
   },
   {
-    "id": 830,
+    "id": 838,
     "title": "World War II in Europe: Snake Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/2.%20World%20War%20II%20in%20Europe/snake1.html",
     "subject": "Social Sciences",
@@ -10791,7 +10895,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II in Europe: Snake Challenge Social Sciences · Grade 9 · Term 1 · World War II in Europe · Snake Challenge Social Sciences World War II in Europe Snake Challenge Games grade 9 term 1 Smart Snake: WWII in Europe Level Complete! Social Sciences Term 1 Grade 9 Games History World War II in Europe snake1"
   },
   {
-    "id": 831,
+    "id": 839,
     "title": "World War II in Europe: Spin the Wheel",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/2.%20World%20War%20II%20in%20Europe/spin1.html",
     "subject": "Social Sciences",
@@ -10804,7 +10908,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II in Europe: Spin the Wheel Social Sciences · Grade 9 · Term 1 · World War II in Europe · Spin the Wheel Social Sciences World War II in Europe Spin the Wheel Games grade 9 term 1 History Quiz: WWII in Europe Step 1: Choose a Category Category: None Social Sciences Term 1 Grade 9 Games History World War II in Europe spin1"
   },
   {
-    "id": 832,
+    "id": 840,
     "title": "2. World War II in Europe Game Zone",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/2.%20World%20War%20II%20in%20Europe/WW2Europe.html",
     "subject": "Social Sciences",
@@ -10817,7 +10921,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "2. World War II in Europe Game Zone Social Sciences · Grade 9 · Term 1 · World War II in Europe · Learning Game Social Sciences World War II in Europe Learning Game Games grade 9 term 1 2. World War II in Europe Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History World War II in Europe WW2Europe"
   },
   {
-    "id": 833,
+    "id": 841,
     "title": "World War II In The Pacific: Drag and Drop",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/3.%20World%20War%20II%20In%20The%20Pacific/drag1.html",
     "subject": "Social Sciences",
@@ -10830,7 +10934,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II In The Pacific: Drag and Drop Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Drag and Drop Social Sciences World War II In The Pacific Drag and Drop Games grade 9 term 1 Grade 8 History: The Diamond Rush Step 1: Choose a Topic Category: None Terms to Match Descriptions Well done! Social Sciences Term 1 Grade 9 Games History World War II In The Pacific drag1"
   },
   {
-    "id": 834,
+    "id": 842,
     "title": "World War II In The Pacific: Jeopardy",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/3.%20World%20War%20II%20In%20The%20Pacific/jeopardy1.html",
     "subject": "Social Sciences",
@@ -10843,7 +10947,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II In The Pacific: Jeopardy Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Jeopardy Social Sciences World War II In The Pacific Jeopardy Games grade 9 term 1 Grade 8 History Jeopardy Enter Player Names Social Sciences Term 1 Grade 9 Games History World War II In The Pacific jeopardy1"
   },
   {
-    "id": 835,
+    "id": 843,
     "title": "World War II In The Pacific: Memory Match",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/3.%20World%20War%20II%20In%20The%20Pacific/match1.html",
     "subject": "Social Sciences",
@@ -10856,7 +10960,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II In The Pacific: Memory Match Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Memory Match Social Sciences World War II In The Pacific Memory Match Games grade 9 term 1 Grade 8 History: Kimberley Diamond Mining Social Sciences Term 1 Grade 9 Games History World War II In The Pacific match1"
   },
   {
-    "id": 836,
+    "id": 844,
     "title": "World War II In The Pacific: Millionaire Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/3.%20World%20War%20II%20In%20The%20Pacific/millionaire1.html",
     "subject": "Social Sciences",
@@ -10869,7 +10973,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II In The Pacific: Millionaire Challenge Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Millionaire Challenge Social Sciences World War II In The Pacific Millionaire Challenge Games grade 9 term 1 R1,000,000 History Challenge Game Over! Social Sciences Term 1 Grade 9 Games History World War II In The Pacific millionaire1"
   },
   {
-    "id": 837,
+    "id": 845,
     "title": "World War II In The Pacific: Snake Challenge",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/3.%20World%20War%20II%20In%20The%20Pacific/snake1.html",
     "subject": "Social Sciences",
@@ -10882,7 +10986,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II In The Pacific: Snake Challenge Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Snake Challenge Social Sciences World War II In The Pacific Snake Challenge Games grade 9 term 1 Smart Snake: Diamond Mining Level Complete! Social Sciences Term 1 Grade 9 Games History World War II In The Pacific snake1"
   },
   {
-    "id": 838,
+    "id": 846,
     "title": "World War II In The Pacific: Spin the Wheel",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/3.%20World%20War%20II%20In%20The%20Pacific/spin1.html",
     "subject": "Social Sciences",
@@ -10895,7 +10999,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "World War II In The Pacific: Spin the Wheel Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Spin the Wheel Social Sciences World War II In The Pacific Spin the Wheel Games grade 9 term 1 History Quiz: The Mineral Revolution Step 1: Choose a Category Category: None Social Sciences Term 1 Grade 9 Games History World War II In The Pacific spin1"
   },
   {
-    "id": 839,
+    "id": 847,
     "title": "3. World War II In The Pacific Game Zone",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/3.%20World%20War%20II%20In%20The%20Pacific/WW2Pacific.html",
     "subject": "Social Sciences",
@@ -10908,7 +11012,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "3. World War II In The Pacific Game Zone Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Learning Game Social Sciences World War II In The Pacific Learning Game Games grade 9 term 1 3. World War II In The Pacific Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History World War II In The Pacific WW2Pacific"
   },
   {
-    "id": 840,
+    "id": 848,
     "title": "Term 1 Revision: Spin the Wheel",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/Term%201%20Revision/Spin%20The%20Wheel/SpinTheWheel.html",
     "subject": "Social Sciences",
@@ -10921,7 +11025,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Term 1 Revision: Spin the Wheel Social Sciences · Grade 9 · Term 1 · Term 1 Revision · Spin the Wheel Social Sciences Term 1 Revision Spin the Wheel Games grade 9 term 1 Social Sciences Term 1 Grade 9 Games History Term 1 Revision Spin The Wheel Spin The Wheel"
   },
   {
-    "id": 841,
+    "id": 849,
     "title": "Social Sciences Grade 9 Term 1 Presentation",
     "href": "Social-Sciences/Term-1/Grade-9/Notes/notes.html",
     "subject": "Social Sciences",
@@ -10934,7 +11038,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 1 Presentation Social Sciences · Grade 9 · Term 1 · Presentation Social Sciences Presentation Notes grade 9 term 1 Social Sciences Term 1 Grade 9 Notes notes"
   },
   {
-    "id": 842,
+    "id": 850,
     "title": "Social Sciences Grade 8 Term 2 Activities Page",
     "href": "Social-Sciences/Term-2/Grade-8/Activities/activities.html",
     "subject": "Social Sciences",
@@ -10947,7 +11051,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 2 Activities Page Social Sciences · Grade 8 · Term 2 · Activities Page Social Sciences Activities Page Activities grade 8 term 2 Social Sciences Term 2 Grade 8 Activities activities"
   },
   {
-    "id": 843,
+    "id": 851,
     "title": "Social Sciences Grade 8 Term 2 Games Page",
     "href": "Social-Sciences/Term-2/Grade-8/Games/games.html",
     "subject": "Social Sciences",
@@ -10960,7 +11064,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 2 Games Page Social Sciences · Grade 8 · Term 2 · Games Page Social Sciences Games Page Games grade 8 term 2 Content in Progress Social Sciences Term 2 Grade 8 Games games"
   },
   {
-    "id": 844,
+    "id": 852,
     "title": "Climate Around The World",
     "href": "Social-Sciences/Term-2/Grade-8/LearningGuides/Climate-Around-The-World.pdf",
     "subject": "Social Sciences",
@@ -10973,7 +11077,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Climate Around The World Social Sciences · Grade 8 · Term 2 · Learning Guide Social Sciences Learning Guide Guides grade 8 term 2 Social Sciences Term 2 Grade 8 Learning Guides Climate Around The World"
   },
   {
-    "id": 845,
+    "id": 853,
     "title": "Deep Level Mining",
     "href": "Social-Sciences/Term-2/Grade-8/LearningGuides/Deep-Level-Mining.pdf",
     "subject": "Social Sciences",
@@ -10986,7 +11090,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Deep Level Mining Social Sciences · Grade 8 · Term 2 · Learning Guide Social Sciences Learning Guide Guides grade 8 term 2 Social Sciences Term 2 Grade 8 Learning Guides Deep Level Mining"
   },
   {
-    "id": 846,
+    "id": 854,
     "title": "Elements of Weather",
     "href": "Social-Sciences/Term-2/Grade-8/LearningGuides/Elements-of-Weather.pdf",
     "subject": "Social Sciences",
@@ -10999,7 +11103,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Elements of Weather Social Sciences · Grade 8 · Term 2 · Learning Guide Social Sciences Learning Guide Guides grade 8 term 2 Social Sciences Term 2 Grade 8 Learning Guides Elements of Weather"
   },
   {
-    "id": 847,
+    "id": 855,
     "title": "Factors Affecting Temperature and Rainfall",
     "href": "Social-Sciences/Term-2/Grade-8/LearningGuides/Factors-Affecting-Temperature-and-Rainfall.pdf",
     "subject": "Social Sciences",
@@ -11012,7 +11116,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Factors Affecting Temperature and Rainfall Social Sciences · Grade 8 · Term 2 · Learning Guide Social Sciences Learning Guide Guides grade 8 term 2 Social Sciences Term 2 Grade 8 Learning Guides Factors Affecting Temperature and Rainfall"
   },
   {
-    "id": 848,
+    "id": 856,
     "title": "Increasing Labour Control",
     "href": "Social-Sciences/Term-2/Grade-8/LearningGuides/Increasing-Labour-Control.pdf",
     "subject": "Social Sciences",
@@ -11025,7 +11129,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Increasing Labour Control Social Sciences · Grade 8 · Term 2 · Learning Guide Social Sciences Learning Guide Guides grade 8 term 2 Social Sciences Term 2 Grade 8 Learning Guides Increasing Labour Control"
   },
   {
-    "id": 849,
+    "id": 857,
     "title": "Turning Point In SA",
     "href": "Social-Sciences/Term-2/Grade-8/LearningGuides/Turning-Point-In-SA.pdf",
     "subject": "Social Sciences",
@@ -11038,7 +11142,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Turning Point In SA Social Sciences · Grade 8 · Term 2 · Learning Guide Social Sciences Learning Guide Guides grade 8 term 2 Social Sciences Term 2 Grade 8 Learning Guides Turning Point In SA"
   },
   {
-    "id": 850,
+    "id": 858,
     "title": "Social Sciences Grade 8 Term 2 Presentation",
     "href": "Social-Sciences/Term-2/Grade-8/Notes/notes.html",
     "subject": "Social Sciences",
@@ -11051,7 +11155,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 2 Presentation Social Sciences · Grade 8 · Term 2 · Presentation Social Sciences Presentation Notes grade 8 term 2 Social Sciences Term 2 Grade 8 Notes notes"
   },
   {
-    "id": 851,
+    "id": 859,
     "title": "Social Sciences Grade 9 Term 2 Activities Page",
     "href": "Social-Sciences/Term-2/Grade-9/Activities/activities.html",
     "subject": "Social Sciences",
@@ -11064,7 +11168,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 2 Activities Page Social Sciences · Grade 9 · Term 2 · Activities Page Social Sciences Activities Page Activities grade 9 term 2 Content in Progress Social Sciences Term 2 Grade 9 Activities activities"
   },
   {
-    "id": 852,
+    "id": 860,
     "title": "Social Sciences Grade 9 Term 2 Games Page",
     "href": "Social-Sciences/Term-2/Grade-9/Games/games.html",
     "subject": "Social Sciences",
@@ -11077,7 +11181,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 2 Games Page Social Sciences · Grade 9 · Term 2 · Games Page Social Sciences Games Page Games grade 9 term 2 Content in Progress Social Sciences Term 2 Grade 9 Games games"
   },
   {
-    "id": 853,
+    "id": 861,
     "title": "Social Sciences Grade 9 Term 2 Presentation",
     "href": "Social-Sciences/Term-2/Grade-9/Notes/notes.html",
     "subject": "Social Sciences",
@@ -11090,7 +11194,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 2 Presentation Social Sciences · Grade 9 · Term 2 · Presentation Social Sciences Presentation Notes grade 9 term 2 Social Sciences Term 2 Grade 9 Notes notes"
   },
   {
-    "id": 854,
+    "id": 862,
     "title": "Social Sciences Grade 8 Term 3 Activities Page",
     "href": "Social-Sciences/Term-3/Grade-8/Activities/activities.html",
     "subject": "Social Sciences",
@@ -11103,7 +11207,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 3 Activities Page Social Sciences · Grade 8 · Term 3 · Activities Page Social Sciences Activities Page Activities grade 8 term 3 Social Sciences Term 3 Grade 8 Activities activities"
   },
   {
-    "id": 855,
+    "id": 863,
     "title": "Grade 8 Social Sciences Content Games",
     "href": "Social-Sciences/Term-3/Grade-8/Games/content-games.html",
     "subject": "Social Sciences",
@@ -11116,7 +11220,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 8 Social Sciences Content Games May Learning Hub Grade 8 Social Sciences Games - Interactive revision for History and Geography. Social Sciences Games Page Games grade 8 term 3 Grade 8 Social Sciences Content Games 📜 History 1. The Scramble for Africa 2. Causes, Rapid Conquest & Results of Colonisation 3. The Ashanti Kingdom History Term 3 Revision 🧭 Geography 4. Rural Settlements 5. Urban Settlements 6. Aerial Photographs 7. Urbanisation Geography Term 3 Revision Social Sciences Term 3 Grade 8 Games content games"
   },
   {
-    "id": 856,
+    "id": 864,
     "title": "Social Sciences Grade 8 Term 3 Games Page",
     "href": "Social-Sciences/Term-3/Grade-8/Games/games.html",
     "subject": "Social Sciences",
@@ -11129,7 +11233,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 3 Games Page May Learning Hub Grade 8 Social Sciences Term 3 content and assessment games for History and Geography. Social Sciences Games Page Games grade 8 term 3 Grade 8 Social Sciences Games Choose a Game Collection Content Games History Term Assessment Games May Learning Hub Social Sciences Term 3 Grade 8 Games games"
   },
   {
-    "id": 857,
+    "id": 865,
     "title": "Rural Settlements: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/4.%20Rural%20Settlements/drag1.html",
     "subject": "Social Sciences",
@@ -11142,7 +11246,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Rural Settlements: Drag and Drop Social Sciences · Grade 8 · Term 3 · Rural Settlements · Drag and Drop Social Sciences Rural Settlements Drag and Drop Games grade 8 term 3 Geography Drag or Tap Match Step 1: Choose a Set Category: None Drag These Items Drop Into Correct Answers Well done! Social Sciences Term 3 Grade 8 Games Geography Rural Settlements drag1"
   },
   {
-    "id": 858,
+    "id": 866,
     "title": "Rural Settlements: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/4.%20Rural%20Settlements/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11155,7 +11259,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Rural Settlements: Jeopardy Social Sciences · Grade 8 · Term 3 · Rural Settlements · Jeopardy Social Sciences Rural Settlements Jeopardy Games grade 8 term 3 Grade 8 Geography Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games Geography Rural Settlements jeopardy1"
   },
   {
-    "id": 859,
+    "id": 867,
     "title": "Rural Settlements: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/4.%20Rural%20Settlements/match1.html",
     "subject": "Social Sciences",
@@ -11168,7 +11272,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Rural Settlements: Memory Match Social Sciences · Grade 8 · Term 3 · Rural Settlements · Memory Match Social Sciences Rural Settlements Memory Match Games grade 8 term 3 Grade 8 Geography: Rural Settlements Social Sciences Term 3 Grade 8 Games Geography Rural Settlements match1"
   },
   {
-    "id": 860,
+    "id": 868,
     "title": "Rural Settlements: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/4.%20Rural%20Settlements/millionaire1.html",
     "subject": "Social Sciences",
@@ -11181,7 +11285,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Rural Settlements: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Rural Settlements · Millionaire Challenge Social Sciences Rural Settlements Millionaire Challenge Games grade 8 term 3 Geography Master Quiz Game Over! Social Sciences Term 3 Grade 8 Games Geography Rural Settlements millionaire1"
   },
   {
-    "id": 861,
+    "id": 869,
     "title": "4. Rural Settlements",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/4.%20Rural%20Settlements/RuralSettlements.html",
     "subject": "Social Sciences",
@@ -11194,7 +11298,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "4. Rural Settlements Social Sciences · Grade 8 · Term 3 · Rural Settlements · Learning Game Social Sciences Rural Settlements Learning Game Games grade 8 term 3 4. Rural Settlements Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Rural Settlements Rural Settlements"
   },
   {
-    "id": 862,
+    "id": 870,
     "title": "Rural Settlements: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/4.%20Rural%20Settlements/snake1.html",
     "subject": "Social Sciences",
@@ -11207,7 +11311,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Rural Settlements: Snake Challenge Social Sciences · Grade 8 · Term 3 · Rural Settlements · Snake Challenge Social Sciences Rural Settlements Snake Challenge Games grade 8 term 3 Smart Snake: Rural Settlements Level Complete! Social Sciences Term 3 Grade 8 Games Geography Rural Settlements snake1"
   },
   {
-    "id": 863,
+    "id": 871,
     "title": "Rural Settlements: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/4.%20Rural%20Settlements/spin1.html",
     "subject": "Social Sciences",
@@ -11220,7 +11324,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Rural Settlements: Spin the Wheel Social Sciences · Grade 8 · Term 3 · Rural Settlements · Spin the Wheel Social Sciences Rural Settlements Spin the Wheel Games grade 8 term 3 Geography Quiz: Rural Settlements Step 1: Choose a Category Category: None Social Sciences Term 3 Grade 8 Games Geography Rural Settlements spin1"
   },
   {
-    "id": 864,
+    "id": 872,
     "title": "Urban Settlements: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/5.%20Urban%20Settlements/drag1.html",
     "subject": "Social Sciences",
@@ -11233,7 +11337,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urban Settlements: Drag and Drop Social Sciences · Grade 8 · Term 3 · Urban Settlements · Drag and Drop Social Sciences Urban Settlements Drag and Drop Games grade 8 term 3 Geography Drag or Tap Match Step 1: Choose a Set Category: None Drag These Items Drop Into Correct Answers Well done! Social Sciences Term 3 Grade 8 Games Geography Urban Settlements drag1"
   },
   {
-    "id": 865,
+    "id": 873,
     "title": "Urban Settlements: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/5.%20Urban%20Settlements/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11246,7 +11350,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urban Settlements: Jeopardy Social Sciences · Grade 8 · Term 3 · Urban Settlements · Jeopardy Social Sciences Urban Settlements Jeopardy Games grade 8 term 3 Grade 8 Geography Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games Geography Urban Settlements jeopardy1"
   },
   {
-    "id": 866,
+    "id": 874,
     "title": "Urban Settlements: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/5.%20Urban%20Settlements/match1.html",
     "subject": "Social Sciences",
@@ -11259,7 +11363,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urban Settlements: Memory Match Social Sciences · Grade 8 · Term 3 · Urban Settlements · Memory Match Social Sciences Urban Settlements Memory Match Games grade 8 term 3 Grade 8 Geography: Urban Settlements Social Sciences Term 3 Grade 8 Games Geography Urban Settlements match1"
   },
   {
-    "id": 867,
+    "id": 875,
     "title": "Urban Settlements: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/5.%20Urban%20Settlements/millionaire1.html",
     "subject": "Social Sciences",
@@ -11272,7 +11376,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urban Settlements: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Urban Settlements · Millionaire Challenge Social Sciences Urban Settlements Millionaire Challenge Games grade 8 term 3 Geography Master Quiz Game Over! Social Sciences Term 3 Grade 8 Games Geography Urban Settlements millionaire1"
   },
   {
-    "id": 868,
+    "id": 876,
     "title": "Urban Settlements: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/5.%20Urban%20Settlements/snake1.html",
     "subject": "Social Sciences",
@@ -11285,7 +11389,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urban Settlements: Snake Challenge Social Sciences · Grade 8 · Term 3 · Urban Settlements · Snake Challenge Social Sciences Urban Settlements Snake Challenge Games grade 8 term 3 Smart Snake: Urban Settlements Level Complete! Social Sciences Term 3 Grade 8 Games Geography Urban Settlements snake1"
   },
   {
-    "id": 869,
+    "id": 877,
     "title": "Urban Settlements: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/5.%20Urban%20Settlements/spin1.html",
     "subject": "Social Sciences",
@@ -11298,7 +11402,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urban Settlements: Spin the Wheel Social Sciences · Grade 8 · Term 3 · Urban Settlements · Spin the Wheel Social Sciences Urban Settlements Spin the Wheel Games grade 8 term 3 Geography Quiz: Urban Settlements Step 1: Choose a Category Category: None Social Sciences Term 3 Grade 8 Games Geography Urban Settlements spin1"
   },
   {
-    "id": 870,
+    "id": 878,
     "title": "5. Urban Settlements",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/5.%20Urban%20Settlements/UrbanSettlements.html",
     "subject": "Social Sciences",
@@ -11311,7 +11415,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "5. Urban Settlements Social Sciences · Grade 8 · Term 3 · Urban Settlements · Learning Game Social Sciences Urban Settlements Learning Game Games grade 8 term 3 5. Urban Settlements Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Urban Settlements Urban Settlements"
   },
   {
-    "id": 871,
+    "id": 879,
     "title": "6. Aerial Photographs",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/6.%20Aerial%20Photographs/AerialPhotographs.html",
     "subject": "Social Sciences",
@@ -11324,7 +11428,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "6. Aerial Photographs Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Learning Game Social Sciences Aerial Photographs Learning Game Games grade 8 term 3 6. Aerial Photographs Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs Aerial Photographs"
   },
   {
-    "id": 872,
+    "id": 880,
     "title": "Aerial Photographs: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/6.%20Aerial%20Photographs/drag1.html",
     "subject": "Social Sciences",
@@ -11337,7 +11441,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Aerial Photographs: Drag and Drop Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Drag and Drop Social Sciences Aerial Photographs Drag and Drop Games grade 8 term 3 Geography Drag or Tap Match Step 1: Choose a Set Category: None Drag These Items Drop Into Correct Answers Well done! Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs drag1"
   },
   {
-    "id": 873,
+    "id": 881,
     "title": "Aerial Photographs: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/6.%20Aerial%20Photographs/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11350,7 +11454,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Aerial Photographs: Jeopardy Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Jeopardy Social Sciences Aerial Photographs Jeopardy Games grade 8 term 3 Grade 8 Geography Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs jeopardy1"
   },
   {
-    "id": 874,
+    "id": 882,
     "title": "Aerial Photographs: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/6.%20Aerial%20Photographs/match1.html",
     "subject": "Social Sciences",
@@ -11363,7 +11467,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Aerial Photographs: Memory Match Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Memory Match Social Sciences Aerial Photographs Memory Match Games grade 8 term 3 Grade 8 Geography: Aerial Photographs Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs match1"
   },
   {
-    "id": 875,
+    "id": 883,
     "title": "Aerial Photographs: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/6.%20Aerial%20Photographs/millionaire1.html",
     "subject": "Social Sciences",
@@ -11376,7 +11480,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Aerial Photographs: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Millionaire Challenge Social Sciences Aerial Photographs Millionaire Challenge Games grade 8 term 3 Geography Master Quiz Game Over! Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs millionaire1"
   },
   {
-    "id": 876,
+    "id": 884,
     "title": "Aerial Photographs: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/6.%20Aerial%20Photographs/snake1.html",
     "subject": "Social Sciences",
@@ -11389,7 +11493,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Aerial Photographs: Snake Challenge Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Snake Challenge Social Sciences Aerial Photographs Snake Challenge Games grade 8 term 3 Smart Snake: Aerial Photographs Level Complete! Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs snake1"
   },
   {
-    "id": 877,
+    "id": 885,
     "title": "Aerial Photographs: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/6.%20Aerial%20Photographs/spin1.html",
     "subject": "Social Sciences",
@@ -11402,7 +11506,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Aerial Photographs: Spin the Wheel Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Spin the Wheel Social Sciences Aerial Photographs Spin the Wheel Games grade 8 term 3 Geography Quiz: Aerial Photographs Step 1: Choose a Category Category: None Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs spin1"
   },
   {
-    "id": 878,
+    "id": 886,
     "title": "Urbanisation: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/7.%20Urbanisation/drag1.html",
     "subject": "Social Sciences",
@@ -11415,7 +11519,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urbanisation: Drag and Drop Social Sciences · Grade 8 · Term 3 · Urbanisation · Drag and Drop Social Sciences Urbanisation Drag and Drop Games grade 8 term 3 Geography Drag or Tap Match Step 1: Choose a Set Category: None Drag These Items Drop Into Correct Answers Well done! Social Sciences Term 3 Grade 8 Games Geography Urbanisation drag1"
   },
   {
-    "id": 879,
+    "id": 887,
     "title": "Urbanisation: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/7.%20Urbanisation/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11428,7 +11532,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urbanisation: Jeopardy Social Sciences · Grade 8 · Term 3 · Urbanisation · Jeopardy Social Sciences Urbanisation Jeopardy Games grade 8 term 3 Grade 8 Geography Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games Geography Urbanisation jeopardy1"
   },
   {
-    "id": 880,
+    "id": 888,
     "title": "Urbanisation: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/7.%20Urbanisation/match1.html",
     "subject": "Social Sciences",
@@ -11441,7 +11545,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urbanisation: Memory Match Social Sciences · Grade 8 · Term 3 · Urbanisation · Memory Match Social Sciences Urbanisation Memory Match Games grade 8 term 3 Grade 8 Geography: Urbanisation Social Sciences Term 3 Grade 8 Games Geography Urbanisation match1"
   },
   {
-    "id": 881,
+    "id": 889,
     "title": "Urbanisation: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/7.%20Urbanisation/millionaire1.html",
     "subject": "Social Sciences",
@@ -11454,7 +11558,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urbanisation: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Urbanisation · Millionaire Challenge Social Sciences Urbanisation Millionaire Challenge Games grade 8 term 3 Geography Master Quiz Game Over! Social Sciences Term 3 Grade 8 Games Geography Urbanisation millionaire1"
   },
   {
-    "id": 882,
+    "id": 890,
     "title": "Urbanisation: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/7.%20Urbanisation/snake1.html",
     "subject": "Social Sciences",
@@ -11467,7 +11571,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urbanisation: Snake Challenge Social Sciences · Grade 8 · Term 3 · Urbanisation · Snake Challenge Social Sciences Urbanisation Snake Challenge Games grade 8 term 3 Smart Snake: Urbanisation Level Complete! Social Sciences Term 3 Grade 8 Games Geography Urbanisation snake1"
   },
   {
-    "id": 883,
+    "id": 891,
     "title": "Urbanisation: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/7.%20Urbanisation/spin1.html",
     "subject": "Social Sciences",
@@ -11480,7 +11584,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Urbanisation: Spin the Wheel Social Sciences · Grade 8 · Term 3 · Urbanisation · Spin the Wheel Social Sciences Urbanisation Spin the Wheel Games grade 8 term 3 Geography Quiz: Urbanisation Step 1: Choose a Category Category: None Social Sciences Term 3 Grade 8 Games Geography Urbanisation spin1"
   },
   {
-    "id": 884,
+    "id": 892,
     "title": "7. Urbanisation",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/7.%20Urbanisation/Urbanisation.html",
     "subject": "Social Sciences",
@@ -11493,7 +11597,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "7. Urbanisation Social Sciences · Grade 8 · Term 3 · Urbanisation · Learning Game Social Sciences Urbanisation Learning Game Games grade 8 term 3 7. Urbanisation Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Urbanisation Urbanisation"
   },
   {
-    "id": 885,
+    "id": 893,
     "title": "Jeopardy Coming Soon",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/Term%203%20Revision/Jeopardy/Jeopardy.html",
     "subject": "Social Sciences",
@@ -11506,7 +11610,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Jeopardy Coming Soon Social Sciences · Grade 8 · Term 3 · Jeopardy · Learning Game Social Sciences Jeopardy Learning Game Games grade 8 term 3 Jeopardy Coming Soon Social Sciences Term 3 Grade 8 Games Geography Term 3 Revision Jeopardy Jeopardy"
   },
   {
-    "id": 886,
+    "id": 894,
     "title": "Term 3 Revision: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/Geography/Term%203%20Revision/Spin%20the%20Wheel/SpinTheWheel.html",
     "subject": "Social Sciences",
@@ -11519,7 +11623,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Term 3 Revision: Spin the Wheel Social Sciences · Grade 8 · Term 3 · Term 3 Revision · Spin the Wheel Social Sciences Term 3 Revision Spin the Wheel Games grade 8 term 3 Spin the Wheel Coming Soon Social Sciences Term 3 Grade 8 Games Geography Term 3 Revision Spin the Wheel Spin The Wheel"
   },
   {
-    "id": 887,
+    "id": 895,
     "title": "Grade 8 History: Causes of Colonisation Game Zone",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Causes%20of%20Colonisation/CausesColonisation.html",
     "subject": "Social Sciences",
@@ -11532,7 +11636,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 8 History: Causes of Colonisation Game Zone Social Sciences · Grade 8 · Term 3 · Causes of Colonisation · Assessment Game Social Sciences Causes of Colonisation Assessment Game Games grade 8 term 3 Grade 8 History: Causes of Colonisation Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Assessment Games Causes of Colonisation Causes Colonisation"
   },
   {
-    "id": 888,
+    "id": 896,
     "title": "Causes of Colonisation: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Causes%20of%20Colonisation/drag1.html",
     "subject": "Social Sciences",
@@ -11545,7 +11649,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes of Colonisation: Drag and Drop Social Sciences · Grade 8 · Term 3 · Causes of Colonisation · Drag and Drop Social Sciences Causes of Colonisation Drag and Drop Games grade 8 term 3 Grade 8 History Drag or Tap Match: Causes of Colonisation Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 3 Grade 8 Games History Assessment Games Causes of Colonisation drag1"
   },
   {
-    "id": 889,
+    "id": 897,
     "title": "Causes of Colonisation: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Causes%20of%20Colonisation/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11558,7 +11662,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes of Colonisation: Jeopardy Social Sciences · Grade 8 · Term 3 · Causes of Colonisation · Jeopardy Social Sciences Causes of Colonisation Jeopardy Games grade 8 term 3 Grade 8 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games History Assessment Games Causes of Colonisation jeopardy1"
   },
   {
-    "id": 890,
+    "id": 898,
     "title": "Causes of Colonisation: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Causes%20of%20Colonisation/match1.html",
     "subject": "Social Sciences",
@@ -11571,7 +11675,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes of Colonisation: Memory Match Social Sciences · Grade 8 · Term 3 · Causes of Colonisation · Memory Match Social Sciences Causes of Colonisation Memory Match Games grade 8 term 3 Grade 8 Social Sciences History: Causes of Colonisation Social Sciences Term 3 Grade 8 Games History Assessment Games Causes of Colonisation match1"
   },
   {
-    "id": 891,
+    "id": 899,
     "title": "Causes of Colonisation: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Causes%20of%20Colonisation/millionaire1.html",
     "subject": "Social Sciences",
@@ -11584,7 +11688,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes of Colonisation: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Causes of Colonisation · Millionaire Challenge Social Sciences Causes of Colonisation Millionaire Challenge Games grade 8 term 3 R1,000,000 History Challenge Game Over! Social Sciences Term 3 Grade 8 Games History Assessment Games Causes of Colonisation millionaire1"
   },
   {
-    "id": 892,
+    "id": 900,
     "title": "Causes of Colonisation: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Causes%20of%20Colonisation/snake1.html",
     "subject": "Social Sciences",
@@ -11597,7 +11701,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes of Colonisation: Snake Challenge Social Sciences · Grade 8 · Term 3 · Causes of Colonisation · Snake Challenge Social Sciences Causes of Colonisation Snake Challenge Games grade 8 term 3 Grade 8 History Smart Snake: Causes of Colonisation Level Complete! Social Sciences Term 3 Grade 8 Games History Assessment Games Causes of Colonisation snake1"
   },
   {
-    "id": 893,
+    "id": 901,
     "title": "Causes of Colonisation: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Causes%20of%20Colonisation/spin1.html",
     "subject": "Social Sciences",
@@ -11610,7 +11714,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes of Colonisation: Spin the Wheel Test yourself with the Grade 8 Social Sciences History Berlin Conference Spin-the-Wheel assessment game from May Learning Hub. Social Sciences Causes of Colonisation Spin the Wheel Games grade 8 term 3 History Quiz: Causes of Colonisation Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 3 Grade 8 Games History Assessment Games Causes of Colonisation spin1"
   },
   {
-    "id": 894,
+    "id": 902,
     "title": "Grade 8 Social Sciences History Term Assessment Games",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/history-assessment-games.html",
     "subject": "Social Sciences",
@@ -11623,7 +11727,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 8 Social Sciences History Term Assessment Games May Learning Hub Grade 8 Social Sciences History Term 3 content and assessment games for the Berlin Conference, colonisation, and the Ashanti Kingdom. Social Sciences Assessment Games Games grade 8 term 3 Grade 8 Social Sciences History Term Assessment Games Choose a History Revision Theme The Berlin Conference Causes of Colonisation Patterns and Rapid Conquest Results of Colonisation The Ashanti Kingdom HistoryQuest: The African Expedition May Learning Hub Social Sciences Term 3 Grade 8 Games History Assessment Games history assessment games"
   },
   {
-    "id": 895,
+    "id": 903,
     "title": "HistoryQuest: The African Expedition",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/HistoryQuest/HistoryQuest.html",
     "subject": "Social Sciences",
@@ -11636,7 +11740,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "HistoryQuest: The African Expedition Play HistoryQuest: The African Expedition, a Grade 8 Social Sciences History source-based assessment adventure from May Learning Hub. Social Sciences History Quest History Quest Games grade 8 term 3 HistoryQuest: The African Expedition The Berlin Table Loading your first challenge... The table decoded Loading the first cause... Cause chain secured Loading the first route... Routes mapped Loading the first consequence... Consequences traced Loading the Ashanti archive... Ashanti archive secured Social Sciences Term 3 Grade 8 Games History Assessment Games History Quest History Quest"
   },
   {
-    "id": 896,
+    "id": 904,
     "title": "Patterns and Rapid Conquest: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Patterns%20and%20Rapid%20Conquest/drag1.html",
     "subject": "Social Sciences",
@@ -11649,7 +11753,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Patterns and Rapid Conquest: Drag and Drop Social Sciences · Grade 8 · Term 3 · Patterns and Rapid Conquest · Drag and Drop Social Sciences Patterns and Rapid Conquest Drag and Drop Games grade 8 term 3 Grade 8 History Drag or Tap Match: Patterns and Rapid Conquest Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 3 Grade 8 Games History Assessment Games Patterns and Rapid Conquest drag1"
   },
   {
-    "id": 897,
+    "id": 905,
     "title": "Patterns and Rapid Conquest: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Patterns%20and%20Rapid%20Conquest/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11662,7 +11766,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Patterns and Rapid Conquest: Jeopardy Social Sciences · Grade 8 · Term 3 · Patterns and Rapid Conquest · Jeopardy Social Sciences Patterns and Rapid Conquest Jeopardy Games grade 8 term 3 Grade 8 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games History Assessment Games Patterns and Rapid Conquest jeopardy1"
   },
   {
-    "id": 898,
+    "id": 906,
     "title": "Patterns and Rapid Conquest: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Patterns%20and%20Rapid%20Conquest/match1.html",
     "subject": "Social Sciences",
@@ -11675,7 +11779,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Patterns and Rapid Conquest: Memory Match Social Sciences · Grade 8 · Term 3 · Patterns and Rapid Conquest · Memory Match Social Sciences Patterns and Rapid Conquest Memory Match Games grade 8 term 3 Grade 8 Social Sciences History: Patterns and Rapid Conquest Social Sciences Term 3 Grade 8 Games History Assessment Games Patterns and Rapid Conquest match1"
   },
   {
-    "id": 899,
+    "id": 907,
     "title": "Patterns and Rapid Conquest: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Patterns%20and%20Rapid%20Conquest/millionaire1.html",
     "subject": "Social Sciences",
@@ -11688,7 +11792,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Patterns and Rapid Conquest: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Patterns and Rapid Conquest · Millionaire Challenge Social Sciences Patterns and Rapid Conquest Millionaire Challenge Games grade 8 term 3 R1,000,000 History Challenge Game Over! Social Sciences Term 3 Grade 8 Games History Assessment Games Patterns and Rapid Conquest millionaire1"
   },
   {
-    "id": 900,
+    "id": 908,
     "title": "Grade 8 History: Patterns and Rapid Conquest Game Zone",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Patterns%20and%20Rapid%20Conquest/PatternsRapidConquest.html",
     "subject": "Social Sciences",
@@ -11701,7 +11805,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 8 History: Patterns and Rapid Conquest Game Zone Social Sciences · Grade 8 · Term 3 · Patterns and Rapid Conquest · Patterns Rapid Conquest Social Sciences Patterns and Rapid Conquest Patterns Rapid Conquest Games grade 8 term 3 Grade 8 History: Patterns and Rapid Conquest Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Assessment Games Patterns and Rapid Conquest Patterns Rapid Conquest"
   },
   {
-    "id": 901,
+    "id": 909,
     "title": "Patterns and Rapid Conquest: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Patterns%20and%20Rapid%20Conquest/snake1.html",
     "subject": "Social Sciences",
@@ -11714,7 +11818,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Patterns and Rapid Conquest: Snake Challenge Social Sciences · Grade 8 · Term 3 · Patterns and Rapid Conquest · Snake Challenge Social Sciences Patterns and Rapid Conquest Snake Challenge Games grade 8 term 3 Grade 8 History Smart Snake: Patterns and Rapid Conquest Level Complete! Social Sciences Term 3 Grade 8 Games History Assessment Games Patterns and Rapid Conquest snake1"
   },
   {
-    "id": 902,
+    "id": 910,
     "title": "Patterns and Rapid Conquest: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Patterns%20and%20Rapid%20Conquest/spin1.html",
     "subject": "Social Sciences",
@@ -11727,7 +11831,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Patterns and Rapid Conquest: Spin the Wheel Test yourself with the Grade 8 Social Sciences History Berlin Conference Spin-the-Wheel assessment game from May Learning Hub. Social Sciences Patterns and Rapid Conquest Spin the Wheel Games grade 8 term 3 History Quiz: Patterns and Rapid Conquest Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 3 Grade 8 Games History Assessment Games Patterns and Rapid Conquest spin1"
   },
   {
-    "id": 903,
+    "id": 911,
     "title": "Results of Colonisation: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Results%20of%20Colonisation/drag1.html",
     "subject": "Social Sciences",
@@ -11740,7 +11844,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Results of Colonisation: Drag and Drop Social Sciences · Grade 8 · Term 3 · Results of Colonisation · Drag and Drop Social Sciences Results of Colonisation Drag and Drop Games grade 8 term 3 Grade 8 History Drag or Tap Match: Results of Colonisation Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 3 Grade 8 Games History Assessment Games Results of Colonisation drag1"
   },
   {
-    "id": 904,
+    "id": 912,
     "title": "Results of Colonisation: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Results%20of%20Colonisation/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11753,7 +11857,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Results of Colonisation: Jeopardy Social Sciences · Grade 8 · Term 3 · Results of Colonisation · Jeopardy Social Sciences Results of Colonisation Jeopardy Games grade 8 term 3 Grade 8 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games History Assessment Games Results of Colonisation jeopardy1"
   },
   {
-    "id": 905,
+    "id": 913,
     "title": "Results of Colonisation: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Results%20of%20Colonisation/match1.html",
     "subject": "Social Sciences",
@@ -11766,7 +11870,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Results of Colonisation: Memory Match Social Sciences · Grade 8 · Term 3 · Results of Colonisation · Memory Match Social Sciences Results of Colonisation Memory Match Games grade 8 term 3 Grade 8 Social Sciences History: Results of Colonisation Social Sciences Term 3 Grade 8 Games History Assessment Games Results of Colonisation match1"
   },
   {
-    "id": 906,
+    "id": 914,
     "title": "Results of Colonisation: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Results%20of%20Colonisation/millionaire1.html",
     "subject": "Social Sciences",
@@ -11779,7 +11883,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Results of Colonisation: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Results of Colonisation · Millionaire Challenge Social Sciences Results of Colonisation Millionaire Challenge Games grade 8 term 3 R1,000,000 History Challenge Game Over! Social Sciences Term 3 Grade 8 Games History Assessment Games Results of Colonisation millionaire1"
   },
   {
-    "id": 907,
+    "id": 915,
     "title": "Grade 8 History: Results of Colonisation Game Zone",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Results%20of%20Colonisation/ResultsColonisation.html",
     "subject": "Social Sciences",
@@ -11792,7 +11896,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 8 History: Results of Colonisation Game Zone Social Sciences · Grade 8 · Term 3 · Results of Colonisation · Assessment Game Social Sciences Results of Colonisation Assessment Game Games grade 8 term 3 Grade 8 History: Results of Colonisation Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Assessment Games Results of Colonisation Results Colonisation"
   },
   {
-    "id": 908,
+    "id": 916,
     "title": "Results of Colonisation: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Results%20of%20Colonisation/snake1.html",
     "subject": "Social Sciences",
@@ -11805,7 +11909,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Results of Colonisation: Snake Challenge Social Sciences · Grade 8 · Term 3 · Results of Colonisation · Snake Challenge Social Sciences Results of Colonisation Snake Challenge Games grade 8 term 3 Grade 8 History Smart Snake: Results of Colonisation Level Complete! Social Sciences Term 3 Grade 8 Games History Assessment Games Results of Colonisation snake1"
   },
   {
-    "id": 909,
+    "id": 917,
     "title": "Results of Colonisation: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/Results%20of%20Colonisation/spin1.html",
     "subject": "Social Sciences",
@@ -11818,7 +11922,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Results of Colonisation: Spin the Wheel Test yourself with the Grade 8 Social Sciences History Berlin Conference Spin-the-Wheel assessment game from May Learning Hub. Social Sciences Results of Colonisation Spin the Wheel Games grade 8 term 3 History Quiz: Results of Colonisation Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 3 Grade 8 Games History Assessment Games Results of Colonisation spin1"
   },
   {
-    "id": 910,
+    "id": 918,
     "title": "Grade 8 History: The Ashanti Kingdom Game Zone",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Ashanti%20Kingdom/AshantiKingdomAssessment.html",
     "subject": "Social Sciences",
@@ -11831,7 +11935,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 8 History: The Ashanti Kingdom Game Zone Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Assessment Game Social Sciences The Ashanti Kingdom Assessment Game Games grade 8 term 3 Grade 8 History: The Ashanti Kingdom Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Assessment Games The Ashanti Kingdom Ashanti Kingdom Assessment"
   },
   {
-    "id": 911,
+    "id": 919,
     "title": "The Ashanti Kingdom: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Ashanti%20Kingdom/drag1.html",
     "subject": "Social Sciences",
@@ -11844,7 +11948,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Drag and Drop Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Drag and Drop Social Sciences The Ashanti Kingdom Drag and Drop Games grade 8 term 3 Grade 8 History Drag or Tap Match: The Ashanti Kingdom Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 3 Grade 8 Games History Assessment Games The Ashanti Kingdom drag1"
   },
   {
-    "id": 912,
+    "id": 920,
     "title": "The Ashanti Kingdom: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Ashanti%20Kingdom/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11857,7 +11961,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Jeopardy Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Jeopardy Social Sciences The Ashanti Kingdom Jeopardy Games grade 8 term 3 Grade 8 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games History Assessment Games The Ashanti Kingdom jeopardy1"
   },
   {
-    "id": 913,
+    "id": 921,
     "title": "The Ashanti Kingdom: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Ashanti%20Kingdom/match1.html",
     "subject": "Social Sciences",
@@ -11870,7 +11974,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Memory Match Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Memory Match Social Sciences The Ashanti Kingdom Memory Match Games grade 8 term 3 Grade 8 Social Sciences History: The Ashanti Kingdom Social Sciences Term 3 Grade 8 Games History Assessment Games The Ashanti Kingdom match1"
   },
   {
-    "id": 914,
+    "id": 922,
     "title": "The Ashanti Kingdom: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Ashanti%20Kingdom/millionaire1.html",
     "subject": "Social Sciences",
@@ -11883,7 +11987,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Millionaire Challenge Social Sciences The Ashanti Kingdom Millionaire Challenge Games grade 8 term 3 R1,000,000 History Challenge Game Over! Social Sciences Term 3 Grade 8 Games History Assessment Games The Ashanti Kingdom millionaire1"
   },
   {
-    "id": 915,
+    "id": 923,
     "title": "The Ashanti Kingdom: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Ashanti%20Kingdom/snake1.html",
     "subject": "Social Sciences",
@@ -11896,7 +12000,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Snake Challenge Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Snake Challenge Social Sciences The Ashanti Kingdom Snake Challenge Games grade 8 term 3 Grade 8 History Smart Snake: The Ashanti Kingdom Level Complete! Social Sciences Term 3 Grade 8 Games History Assessment Games The Ashanti Kingdom snake1"
   },
   {
-    "id": 916,
+    "id": 924,
     "title": "The Ashanti Kingdom: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Ashanti%20Kingdom/spin1.html",
     "subject": "Social Sciences",
@@ -11909,7 +12013,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Spin the Wheel Test yourself with the Grade 8 Social Sciences History Berlin Conference Spin-the-Wheel assessment game from May Learning Hub. Social Sciences The Ashanti Kingdom Spin the Wheel Games grade 8 term 3 History Quiz: The Ashanti Kingdom Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 3 Grade 8 Games History Assessment Games The Ashanti Kingdom spin1"
   },
   {
-    "id": 917,
+    "id": 925,
     "title": "Grade 8 History: The Berlin Conference Game Zone",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Berlin%20Conference/BerlinConference.html",
     "subject": "Social Sciences",
@@ -11922,7 +12026,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 8 History: The Berlin Conference Game Zone Social Sciences · Grade 8 · Term 3 · The Berlin Conference · Assessment Game Social Sciences The Berlin Conference Assessment Game Games grade 8 term 3 Grade 8 History: The Berlin Conference Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Assessment Games The Berlin Conference Berlin Conference"
   },
   {
-    "id": 918,
+    "id": 926,
     "title": "The Berlin Conference: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Berlin%20Conference/drag1.html",
     "subject": "Social Sciences",
@@ -11935,7 +12039,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Berlin Conference: Drag and Drop Social Sciences · Grade 8 · Term 3 · The Berlin Conference · Drag and Drop Social Sciences The Berlin Conference Drag and Drop Games grade 8 term 3 Grade 8 History Drag or Tap Match: The Berlin Conference Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 3 Grade 8 Games History Assessment Games The Berlin Conference drag1"
   },
   {
-    "id": 919,
+    "id": 927,
     "title": "The Berlin Conference: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Berlin%20Conference/jeopardy1.html",
     "subject": "Social Sciences",
@@ -11948,7 +12052,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Berlin Conference: Jeopardy Social Sciences · Grade 8 · Term 3 · The Berlin Conference · Jeopardy Social Sciences The Berlin Conference Jeopardy Games grade 8 term 3 Grade 8 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games History Assessment Games The Berlin Conference jeopardy1"
   },
   {
-    "id": 920,
+    "id": 928,
     "title": "The Berlin Conference: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Berlin%20Conference/match1.html",
     "subject": "Social Sciences",
@@ -11961,7 +12065,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Berlin Conference: Memory Match Social Sciences · Grade 8 · Term 3 · The Berlin Conference · Memory Match Social Sciences The Berlin Conference Memory Match Games grade 8 term 3 Grade 8 Social Sciences History: The Berlin Conference Social Sciences Term 3 Grade 8 Games History Assessment Games The Berlin Conference match1"
   },
   {
-    "id": 921,
+    "id": 929,
     "title": "The Berlin Conference: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Berlin%20Conference/millionaire1.html",
     "subject": "Social Sciences",
@@ -11974,7 +12078,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Berlin Conference: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · The Berlin Conference · Millionaire Challenge Social Sciences The Berlin Conference Millionaire Challenge Games grade 8 term 3 R1,000,000 History Challenge Game Over! Social Sciences Term 3 Grade 8 Games History Assessment Games The Berlin Conference millionaire1"
   },
   {
-    "id": 922,
+    "id": 930,
     "title": "The Berlin Conference: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Berlin%20Conference/snake1.html",
     "subject": "Social Sciences",
@@ -11987,7 +12091,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Berlin Conference: Snake Challenge Social Sciences · Grade 8 · Term 3 · The Berlin Conference · Snake Challenge Social Sciences The Berlin Conference Snake Challenge Games grade 8 term 3 Grade 8 History Smart Snake: The Berlin Conference Level Complete! Social Sciences Term 3 Grade 8 Games History Assessment Games The Berlin Conference snake1"
   },
   {
-    "id": 923,
+    "id": 931,
     "title": "The Berlin Conference: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/The%20Berlin%20Conference/spin1.html",
     "subject": "Social Sciences",
@@ -12000,7 +12104,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Berlin Conference: Spin the Wheel Test yourself with the Grade 8 Social Sciences History Berlin Conference Spin-the-Wheel assessment game from May Learning Hub. Social Sciences The Berlin Conference Spin the Wheel Games grade 8 term 3 History Quiz: The Berlin Conference Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 3 Grade 8 Games History Assessment Games The Berlin Conference spin1"
   },
   {
-    "id": 924,
+    "id": 932,
     "title": "Scramble for Africa: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/1.%20Scramble%20for%20Africa/drag1.html",
     "subject": "Social Sciences",
@@ -12013,7 +12117,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Scramble for Africa: Drag and Drop Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Drag and Drop Social Sciences Scramble for Africa Drag and Drop Games grade 8 term 3 History Drag or Tap Match Step 1: Choose a Set Category: None Drag These Items Drop Into Correct Answers Well done! Social Sciences Term 3 Grade 8 Games History Scramble for Africa drag1"
   },
   {
-    "id": 925,
+    "id": 933,
     "title": "Scramble for Africa: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/1.%20Scramble%20for%20Africa/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12026,7 +12130,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Scramble for Africa: Jeopardy Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Jeopardy Social Sciences Scramble for Africa Jeopardy Games grade 8 term 3 Grade 8 History Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games History Scramble for Africa jeopardy1"
   },
   {
-    "id": 926,
+    "id": 934,
     "title": "Scramble for Africa: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/1.%20Scramble%20for%20Africa/match1.html",
     "subject": "Social Sciences",
@@ -12039,7 +12143,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Scramble for Africa: Memory Match Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Memory Match Social Sciences Scramble for Africa Memory Match Games grade 8 term 3 Grade 8 History: The Scramble for Africa Social Sciences Term 3 Grade 8 Games History Scramble for Africa match1"
   },
   {
-    "id": 927,
+    "id": 935,
     "title": "Scramble for Africa: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/1.%20Scramble%20for%20Africa/millionaire1.html",
     "subject": "Social Sciences",
@@ -12052,7 +12156,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Scramble for Africa: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Millionaire Challenge Social Sciences Scramble for Africa Millionaire Challenge Games grade 8 term 3 History Master Quiz Game Over! Social Sciences Term 3 Grade 8 Games History Scramble for Africa millionaire1"
   },
   {
-    "id": 928,
+    "id": 936,
     "title": "1. The Scramble for Africa",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/1.%20Scramble%20for%20Africa/ScrambleAfrica.html",
     "subject": "Social Sciences",
@@ -12065,7 +12169,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "1. The Scramble for Africa Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Learning Game Social Sciences Scramble for Africa Learning Game Games grade 8 term 3 1. The Scramble for Africa Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Scramble for Africa Scramble Africa"
   },
   {
-    "id": 929,
+    "id": 937,
     "title": "Scramble for Africa: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/1.%20Scramble%20for%20Africa/snake1.html",
     "subject": "Social Sciences",
@@ -12078,7 +12182,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Scramble for Africa: Snake Challenge Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Snake Challenge Social Sciences Scramble for Africa Snake Challenge Games grade 8 term 3 Smart Snake: The Scramble for Africa Level Complete! Social Sciences Term 3 Grade 8 Games History Scramble for Africa snake1"
   },
   {
-    "id": 930,
+    "id": 938,
     "title": "Scramble for Africa: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/1.%20Scramble%20for%20Africa/spin1.html",
     "subject": "Social Sciences",
@@ -12091,7 +12195,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Scramble for Africa: Spin the Wheel Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Spin the Wheel Social Sciences Scramble for Africa Spin the Wheel Games grade 8 term 3 History Quiz: The Scramble for Africa Step 1: Choose a Category Category: None Social Sciences Term 3 Grade 8 Games History Scramble for Africa spin1"
   },
   {
-    "id": 931,
+    "id": 939,
     "title": "2. Causes, Rapid Conquest & Results of Colonisation",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/2.%20Causes%2C%20Rapid%20Conquest%20%26%20Results%20of%20Colonisation/Colonisation.html",
     "subject": "Social Sciences",
@@ -12104,7 +12208,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "2. Causes, Rapid Conquest & Results of Colonisation Social Sciences · Grade 8 · Term 3 · Causes, Rapid Conquest & Results of Colonisation · Learning Game Social Sciences Causes, Rapid Conquest & Results of Colonisation Learning Game Games grade 8 term 3 2. Causes, Rapid Conquest & Results of Colonisation Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Causes, Rapid Conquest & Results of Colonisation Colonisation"
   },
   {
-    "id": 932,
+    "id": 940,
     "title": "Causes, Rapid Conquest & Results of Colonisation: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/2.%20Causes%2C%20Rapid%20Conquest%20%26%20Results%20of%20Colonisation/drag1.html",
     "subject": "Social Sciences",
@@ -12117,7 +12221,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes, Rapid Conquest & Results of Colonisation: Drag and Drop Social Sciences · Grade 8 · Term 3 · Causes, Rapid Conquest & Results of Colonisation · Drag and Drop Social Sciences Causes, Rapid Conquest & Results of Colonisation Drag and Drop Games grade 8 term 3 History Drag or Tap Match Step 1: Choose a Set Category: None Drag These Items Drop Into Correct Answers Well done! Social Sciences Term 3 Grade 8 Games History Causes, Rapid Conquest & Results of Colonisation drag1"
   },
   {
-    "id": 933,
+    "id": 941,
     "title": "Causes, Rapid Conquest & Results of Colonisation: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/2.%20Causes%2C%20Rapid%20Conquest%20%26%20Results%20of%20Colonisation/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12130,7 +12234,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes, Rapid Conquest & Results of Colonisation: Jeopardy Social Sciences · Grade 8 · Term 3 · Causes, Rapid Conquest & Results of Colonisation · Jeopardy Social Sciences Causes, Rapid Conquest & Results of Colonisation Jeopardy Games grade 8 term 3 Grade 8 History Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games History Causes, Rapid Conquest & Results of Colonisation jeopardy1"
   },
   {
-    "id": 934,
+    "id": 942,
     "title": "Causes, Rapid Conquest & Results of Colonisation: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/2.%20Causes%2C%20Rapid%20Conquest%20%26%20Results%20of%20Colonisation/match1.html",
     "subject": "Social Sciences",
@@ -12143,7 +12247,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes, Rapid Conquest & Results of Colonisation: Memory Match Social Sciences · Grade 8 · Term 3 · Causes, Rapid Conquest & Results of Colonisation · Memory Match Social Sciences Causes, Rapid Conquest & Results of Colonisation Memory Match Games grade 8 term 3 Grade 8 History: Causes, Conquest & Results Social Sciences Term 3 Grade 8 Games History Causes, Rapid Conquest & Results of Colonisation match1"
   },
   {
-    "id": 935,
+    "id": 943,
     "title": "Causes, Rapid Conquest & Results of Colonisation: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/2.%20Causes%2C%20Rapid%20Conquest%20%26%20Results%20of%20Colonisation/millionaire1.html",
     "subject": "Social Sciences",
@@ -12156,7 +12260,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes, Rapid Conquest & Results of Colonisation: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · Causes, Rapid Conquest & Results of Colonisation · Millionaire Challenge Social Sciences Causes, Rapid Conquest & Results of Colonisation Millionaire Challenge Games grade 8 term 3 History Master Quiz Game Over! Social Sciences Term 3 Grade 8 Games History Causes, Rapid Conquest & Results of Colonisation millionaire1"
   },
   {
-    "id": 936,
+    "id": 944,
     "title": "Causes, Rapid Conquest & Results of Colonisation: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/2.%20Causes%2C%20Rapid%20Conquest%20%26%20Results%20of%20Colonisation/snake1.html",
     "subject": "Social Sciences",
@@ -12169,7 +12273,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes, Rapid Conquest & Results of Colonisation: Snake Challenge Social Sciences · Grade 8 · Term 3 · Causes, Rapid Conquest & Results of Colonisation · Snake Challenge Social Sciences Causes, Rapid Conquest & Results of Colonisation Snake Challenge Games grade 8 term 3 Smart Snake: Causes, Conquest & Results Level Complete! Social Sciences Term 3 Grade 8 Games History Causes, Rapid Conquest & Results of Colonisation snake1"
   },
   {
-    "id": 937,
+    "id": 945,
     "title": "Causes, Rapid Conquest & Results of Colonisation: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/2.%20Causes%2C%20Rapid%20Conquest%20%26%20Results%20of%20Colonisation/spin1.html",
     "subject": "Social Sciences",
@@ -12182,7 +12286,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes, Rapid Conquest & Results of Colonisation: Spin the Wheel Social Sciences · Grade 8 · Term 3 · Causes, Rapid Conquest & Results of Colonisation · Spin the Wheel Social Sciences Causes, Rapid Conquest & Results of Colonisation Spin the Wheel Games grade 8 term 3 History Quiz: Causes, Conquest & Results Step 1: Choose a Category Category: None Social Sciences Term 3 Grade 8 Games History Causes, Rapid Conquest & Results of Colonisation spin1"
   },
   {
-    "id": 938,
+    "id": 946,
     "title": "3. The Ashanti Kingdom",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/3.%20The%20Ashanti%20Kingdom/AshantiKingdom.html",
     "subject": "Social Sciences",
@@ -12195,7 +12299,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "3. The Ashanti Kingdom Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Learning Game Social Sciences The Ashanti Kingdom Learning Game Games grade 8 term 3 3. The Ashanti Kingdom Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom Ashanti Kingdom"
   },
   {
-    "id": 939,
+    "id": 947,
     "title": "The Ashanti Kingdom: Drag and Drop",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/3.%20The%20Ashanti%20Kingdom/drag1.html",
     "subject": "Social Sciences",
@@ -12208,7 +12312,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Drag and Drop Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Drag and Drop Social Sciences The Ashanti Kingdom Drag and Drop Games grade 8 term 3 History Drag or Tap Match Step 1: Choose a Set Category: None Drag These Items Drop Into Correct Answers Well done! Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom drag1"
   },
   {
-    "id": 940,
+    "id": 948,
     "title": "The Ashanti Kingdom: Jeopardy",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/3.%20The%20Ashanti%20Kingdom/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12221,7 +12325,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Jeopardy Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Jeopardy Social Sciences The Ashanti Kingdom Jeopardy Games grade 8 term 3 Grade 8 History Jeopardy Enter Player Names Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom jeopardy1"
   },
   {
-    "id": 941,
+    "id": 949,
     "title": "The Ashanti Kingdom: Memory Match",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/3.%20The%20Ashanti%20Kingdom/match1.html",
     "subject": "Social Sciences",
@@ -12234,7 +12338,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Memory Match Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Memory Match Social Sciences The Ashanti Kingdom Memory Match Games grade 8 term 3 Grade 8 History: The Ashanti Kingdom Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom match1"
   },
   {
-    "id": 942,
+    "id": 950,
     "title": "The Ashanti Kingdom: Millionaire Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/3.%20The%20Ashanti%20Kingdom/millionaire1.html",
     "subject": "Social Sciences",
@@ -12247,7 +12351,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Millionaire Challenge Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Millionaire Challenge Social Sciences The Ashanti Kingdom Millionaire Challenge Games grade 8 term 3 History Master Quiz Game Over! Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom millionaire1"
   },
   {
-    "id": 943,
+    "id": 951,
     "title": "The Ashanti Kingdom: Snake Challenge",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/3.%20The%20Ashanti%20Kingdom/snake1.html",
     "subject": "Social Sciences",
@@ -12260,7 +12364,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Snake Challenge Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Snake Challenge Social Sciences The Ashanti Kingdom Snake Challenge Games grade 8 term 3 Smart Snake: The Ashanti Kingdom Level Complete! Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom snake1"
   },
   {
-    "id": 944,
+    "id": 952,
     "title": "The Ashanti Kingdom: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/3.%20The%20Ashanti%20Kingdom/spin1.html",
     "subject": "Social Sciences",
@@ -12273,7 +12377,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "The Ashanti Kingdom: Spin the Wheel Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Spin the Wheel Social Sciences The Ashanti Kingdom Spin the Wheel Games grade 8 term 3 History Quiz: The Ashanti Kingdom Step 1: Choose a Category Category: None Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom spin1"
   },
   {
-    "id": 945,
+    "id": 953,
     "title": "Jeopardy Coming Soon",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/Term%203%20Revision/Jeopardy/Jeopardy.html",
     "subject": "Social Sciences",
@@ -12286,7 +12390,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Jeopardy Coming Soon Social Sciences · Grade 8 · Term 3 · Jeopardy · Learning Game Social Sciences Jeopardy Learning Game Games grade 8 term 3 Jeopardy Coming Soon Social Sciences Term 3 Grade 8 Games History Term 3 Revision Jeopardy Jeopardy"
   },
   {
-    "id": 946,
+    "id": 954,
     "title": "Term 3 Revision: Spin the Wheel",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History/Term%203%20Revision/Spin%20the%20Wheel/SpinTheWheel.html",
     "subject": "Social Sciences",
@@ -12299,7 +12403,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Term 3 Revision: Spin the Wheel Social Sciences · Grade 8 · Term 3 · Term 3 Revision · Spin the Wheel Social Sciences Term 3 Revision Spin the Wheel Games grade 8 term 3 Spin the Wheel Coming Soon Social Sciences Term 3 Grade 8 Games History Term 3 Revision Spin the Wheel Spin The Wheel"
   },
   {
-    "id": 947,
+    "id": 955,
     "title": "Social Sciences Grade 8 Term 3 Presentation",
     "href": "Social-Sciences/Term-3/Grade-8/Notes/notes.html",
     "subject": "Social Sciences",
@@ -12312,7 +12416,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 3 Presentation Explore the Grade 8 Social Sciences Term 3 presentation, games and activities from May Learning Hub. Social Sciences Presentation Notes grade 8 term 3 Social Sciences Term 3 Grade 8 Notes notes"
   },
   {
-    "id": 948,
+    "id": 956,
     "title": "Social Sciences Grade 9 Term 3 Activities Page",
     "href": "Social-Sciences/Term-3/Grade-9/Activities/activities.html",
     "subject": "Social Sciences",
@@ -12325,7 +12429,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 3 Activities Page Social Sciences · Grade 9 · Term 3 · Activities Page Social Sciences Activities Page Activities grade 9 term 3 Content in Progress Social Sciences Term 3 Grade 9 Activities activities"
   },
   {
-    "id": 949,
+    "id": 957,
     "title": "Social Sciences Grade 9 Term 3 Games Page",
     "href": "Social-Sciences/Term-3/Grade-9/Games/games.html",
     "subject": "Social Sciences",
@@ -12338,7 +12442,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 3 Games Page Social Sciences · Grade 9 · Term 3 · Games Page Social Sciences Games Page Games grade 9 term 3 Content in Progress Social Sciences Term 3 Grade 9 Games games"
   },
   {
-    "id": 950,
+    "id": 958,
     "title": "Social Sciences Grade 9 Term 3 Presentation",
     "href": "Social-Sciences/Term-3/Grade-9/Notes/notes.html",
     "subject": "Social Sciences",
@@ -12351,7 +12455,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 3 Presentation Explore the Grade 9 Social Sciences Term 3 presentation and games from May Learning Hub. Social Sciences Presentation Notes grade 9 term 3 Social Sciences Term 3 Grade 9 Notes notes"
   },
   {
-    "id": 951,
+    "id": 959,
     "title": "Social Sciences Grade 8 Term 4 Activities Page",
     "href": "Social-Sciences/Term-4/Grade-8/Activities/activities.html",
     "subject": "Social Sciences",
@@ -12364,7 +12468,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 4 Activities Page Social Sciences · Grade 8 · Term 4 · Activities Page Social Sciences Activities Page Activities grade 8 term 4 Content in Progress Social Sciences Term 4 Grade 8 Activities activities"
   },
   {
-    "id": 952,
+    "id": 960,
     "title": "Social Sciences Grade 8 Term 4 Games Page",
     "href": "Social-Sciences/Term-4/Grade-8/Games/games.html",
     "subject": "Social Sciences",
@@ -12377,7 +12481,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 4 Games Page Grade 8 Social Sciences Term 4 content games, organised by History and Geography. Explore World War I, trade and transport, and urban travel to earn certificates. Social Sciences Games Page Games grade 8 term 4 Content Games History Games Reasons Why World War I Broke Out Experiences of World War I Women in Britain and the End of World War I Geography Games Trade and Transport Around the World Trade and Transport in South Africa People and Transport in Urban Areas Social Sciences Term 4 Grade 8 Games games"
   },
   {
-    "id": 953,
+    "id": 961,
     "title": "Trade and Transport Around the World: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/4.%20Trade%20and%20Transport%20Around%20the%20World/drag1.html",
     "subject": "Social Sciences",
@@ -12390,7 +12494,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport Around the World: Drag and Drop Social Sciences · Grade 8 · Term 4 · Trade and Transport Around the World · Drag and Drop Social Sciences Trade and Transport Around the World Drag and Drop Games grade 8 term 4 Grade 8 Social Sciences Geography Drag or Tap Match: Trade and Transport Around the World Step 1: Choose a Topic Category: None Geography Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 8 Games Geography Trade and Transport Around the World drag1"
   },
   {
-    "id": 954,
+    "id": 962,
     "title": "Trade and Transport Around the World: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/4.%20Trade%20and%20Transport%20Around%20the%20World/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12403,7 +12507,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport Around the World: Jeopardy Social Sciences · Grade 8 · Term 4 · Trade and Transport Around the World · Jeopardy Social Sciences Trade and Transport Around the World Jeopardy Games grade 8 term 4 Grade 8 Social Sciences Geography Jeopardy Enter Player Names Social Sciences Term 4 Grade 8 Games Geography Trade and Transport Around the World jeopardy1"
   },
   {
-    "id": 955,
+    "id": 963,
     "title": "Trade and Transport Around the World: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/4.%20Trade%20and%20Transport%20Around%20the%20World/match1.html",
     "subject": "Social Sciences",
@@ -12416,7 +12520,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport Around the World: Memory Match Social Sciences · Grade 8 · Term 4 · Trade and Transport Around the World · Memory Match Social Sciences Trade and Transport Around the World Memory Match Games grade 8 term 4 Grade 8 Social Sciences Geography: Trade and Transport Around the World Social Sciences Term 4 Grade 8 Games Geography Trade and Transport Around the World match1"
   },
   {
-    "id": 956,
+    "id": 964,
     "title": "Trade and Transport Around the World: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/4.%20Trade%20and%20Transport%20Around%20the%20World/millionaire1.html",
     "subject": "Social Sciences",
@@ -12429,7 +12533,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport Around the World: Millionaire Challenge Social Sciences · Grade 8 · Term 4 · Trade and Transport Around the World · Millionaire Challenge Social Sciences Trade and Transport Around the World Millionaire Challenge Games grade 8 term 4 R1,000,000 Social Sciences Geography Challenge Game Over! Social Sciences Term 4 Grade 8 Games Geography Trade and Transport Around the World millionaire1"
   },
   {
-    "id": 957,
+    "id": 965,
     "title": "Trade and Transport Around the World: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/4.%20Trade%20and%20Transport%20Around%20the%20World/snake1.html",
     "subject": "Social Sciences",
@@ -12442,7 +12546,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport Around the World: Snake Challenge Social Sciences · Grade 8 · Term 4 · Trade and Transport Around the World · Snake Challenge Social Sciences Trade and Transport Around the World Snake Challenge Games grade 8 term 4 Grade 8 Social Sciences Geography Smart Snake: Trade and Transport Around the World Level Complete! Social Sciences Term 4 Grade 8 Games Geography Trade and Transport Around the World snake1"
   },
   {
-    "id": 958,
+    "id": 966,
     "title": "Trade and Transport Around the World: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/4.%20Trade%20and%20Transport%20Around%20the%20World/spin1.html",
     "subject": "Social Sciences",
@@ -12455,7 +12559,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport Around the World: Spin the Wheel Test yourself with the Grade 8 Social Sciences Geography Trade and Transport Around the World Spin-the-Wheel content game from May Learning Hub. Social Sciences Trade and Transport Around the World Spin the Wheel Games grade 8 term 4 Geography Quiz: Trade and Transport Around the World Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 8 Games Geography Trade and Transport Around the World spin1"
   },
   {
-    "id": 959,
+    "id": 967,
     "title": "Trade and Transport Around the World Game Zone",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/4.%20Trade%20and%20Transport%20Around%20the%20World/TradeAndTransport.html",
     "subject": "Social Sciences",
@@ -12468,7 +12572,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport Around the World Game Zone Social Sciences · Grade 8 · Term 4 · Trade and Transport Around the World · Learning Game Social Sciences Trade and Transport Around the World Learning Game Games grade 8 term 4 Trade and Transport Around the World Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 8 Games Geography Trade and Transport Around the World Trade And Transport"
   },
   {
-    "id": 960,
+    "id": 968,
     "title": "Trade and Transport in South Africa: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/5.%20Trade%20and%20Transport%20in%20South%20Africa/drag1.html",
     "subject": "Social Sciences",
@@ -12481,7 +12585,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport in South Africa: Drag and Drop Social Sciences · Grade 8 · Term 4 · Trade and Transport in South Africa · Drag and Drop Social Sciences Trade and Transport in South Africa Drag and Drop Games grade 8 term 4 Grade 8 Social Sciences Geography Drag or Tap Match: Trade and Transport in South Africa Step 1: Choose a Topic Category: None Geography Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 8 Games Geography Trade and Transport in South Africa drag1"
   },
   {
-    "id": 961,
+    "id": 969,
     "title": "Trade and Transport in South Africa: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/5.%20Trade%20and%20Transport%20in%20South%20Africa/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12494,7 +12598,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport in South Africa: Jeopardy Social Sciences · Grade 8 · Term 4 · Trade and Transport in South Africa · Jeopardy Social Sciences Trade and Transport in South Africa Jeopardy Games grade 8 term 4 Grade 8 Social Sciences Geography Jeopardy Enter Player Names Social Sciences Term 4 Grade 8 Games Geography Trade and Transport in South Africa jeopardy1"
   },
   {
-    "id": 962,
+    "id": 970,
     "title": "Trade and Transport in South Africa: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/5.%20Trade%20and%20Transport%20in%20South%20Africa/match1.html",
     "subject": "Social Sciences",
@@ -12507,7 +12611,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport in South Africa: Memory Match Social Sciences · Grade 8 · Term 4 · Trade and Transport in South Africa · Memory Match Social Sciences Trade and Transport in South Africa Memory Match Games grade 8 term 4 Grade 8 Social Sciences Geography: Trade and Transport in South Africa Social Sciences Term 4 Grade 8 Games Geography Trade and Transport in South Africa match1"
   },
   {
-    "id": 963,
+    "id": 971,
     "title": "Trade and Transport in South Africa: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/5.%20Trade%20and%20Transport%20in%20South%20Africa/millionaire1.html",
     "subject": "Social Sciences",
@@ -12520,7 +12624,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport in South Africa: Millionaire Challenge Social Sciences · Grade 8 · Term 4 · Trade and Transport in South Africa · Millionaire Challenge Social Sciences Trade and Transport in South Africa Millionaire Challenge Games grade 8 term 4 R1,000,000 Social Sciences Geography Challenge Game Over! Social Sciences Term 4 Grade 8 Games Geography Trade and Transport in South Africa millionaire1"
   },
   {
-    "id": 964,
+    "id": 972,
     "title": "Trade and Transport in South Africa: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/5.%20Trade%20and%20Transport%20in%20South%20Africa/snake1.html",
     "subject": "Social Sciences",
@@ -12533,7 +12637,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport in South Africa: Snake Challenge Social Sciences · Grade 8 · Term 4 · Trade and Transport in South Africa · Snake Challenge Social Sciences Trade and Transport in South Africa Snake Challenge Games grade 8 term 4 Grade 8 Social Sciences Geography Smart Snake: Trade and Transport in South Africa Level Complete! Social Sciences Term 4 Grade 8 Games Geography Trade and Transport in South Africa snake1"
   },
   {
-    "id": 965,
+    "id": 973,
     "title": "Trade and Transport in South Africa Game Zone",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/5.%20Trade%20and%20Transport%20in%20South%20Africa/SouthAfricaTransport.html",
     "subject": "Social Sciences",
@@ -12546,7 +12650,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport in South Africa Game Zone Social Sciences · Grade 8 · Term 4 · Trade and Transport in South Africa · Learning Game Social Sciences Trade and Transport in South Africa Learning Game Games grade 8 term 4 Trade and Transport in South Africa Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 8 Games Geography Trade and Transport in South Africa South Africa Transport"
   },
   {
-    "id": 966,
+    "id": 974,
     "title": "Trade and Transport in South Africa: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/5.%20Trade%20and%20Transport%20in%20South%20Africa/spin1.html",
     "subject": "Social Sciences",
@@ -12559,7 +12663,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Trade and Transport in South Africa: Spin the Wheel Test yourself with the Grade 8 Social Sciences Geography Trade and Transport in South Africa Spin-the-Wheel content game from May Learning Hub. Social Sciences Trade and Transport in South Africa Spin the Wheel Games grade 8 term 4 Geography Quiz: Trade and Transport in South Africa Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 8 Games Geography Trade and Transport in South Africa spin1"
   },
   {
-    "id": 967,
+    "id": 975,
     "title": "People and Transport in Urban Areas: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/6.%20People%20and%20Transport%20in%20Urban%20Areas/drag1.html",
     "subject": "Social Sciences",
@@ -12572,7 +12676,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "People and Transport in Urban Areas: Drag and Drop Social Sciences · Grade 8 · Term 4 · People and Transport in Urban Areas · Drag and Drop Social Sciences People and Transport in Urban Areas Drag and Drop Games grade 8 term 4 Grade 8 Social Sciences Geography Drag or Tap Match: People and Transport in Urban Areas Step 1: Choose a Topic Category: None Geography Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 8 Games Geography People and Transport in Urban Areas drag1"
   },
   {
-    "id": 968,
+    "id": 976,
     "title": "People and Transport in Urban Areas: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/6.%20People%20and%20Transport%20in%20Urban%20Areas/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12585,7 +12689,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "People and Transport in Urban Areas: Jeopardy Social Sciences · Grade 8 · Term 4 · People and Transport in Urban Areas · Jeopardy Social Sciences People and Transport in Urban Areas Jeopardy Games grade 8 term 4 Grade 8 Social Sciences Geography Jeopardy Enter Player Names Social Sciences Term 4 Grade 8 Games Geography People and Transport in Urban Areas jeopardy1"
   },
   {
-    "id": 969,
+    "id": 977,
     "title": "People and Transport in Urban Areas: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/6.%20People%20and%20Transport%20in%20Urban%20Areas/match1.html",
     "subject": "Social Sciences",
@@ -12598,7 +12702,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "People and Transport in Urban Areas: Memory Match Social Sciences · Grade 8 · Term 4 · People and Transport in Urban Areas · Memory Match Social Sciences People and Transport in Urban Areas Memory Match Games grade 8 term 4 Grade 8 Social Sciences Geography: People and Transport in Urban Areas Social Sciences Term 4 Grade 8 Games Geography People and Transport in Urban Areas match1"
   },
   {
-    "id": 970,
+    "id": 978,
     "title": "People and Transport in Urban Areas: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/6.%20People%20and%20Transport%20in%20Urban%20Areas/millionaire1.html",
     "subject": "Social Sciences",
@@ -12611,7 +12715,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "People and Transport in Urban Areas: Millionaire Challenge Social Sciences · Grade 8 · Term 4 · People and Transport in Urban Areas · Millionaire Challenge Social Sciences People and Transport in Urban Areas Millionaire Challenge Games grade 8 term 4 R1,000,000 Social Sciences Geography Challenge Game Over! Social Sciences Term 4 Grade 8 Games Geography People and Transport in Urban Areas millionaire1"
   },
   {
-    "id": 971,
+    "id": 979,
     "title": "People and Transport in Urban Areas: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/6.%20People%20and%20Transport%20in%20Urban%20Areas/snake1.html",
     "subject": "Social Sciences",
@@ -12624,7 +12728,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "People and Transport in Urban Areas: Snake Challenge Social Sciences · Grade 8 · Term 4 · People and Transport in Urban Areas · Snake Challenge Social Sciences People and Transport in Urban Areas Snake Challenge Games grade 8 term 4 Grade 8 Social Sciences Geography Smart Snake: People and Transport in Urban Areas Level Complete! Social Sciences Term 4 Grade 8 Games Geography People and Transport in Urban Areas snake1"
   },
   {
-    "id": 972,
+    "id": 980,
     "title": "People and Transport in Urban Areas: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/6.%20People%20and%20Transport%20in%20Urban%20Areas/spin1.html",
     "subject": "Social Sciences",
@@ -12637,7 +12741,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "People and Transport in Urban Areas: Spin the Wheel Test yourself with the Grade 8 Social Sciences Geography People and Transport in Urban Areas Spin-the-Wheel content game from May Learning Hub. Social Sciences People and Transport in Urban Areas Spin the Wheel Games grade 8 term 4 Geography Quiz: People and Transport in Urban Areas Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 8 Games Geography People and Transport in Urban Areas spin1"
   },
   {
-    "id": 973,
+    "id": 981,
     "title": "People and Transport in Urban Areas Game Zone",
     "href": "Social-Sciences/Term-4/Grade-8/Games/Geography/6.%20People%20and%20Transport%20in%20Urban%20Areas/UrbanTransport.html",
     "subject": "Social Sciences",
@@ -12650,7 +12754,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "People and Transport in Urban Areas Game Zone Social Sciences · Grade 8 · Term 4 · People and Transport in Urban Areas · Learning Game Social Sciences People and Transport in Urban Areas Learning Game Games grade 8 term 4 People and Transport in Urban Areas Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 8 Games Geography People and Transport in Urban Areas Urban Transport"
   },
   {
-    "id": 974,
+    "id": 982,
     "title": "Reasons Why World War I Broke Out: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/1.%20Reasons%20Why%20World%20War%20I%20Broke%20Out/drag1.html",
     "subject": "Social Sciences",
@@ -12663,7 +12767,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Reasons Why World War I Broke Out: Drag and Drop Social Sciences · Grade 8 · Term 4 · Reasons Why World War I Broke Out · Drag and Drop Social Sciences Reasons Why World War I Broke Out Drag and Drop Games grade 8 term 4 Grade 8 Social Sciences History Drag or Tap Match: Reasons Why World War I Broke Out Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 8 Games History Reasons Why World War I Broke Out drag1"
   },
   {
-    "id": 975,
+    "id": 983,
     "title": "Reasons Why World War I Broke Out: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/1.%20Reasons%20Why%20World%20War%20I%20Broke%20Out/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12676,7 +12780,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Reasons Why World War I Broke Out: Jeopardy Social Sciences · Grade 8 · Term 4 · Reasons Why World War I Broke Out · Jeopardy Social Sciences Reasons Why World War I Broke Out Jeopardy Games grade 8 term 4 Grade 8 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 4 Grade 8 Games History Reasons Why World War I Broke Out jeopardy1"
   },
   {
-    "id": 976,
+    "id": 984,
     "title": "Reasons Why World War I Broke Out: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/1.%20Reasons%20Why%20World%20War%20I%20Broke%20Out/match1.html",
     "subject": "Social Sciences",
@@ -12689,7 +12793,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Reasons Why World War I Broke Out: Memory Match Social Sciences · Grade 8 · Term 4 · Reasons Why World War I Broke Out · Memory Match Social Sciences Reasons Why World War I Broke Out Memory Match Games grade 8 term 4 Grade 8 Social Sciences History: Reasons Why World War I Broke Out Social Sciences Term 4 Grade 8 Games History Reasons Why World War I Broke Out match1"
   },
   {
-    "id": 977,
+    "id": 985,
     "title": "Reasons Why World War I Broke Out: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/1.%20Reasons%20Why%20World%20War%20I%20Broke%20Out/millionaire1.html",
     "subject": "Social Sciences",
@@ -12702,7 +12806,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Reasons Why World War I Broke Out: Millionaire Challenge Social Sciences · Grade 8 · Term 4 · Reasons Why World War I Broke Out · Millionaire Challenge Social Sciences Reasons Why World War I Broke Out Millionaire Challenge Games grade 8 term 4 R1,000,000 Social Sciences History Challenge Game Over! Social Sciences Term 4 Grade 8 Games History Reasons Why World War I Broke Out millionaire1"
   },
   {
-    "id": 978,
+    "id": 986,
     "title": "Reasons Why World War I Broke Out: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/1.%20Reasons%20Why%20World%20War%20I%20Broke%20Out/snake1.html",
     "subject": "Social Sciences",
@@ -12715,7 +12819,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Reasons Why World War I Broke Out: Snake Challenge Social Sciences · Grade 8 · Term 4 · Reasons Why World War I Broke Out · Snake Challenge Social Sciences Reasons Why World War I Broke Out Snake Challenge Games grade 8 term 4 Grade 8 Social Sciences History Smart Snake: Reasons Why World War I Broke Out Level Complete! Social Sciences Term 4 Grade 8 Games History Reasons Why World War I Broke Out snake1"
   },
   {
-    "id": 979,
+    "id": 987,
     "title": "Reasons Why World War I Broke Out: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/1.%20Reasons%20Why%20World%20War%20I%20Broke%20Out/spin1.html",
     "subject": "Social Sciences",
@@ -12728,7 +12832,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Reasons Why World War I Broke Out: Spin the Wheel Test yourself with the Grade 8 Social Sciences History Reasons Why World War I Broke Out Spin-the-Wheel content game from May Learning Hub. Social Sciences Reasons Why World War I Broke Out Spin the Wheel Games grade 8 term 4 History Quiz: Reasons Why World War I Broke Out Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 8 Games History Reasons Why World War I Broke Out spin1"
   },
   {
-    "id": 980,
+    "id": 988,
     "title": "Reasons Why World War I Broke Out Game Zone",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/1.%20Reasons%20Why%20World%20War%20I%20Broke%20Out/WorldWarICauses.html",
     "subject": "Social Sciences",
@@ -12741,7 +12845,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Reasons Why World War I Broke Out Game Zone Social Sciences · Grade 8 · Term 4 · Reasons Why World War I Broke Out · Learning Game Social Sciences Reasons Why World War I Broke Out Learning Game Games grade 8 term 4 Reasons Why World War I Broke Out Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 8 Games History Reasons Why World War I Broke Out World War ICauses"
   },
   {
-    "id": 981,
+    "id": 989,
     "title": "Experiences of World War I: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/2.%20Experiences%20of%20World%20War%20I/drag1.html",
     "subject": "Social Sciences",
@@ -12754,7 +12858,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Experiences of World War I: Drag and Drop Social Sciences · Grade 8 · Term 4 · Experiences of World War I · Drag and Drop Social Sciences Experiences of World War I Drag and Drop Games grade 8 term 4 Grade 8 Social Sciences History Drag or Tap Match: Experiences of World War I Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 8 Games History Experiences of World War I drag1"
   },
   {
-    "id": 982,
+    "id": 990,
     "title": "Experiences of World War I: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/2.%20Experiences%20of%20World%20War%20I/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12767,7 +12871,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Experiences of World War I: Jeopardy Social Sciences · Grade 8 · Term 4 · Experiences of World War I · Jeopardy Social Sciences Experiences of World War I Jeopardy Games grade 8 term 4 Grade 8 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 4 Grade 8 Games History Experiences of World War I jeopardy1"
   },
   {
-    "id": 983,
+    "id": 991,
     "title": "Experiences of World War I: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/2.%20Experiences%20of%20World%20War%20I/match1.html",
     "subject": "Social Sciences",
@@ -12780,7 +12884,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Experiences of World War I: Memory Match Social Sciences · Grade 8 · Term 4 · Experiences of World War I · Memory Match Social Sciences Experiences of World War I Memory Match Games grade 8 term 4 Grade 8 Social Sciences History: Experiences of World War I Social Sciences Term 4 Grade 8 Games History Experiences of World War I match1"
   },
   {
-    "id": 984,
+    "id": 992,
     "title": "Experiences of World War I: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/2.%20Experiences%20of%20World%20War%20I/millionaire1.html",
     "subject": "Social Sciences",
@@ -12793,7 +12897,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Experiences of World War I: Millionaire Challenge Social Sciences · Grade 8 · Term 4 · Experiences of World War I · Millionaire Challenge Social Sciences Experiences of World War I Millionaire Challenge Games grade 8 term 4 R1,000,000 Social Sciences History Challenge Game Over! Social Sciences Term 4 Grade 8 Games History Experiences of World War I millionaire1"
   },
   {
-    "id": 985,
+    "id": 993,
     "title": "Experiences of World War I: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/2.%20Experiences%20of%20World%20War%20I/snake1.html",
     "subject": "Social Sciences",
@@ -12806,7 +12910,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Experiences of World War I: Snake Challenge Social Sciences · Grade 8 · Term 4 · Experiences of World War I · Snake Challenge Social Sciences Experiences of World War I Snake Challenge Games grade 8 term 4 Grade 8 Social Sciences History Smart Snake: Experiences of World War I Level Complete! Social Sciences Term 4 Grade 8 Games History Experiences of World War I snake1"
   },
   {
-    "id": 986,
+    "id": 994,
     "title": "Experiences of World War I: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/2.%20Experiences%20of%20World%20War%20I/spin1.html",
     "subject": "Social Sciences",
@@ -12819,7 +12923,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Experiences of World War I: Spin the Wheel Test yourself with the Grade 8 Social Sciences History Experiences of World War I Spin-the-Wheel content game from May Learning Hub. Social Sciences Experiences of World War I Spin the Wheel Games grade 8 term 4 History Quiz: Experiences of World War I Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 8 Games History Experiences of World War I spin1"
   },
   {
-    "id": 987,
+    "id": 995,
     "title": "Experiences of World War I Game Zone",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/2.%20Experiences%20of%20World%20War%20I/WorldWarIExperiences.html",
     "subject": "Social Sciences",
@@ -12832,7 +12936,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Experiences of World War I Game Zone Social Sciences · Grade 8 · Term 4 · Experiences of World War I · Learning Game Social Sciences Experiences of World War I Learning Game Games grade 8 term 4 Experiences of World War I Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 8 Games History Experiences of World War I World War IExperiences"
   },
   {
-    "id": 988,
+    "id": 996,
     "title": "Women and the End of World War I: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/3.%20Women%20and%20the%20End%20of%20World%20War%20I/drag1.html",
     "subject": "Social Sciences",
@@ -12845,7 +12949,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Women and the End of World War I: Drag and Drop Social Sciences · Grade 8 · Term 4 · Women and the End of World War I · Drag and Drop Social Sciences Women and the End of World War I Drag and Drop Games grade 8 term 4 Grade 8 Social Sciences History Drag or Tap Match: Women and the End of World War I Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 8 Games History Women and the End of World War I drag1"
   },
   {
-    "id": 989,
+    "id": 997,
     "title": "Women and the End of World War I: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/3.%20Women%20and%20the%20End%20of%20World%20War%20I/jeopardy1.html",
     "subject": "Social Sciences",
@@ -12858,7 +12962,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Women and the End of World War I: Jeopardy Social Sciences · Grade 8 · Term 4 · Women and the End of World War I · Jeopardy Social Sciences Women and the End of World War I Jeopardy Games grade 8 term 4 Grade 8 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 4 Grade 8 Games History Women and the End of World War I jeopardy1"
   },
   {
-    "id": 990,
+    "id": 998,
     "title": "Women and the End of World War I: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/3.%20Women%20and%20the%20End%20of%20World%20War%20I/match1.html",
     "subject": "Social Sciences",
@@ -12871,7 +12975,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Women and the End of World War I: Memory Match Social Sciences · Grade 8 · Term 4 · Women and the End of World War I · Memory Match Social Sciences Women and the End of World War I Memory Match Games grade 8 term 4 Grade 8 Social Sciences History: Women and the End of World War I Social Sciences Term 4 Grade 8 Games History Women and the End of World War I match1"
   },
   {
-    "id": 991,
+    "id": 999,
     "title": "Women and the End of World War I: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/3.%20Women%20and%20the%20End%20of%20World%20War%20I/millionaire1.html",
     "subject": "Social Sciences",
@@ -12884,7 +12988,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Women and the End of World War I: Millionaire Challenge Social Sciences · Grade 8 · Term 4 · Women and the End of World War I · Millionaire Challenge Social Sciences Women and the End of World War I Millionaire Challenge Games grade 8 term 4 R1,000,000 Social Sciences History Challenge Game Over! Social Sciences Term 4 Grade 8 Games History Women and the End of World War I millionaire1"
   },
   {
-    "id": 992,
+    "id": 1000,
     "title": "Women and the End of World War I: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/3.%20Women%20and%20the%20End%20of%20World%20War%20I/snake1.html",
     "subject": "Social Sciences",
@@ -12897,7 +13001,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Women and the End of World War I: Snake Challenge Social Sciences · Grade 8 · Term 4 · Women and the End of World War I · Snake Challenge Social Sciences Women and the End of World War I Snake Challenge Games grade 8 term 4 Grade 8 Social Sciences History Smart Snake: Women and the End of World War I Level Complete! Social Sciences Term 4 Grade 8 Games History Women and the End of World War I snake1"
   },
   {
-    "id": 993,
+    "id": 1001,
     "title": "Women and the End of World War I: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/3.%20Women%20and%20the%20End%20of%20World%20War%20I/spin1.html",
     "subject": "Social Sciences",
@@ -12910,7 +13014,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Women and the End of World War I: Spin the Wheel Test yourself with the Grade 8 Social Sciences History Women and the End of World War I Spin-the-Wheel content game from May Learning Hub. Social Sciences Women and the End of World War I Spin the Wheel Games grade 8 term 4 History Quiz: Women and the End of World War I Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 8 Games History Women and the End of World War I spin1"
   },
   {
-    "id": 994,
+    "id": 1002,
     "title": "Women and the End of World War I Game Zone",
     "href": "Social-Sciences/Term-4/Grade-8/Games/History/3.%20Women%20and%20the%20End%20of%20World%20War%20I/WomenAndWar.html",
     "subject": "Social Sciences",
@@ -12923,7 +13027,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Women and the End of World War I Game Zone Social Sciences · Grade 8 · Term 4 · Women and the End of World War I · Learning Game Social Sciences Women and the End of World War I Learning Game Games grade 8 term 4 Women and the End of World War I Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 8 Games History Women and the End of World War I Women And War"
   },
   {
-    "id": 995,
+    "id": 1003,
     "title": "Social Sciences Grade 8 Term 4 Presentation",
     "href": "Social-Sciences/Term-4/Grade-8/Notes/notes.html",
     "subject": "Social Sciences",
@@ -12936,7 +13040,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 8 Term 4 Presentation Explore the Grade 8 Social Sciences Term 4 presentation, games and activities from May Learning Hub. Social Sciences Presentation Notes grade 8 term 4 Social Sciences Term 4 Grade 8 Notes notes"
   },
   {
-    "id": 996,
+    "id": 1004,
     "title": "Grade 8 SS Term 4 Presentation",
     "href": "Social-Sciences/Term-4/Grade-8/Notes/presentation-player.html",
     "subject": "Social Sciences",
@@ -12949,7 +13053,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 8 SS Term 4 Presentation Social Sciences · Grade 8 · Term 4 · Page Social Sciences Page Pages grade 8 term 4 Social Sciences Term 4 Grade 8 Notes presentation player"
   },
   {
-    "id": 997,
+    "id": 1005,
     "title": "Social Sciences Grade 9 Term 4 Activities Page",
     "href": "Social-Sciences/Term-4/Grade-9/Activities/activities.html",
     "subject": "Social Sciences",
@@ -12962,7 +13066,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 4 Activities Page Social Sciences · Grade 9 · Term 4 · Activities Page Social Sciences Activities Page Activities grade 9 term 4 Content in Progress Social Sciences Term 4 Grade 9 Activities activities"
   },
   {
-    "id": 998,
+    "id": 1006,
     "title": "Social Sciences Grade 9 Term 4 Games Page",
     "href": "Social-Sciences/Term-4/Grade-9/Games/games.html",
     "subject": "Social Sciences",
@@ -12975,7 +13079,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 4 Games Page Grade 9 Social Sciences Term 4 History and Geography content games. Explore the road to democracy, resource use, sustainability and food security, with challenges and certificates. Social Sciences Games Page Games grade 9 term 4 Content Games History Games Causes, Leaders and Events of 16 June Events Leading to the 1994 Election Unbanning and the Road to Democracy Geography Games Natural Resources and Unwise Use Sustainable Use of Resources Food Resources Social Sciences Term 4 Grade 9 Games games"
   },
   {
-    "id": 999,
+    "id": 1007,
     "title": "Natural Resources and Unwise Use: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/4.%20Natural%20Resources%20and%20Unwise%20Use/drag1.html",
     "subject": "Social Sciences",
@@ -12988,7 +13092,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Natural Resources and Unwise Use: Drag and Drop Social Sciences · Grade 9 · Term 4 · Natural Resources and Unwise Use · Drag and Drop Social Sciences Natural Resources and Unwise Use Drag and Drop Games grade 9 term 4 Grade 9 Social Sciences Geography Drag or Tap Match: Natural Resources and Unwise Use Step 1: Choose a Topic Category: None Geography Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 9 Games Geography Natural Resources and Unwise Use drag1"
   },
   {
-    "id": 1000,
+    "id": 1008,
     "title": "Natural Resources and Unwise Use: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/4.%20Natural%20Resources%20and%20Unwise%20Use/jeopardy1.html",
     "subject": "Social Sciences",
@@ -13001,7 +13105,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Natural Resources and Unwise Use: Jeopardy Social Sciences · Grade 9 · Term 4 · Natural Resources and Unwise Use · Jeopardy Social Sciences Natural Resources and Unwise Use Jeopardy Games grade 9 term 4 Grade 9 Social Sciences Geography Jeopardy Enter Player Names Social Sciences Term 4 Grade 9 Games Geography Natural Resources and Unwise Use jeopardy1"
   },
   {
-    "id": 1001,
+    "id": 1009,
     "title": "Natural Resources and Unwise Use: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/4.%20Natural%20Resources%20and%20Unwise%20Use/match1.html",
     "subject": "Social Sciences",
@@ -13014,7 +13118,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Natural Resources and Unwise Use: Memory Match Social Sciences · Grade 9 · Term 4 · Natural Resources and Unwise Use · Memory Match Social Sciences Natural Resources and Unwise Use Memory Match Games grade 9 term 4 Grade 9 Social Sciences Geography: Natural Resources and Unwise Use Social Sciences Term 4 Grade 9 Games Geography Natural Resources and Unwise Use match1"
   },
   {
-    "id": 1002,
+    "id": 1010,
     "title": "Natural Resources and Unwise Use: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/4.%20Natural%20Resources%20and%20Unwise%20Use/millionaire1.html",
     "subject": "Social Sciences",
@@ -13027,7 +13131,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Natural Resources and Unwise Use: Millionaire Challenge Social Sciences · Grade 9 · Term 4 · Natural Resources and Unwise Use · Millionaire Challenge Social Sciences Natural Resources and Unwise Use Millionaire Challenge Games grade 9 term 4 R1,000,000 Social Sciences Geography Challenge Game Over! Social Sciences Term 4 Grade 9 Games Geography Natural Resources and Unwise Use millionaire1"
   },
   {
-    "id": 1003,
+    "id": 1011,
     "title": "Natural Resources and Unwise Use Game Zone",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/4.%20Natural%20Resources%20and%20Unwise%20Use/NaturalResources.html",
     "subject": "Social Sciences",
@@ -13040,7 +13144,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Natural Resources and Unwise Use Game Zone Social Sciences · Grade 9 · Term 4 · Natural Resources and Unwise Use · Learning Game Social Sciences Natural Resources and Unwise Use Learning Game Games grade 9 term 4 Natural Resources and Unwise Use Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 9 Games Geography Natural Resources and Unwise Use Natural Resources"
   },
   {
-    "id": 1004,
+    "id": 1012,
     "title": "Natural Resources and Unwise Use: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/4.%20Natural%20Resources%20and%20Unwise%20Use/snake1.html",
     "subject": "Social Sciences",
@@ -13053,7 +13157,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Natural Resources and Unwise Use: Snake Challenge Social Sciences · Grade 9 · Term 4 · Natural Resources and Unwise Use · Snake Challenge Social Sciences Natural Resources and Unwise Use Snake Challenge Games grade 9 term 4 Grade 9 Social Sciences Geography Smart Snake: Natural Resources and Unwise Use Level Complete! Social Sciences Term 4 Grade 9 Games Geography Natural Resources and Unwise Use snake1"
   },
   {
-    "id": 1005,
+    "id": 1013,
     "title": "Natural Resources and Unwise Use: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/4.%20Natural%20Resources%20and%20Unwise%20Use/spin1.html",
     "subject": "Social Sciences",
@@ -13066,7 +13170,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Natural Resources and Unwise Use: Spin the Wheel Test yourself with the Grade 9 Social Sciences Geography Natural Resources and Unwise Use Spin-the-Wheel content game from May Learning Hub. Social Sciences Natural Resources and Unwise Use Spin the Wheel Games grade 9 term 4 Geography Quiz: Natural Resources and Unwise Use Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 9 Games Geography Natural Resources and Unwise Use spin1"
   },
   {
-    "id": 1006,
+    "id": 1014,
     "title": "Sustainable Use of Resources: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/5.%20Sustainable%20Use%20of%20Resources/drag1.html",
     "subject": "Social Sciences",
@@ -13079,7 +13183,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Sustainable Use of Resources: Drag and Drop Social Sciences · Grade 9 · Term 4 · Sustainable Use of Resources · Drag and Drop Social Sciences Sustainable Use of Resources Drag and Drop Games grade 9 term 4 Grade 9 Social Sciences Geography Drag or Tap Match: Sustainable Use of Resources Step 1: Choose a Topic Category: None Geography Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 9 Games Geography Sustainable Use of Resources drag1"
   },
   {
-    "id": 1007,
+    "id": 1015,
     "title": "Sustainable Use of Resources: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/5.%20Sustainable%20Use%20of%20Resources/jeopardy1.html",
     "subject": "Social Sciences",
@@ -13092,7 +13196,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Sustainable Use of Resources: Jeopardy Social Sciences · Grade 9 · Term 4 · Sustainable Use of Resources · Jeopardy Social Sciences Sustainable Use of Resources Jeopardy Games grade 9 term 4 Grade 9 Social Sciences Geography Jeopardy Enter Player Names Social Sciences Term 4 Grade 9 Games Geography Sustainable Use of Resources jeopardy1"
   },
   {
-    "id": 1008,
+    "id": 1016,
     "title": "Sustainable Use of Resources: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/5.%20Sustainable%20Use%20of%20Resources/match1.html",
     "subject": "Social Sciences",
@@ -13105,7 +13209,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Sustainable Use of Resources: Memory Match Social Sciences · Grade 9 · Term 4 · Sustainable Use of Resources · Memory Match Social Sciences Sustainable Use of Resources Memory Match Games grade 9 term 4 Grade 9 Social Sciences Geography: Sustainable Use of Resources Social Sciences Term 4 Grade 9 Games Geography Sustainable Use of Resources match1"
   },
   {
-    "id": 1009,
+    "id": 1017,
     "title": "Sustainable Use of Resources: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/5.%20Sustainable%20Use%20of%20Resources/millionaire1.html",
     "subject": "Social Sciences",
@@ -13118,7 +13222,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Sustainable Use of Resources: Millionaire Challenge Social Sciences · Grade 9 · Term 4 · Sustainable Use of Resources · Millionaire Challenge Social Sciences Sustainable Use of Resources Millionaire Challenge Games grade 9 term 4 R1,000,000 Social Sciences Geography Challenge Game Over! Social Sciences Term 4 Grade 9 Games Geography Sustainable Use of Resources millionaire1"
   },
   {
-    "id": 1010,
+    "id": 1018,
     "title": "Sustainable Use of Resources: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/5.%20Sustainable%20Use%20of%20Resources/snake1.html",
     "subject": "Social Sciences",
@@ -13131,7 +13235,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Sustainable Use of Resources: Snake Challenge Social Sciences · Grade 9 · Term 4 · Sustainable Use of Resources · Snake Challenge Social Sciences Sustainable Use of Resources Snake Challenge Games grade 9 term 4 Grade 9 Social Sciences Geography Smart Snake: Sustainable Use of Resources Level Complete! Social Sciences Term 4 Grade 9 Games Geography Sustainable Use of Resources snake1"
   },
   {
-    "id": 1011,
+    "id": 1019,
     "title": "Sustainable Use of Resources: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/5.%20Sustainable%20Use%20of%20Resources/spin1.html",
     "subject": "Social Sciences",
@@ -13144,7 +13248,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Sustainable Use of Resources: Spin the Wheel Test yourself with the Grade 9 Social Sciences Geography Sustainable Use of Resources Spin-the-Wheel content game from May Learning Hub. Social Sciences Sustainable Use of Resources Spin the Wheel Games grade 9 term 4 Geography Quiz: Sustainable Use of Resources Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 9 Games Geography Sustainable Use of Resources spin1"
   },
   {
-    "id": 1012,
+    "id": 1020,
     "title": "Sustainable Use of Resources Game Zone",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/5.%20Sustainable%20Use%20of%20Resources/SustainableResources.html",
     "subject": "Social Sciences",
@@ -13157,7 +13261,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Sustainable Use of Resources Game Zone Social Sciences · Grade 9 · Term 4 · Sustainable Use of Resources · Learning Game Social Sciences Sustainable Use of Resources Learning Game Games grade 9 term 4 Sustainable Use of Resources Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 9 Games Geography Sustainable Use of Resources Sustainable Resources"
   },
   {
-    "id": 1013,
+    "id": 1021,
     "title": "Food Resources: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/6.%20Food%20Resources/drag1.html",
     "subject": "Social Sciences",
@@ -13170,7 +13274,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Food Resources: Drag and Drop Social Sciences · Grade 9 · Term 4 · Food Resources · Drag and Drop Social Sciences Food Resources Drag and Drop Games grade 9 term 4 Grade 9 Social Sciences Geography Drag or Tap Match: Food Resources Step 1: Choose a Topic Category: None Geography Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 9 Games Geography Food Resources drag1"
   },
   {
-    "id": 1014,
+    "id": 1022,
     "title": "Food Resources Game Zone",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/6.%20Food%20Resources/FoodResources.html",
     "subject": "Social Sciences",
@@ -13183,7 +13287,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Food Resources Game Zone Social Sciences · Grade 9 · Term 4 · Food Resources · Learning Game Social Sciences Food Resources Learning Game Games grade 9 term 4 Food Resources Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 9 Games Geography Food Resources Food Resources"
   },
   {
-    "id": 1015,
+    "id": 1023,
     "title": "Food Resources: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/6.%20Food%20Resources/jeopardy1.html",
     "subject": "Social Sciences",
@@ -13196,7 +13300,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Food Resources: Jeopardy Social Sciences · Grade 9 · Term 4 · Food Resources · Jeopardy Social Sciences Food Resources Jeopardy Games grade 9 term 4 Grade 9 Social Sciences Geography Jeopardy Enter Player Names Social Sciences Term 4 Grade 9 Games Geography Food Resources jeopardy1"
   },
   {
-    "id": 1016,
+    "id": 1024,
     "title": "Food Resources: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/6.%20Food%20Resources/match1.html",
     "subject": "Social Sciences",
@@ -13209,7 +13313,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Food Resources: Memory Match Social Sciences · Grade 9 · Term 4 · Food Resources · Memory Match Social Sciences Food Resources Memory Match Games grade 9 term 4 Grade 9 Social Sciences Geography: Food Resources Social Sciences Term 4 Grade 9 Games Geography Food Resources match1"
   },
   {
-    "id": 1017,
+    "id": 1025,
     "title": "Food Resources: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/6.%20Food%20Resources/millionaire1.html",
     "subject": "Social Sciences",
@@ -13222,7 +13326,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Food Resources: Millionaire Challenge Social Sciences · Grade 9 · Term 4 · Food Resources · Millionaire Challenge Social Sciences Food Resources Millionaire Challenge Games grade 9 term 4 R1,000,000 Social Sciences Geography Challenge Game Over! Social Sciences Term 4 Grade 9 Games Geography Food Resources millionaire1"
   },
   {
-    "id": 1018,
+    "id": 1026,
     "title": "Food Resources: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/6.%20Food%20Resources/snake1.html",
     "subject": "Social Sciences",
@@ -13235,7 +13339,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Food Resources: Snake Challenge Social Sciences · Grade 9 · Term 4 · Food Resources · Snake Challenge Social Sciences Food Resources Snake Challenge Games grade 9 term 4 Grade 9 Social Sciences Geography Smart Snake: Food Resources Level Complete! Social Sciences Term 4 Grade 9 Games Geography Food Resources snake1"
   },
   {
-    "id": 1019,
+    "id": 1027,
     "title": "Food Resources: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-9/Games/Geography/6.%20Food%20Resources/spin1.html",
     "subject": "Social Sciences",
@@ -13248,7 +13352,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Food Resources: Spin the Wheel Test yourself with the Grade 9 Social Sciences Geography Food Resources Spin-the-Wheel content game from May Learning Hub. Social Sciences Food Resources Spin the Wheel Games grade 9 term 4 Geography Quiz: Food Resources Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 9 Games Geography Food Resources spin1"
   },
   {
-    "id": 1020,
+    "id": 1028,
     "title": "Causes Leaders and Events of 16 June: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/1.%20Causes%20Leaders%20and%20Events%20of%2016%20June/drag1.html",
     "subject": "Social Sciences",
@@ -13261,7 +13365,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes Leaders and Events of 16 June: Drag and Drop Social Sciences · Grade 9 · Term 4 · Causes Leaders and Events of 16 June · Drag and Drop Social Sciences Causes Leaders and Events of 16 June Drag and Drop Games grade 9 term 4 Grade 9 Social Sciences History Drag or Tap Match: Causes, Leaders and Events of 16 June Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 9 Games History Causes Leaders and Events of 16 June drag1"
   },
   {
-    "id": 1021,
+    "id": 1029,
     "title": "Causes Leaders and Events of 16 June: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/1.%20Causes%20Leaders%20and%20Events%20of%2016%20June/jeopardy1.html",
     "subject": "Social Sciences",
@@ -13274,7 +13378,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes Leaders and Events of 16 June: Jeopardy Social Sciences · Grade 9 · Term 4 · Causes Leaders and Events of 16 June · Jeopardy Social Sciences Causes Leaders and Events of 16 June Jeopardy Games grade 9 term 4 Grade 9 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 4 Grade 9 Games History Causes Leaders and Events of 16 June jeopardy1"
   },
   {
-    "id": 1022,
+    "id": 1030,
     "title": "Causes Leaders and Events of 16 June: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/1.%20Causes%20Leaders%20and%20Events%20of%2016%20June/match1.html",
     "subject": "Social Sciences",
@@ -13287,7 +13391,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes Leaders and Events of 16 June: Memory Match Social Sciences · Grade 9 · Term 4 · Causes Leaders and Events of 16 June · Memory Match Social Sciences Causes Leaders and Events of 16 June Memory Match Games grade 9 term 4 Grade 9 Social Sciences History: Causes, Leaders and Events of 16 June Social Sciences Term 4 Grade 9 Games History Causes Leaders and Events of 16 June match1"
   },
   {
-    "id": 1023,
+    "id": 1031,
     "title": "Causes Leaders and Events of 16 June: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/1.%20Causes%20Leaders%20and%20Events%20of%2016%20June/millionaire1.html",
     "subject": "Social Sciences",
@@ -13300,7 +13404,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes Leaders and Events of 16 June: Millionaire Challenge Social Sciences · Grade 9 · Term 4 · Causes Leaders and Events of 16 June · Millionaire Challenge Social Sciences Causes Leaders and Events of 16 June Millionaire Challenge Games grade 9 term 4 R1,000,000 Social Sciences History Challenge Game Over! Social Sciences Term 4 Grade 9 Games History Causes Leaders and Events of 16 June millionaire1"
   },
   {
-    "id": 1024,
+    "id": 1032,
     "title": "Causes Leaders and Events of 16 June: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/1.%20Causes%20Leaders%20and%20Events%20of%2016%20June/snake1.html",
     "subject": "Social Sciences",
@@ -13313,7 +13417,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes Leaders and Events of 16 June: Snake Challenge Social Sciences · Grade 9 · Term 4 · Causes Leaders and Events of 16 June · Snake Challenge Social Sciences Causes Leaders and Events of 16 June Snake Challenge Games grade 9 term 4 Grade 9 Social Sciences History Smart Snake: Causes, Leaders and Events of 16 June Level Complete! Social Sciences Term 4 Grade 9 Games History Causes Leaders and Events of 16 June snake1"
   },
   {
-    "id": 1025,
+    "id": 1033,
     "title": "Causes, Leaders and Events of 16 June Game Zone",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/1.%20Causes%20Leaders%20and%20Events%20of%2016%20June/SowetoUprising.html",
     "subject": "Social Sciences",
@@ -13326,7 +13430,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes, Leaders and Events of 16 June Game Zone Social Sciences · Grade 9 · Term 4 · Causes Leaders and Events of 16 June · Learning Game Social Sciences Causes Leaders and Events of 16 June Learning Game Games grade 9 term 4 Causes, Leaders and Events of 16 June Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 9 Games History Causes Leaders and Events of 16 June Soweto Uprising"
   },
   {
-    "id": 1026,
+    "id": 1034,
     "title": "Causes Leaders and Events of 16 June: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/1.%20Causes%20Leaders%20and%20Events%20of%2016%20June/spin1.html",
     "subject": "Social Sciences",
@@ -13339,7 +13443,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Causes Leaders and Events of 16 June: Spin the Wheel Test yourself with the Grade 9 Social Sciences History Causes, Leaders and Events of 16 June Spin-the-Wheel content game from May Learning Hub. Social Sciences Causes Leaders and Events of 16 June Spin the Wheel Games grade 9 term 4 History Quiz: Causes, Leaders and Events of 16 June Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 9 Games History Causes Leaders and Events of 16 June spin1"
   },
   {
-    "id": 1027,
+    "id": 1035,
     "title": "Events Leading to the 1994 Election: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/2.%20Events%20Leading%20to%20the%201994%20Election/drag1.html",
     "subject": "Social Sciences",
@@ -13352,7 +13456,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Events Leading to the 1994 Election: Drag and Drop Social Sciences · Grade 9 · Term 4 · Events Leading to the 1994 Election · Drag and Drop Social Sciences Events Leading to the 1994 Election Drag and Drop Games grade 9 term 4 Grade 9 Social Sciences History Drag or Tap Match: Events Leading to the 1994 Election Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 9 Games History Events Leading to the 1994 Election drag1"
   },
   {
-    "id": 1028,
+    "id": 1036,
     "title": "Events Leading to the 1994 Election Game Zone",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/2.%20Events%20Leading%20to%20the%201994%20Election/EventsTo1994.html",
     "subject": "Social Sciences",
@@ -13365,7 +13469,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Events Leading to the 1994 Election Game Zone Social Sciences · Grade 9 · Term 4 · Events Leading to the 1994 Election · Learning Game Social Sciences Events Leading to the 1994 Election Learning Game Games grade 9 term 4 Events Leading to the 1994 Election Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 9 Games History Events Leading to the 1994 Election Events To1994"
   },
   {
-    "id": 1029,
+    "id": 1037,
     "title": "Events Leading to the 1994 Election: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/2.%20Events%20Leading%20to%20the%201994%20Election/jeopardy1.html",
     "subject": "Social Sciences",
@@ -13378,7 +13482,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Events Leading to the 1994 Election: Jeopardy Social Sciences · Grade 9 · Term 4 · Events Leading to the 1994 Election · Jeopardy Social Sciences Events Leading to the 1994 Election Jeopardy Games grade 9 term 4 Grade 9 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 4 Grade 9 Games History Events Leading to the 1994 Election jeopardy1"
   },
   {
-    "id": 1030,
+    "id": 1038,
     "title": "Events Leading to the 1994 Election: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/2.%20Events%20Leading%20to%20the%201994%20Election/match1.html",
     "subject": "Social Sciences",
@@ -13391,7 +13495,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Events Leading to the 1994 Election: Memory Match Social Sciences · Grade 9 · Term 4 · Events Leading to the 1994 Election · Memory Match Social Sciences Events Leading to the 1994 Election Memory Match Games grade 9 term 4 Grade 9 Social Sciences History: Events Leading to the 1994 Election Social Sciences Term 4 Grade 9 Games History Events Leading to the 1994 Election match1"
   },
   {
-    "id": 1031,
+    "id": 1039,
     "title": "Events Leading to the 1994 Election: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/2.%20Events%20Leading%20to%20the%201994%20Election/millionaire1.html",
     "subject": "Social Sciences",
@@ -13404,7 +13508,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Events Leading to the 1994 Election: Millionaire Challenge Social Sciences · Grade 9 · Term 4 · Events Leading to the 1994 Election · Millionaire Challenge Social Sciences Events Leading to the 1994 Election Millionaire Challenge Games grade 9 term 4 R1,000,000 Social Sciences History Challenge Game Over! Social Sciences Term 4 Grade 9 Games History Events Leading to the 1994 Election millionaire1"
   },
   {
-    "id": 1032,
+    "id": 1040,
     "title": "Events Leading to the 1994 Election: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/2.%20Events%20Leading%20to%20the%201994%20Election/snake1.html",
     "subject": "Social Sciences",
@@ -13417,7 +13521,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Events Leading to the 1994 Election: Snake Challenge Social Sciences · Grade 9 · Term 4 · Events Leading to the 1994 Election · Snake Challenge Social Sciences Events Leading to the 1994 Election Snake Challenge Games grade 9 term 4 Grade 9 Social Sciences History Smart Snake: Events Leading to the 1994 Election Level Complete! Social Sciences Term 4 Grade 9 Games History Events Leading to the 1994 Election snake1"
   },
   {
-    "id": 1033,
+    "id": 1041,
     "title": "Events Leading to the 1994 Election: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/2.%20Events%20Leading%20to%20the%201994%20Election/spin1.html",
     "subject": "Social Sciences",
@@ -13430,7 +13534,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Events Leading to the 1994 Election: Spin the Wheel Test yourself with the Grade 9 Social Sciences History Events Leading to the 1994 Election Spin-the-Wheel content game from May Learning Hub. Social Sciences Events Leading to the 1994 Election Spin the Wheel Games grade 9 term 4 History Quiz: Events Leading to the 1994 Election Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 9 Games History Events Leading to the 1994 Election spin1"
   },
   {
-    "id": 1034,
+    "id": 1042,
     "title": "Unbanning and the Road to Democracy: Drag and Drop",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/3.%20Unbanning%20and%20the%20Road%20to%20Democracy/drag1.html",
     "subject": "Social Sciences",
@@ -13443,7 +13547,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Unbanning and the Road to Democracy: Drag and Drop Social Sciences · Grade 9 · Term 4 · Unbanning and the Road to Democracy · Drag and Drop Social Sciences Unbanning and the Road to Democracy Drag and Drop Games grade 9 term 4 Grade 9 Social Sciences History Drag or Tap Match: Unbanning and the Road to Democracy Step 1: Choose a Topic Category: None History Answers Descriptions (Shuffled) Well done! Social Sciences Term 4 Grade 9 Games History Unbanning and the Road to Democracy drag1"
   },
   {
-    "id": 1035,
+    "id": 1043,
     "title": "Unbanning and the Road to Democracy: Jeopardy",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/3.%20Unbanning%20and%20the%20Road%20to%20Democracy/jeopardy1.html",
     "subject": "Social Sciences",
@@ -13456,7 +13560,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Unbanning and the Road to Democracy: Jeopardy Social Sciences · Grade 9 · Term 4 · Unbanning and the Road to Democracy · Jeopardy Social Sciences Unbanning and the Road to Democracy Jeopardy Games grade 9 term 4 Grade 9 Social Sciences History Jeopardy Enter Player Names Social Sciences Term 4 Grade 9 Games History Unbanning and the Road to Democracy jeopardy1"
   },
   {
-    "id": 1036,
+    "id": 1044,
     "title": "Unbanning and the Road to Democracy: Memory Match",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/3.%20Unbanning%20and%20the%20Road%20to%20Democracy/match1.html",
     "subject": "Social Sciences",
@@ -13469,7 +13573,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Unbanning and the Road to Democracy: Memory Match Social Sciences · Grade 9 · Term 4 · Unbanning and the Road to Democracy · Memory Match Social Sciences Unbanning and the Road to Democracy Memory Match Games grade 9 term 4 Grade 9 Social Sciences History: Unbanning and the Road to Democracy Social Sciences Term 4 Grade 9 Games History Unbanning and the Road to Democracy match1"
   },
   {
-    "id": 1037,
+    "id": 1045,
     "title": "Unbanning and the Road to Democracy: Millionaire Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/3.%20Unbanning%20and%20the%20Road%20to%20Democracy/millionaire1.html",
     "subject": "Social Sciences",
@@ -13482,7 +13586,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Unbanning and the Road to Democracy: Millionaire Challenge Social Sciences · Grade 9 · Term 4 · Unbanning and the Road to Democracy · Millionaire Challenge Social Sciences Unbanning and the Road to Democracy Millionaire Challenge Games grade 9 term 4 R1,000,000 Social Sciences History Challenge Game Over! Social Sciences Term 4 Grade 9 Games History Unbanning and the Road to Democracy millionaire1"
   },
   {
-    "id": 1038,
+    "id": 1046,
     "title": "Unbanning and the Road to Democracy: Snake Challenge",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/3.%20Unbanning%20and%20the%20Road%20to%20Democracy/snake1.html",
     "subject": "Social Sciences",
@@ -13495,7 +13599,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Unbanning and the Road to Democracy: Snake Challenge Social Sciences · Grade 9 · Term 4 · Unbanning and the Road to Democracy · Snake Challenge Social Sciences Unbanning and the Road to Democracy Snake Challenge Games grade 9 term 4 Grade 9 Social Sciences History Smart Snake: Unbanning and the Road to Democracy Level Complete! Social Sciences Term 4 Grade 9 Games History Unbanning and the Road to Democracy snake1"
   },
   {
-    "id": 1039,
+    "id": 1047,
     "title": "Unbanning and the Road to Democracy: Spin the Wheel",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/3.%20Unbanning%20and%20the%20Road%20to%20Democracy/spin1.html",
     "subject": "Social Sciences",
@@ -13508,7 +13612,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Unbanning and the Road to Democracy: Spin the Wheel Test yourself with the Grade 9 Social Sciences History Unbanning and the Road to Democracy Spin-the-Wheel content game from May Learning Hub. Social Sciences Unbanning and the Road to Democracy Spin the Wheel Games grade 9 term 4 History Quiz: Unbanning and the Road to Democracy Step 1: Choose a Category Category: None Certificate of Achievement Review Social Sciences Term 4 Grade 9 Games History Unbanning and the Road to Democracy spin1"
   },
   {
-    "id": 1040,
+    "id": 1048,
     "title": "Unbanning and the Road to Democracy Game Zone",
     "href": "Social-Sciences/Term-4/Grade-9/Games/History/3.%20Unbanning%20and%20the%20Road%20to%20Democracy/UnbanningAndDemocracy.html",
     "subject": "Social Sciences",
@@ -13521,7 +13625,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Unbanning and the Road to Democracy Game Zone Social Sciences · Grade 9 · Term 4 · Unbanning and the Road to Democracy · Learning Game Social Sciences Unbanning and the Road to Democracy Learning Game Games grade 9 term 4 Unbanning and the Road to Democracy Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 4 Grade 9 Games History Unbanning and the Road to Democracy Unbanning And Democracy"
   },
   {
-    "id": 1041,
+    "id": 1049,
     "title": "Social Sciences Grade 9 Term 4 Presentation",
     "href": "Social-Sciences/Term-4/Grade-9/Notes/notes.html",
     "subject": "Social Sciences",
@@ -13534,7 +13638,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Social Sciences Grade 9 Term 4 Presentation Explore the Grade 9 Social Sciences Term 4 presentation, games and activities from May Learning Hub. Social Sciences Presentation Notes grade 9 term 4 Social Sciences Term 4 Grade 9 Notes notes"
   },
   {
-    "id": 1042,
+    "id": 1050,
     "title": "Grade 9 Term 4 Presentation",
     "href": "Social-Sciences/Term-4/Grade-9/Notes/presentation-player.html",
     "subject": "Social Sciences",
@@ -13547,7 +13651,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "keywords": "Grade 9 Term 4 Presentation Social Sciences · Grade 9 · Term 4 · Page Social Sciences Page Pages grade 9 term 4 Social Sciences Term 4 Grade 9 Notes presentation player"
   },
   {
-    "id": 1043,
+    "id": 1051,
     "title": "Support & Downloads",
     "href": "suppdown.html",
     "subject": "May Learning Hub",

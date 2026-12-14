@@ -16,6 +16,8 @@ const path = require('path');
 
 const rootDir = path.resolve(__dirname, '..');
 const outputPath = path.join(rootDir, 'universal-search-index.js');
+const lessonPlans = require('../lesson-plans-data.js');
+const lessonPlansByPath = new Map(lessonPlans.map(plan => [decodeURIComponent(plan.href), plan]));
 
 const skippedDirectories = new Set([
   '.agents',
@@ -175,6 +177,9 @@ function getPathContext(relativePath) {
   } else if (/LearningGuides/i.test(normalisedPath)) {
     category = 'Guides';
     type = 'Learning Guide';
+  } else if (lowerSegments.includes('lesson plans') || lowerSegments.includes('lessonplans')) {
+    category = 'Lesson Plans';
+    type = 'Lesson Plan';
   } else if (isGame) {
     category = 'Games';
     type = gameNames[baseName]
@@ -239,8 +244,21 @@ function chooseTitle(metadata, context) {
 function buildEntry(absolutePath, index) {
   const relativePath = path.relative(rootDir, absolutePath);
   const context = getPathContext(relativePath);
+  const lesson = lessonPlansByPath.get(relativePath.replace(/\\/g, '/'));
+  if (lesson) {
+    context.subject = lesson.subject;
+    context.grade = lesson.grade;
+    context.term = lesson.term;
+    context.category = 'Lesson Plans';
+    context.type = 'Lesson Plan';
+    context.topic = lesson.topic;
+  }
   const isHtml = path.extname(absolutePath).toLowerCase() === '.html';
   const metadata = isHtml ? getHtmlMetadata(absolutePath) : { title: '', description: '', headings: [] };
+  if (lesson) {
+    metadata.title = lesson.label;
+    metadata.description = `${lesson.subjectArea} lesson plan for Grade ${lesson.grade}, Term ${lesson.term}. ${lesson.description}`;
+  }
   const title = chooseTitle(metadata, context);
   const descriptors = [
     context.subject,

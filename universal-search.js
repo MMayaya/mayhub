@@ -10,6 +10,7 @@
     ['document', 'pdf', 'download'],
     ['game', 'games', 'quiz', 'practice', 'challenge'],
     ['guide', 'guides', 'learning guide', 'study guide'],
+    ['lessonplan', 'lessonplans', 'lesson plan', 'lesson plans', 'teaching plan', 'teaching plans'],
     ['history', 'social sciences'],
     ['lesson', 'notes', 'presentation', 'slides'],
     ['migration', 'movement'],
