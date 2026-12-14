@@ -355,7 +355,7 @@ margin-top: 0.65rem;
 }
 
 @media (min-width: 780px) {
-.whats-new-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.whats-new-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 }
 
 .whats-new-details {
@@ -4293,13 +4293,13 @@ May Learning Hub provides a professional, CAPS-aligned educational experience sp
 
 <h2 class="section-title" id="whats-new-title">What&rsquo;s New</h2>
 
-<p class="section-subtitle">Grade 8 Social Sciences Term 1 Lesson Plans.</p>
+<p class="section-subtitle">Term 1 Lesson Plans: Grade 8 Social Sciences and Grade 10 Geography.</p>
 
 <div class="whats-new-grid">
 
 <details class="whats-new-details" open>
 
-<summary>History Lesson Plans</summary>
+<summary>Grade 8 History</summary>
 
 <ul class="whats-new-list">
 
@@ -4333,7 +4333,7 @@ May Learning Hub provides a professional, CAPS-aligned educational experience sp
 
 <details class="whats-new-details" open>
 
-<summary>Geography Lesson Plans</summary>
+<summary>Grade 8 Geography</summary>
 
 <ul class="whats-new-list">
 
@@ -4363,6 +4363,20 @@ May Learning Hub provides a professional, CAPS-aligned educational experience sp
 
 </ul>
 
+</details>
+
+<details class="whats-new-details" open>
+<summary>Grade 10 Geography</summary>
+<ul class="whats-new-list">
+<li><a href="Geography/Term-1/Grade-10/Lesson%20Plans/Week%201.pdf" class="newest-item" target="_blank" rel="noopener noreferrer"><span>Week 1: Composition and Structure of the Atmosphere</span><span class="new-badge">New</span></a></li>
+<li><a href="Geography/Term-1/Grade-10/Lesson%20Plans/Week%202.pdf" class="newest-item" target="_blank" rel="noopener noreferrer"><span>Week 2: Source of Heat in the Atmosphere</span><span class="new-badge">New</span></a></li>
+<li><a href="Geography/Term-1/Grade-10/Lesson%20Plans/Week%203.pdf" class="newest-item" target="_blank" rel="noopener noreferrer"><span>Week 3: Factors Affecting Temperature</span><span class="new-badge">New</span></a></li>
+<li><a href="Geography/Term-1/Grade-10/Lesson%20Plans/Week%204.pdf" class="newest-item" target="_blank" rel="noopener noreferrer"><span>Week 4: Greenhouse Effect and Global Warming</span><span class="new-badge">New</span></a></li>
+<li><a href="Geography/Term-1/Grade-10/Lesson%20Plans/Week%205.pdf" class="newest-item" target="_blank" rel="noopener noreferrer"><span>Week 5: Forms of Water and Atmospheric Processes</span><span class="new-badge">New</span></a></li>
+<li><a href="Geography/Term-1/Grade-10/Lesson%20Plans/Week%206.pdf" class="newest-item" target="_blank" rel="noopener noreferrer"><span>Week 6: Precipitation and Rainfall Mechanisms</span><span class="new-badge">New</span></a></li>
+<li><a href="Geography/Term-1/Grade-10/Lesson%20Plans/Week%207.pdf" class="newest-item" target="_blank" rel="noopener noreferrer"><span>Week 7: Reading and Interpreting Synoptic Weather Maps</span><span class="new-badge">New</span></a></li>
+<li><a href="Geography/Term-1/Grade-10/Lesson%20Plans/Week%208.pdf" class="newest-item" target="_blank" rel="noopener noreferrer"><span>Week 8: Droughts and Desertification II</span><span class="new-badge">New</span></a></li>
+</ul>
 </details>
 
 </div>
@@ -6597,22 +6611,24 @@ function createLessonPlanLinks(subjectName, grade, term) {
 
     plans.forEach(plan => searchableLinks.push({
         subject: subjectName, grade, term, category: 'Lesson Plans', type: 'Lesson Plan',
-        label: `${subjectName} ${plan.subjectArea} Grade ${grade} Term ${term} Lesson Plan: ${plan.label}`,
+        label: `${subjectName}${plan.subjectArea !== subjectName ? ' ' + plan.subjectArea : ''} Grade ${grade} Term ${term} Lesson Plan: ${plan.label}`,
         href: plan.href
     }));
 
+    const renderPlanList = subjectArea => `<ul class="learning-guides-list">
+        ${plans.filter(plan => plan.subjectArea === subjectArea).map(plan => `<li>
+            <a href="${plan.href}" class="icon-pdf" target="_blank" rel="noopener noreferrer">${escapeLessonText(plan.label)}</a>
+        </li>`).join('')}
+    </ul>`;
+
     return `<details class="learning-guides-details lesson-plans-details" id="${stateId}" data-state-id="${stateId}">
         <summary>Lesson Plans</summary>
-        <p class="learning-guide-note">Choose History or Geography, then open a weekly lesson plan.</p>
-        ${subjectAreas.map(subjectArea => {
+        <p class="learning-guide-note">${subjectAreas.length > 1 ? 'Choose ' + subjectAreas.map(escapeLessonText).join(' or ') + ', then open a weekly lesson plan.' : 'Open a weekly lesson plan below.'}</p>
+        ${subjectAreas.length === 1 ? renderPlanList(subjectAreas[0]) : subjectAreas.map(subjectArea => {
             const subjectStateId = `${stateId}-${subjectArea.toLowerCase().replace(/\s+/g, '-')}`;
             return `<details class="lesson-plan-subject" id="${subjectStateId}" data-state-id="${subjectStateId}" open>
                 <summary>${escapeLessonText(subjectArea)}</summary>
-                <ul class="learning-guides-list">
-                    ${plans.filter(plan => plan.subjectArea === subjectArea).map(plan => `<li>
-                        <a href="${plan.href}" class="icon-pdf" target="_blank" rel="noopener noreferrer">${escapeLessonText(plan.label)}</a>
-                    </li>`).join('')}
-                </ul>
+                ${renderPlanList(subjectArea)}
             </details>`;
         }).join('')}
     </details>`;

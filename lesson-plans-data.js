@@ -1,5 +1,5 @@
 /* Shared lesson-plan labels for the home page and the universal search builder.
- * Topics checked against the uploaded PDFs. Geography Week 3's repeated heading
+ * Topics checked against the uploaded PDFs. Grade 8 Geography Week 3's repeated heading
  * is clarified here using its objectives and actual lesson content; PDFs stay unchanged.
  */
 (function (browserWindow) {
@@ -20,15 +20,43 @@
     { subjectArea: 'Geography', week: 3, topic: 'Earth’s Revolution and Seasons',
       description: 'Revolution, axial tilt, equinoxes, solstices and seasonal changes in daylight and temperature.' },
     { subjectArea: 'Geography', week: 4, topic: 'Satellite Images',
-      description: 'Uses and interpretation of satellite images, including water, vegetation, land use and clouds.' }
-  ].map(plan => Object.freeze({
-    subject: 'Social Sciences',
-    grade: 8,
-    term: 1,
-    ...plan,
-    label: `Week ${plan.week}: ${plan.topic}`,
-    href: `Social-Sciences/Term-1/Grade-8/Lesson%20Plans/${plan.subjectArea}/Week%20${plan.week}.pdf`
-  }));
+      description: 'Uses and interpretation of satellite images, including water, vegetation, land use and clouds.' },
+    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 1,
+      topic: 'Composition and Structure of the Atmosphere',
+      description: 'Atmospheric gases and layers, the ozone layer and ozone depletion, plus latitude and longitude mapwork.' },
+    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 2,
+      topic: 'Source of Heat in the Atmosphere',
+      description: 'Insolation, reflection, scattering, absorption, terrestrial radiation, conduction and convection, plus map scales.' },
+    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 3,
+      topic: 'Factors Affecting Temperature',
+      description: 'Latitude, altitude, ocean currents and distance from the sea, plus topographic map referencing.' },
+    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 4,
+      topic: 'Greenhouse Effect and Global Warming',
+      description: 'Greenhouse gases, causes and effects of global warming, climate change in Africa and map symbols.' },
+    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 5,
+      topic: 'Forms of Water and Atmospheric Processes',
+      description: 'States of water, the water cycle, evaporation, condensation, precipitation, humidity, dew point and map symbols.' },
+    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 6,
+      topic: 'Precipitation and Rainfall Mechanisms',
+      description: 'Forms of precipitation, convectional, relief and frontal rainfall, plus GIS, raster and vector data and resolution.' },
+    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 7,
+      topic: 'Reading and Interpreting Synoptic Weather Maps',
+      description: 'Weather elements and symbols, isobars, pressure systems, fronts and interpreting synoptic weather conditions.' },
+    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 8,
+      topic: 'Droughts and Desertification II',
+      description: 'Impacts, vulnerability and management of droughts and desertification, with map interpretation and GIS points, lines, nodes and scales.' }
+  ].map(plan => {
+    const subject = plan.subject || 'Social Sciences';
+    const grade = plan.grade || 8;
+    const term = plan.term || 1;
+    const basePath = plan.basePath || subject.replace(/\s+/g, '-');
+    const subjectFolder = subject === 'Social Sciences' ? encodeURIComponent(plan.subjectArea) + '/' : '';
+    return Object.freeze({
+      ...plan, subject, grade, term,
+      label: `Week ${plan.week}: ${plan.topic}`,
+      href: `${basePath}/Term-${term}/Grade-${grade}/Lesson%20Plans/${subjectFolder}Week%20${plan.week}.pdf`
+    });
+  });
   const catalogue = Object.freeze(plans);
   if (browserWindow) browserWindow.MAY_LESSON_PLANS = catalogue;
   if (typeof module === 'object' && module.exports) module.exports = catalogue;

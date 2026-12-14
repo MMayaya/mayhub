@@ -2,7 +2,7 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '124-grade8-term1-lesson-plans';
+const SERVICE_WORKER_VERSION = '125-grade10-term1-lesson-plans';
 
 const CORE_ASSETS = [
   '/universal-search.css',
