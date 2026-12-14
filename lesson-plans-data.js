@@ -41,10 +41,7 @@
       description: 'Forms of precipitation, convectional, relief and frontal rainfall, plus GIS, raster and vector data and resolution.' },
     { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 7,
       topic: 'Reading and Interpreting Synoptic Weather Maps',
-      description: 'Weather elements and symbols, isobars, pressure systems, fronts and interpreting synoptic weather conditions.' },
-    { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 8,
-      topic: 'Droughts and Desertification II',
-      description: 'Impacts, vulnerability and management of droughts and desertification, with map interpretation and GIS points, lines, nodes and scales.' }
+      description: 'Weather elements and symbols, isobars, pressure systems, fronts and interpreting synoptic weather conditions.' }
   ].map(plan => {
     const subject = plan.subject || 'Social Sciences';
     const grade = plan.grade || 8;
