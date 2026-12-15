@@ -41,7 +41,31 @@
       description: 'Forms of precipitation, convectional, relief and frontal rainfall, plus GIS, raster and vector data and resolution.' },
     { subject: 'Geography', grade: 10, subjectArea: 'Geography', week: 7,
       topic: 'Reading and Interpreting Synoptic Weather Maps',
-      description: 'Weather elements and symbols, isobars, pressure systems, fronts and interpreting synoptic weather conditions.' }
+      description: 'Weather elements and symbols, isobars, pressure systems, fronts and interpreting synoptic weather conditions.' },
+    { subject: 'Geography', grade: 11, subjectArea: 'Geography', week: 1,
+      topic: 'Earth’s Energy Balance (Part 1)',
+      description: 'Unequal heating, axial tilt, revolution, seasons and energy transfer, with aerial photographs, orthophoto and topographic maps.' },
+    { subject: 'Geography', grade: 11, subjectArea: 'Geography', week: 2,
+      topic: 'Earth’s Energy Balance (Part 2)',
+      description: 'Radiation, conduction, convection, ocean currents and global winds, with map referencing and compass directions.' },
+    { subject: 'Geography', grade: 11, subjectArea: 'Geography', week: 3,
+      topic: 'Global Air Circulation (Part 1)',
+      description: 'Pressure belts, tri-cellular circulation, air temperature, pressure and winds, with grid referencing and world maps.' },
+    { subject: 'Geography', grade: 11, subjectArea: 'Geography', week: 4,
+      topic: 'Global Air Circulation (Part 2)',
+      description: 'Pressure gradient, Coriolis force, geostrophic flow, global and local winds and air masses, with true and magnetic bearings.' },
+    { subject: 'Geography', grade: 11, subjectArea: 'Geography', week: 5,
+      topic: 'Africa’s Weather and Climate (Part 1)',
+      description: 'Subsidence, convergence, ocean influences and African rainfall, with GIS and remote sensing.' },
+    { subject: 'Geography', grade: 11, subjectArea: 'Geography', week: 6,
+      topic: 'Africa’s Weather and Climate (Part 2)',
+      description: 'El Niño and La Niña, Africa’s weather, synoptic weather maps and topographic cross-sections.' },
+    { subject: 'Geography', grade: 11, subjectArea: 'Geography', week: 7,
+      topic: 'Droughts and Desertification (Part 1)',
+      description: 'Definitions and natural and human causes of droughts and desertification, satellite images and GIS in climatology.' },
+    { subject: 'Geography', grade: 11, subjectArea: 'Geography', week: 8,
+      topic: 'Droughts and Desertification (Part 2)',
+      description: 'Impacts, vulnerability and management strategies, with GIS points, lines, nodes, map scales and interpretation.' }
   ].map(plan => {
     const subject = plan.subject || 'Social Sciences';
     const grade = plan.grade || 8;
