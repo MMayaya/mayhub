@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 8 Geography Jeopardy</title>
+    <title>May Learning Hub | Grade 8 Social Sciences Geography Jeopardy</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 8" data-certificate-subject="Social Sciences Geography" data-certificate-term="Term 1" data-certificate-topic="Maps and Atlases" data-certificate-game="Maps and Atlases Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -114,8 +115,9 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Grade 8 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Maps and Atlases (Unique Boards per Player)</p>
+        <h1 class="game-title">Grade 8 Social Sciences Geography Jeopardy</h1>
+        <p class="game-subtitle">Practise atlas skills, latitude, longitude, map scales and geographical coordinates.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 8 Social Sciences Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">Each player has unique questions from the same document!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -179,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" id="stealTitle">STEAL!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -188,132 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // Unique Question Pool for 4 players
-        const player1Cats = [
-            { name: "Atlas 101", questions: [
-                { points: 10, q: "What is an atlas?", a: "A collection of maps, tables, and charts bound in a book." },
-                { points: 20, q: "Where is the index usually located in an atlas?", a: "At the back of the atlas." },
-                { points: 30, q: "How are places listed in an atlas index?", a: "In alphabetical order." },
-                { points: 40, q: "What coordinate info does the index provide?", a: "Latitude and Longitude (Grid References)." },
-                { points: 50, q: "What is the primary function of an atlas index?", a: "To help you find the specific location of places." }
-            ]},
-            { name: "Directions", questions: [
-                { points: 10, q: "In which direction do latitude lines run?", a: "West to East." },
-                { points: 20, q: "Latitude is measured North or South of which line?", a: "The Equator." },
-                { points: 30, q: "Longitude lines are measured East or West of which line?", a: "The Greenwich Meridian." },
-                { points: 40, q: "In which direction do longitude lines run?", a: "North to South." },
-                { points: 50, q: "Which of the two coordinate lines runs parallel to the Equator?", a: "Latitude." }
-            ]},
-            { name: "Scale Types", questions: [
-                { points: 10, q: "What is a scale written in words called?", a: "Word Scale." },
-                { points: 20, q: "What is a scale like 1:50 000 called?", a: "Ratio or Number Scale." },
-                { points: 30, q: "In a 1:50 000 scale, what does the '1' represent?", a: "1 unit on the map." },
-                { points: 40, q: "What does the '50 000' represent in a ratio scale?", a: "50,000 units on the ground." },
-                { points: 50, q: "Name a third type of scale often shown as a divided line.", a: "Linear Scale (or Bar Scale)." }
-            ]},
-            { name: "Map Skills", questions: [
-                { points: 10, q: "Each degree of latitude is divided into how many minutes?", a: "60 minutes." },
-                { points: 20, q: "Which coordinate is written first in a grid reference?", a: "Latitude." },
-                { points: 30, q: "What is the symbol for minutes in coordinates?", a: "The prime symbol ( ' )." },
-                { points: 40, q: "What is the symbol for degrees in coordinates?", a: "The degree symbol ( ° )." },
-                { points: 50, q: "South Africa's location starts at what latitude degree?", a: "22° S." }
-            ]}
-        ];
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="maps-atlases-data.js"></script>
+<script>
+        const questionBank = window.MayGrade8Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "The Book", questions: [
-                { points: 10, q: "What besides maps can be found bound in an atlas?", a: "Tables and charts." },
-                { points: 20, q: "What section of the atlas is sorted alphabetically?", a: "The Index." },
-                { points: 30, q: "If you need to find a specific city, where should you look first?", a: "In the Index at the back." },
-                { points: 40, q: "What do we call the collection of charts and maps used by geographers?", a: "An Atlas." },
-                { points: 50, q: "What data does the index give to locate a specific spot on a map?", a: "Grid references." }
-            ]},
-            { name: "Mapping Lines", questions: [
-                { points: 10, q: "Which lines are measured North or South of the Equator?", a: "Latitude lines." },
-                { points: 20, q: "Which lines run from North to South?", a: "Longitude lines." },
-                { points: 30, q: "Which lines run from West to East?", a: "Latitude lines." },
-                { points: 40, q: "Longitude is measured relative to which meridian?", a: "The Greenwich Meridian." },
-                { points: 50, q: "What is the specific orientation of a longitude line?", a: "Vertical (North to South)." }
-            ]},
-            { name: "Scale Logic", questions: [
-                { points: 10, q: "If 1cm = 50,000cm is written as a sentence, what is it called?", a: "Word Scale." },
-                { points: 20, q: "What kind of scale uses a colon ( : )?", a: "Ratio or Number Scale." },
-                { points: 30, q: "What is the first number in a ratio scale called?", a: "The map measurement." },
-                { points: 40, q: "What is the second number in a ratio scale called?", a: "The scale factor." },
-                { points: 50, q: "Why is a scale necessary on a map?", a: "To represent large areas of the ground on small paper." }
-            ]},
-            { name: "Grid Rules", questions: [
-                { points: 10, q: "How many minutes make up one degree?", a: "60." },
-                { points: 20, q: "In a coordinate like 30° 18' S, what does the 'S' stand for?", a: "South." },
-                { points: 30, q: "Does Longitude or Latitude come second in a reference?", a: "Longitude." },
-                { points: 40, q: "South Africa's latitude range ends at what degree?", a: "35° S." },
-                { points: 50, q: "If the minute value is 10, how is it written in a grid reference?", a: "10'." }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "Finding Places", questions: [
-                { points: 10, q: "Which part of an atlas helps you find a page for a specific country?", a: "The Index." },
-                { points: 20, q: "How are locations organized in the index to make them easy to find?", a: "Alphabetically." },
-                { points: 30, q: "What is a bound book of maps, tables, and charts?", a: "An Atlas." },
-                { points: 40, q: "True or False: The index is at the front of the book.", a: "False (It is at the back)." },
-                { points: 50, q: "What is the system of degrees and minutes provided in the index called?", a: "Grid References." }
-            ]},
-            { name: "Equator & Meridian", questions: [
-                { points: 10, q: "Which imaginary line is the starting point for Latitude?", a: "The Equator." },
-                { points: 20, q: "Which imaginary line is the starting point for Longitude?", a: "The Greenwich Meridian." },
-                { points: 30, q: "Which direction is measured away from the Equator?", a: "North or South." },
-                { points: 40, q: "Which direction is measured away from the Greenwich Meridian?", a: "East or West." },
-                { points: 50, q: "Which lines encircle the earth horizontally?", a: "Latitude." }
-            ]},
-            { name: "Calculations", questions: [
-                { points: 10, q: "What is the formula for calculating actual distance?", a: "Distance = Map Measurement X Scale Factor." },
-                { points: 20, q: "To what units should you always convert your final distance answer?", a: "Kilometres (km) or Meters (m)." },
-                { points: 30, q: "If your answer is in cm, what do you divide by to get km?", a: "100 000." },
-                { points: 40, q: "If your answer is in cm, what do you divide by to get meters?", a: "100." },
-                { points: 50, q: "In the formula, what represents the real-world multiplier?", a: "The Scale Factor." }
-            ]},
-            { name: "SA Geography", questions: [
-                { points: 10, q: "Roughly between which two latitudes is South Africa located?", a: "22° S and 35° S." },
-                { points: 20, q: "What degree is South Africa's most northerly latitude point?", a: "22° S." },
-                { points: 30, q: "What degree is South Africa's most southerly latitude point?", a: "35° S." },
-                { points: 40, q: "Is South Africa in the Northern or Southern hemisphere?", a: "Southern Hemisphere." },
-                { points: 50, q: "In the example coordinate 30° 18' S, what is the degree value?", a: "30°." }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "Reference Tools", questions: [
-                { points: 10, q: "What tool in the back of an atlas lists names in alphabetical order?", a: "The Index." },
-                { points: 20, q: "Where can you find tables and charts in a geography classroom?", a: "Inside an Atlas." },
-                { points: 30, q: "If a place is listed in the index, what two coordinates will be next to it?", a: "Latitude and Longitude." },
-                { points: 40, q: "Which book acts as a bound collection of varied map types?", a: "An Atlas." },
-                { points: 50, q: "Why is the index alphabetical?", a: "To make searching for place names faster." }
-            ]},
-            { name: "Hemispheres", questions: [
-                { points: 10, q: "Which coordinate determines if you are North or South?", a: "Latitude." },
-                { points: 20, q: "Which coordinate determines if you are East or West?", a: "Longitude." },
-                { points: 30, q: "What is the degree value of the Equator?", a: "0° Latitude." },
-                { points: 40, q: "What is the degree value of the Greenwich Meridian?", a: "0° Longitude." },
-                { points: 50, q: "Are lines of longitude parallel to each other?", a: "No (they meet at the poles)." }
-            ]},
-            { name: "Map Math", questions: [
-                { points: 10, q: "What is the multiplier in the distance formula called?", a: "The Scale Factor." },
-                { points: 20, q: "If a map scale is 1:50 000, what is the Scale Factor?", a: "50 000." },
-                { points: 30, q: "What measurement do you take with a ruler on a map?", a: "Map Measurement." },
-                { points: 40, q: "What do you call the final result of Measurement X Factor?", a: "Actual Distance." },
-                { points: 50, q: "Why do we convert cm to km for the final answer?", a: "Because cm is too small to measure travel distances." }
-            ]},
-            { name: "Writing Grids", questions: [
-                { points: 10, q: "In the coordinate 17° 10' E, what does the 'E' stand for?", a: "East." },
-                { points: 20, q: "How many minutes are in half a degree?", a: "30 minutes." },
-                { points: 30, q: "What comes first: 30° 18' S or 17° 10' E?", a: "30° 18' S (Latitude)." },
-                { points: 40, q: "What is the complete grid reference format?", a: "Degrees, Minutes, Direction (e.g. 30° 18' S)." },
-                { points: 50, q: "In 30° 18' S, what is the minute value?", a: "18'." }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -321,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -401,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -418,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -430,9 +347,39 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Maps and Atlases Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

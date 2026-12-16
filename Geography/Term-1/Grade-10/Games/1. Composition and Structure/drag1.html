@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning Hub | Grade 10 Geography: The Atmosphere</title>
+    <title>Drag or Tap Match | Grade 10 Geography: Composition and Structure of the Atmosphere</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -190,8 +190,12 @@
             color: #004080;
             padding: 0.95rem 1rem;
             border-radius: 10px;
+            width: 100%;
+            font: inherit;
             font-weight: 600;
+            text-align: left;
             cursor: grab;
+            touch-action: manipulation;
             transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
             box-shadow: 0 2px 6px rgba(0,0,0,0.05);
         }
@@ -205,11 +209,18 @@
             opacity: 0.5;
         }
 
+        .drag-item.selected {
+            border-color: #0057a8;
+            background: #eaf4ff;
+            box-shadow: 0 0 0 3px rgba(0, 87, 168, 0.2);
+        }
+
         .drag-item.correct {
             background-color: #d4edda;
             border-color: #28a745;
             color: #155724;
             cursor: default;
+            opacity: 1;
         }
 
         .drop-zones {
@@ -225,7 +236,15 @@
             padding: 1rem;
             min-height: 90px;
             text-align: left;
+            cursor: pointer;
+            touch-action: manipulation;
             transition: all 0.2s ease;
+        }
+
+        .drop-zone:focus-visible,
+        .drag-item:focus-visible {
+            outline: 3px solid #0057a8;
+            outline-offset: 3px;
         }
 
         .drop-zone.drag-over {
@@ -335,10 +354,15 @@
             .board {
                 grid-template-columns: 1fr;
             }
+
+            .panel {
+                min-height: auto;
+            }
         }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Composition and Structure of the Atmosphere" data-certificate-game="Composition and Structure of the Atmosphere Drag-and-Drop Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -349,22 +373,23 @@
     </nav>
 
     <main class="game-container">
-        <h1 class="game-title">Geography: The Atmosphere</h1>
-        <p class="game-subtitle">Explore the composition, structure, and importance of the Earth's atmosphere.</p>
+        <h1 class="game-title">Grade 10 Geography Drag or Tap Match: Composition and Structure of the Atmosphere</h1>
+        <p class="game-subtitle">Explore atmospheric layers, gases, ozone and the atmosphere’s role in supporting life.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 1 revision</p>
 
         <div class="category-selection">
             <h2>Step 1: Choose a Topic</h2>
             <div class="cat-buttons" id="catButtons">
-                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Composition & Layers</button>
-                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Atmospheric Characteristics</button>
-                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Importance & Ozone</button>
-                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Ozone Depletion</button>
+                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Recall</button>
+                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Interpret</button>
+                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Apply</button>
+                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Evaluate</button>
             </div>
         </div>
 
         <div id="gameArea">
             <h2 id="activeCategoryTitle">Category: None</h2>
-            <p class="instructions">Drag each Geography term and drop it into its matching description. Answers are randomized!</p>
+            <p class="instructions">Match each History answer with its correct question or description. Answers are randomized!</p>
 
             <div class="top-bar">
                 <div class="info-box" id="scoreBox">Score: 0</div>
@@ -374,7 +399,7 @@
 
             <div class="board">
                 <div class="panel">
-                    <h3>Geography Terms</h3>
+                    <h3>History Answers</h3>
                     <div class="draggable-list" id="draggableList"></div>
                 </div>
 
@@ -400,104 +425,15 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const gameData = {
-            unit1: [
-                {
-                    item: "Atmosphere",
-                    match: "The layer of air surrounding Earth on which all life depends"
-                },
-                {
-                    item: "Nitrogen & Oxygen",
-                    match: "The two most abundant and essential gases in the atmosphere"
-                },
-                {
-                    item: "Troposphere",
-                    match: "The lowest layer of the atmosphere where all weather occurs"
-                },
-                {
-                    item: "Stratosphere",
-                    match: "The second layer from Earth where the ozone layer is situated"
-                },
-                {
-                    item: "Altitude",
-                    match: "The height of an object in relation to sea level or ground level"
-                }
-            ],
-            unit2: [
-                {
-                    item: "Tropopause",
-                    match: "The upper limit or boundary of the Troposphere"
-                },
-                {
-                    item: "Temperature Increase",
-                    match: "The thermal change observed in the Stratosphere and Thermosphere"
-                },
-                {
-                    item: "Mesosphere",
-                    match: "The layer where temperature decreases with height and meteors burn up"
-                },
-                {
-                    item: "Thermosphere",
-                    match: "The uppermost layer that absorbs sun's X-rays and UV radiation"
-                },
-                {
-                    item: "Stratopause",
-                    match: "The boundary that separates the stratosphere from the mesosphere"
-                }
-            ],
-            unit3: [
-                {
-                    item: "Ultraviolet Radiation",
-                    match: "Harmful rays from the sun that the atmosphere shields us from"
-                },
-                {
-                    item: "Water Vapour",
-                    match: "Atmospheric component responsible for rain and moisture"
-                },
-                {
-                    item: "Ozone Molecule",
-                    match: "A gas molecule made up of three atoms of oxygen (O3)"
-                },
-                {
-                    item: "Stratospheric Ozone",
-                    match: "The layer that protects Earth by absorbing dangerous UV radiation"
-                },
-                {
-                    item: "Greenhouse Effect",
-                    match: "Process where gases like CO2 enable the atmosphere to retain heat"
-                }
-            ],
-            unit4: [
-                {
-                    item: "CFCs",
-                    match: "Chlorofluorocarbons; chemicals that destroy the ozone layer"
-                },
-                {
-                    item: "Montreal Protocol",
-                    match: "Global agreement where countries agreed to phase out ozone-depleting substances"
-                },
-                {
-                    item: "Skin Cancer",
-                    match: "A serious health effect caused by increased UV radiation reaching Earth"
-                },
-                {
-                    item: "Phytoplankton",
-                    match: "The base of the marine food chain disrupted by ozone depletion"
-                },
-                {
-                    item: "Deforestation",
-                    match: "An environmental factor that should be avoided to help reduce ozone depletion"
-                }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="atmosphere-structure-data.js"></script>
+<script>
+        const gameData = window.MayGrade10Term1Content.drag;
 
-        const categoryTitles = {
-            unit1: "Atmospheric Composition & Layers",
-            unit2: "Atmospheric Characteristics",
-            unit3: "Importance & The Ozone Layer",
-            unit4: "Ozone Depletion & Solutions"
-        };
+        const categoryTitles = window.MayGrade10Term1Content.dragTitles;
 
         const categoryOrder = ["unit1", "unit2", "unit3", "unit4"];
 
@@ -505,6 +441,8 @@
         let score = 0;
         let matchedCount = 0;
         let currentSetNumber = 1;
+        let selectedItem = null;
+        let attemptedItems = new Set();
 
         function shuffleArray(array) {
             const arr = [...array];
@@ -519,6 +457,7 @@
             currentCategoryKey = categoryKey;
             matchedCount = 0;
             score = 0;
+            attemptedItems = new Set();
 
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[categoryKey]}`;
@@ -538,20 +477,24 @@
 
             draggableList.innerHTML = "";
             dropZones.innerHTML = "";
+            selectedItem = null;
 
             const shuffledItems = shuffleArray(data);
             const shuffledMatches = shuffleArray(data.map(entry => entry.match));
 
             shuffledItems.forEach(entry => {
-                const item = document.createElement('div');
+                const item = document.createElement('button');
+                item.type = 'button';
                 item.className = 'drag-item';
                 item.draggable = true;
                 item.id = `drag-${cleanId(entry.item)}`;
                 item.dataset.answer = entry.match;
                 item.textContent = entry.item;
+                item.setAttribute('aria-pressed', 'false');
 
                 item.addEventListener('dragstart', handleDragStart);
                 item.addEventListener('dragend', handleDragEnd);
+                item.addEventListener('click', handleItemSelect);
 
                 draggableList.appendChild(item);
             });
@@ -560,15 +503,20 @@
                 const zone = document.createElement('div');
                 zone.className = 'drop-zone';
                 zone.dataset.match = matchText;
+                zone.tabIndex = 0;
+                zone.setAttribute('role', 'button');
+                zone.setAttribute('aria-label', `Match with: ${matchText}`);
 
                 zone.innerHTML = `
                     <div class="drop-title">${matchText}</div>
-                    <div class="drop-desc">Drop the matching Geography term here.</div>
+                    <div class="drop-desc">Select the matching History answer.</div>
                 `;
 
                 zone.addEventListener('dragover', handleDragOver);
                 zone.addEventListener('dragleave', handleDragLeave);
                 zone.addEventListener('drop', handleDrop);
+                zone.addEventListener('click', handleZoneSelect);
+                zone.addEventListener('keydown', handleZoneKeydown);
 
                 dropZones.appendChild(zone);
             });
@@ -581,12 +529,40 @@
         }
 
         function handleDragStart(e) {
-            e.dataTransfer.setData('text/plain', e.target.id);
-            e.target.classList.add('dragging');
+            selectItem(e.currentTarget);
+            e.dataTransfer.setData('text/plain', e.currentTarget.id);
+            e.currentTarget.classList.add('dragging');
         }
 
         function handleDragEnd(e) {
-            e.target.classList.remove('dragging');
+            e.currentTarget.classList.remove('dragging');
+        }
+
+        function selectItem(item) {
+            if (!item || item.classList.contains('correct')) return;
+            if (selectedItem) {
+                selectedItem.classList.remove('selected');
+                selectedItem.setAttribute('aria-pressed', 'false');
+            }
+            selectedItem = item;
+            selectedItem.classList.add('selected');
+            selectedItem.setAttribute('aria-pressed', 'true');
+        }
+
+        function handleItemSelect(e) {
+            selectItem(e.currentTarget);
+        }
+
+        function handleZoneSelect(e) {
+            if (!selectedItem) return;
+            checkMatch(selectedItem, e.currentTarget);
+        }
+
+        function handleZoneKeydown(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                handleZoneSelect(e);
+            }
         }
 
         function handleDragOver(e) {
@@ -610,21 +586,36 @@
 
             if (!draggedItem || draggedItem.classList.contains('correct')) return;
 
+            checkMatch(draggedItem, zone);
+        }
+
+        function checkMatch(draggedItem, zone) {
+            if (zone.classList.contains('correct-zone')) return;
+
             const correctAnswer = draggedItem.dataset.answer;
             const zoneAnswer = zone.dataset.match;
+            const firstAttempt = !attemptedItems.has(draggedItem.id);
+            attemptedItems.add(draggedItem.id);
 
             if (correctAnswer === zoneAnswer) {
+                MayHubSounds.playCorrect();
                 zone.classList.remove('wrong-zone');
                 zone.classList.add('correct-zone');
 
                 draggedItem.classList.add('correct');
+                draggedItem.classList.remove('selected');
                 draggedItem.draggable = false;
+                draggedItem.disabled = true;
+                draggedItem.setAttribute('aria-pressed', 'false');
                 draggedItem.style.cursor = 'default';
 
                 zone.appendChild(draggedItem);
+                zone.tabIndex = -1;
+                zone.removeAttribute('role');
+                selectedItem = null;
 
                 matchedCount++;
-                score++;
+                if (firstAttempt) score++;
 
                 updateInfoBoxes(gameData[currentCategoryKey].length);
 
@@ -632,6 +623,7 @@
                     showCompletionMessage();
                 }
             } else {
+                MayHubSounds.playWrong();
                 zone.classList.add('wrong-zone');
                 setTimeout(() => {
                     zone.classList.remove('wrong-zone');
@@ -650,15 +642,25 @@
             const feedbackTitle = document.getElementById('feedbackTitle');
             const feedbackMessage = document.getElementById('feedbackMessage');
 
-            feedbackTitle.innerText = "Geography Specialist!";
-            feedbackMessage.innerText = `You correctly identified all key terms for the "${categoryTitles[currentCategoryKey]}" topic!`;
+            feedbackTitle.innerText = "History Master!";
+            feedbackMessage.innerText = `You correctly identified all terms for the "${categoryTitles[currentCategoryKey]}" topic!`;
             feedbackBox.style.display = 'block';
+            setTimeout(() => {
+                MayHubCertificates.showScored({
+                    gameTitle: 'Composition and Structure of the Atmosphere Drag-and-Drop Challenge',
+                    category: categoryTitles[currentCategoryKey],
+                    correct: score,
+                    total: gameData[currentCategoryKey].length,
+                    onReplay: resetCurrentCategory
+                });
+            }, 700);
         }
 
         function resetCurrentCategory() {
             if (!currentCategoryKey) return;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             renderGame();
         }
@@ -682,6 +684,7 @@
             currentSetNumber = nextIndex + 1;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[nextKey]}`;

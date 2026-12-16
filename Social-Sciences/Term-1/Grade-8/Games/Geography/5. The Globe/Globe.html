@@ -13,10 +13,10 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Games Menu</title>
+    <title>May Learning Hub | The Globe Games</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        
+
         /* Keyframe Animations */
         @keyframes fadeInUp {
             from { opacity: 0; transform: translateY(30px); }
@@ -28,34 +28,34 @@
             50% { transform: translateY(-10px); }
         }
 
-        body { 
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-            background-color: #f0f4f8; 
-            color: #333; 
-            line-height: 1.6; 
-            display: flex; 
-            flex-direction: column; 
-            min-height: 100vh; 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
             overflow-x: hidden;
         }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); z-index: 10; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; letter-spacing: 1px; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Page Header */
-        .page-header { 
-            text-align: center; 
-            padding: 4rem 1rem 3rem; 
-            background: linear-gradient(135deg, #002b5e, #004080); 
-            color: #fff; 
-            margin-bottom: 3rem; 
+        .page-header {
+            text-align: center;
+            padding: 4rem 1rem 3rem;
+            background: linear-gradient(135deg, #002b5e, #004080);
+            color: #fff;
+            margin-bottom: 3rem;
             position: relative;
         }
         .page-title { font-size: 3rem; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); animation: fadeInUp 0.8s ease-out; }
-        
+
         .grade-badge {
             display: inline-block;
             background: #ffcc00;
@@ -73,7 +73,7 @@
 
         /* --- Games Grid Layout --- */
         .games-container { max-width: 1200px; margin: 0 auto 4rem; padding: 0 20px; width: 100%; }
-        
+
         .games-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -90,10 +90,10 @@
             display: flex;
             flex-direction: column;
             transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            opacity: 0; 
+            opacity: 0;
             animation: fadeInUp 0.6s forwards;
         }
-        
+
         /* Staggered load animation */
         .game-column:nth-child(1) { animation-delay: 0.2s; }
         .game-column:nth-child(2) { animation-delay: 0.3s; }
@@ -114,13 +114,13 @@
             border-bottom: 2px solid #e6f0fa;
         }
 
-        .game-icon { 
-            font-size: 3.5rem; 
-            margin-bottom: 0.5rem; 
-            display: block; 
+        .game-icon {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            display: block;
             transition: transform 0.3s ease;
         }
-        
+
         .game-column:hover .game-icon {
             animation: iconBounce 1s infinite ease-in-out;
         }
@@ -133,7 +133,7 @@
             display: flex;
             flex-direction: column;
             gap: 0.8rem;
-            flex-grow: 1; 
+            flex-grow: 1;
         }
 
         .topic-btn {
@@ -160,6 +160,7 @@
 
         footer { text-align: center; padding: 2rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
 <body>
 
@@ -167,15 +168,16 @@
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
         <div class="nav-links">
             <a href="../../../../../../index.html">Home</a>
-            <a href="Globe.html" class="active">Games</a>
+            <a href="../../games.html" class="active">Games</a>
             <a href="../../../../../../about.html">About</a>
         </div>
     </nav>
 
     <header class="page-header">
-        <div class="grade-badge">Grade 8 Term 1 Games</div>
-        <h1 class="page-title">5. The Globe Game Zone</h1>
-        <p class="page-subtitle">Select a game style and a topic to start testing your knowledge.</p>
+        <div class="grade-badge">Grade 8 Term 1 Content Games</div>
+        <h1 class="page-title">The Globe Game Zone</h1>
+        <p class="page-subtitle">Explore Earth’s movements, time zones, South African time and the seasons.</p>
+        <p style="font-size: 0.8rem; margin-top: 0.55rem; color: #425466;">Grade 8 Social Sciences Geography Term 1 revision</p>
     </header>
 
     <main class="games-container">
@@ -188,8 +190,8 @@
                     <p class="game-desc">Let fate decide your next revision question!</p>
                 </div>
                 <div class="topic-list">
-                    <a href="spin1.html" class="topic-btn">Spin 1</a>
-                    <a href="spin2.html" class="topic-btn">Spin 2</a>
+                    <a href="spin1.html" class="topic-btn">Play Spin</a>
+
                 </div>
             </div>
 
@@ -200,8 +202,8 @@
                     <p class="game-desc">Risk it all on the 4-player grid.</p>
                 </div>
                 <div class="topic-list">
-                    <a href="jeopardy1.html" class="topic-btn">Jeopardy 1</a>
-                    <a href="jeopardy2.html" class="topic-btn">Jeopardy 2</a>
+                    <a href="jeopardy1.html" class="topic-btn">Play Jeopardy</a>
+
                 </div>
             </div>
 
@@ -212,8 +214,8 @@
                     <p class="game-desc">Flip the cards and match the definitions.</p>
                 </div>
                 <div class="topic-list">
-                    <a href="match1.html" class="topic-btn">Match 1</a>
-                    <a href="match2.html" class="topic-btn">Match 2</a>
+                    <a href="match1.html" class="topic-btn">Play Match</a>
+
                 </div>
             </div>
 
@@ -221,11 +223,11 @@
                 <div class="game-header-area">
                     <span class="game-icon">💰</span>
                     <h2 class="game-title">Millionaire</h2>
-                    <p class="game-desc">Escalating questions. Can you become a Millionaire?</p>
+                    <p class="game-desc">Escalating questions. Can you become a millionaire?</p>
                 </div>
                 <div class="topic-list">
-                    <a href="millionaire1.html" class="topic-btn">Millionaire 1</a>
-                    <a href="millionaire2.html" class="topic-btn">Millionaire 2</a>
+                    <a href="millionaire1.html" class="topic-btn">Play Millionaire</a>
+
                 </div>
             </div>
 
@@ -236,20 +238,20 @@
                     <p class="game-desc">Eat the correct answers to grow your snake!</p>
                 </div>
                 <div class="topic-list">
-                    <a href="snake1.html" class="topic-btn">Snake 1</a>
-                    <a href="snake2.html" class="topic-btn">Snake 2</a>
+                    <a href="snake1.html" class="topic-btn">Play Snake</a>
+
                 </div>
             </div>
 
             <div class="game-column">
                 <div class="game-header-area">
                     <span class="game-icon">🤝</span>
-                    <h2 class="game-title">Drag & Drop</h2>
-                    <p class="game-desc">Sort and organize concepts into their correct categories.</p>
+                    <h2 class="game-title">Drag or Tap Match</h2>
+                    <p class="game-desc">Pair each concept with its correct description on any device.</p>
                 </div>
                 <div class="topic-list">
-                    <a href="drag1.html" class="topic-btn">Drag & Drop 1</a>
-                    <a href="drag2.html" class="topic-btn">Drag & Drop 2</a>
+                    <a href="drag1.html" class="topic-btn">Play Drag or Tap Match</a>
+
                 </div>
             </div>
 

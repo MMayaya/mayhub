@@ -1,0 +1,98 @@
+/* Responsive presentation of the Grade 11 templates for Grade 10 Life Sciences content games. */
+@media (max-width: 640px) {
+    nav {
+        padding: 0.8rem 1rem;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+    }
+
+    .logo {
+        font-size: 1.18rem;
+        letter-spacing: 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    .nav-links a {
+        margin-left: 0;
+        font-size: 0.92rem;
+    }
+
+    .game-title,
+    .page-title {
+        font-size: clamp(1.6rem, 7.5vw, 2.3rem);
+    }
+
+    .games-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.25rem;
+    }
+
+    .page-header {
+        padding: 2rem 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .game-header {
+        padding: 1.5rem 1rem;
+    }
+
+    .game-column:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .game-column {
+        opacity: 1;
+        animation: none !important;
+    }
+
+    .game-icon {
+        animation: none !important;
+    }
+}
+
+.hangman-page { margin:0; font-family:Arial,sans-serif; background:#f0f4f8; color:#243b53; min-height:100vh; display:flex; flex-direction:column; }
+.hangman-page * { box-sizing:border-box; }
+.hangman-page nav { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; background:#002b5e; padding:1.2rem 5%; }
+.hangman-page .logo { color:white; font-size:1.4rem; font-weight:bold; text-decoration:none; }
+.hangman-page .nav-links { display:flex; flex-wrap:wrap; gap:1.2rem; }
+.hangman-page .nav-links a { color:#d9e9ff; text-decoration:none; }
+.hangman-page .game-header { text-align:center; padding:1.6rem 1rem 1rem; }
+.hangman-page .game-title { color:#004080; font-size:clamp(1.6rem,5vw,2.2rem); margin:0 0 .6rem; }
+.hangman-page .game-subtitle { margin:0 auto; max-width:48rem; line-height:1.5; color:#52667f; }
+.hangman-wrapper { width:min(760px,100%); padding:1rem; margin:0 auto 2rem; flex:1; }
+.hangman-progress { height:9px; overflow:hidden; border-radius:20px; background:#d6e4f2; }
+.hangman-progress > div { height:100%; background:linear-gradient(90deg,#004080,#38bdf8); transition:width .25s; }
+.hangman-stats { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.6rem; font-size:.9rem; font-weight:bold; color:#004080; margin:.8rem 0; }
+.hangman-board { background:#fff; border:1px solid #dce6ef; border-radius:20px; box-shadow:0 8px 28px #193b5d12; text-align:center; padding:1rem 1.25rem 1.5rem; }
+.hangman-drawing { display:block; margin:0 auto; }
+.hangman-gallows,.hangman-figure { stroke:#234c70; stroke-width:4; fill:none; stroke-linecap:round; }
+.hangman-figure { stroke:#c93645; }
+.hangman-topic { display:inline-block; margin:.4rem 0; padding:.4rem .8rem; border-radius:20px; background:#e8f3ff; color:#004080; font-size:.85rem; font-weight:bold; }
+.hangman-hint { max-width:38rem; margin:.6rem auto 1.1rem; line-height:1.5; }
+.hangman-word { display:flex; flex-wrap:wrap; justify-content:center; gap:4px; min-height:38px; }
+.hangman-letter { width:24px; min-height:32px; border-bottom:2px solid #004080; color:#004080; font-weight:bold; font-size:1.1rem; }
+.hangman-separator { width:12px; white-space:pre; }
+.hangman-guesses { color:#62758a; font-size:.85rem; margin:1rem 0; }
+.hangman-keyboard { display:grid; grid-template-columns:repeat(9,minmax(0,1fr)); max-width:520px; margin:auto; gap:6px; }
+.hangman-keyboard button { min-height:42px; border:1px solid #bad0e5; border-radius:7px; background:#f0f7ff; color:#004080; font-size:1rem; font-weight:bold; cursor:pointer; }
+.hangman-keyboard button.correct { background:#d9f5e3; color:#176238; border-color:#70b58a; }
+.hangman-keyboard button.incorrect { background:#fce4e7; color:#a52535; border-color:#e0a2aa; }
+.hangman-keyboard button:disabled { cursor:default; opacity:.65; }
+.hangman-keyboard button:focus-visible,.hangman-feedback button:focus-visible { outline:3px solid #328cff; outline-offset:2px; }
+.hangman-return { text-align:center; font-size:.9rem; }
+.hangman-return a { color:#004080; }
+.hangman-modal { position:fixed; inset:0; z-index:1100; background:#00162cc7; display:grid; place-items:center; padding:1rem; }
+.hangman-modal[hidden] { display:none; }
+.hangman-feedback { width:min(440px,100%); background:white; padding:1.7rem; border-radius:20px; text-align:center; box-shadow:0 15px 60px #0004; }
+.hangman-feedback h2 { color:#004080; margin-top:0; }
+.hangman-answer { font-size:1.35rem; font-weight:bold; color:#004080; overflow-wrap:anywhere; }
+.hangman-feedback button { background:#004080; color:white; border:0; border-radius:9px; padding:.8rem 1.4rem; font-weight:bold; font-size:1rem; cursor:pointer; }
+.hangman-page footer { background:#002b5e; text-align:center; color:white; padding:1rem; font-size:.85rem; }
+@media(max-width:480px) { .hangman-board { padding:.8rem .7rem 1.2rem; } .hangman-letter { width:19px; font-size:1rem; } .hangman-keyboard { gap:5px; } .hangman-page .game-header { padding-top:1.2rem; } }

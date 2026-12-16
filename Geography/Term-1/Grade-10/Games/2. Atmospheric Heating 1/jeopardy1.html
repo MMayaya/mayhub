@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Atmospheric Heating 1" data-certificate-game="Atmospheric Heating 1 Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,7 +116,8 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 10 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Atmospheric Heating</p>
+        <p class="game-subtitle">Explore solar energy, radiation, heat transfer and factors controlling temperature.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">80 unique questions spread across all players based on Atmospheric Heating!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,131 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Solar Path", questions: [
-                { points: 10, q: "What does the word 'Insolation' stand for?", a: "Incoming Solar Radiation" },
-                { points: 20, q: "What percentage of insolation is absorbed by the Earth's surface?", a: "51%" },
-                { points: 30, q: "When rays strike small particles and are redirected randomly, what is this called?", a: "Scattering" },
-                { points: 40, q: "What happens to 53% of the insolation before it reaches the Earth's surface?", a: "It is reflected, scattered or absorbed" },
-                { points: 50, q: "Why is the atmosphere called 'transparent' to solar radiation?", a: "Because it lets short-wave radiation pass through" }
-            ]},
-            { name: "Earth's Heat", questions: [
-                { points: 10, q: "What form of radiation is heat that comes from the Earth's surface?", a: "Terrestrial Radiation (or Long waves)" },
-                { points: 20, q: "How much of the heat that Earth receives warms the atmosphere through terrestrial radiation?", a: "14%" },
-                { points: 30, q: "What is the transfer of heat energy through direct contact called?", a: "Conduction" },
-                { points: 40, q: "How much heat energy is transferred to gases via conduction?", a: "Approximately 10%" },
-                { points: 50, q: "What is the transfer of heat by the movement of air molecules called?", a: "Convection" }
-            ]},
-            { name: "Location", questions: [
-                { points: 10, q: "Does temperature increase or decrease as you move away from the equator?", a: "Decrease" },
-                { points: 20, q: "Why is it hotter at the equator than at the poles?", a: "The sun's rays are more direct" },
-                { points: 30, q: "Why is air at high altitudes colder?", a: "It contains less water vapour and CO2 to absorb heat" },
-                { points: 40, q: "At what rate does temperature decrease per 1000m of altitude?", a: "6.5 degrees Celsius" },
-                { points: 50, q: "What is it called when temperature increases with height instead of decreasing?", a: "Temperature inversion" }
-            ]},
-            { name: "Water & Land", questions: [
-                { points: 10, q: "In which direction do warm ocean currents flow?", a: "From the equator toward the polar regions" },
-                { points: 20, q: "What effect do cold ocean currents have on coastal temperatures?", a: "They make them lower/colder" },
-                { points: 30, q: "Why does the sea have a moderating influence on temperature?", a: "It takes longer to heat and longer to cool than land" },
-                { points: 40, q: "Are coastal summers typically cooler or hotter than inland summers?", a: "Cooler" },
-                { points: 50, q: "How does a warm ocean current heat the air above it?", a: "By conduction" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="atmospheric-heating-1-data.js"></script>
+<script>
+        const questionBank = window.MayGrade10Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "Energy Mix", questions: [
-                { points: 10, q: "True or False: All solar radiation reaches the Earth's surface.", a: "False" },
-                { points: 20, q: "What percentage of radiation is scattered back into the atmosphere by dust?", a: "9%" },
-                { points: 30, q: "Name two things that can reflect insolation back into space.", a: "Clouds, dust, oceans, or snow" },
-                { points: 40, q: "Which gases are mainly responsible for absorbing heat before it reaches the ground?", a: "Water vapour, CO2, and ozone" },
-                { points: 50, q: "What happens to energy once it is absorbed by oceans and land?", a: "It is re-radiated back to the atmosphere" }
-            ]},
-            { name: "Heat Motion", questions: [
-                { points: 10, q: "What is the primary source of heat for the atmosphere?", a: "The Sun" },
-                { points: 20, q: "Convection happens when what kind of air rises?", a: "Hot air" },
-                { points: 30, q: "Terrestrial radiation travels in what kind of waves?", a: "Long waves" },
-                { points: 40, q: "What process is described as the 'uptake' of heat by gases?", a: "Absorption" },
-                { points: 50, q: "The heating of the atmosphere provides energy for which vital cycle?", a: "The water cycle" }
-            ]},
-            { name: "Vertical Shift", questions: [
-                { points: 10, q: "Places at high altitude are ______ than places at lower altitude.", a: "Colder" },
-                { points: 20, q: "How many degrees would the temperature drop if you climbed 2000 meters?", a: "13 degrees Celsius" },
-                { points: 30, q: "What kind of rays are found over higher latitudes?", a: "Oblique rays" },
-                { points: 40, q: "Which factor is linked to the 'sun's rays' being more direct?", a: "Latitude" },
-                { points: 50, q: "Name one reason high altitude air absorbs less heat.", a: "Contains less water vapour or CO2" }
-            ]},
-            { name: "The Sea Effect", questions: [
-                { points: 10, q: "Which heats up more quickly in summer: land or water?", a: "Land" },
-                { points: 20, q: "Cold currents flow from which regions toward the equator?", a: "Polar regions" },
-                { points: 30, q: "What happens to the humidity of air over a warm ocean current?", a: "It increases" },
-                { points: 40, q: "Why do inland places have colder winters than coastal places?", a: "They lack the moderating influence of the ocean" },
-                { points: 50, q: "Higher rates of evaporation occur when water is ______.", a: "Warmer" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "Incoming Rays", questions: [
-                { points: 10, q: "What is the combination of the words 'incoming solar radiation'?", a: "Insolation" },
-                { points: 20, q: "What percentage of insolation is absorbed by atmosphere and clouds?", a: "19%" },
-                { points: 30, q: "What is the short-wave radiation from the sun called?", a: "Insolation" },
-                { points: 40, q: "What reflects 20% of incoming solar radiation?", a: "Clouds" },
-                { points: 50, q: "What is the random redirection of sun rays by particles called?", a: "Scattering" }
-            ]},
-            { name: "Transfer", questions: [
-                { points: 10, q: "Which transfer method requires 'direct contact' between particles?", a: "Conduction" },
-                { points: 20, q: "Heat radiating off Earth is called ________ radiation.", a: "Terrestrial" },
-                { points: 30, q: "Convection involves the movement of ________.", a: "Air molecules" },
-                { points: 40, q: "What percentage of Earth's heat is transferred via conduction?", a: "10%" },
-                { points: 50, q: "Why is the heating of the atmosphere important for life?", a: "All life depends on atmospheric temperatures" }
-            ]},
-            { name: "The Map View", questions: [
-                { points: 10, q: "What is the name for the increase of temp with height?", a: "Temperature inversion" },
-                { points: 20, q: "Does latitude 0 degrees or 60 degrees have hotter temperatures?", a: "0 degrees (Equator)" },
-                { points: 30, q: "If it's 30C at sea level, what is the temp at 1000m altitude?", a: "23.5C" },
-                { points: 40, q: "Which latitudes receive 'oblique' rays?", a: "Higher latitudes" },
-                { points: 50, q: "What absorbs heat given off by Earth at lower altitudes?", a: "Water vapour and CO2" }
-            ]},
-            { name: "Coastal Living", questions: [
-                { points: 10, q: "What is the 'moderating influence' on coastal temperatures?", a: "The Oceans" },
-                { points: 20, q: "Warm currents increase both temperature and ________.", a: "Humidity" },
-                { points: 30, q: "Which current flows from polar regions to the equator?", a: "Cold current" },
-                { points: 40, q: "True or False: Coastal places have cooler winters than inland places.", a: "False (they are warmer)" },
-                { points: 50, q: "What is the main process that adds moisture to air over warm currents?", a: "Evaporation" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "Atmosphere 101", questions: [
-                { points: 10, q: "The sun's radiation reaches the atmosphere in _______ waves.", a: "Short" },
-                { points: 20, q: "What percentage of radiation is reflected by the atmosphere itself?", a: "6%" },
-                { points: 30, q: "What percentage is reflected from the Earth's surface?", a: "4%" },
-                { points: 40, q: "Name three substances that absorb heat before it hits the ground.", a: "Water vapour, CO2, and dust" },
-                { points: 50, q: "How much insolation reaches the tropopause but not the surface?", a: "53%" }
-            ]},
-            { name: "Systems", questions: [
-                { points: 10, q: "Which process drives the water cycle?", a: "Heating of the atmosphere" },
-                { points: 20, q: "Terrestrial radiation warms the atmosphere by ________ percent.", a: "14%" },
-                { points: 30, q: "When hot air rises, it is called ________.", a: "Convection" },
-                { points: 40, q: "Heat energy that evaporates water is a result of ________ radiation.", a: "Solar (Insolation)" },
-                { points: 50, q: "True or False: Conduction only affects gases in direct contact with the ground.", a: "True" }
-            ]},
-            { name: "Global Temp", questions: [
-                { points: 10, q: "What is the lapse rate (temp drop) per 1000m?", a: "6.5 degrees Celsius" },
-                { points: 20, q: "Why are oblique rays less effective at heating?", a: "Spread over a larger area and travel further through atmosphere" },
-                { points: 30, q: "A mountain top is likely to be ________ than the valley below.", a: "Colder" },
-                { points: 40, q: "Where are the sun's rays most direct?", a: "Lower latitudes / Equator" },
-                { points: 50, q: "Why does the equator experience hotter temperatures?", a: "Direct rays and short distance through atmosphere" }
-            ]},
-            { name: "Maritime Flow", questions: [
-                { points: 10, q: "What type of current flows toward the poles?", a: "Warm current" },
-                { points: 20, q: "What is the relationship between water temperature and evaporation?", a: "Warmer water equals higher evaporation" },
-                { points: 30, q: "Which retains heat for longer: the sea or the land?", a: "The sea" },
-                { points: 40, q: "Inland places experience ________ temperature differences between seasons.", a: "Greater" },
-                { points: 50, q: "How do cold currents affect the air mass above them?", a: "Decrease temperature and humidity" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -320,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Atmospheric Heating 1 Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

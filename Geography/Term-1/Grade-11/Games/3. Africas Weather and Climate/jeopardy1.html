@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Africa’s Weather and Climate" data-certificate-game="Africa’s Weather and Climate Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,24 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 11 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Africa's Weather & Climate (Chapter 3)</p>
+        <p class="game-subtitle">Explore African climate controls, ocean currents, pressure systems and seasonal weather patterns.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">80 Unique questions spread across 4 players to test the Chapter 3 concepts!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,135 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const player1Cats = [
-            { name: "Air Movement", questions: [
-                { points: 10, q: "What is the downward movement of air that causes high pressure at the surface?", a: "Subsidence" },
-                { points: 20, q: "What is the meeting of air masses at low-pressure zones that forces air to rise?", a: "Convergence" },
-                { points: 30, q: "Does subsidence cause wet or dry weather conditions?", a: "Dry conditions" },
-                { points: 40, q: "Does convergence suppress or encourage cloud formation?", a: "Encourages cloud formation" },
-                { points: 50, q: "Name a specific example of a zone that experiences major convergence over Africa.", a: "The ITCZ (Intertropical Convergence Zone)" }
-            ]},
-            { name: "High Pressure Cells", questions: [
-                { points: 10, q: "What is the name of the high-pressure cell located over the Atlantic Ocean?", a: "South Atlantic High" },
-                { points: 20, q: "What is the name of the high-pressure cell located over the Indian Ocean?", a: "South Indian High" },
-                { points: 30, q: "What is the name of the high-pressure cell located over the interior of South Africa?", a: "Kalahari High" },
-                { points: 40, q: "What is another general term used for high-pressure systems?", a: "Anticyclones" },
-                { points: 50, q: "In a high-pressure cell, does the air generally move upwards or downwards?", a: "Downwards (Subsiding)" }
-            ]},
-            { name: "Summer Indicators", questions: [
-                { points: 10, q: "What type of pressure system dominates the interior of the country during summer?", a: "A Thermal Low (or Tropical Low)" },
-                { points: 20, q: "In which direction do the oceanic high-pressure cells migrate during summer?", a: "Southwards" },
-                { points: 30, q: "At approximately what latitude is the South Atlantic High found during summer?", a: "35°S" },
-                { points: 40, q: "Why don't mid-latitude cyclones pass over South Africa in summer?", a: "They are too far south / blocked by the SA High" },
-                { points: 50, q: "What happens to the Kalahari High during the summer months?", a: "It is absent / replaced by a low" }
-            ]},
-            { name: "Winter Indicators", questions: [
-                { points: 10, q: "Which pressure system dominates the interior of South Africa in winter?", a: "The Kalahari High" },
-                { points: 20, q: "In which direction do the oceanic high-pressure cells migrate during winter?", a: "Northwards" },
-                { points: 30, q: "At approximately what latitude are the oceanic highs found during winter?", a: "30°S" },
-                { points: 40, q: "What weather system frequently passes over the land in winter?", a: "Cold Fronts (Mid-latitude cyclones)" },
-                { points: 50, q: "What small low-pressure system is usually found just ahead of a cold front?", a: "A Coastal Low" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="africa-weather-climate-data.js"></script>
+<script>
+        const questionBank = window.MayGrade11Term1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const player2Cats = [
-            { name: "Subsidence & Convergence", questions: [
-                { points: 10, q: "Which process involves air descending and warming up?", a: "Subsidence" },
-                { points: 20, q: "Which process involves rising air cooling and condensing?", a: "Convergence" },
-                { points: 30, q: "Name a desert region created by the effects of subsidence.", a: "The Kalahari Desert" },
-                { points: 40, q: "What type of surface pressure is created by convergence?", a: "Low pressure" },
-                { points: 50, q: "What type of surface pressure is created by subsidence?", a: "High pressure" }
-            ]},
-            { name: "Anticyclones of Africa", questions: [
-                { points: 10, q: "Which cell is found off the west coast of South Africa?", a: "South Atlantic High" },
-                { points: 20, q: "Which cell is found off the east coast of South Africa?", a: "South Indian High" },
-                { points: 30, q: "Which cell is found directly over the landmass of South Africa?", a: "Kalahari High" },
-                { points: 40, q: "Which cell often ridges below the Western Cape when migrating south?", a: "South Atlantic High" },
-                { points: 50, q: "During which season is the Kalahari High strongest?", a: "Winter" }
-            ]},
-            { name: "Summer Synoptic Maps", questions: [
-                { points: 10, q: "A synoptic chart with a date in December represents which season?", a: "Summer" },
-                { points: 20, q: "What pressure feature replaces the Kalahari High in summer?", a: "Thermal Low / Tropical Low" },
-                { points: 30, q: "Which system ridges south of the country in summer to block cold fronts?", a: "South Atlantic High" },
-                { points: 40, q: "Are coastal lows common with cold fronts over the interior in summer?", a: "No" },
-                { points: 50, q: "Why is there no high pressure over the land in summer?", a: "Intense surface heating causes low pressure" }
-            ]},
-            { name: "Winter Synoptic Maps", questions: [
-                { points: 10, q: "A synoptic chart with a date in July represents which season?", a: "Winter" },
-                { points: 20, q: "Which system causes clear skies and cold nights over the interior?", a: "Kalahari High" },
-                { points: 30, q: "The northward migration of the oceanic highs allows what to pass over SA?", a: "Cold fronts / Mid-latitude cyclones" },
-                { points: 40, q: "What feature is found directly ahead of a winter cold front?", a: "Coastal low" },
-                { points: 50, q: "Does the Kalahari High block or encourage summer rain from reaching the interior in winter?", a: "It blocks it" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const player3Cats = [
-            { name: "Vertical Air Flow", questions: [
-                { points: 10, q: "What is the upward movement of air at low-pressure zones called?", a: "Convergence" },
-                { points: 20, q: "What is the downward movement of air at high-pressure zones called?", a: "Subsidence" },
-                { points: 30, q: "What happens to the temperature of subsiding air as it drops?", a: "It warms" },
-                { points: 40, q: "What happens to the temperature of converging, rising air?", a: "It cools" },
-                { points: 50, q: "Which of the two vertical movements leads to precipitation?", a: "Convergence (Rising air)" }
-            ]},
-            { name: "The Three Highs", questions: [
-                { points: 10, q: "What is the name of the anticyclone in the Atlantic Ocean?", a: "South Atlantic High" },
-                { points: 20, q: "What is the name of the anticyclone in the Indian Ocean?", a: "South Indian High" },
-                { points: 30, q: "What is the name of the continental anticyclone?", a: "Kalahari High" },
-                { points: 40, q: "Which high-pressure cell blocks cold fronts in summer?", a: "South Atlantic High" },
-                { points: 50, q: "Which high-pressure cell causes dry winters inland?", a: "Kalahari High" }
-            ]},
-            { name: "Hot Season Weather", questions: [
-                { points: 10, q: "A thermal low over the interior indicates which season?", a: "Summer" },
-                { points: 20, q: "The movement of the SA High to 35°S happens in which season?", a: "Summer" },
-                { points: 30, q: "Why are cold fronts pushed away from SA in summer?", a: "The South Atlantic High blocks them" },
-                { points: 40, q: "The presence of a tropical low indicates which season?", a: "Summer" },
-                { points: 50, q: "Is the Kalahari High present on a summer weather map?", a: "No" }
-            ]},
-            { name: "Cold Season Weather", questions: [
-                { points: 10, q: "A strong Kalahari High indicates which season?", a: "Winter" },
-                { points: 20, q: "The movement of the SI High to 30°S happens in which season?", a: "Winter" },
-                { points: 30, q: "Which system brings rain to the Western Cape in winter?", a: "Cold front / Mid-latitude cyclone" },
-                { points: 40, q: "What is the small pressure system moving along the coast ahead of cold fronts?", a: "Coastal Low" },
-                { points: 50, q: "What is the impact of the Kalahari High on cloud formation in winter?", a: "It suppresses it / keeps skies clear" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const player4Cats = [
-            { name: "Pressure & Precipitation", questions: [
-                { points: 10, q: "Sinking air suppresses the formation of what in the sky?", a: "Clouds" },
-                { points: 20, q: "The ITCZ is a major zone of what type of air movement?", a: "Convergence" },
-                { points: 30, q: "Rising air condenses to form what?", a: "Precipitation / Rain" },
-                { points: 40, q: "What pressure state is associated with dry conditions?", a: "High Pressure" },
-                { points: 50, q: "What pressure state is associated with wet conditions?", a: "Low Pressure" }
-            ]},
-            { name: "Ocean & Land Highs", questions: [
-                { points: 10, q: "Which cell is situated to the west of Africa?", a: "South Atlantic High" },
-                { points: 20, q: "Which cell is situated to the east of Africa?", a: "South Indian High" },
-                { points: 30, q: "Which cell is situated directly on the plateau of Africa?", a: "Kalahari High" },
-                { points: 40, q: "Which ocean cell migrates to 35°S in summer?", a: "South Atlantic High" },
-                { points: 50, q: "Which ocean cell migrates to 30°S in winter?", a: "South Indian High / South Atlantic High" }
-            ]},
-            { name: "Reading Summer Maps", questions: [
-                { points: 10, q: "A synoptic map date in January represents which season?", a: "Summer" },
-                { points: 20, q: "What feature over the interior is caused by intense surface heating?", a: "Thermal Low" },
-                { points: 30, q: "Where are mid-latitude cyclones positioned in summer?", a: "Too far south" },
-                { points: 40, q: "The SA High ridges below which South African province in summer?", a: "Western Cape" },
-                { points: 50, q: "What effect does the summer thermal low have on interior rainfall?", a: "It encourages it / brings rain" }
-            ]},
-            { name: "Reading Winter Maps", questions: [
-                { points: 10, q: "A synoptic map date in June represents which season?", a: "Winter" },
-                { points: 20, q: "What is the high pressure over the land in winter called?", a: "Kalahari High" },
-                { points: 30, q: "Which system is responsible for winter rainfall in the southwest?", a: "Mid-latitude cyclone / Cold front" },
-                { points: 40, q: "Where is the coastal low located relative to a cold front?", a: "Ahead of it" },
-                { points: 50, q: "Why do cold fronts reach the land in winter?", a: "High pressure cells migrate northwards" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -324,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -404,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -421,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -433,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Africa’s Weather and Climate Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

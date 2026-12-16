@@ -13,17 +13,17 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Smart Snake - WWII in Europe</title>
+    <title>May Learning Hub | Grade 9 Social Sciences History Smart Snake - World War II in Europe</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; touch-action: manipulation; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Game Header */
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
@@ -37,7 +37,7 @@
 
         /* --- Game Area --- */
         #gameArea { display: none; flex-direction: column; align-items: center; width: 100%; padding: 0 10px; }
-        
+
         .score-board { display: flex; justify-content: space-between; width: 100%; max-width: 600px; background: #002b5e; color: #fff; padding: 0.8rem 1.5rem; border-radius: 8px 8px 0 0; font-size: 1.2rem; font-weight: bold; }
         .score-board span { color: #ffc107; }
 
@@ -50,7 +50,7 @@
         .controls-container { display: grid; grid-template-columns: repeat(3, 60px); grid-template-rows: repeat(2, 60px); gap: 10px; margin-top: 2rem; justify-content: center; }
         .control-btn { background: #3385ff; color: #fff; border: none; border-radius: 12px; font-size: 1.5rem; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; user-select: none; }
         .control-btn:active { background: #004080; transform: translateY(2px); box-shadow: 0 2px 3px rgba(0,0,0,0.2); }
-        
+
         #btnUp { grid-column: 2; grid-row: 1; }
         #btnLeft { grid-column: 1; grid-row: 2; }
         #btnDown { grid-column: 2; grid-row: 2; }
@@ -58,11 +58,11 @@
 
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,26,51,0.9); align-items: center; justify-content: center; z-index: 100; padding: 1rem; }
         .modal-content { background: #fff; padding: 2rem; border-radius: 12px; text-align: center; max-width: 500px; width: 100%; border-top: 6px solid #ffc107; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
-        
+
         .modal-points { color: #d32f2f; font-weight: bold; font-size: 1.2rem; margin-bottom: 0.5rem; }
         .golden-text { color: #d39e00; }
         .modal-question { font-size: 1.4rem; color: #002b5e; font-weight: bold; margin-bottom: 1.5rem; }
-        
+
         .mc-options { display: flex; flex-direction: column; gap: 0.8rem; }
         .option-btn { background: #f0f7ff; border: 2px solid #b3d4ff; padding: 1rem; font-size: 1.1rem; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-align: left; font-weight: bold; color: #004080; }
         .option-btn:hover:not(:disabled) { background: #3385ff; color: #fff; border-color: #002b5e; }
@@ -74,11 +74,12 @@
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endTitle { font-size: 2.5rem; margin-bottom: 1rem; }
         #endMessage { font-size: 1.2rem; color: #555; }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 9" data-certificate-subject="Social Sciences History" data-certificate-term="Term 1" data-certificate-topic="World War II in Europe" data-certificate-game="World War II in Europe Snake Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -89,33 +90,34 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Smart Snake: WWII in Europe</h1>
-        <p class="game-subtitle">Grade 9 History - CAPS Edition. Eat 10 apples to master the history of World War II!</p>
+        <h1 class="game-title">Grade 9 Social Sciences History Smart Snake: World War II in Europe</h1>
+        <p class="game-subtitle">Explore the causes of war in Europe, the Allied and Axis powers, the Holocaust and the war’s end.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 9 Social Sciences History Term 1 revision</p>
     </header>
 
     <div class="category-selection" id="categorySelection">
         <div class="cat-buttons">
-            <button class="cat-btn" onclick="startGame('game1')">The Outbreak of War</button>
-            <button class="cat-btn" onclick="startGame('game2')">The Holocaust</button>
-            <button class="cat-btn" onclick="startGame('game3')">Resistance to Nazism</button>
-            <button class="cat-btn" onclick="startGame('game4')">The Fall of Germany</button>
-        </div>
+                <button class="cat-btn" onclick="startGame('game1', this)">The Outbreak of War</button>
+                <button class="cat-btn" onclick="startGame('game2', this)">The Holocaust</button>
+                <button class="cat-btn" onclick="startGame('game3', this)">Resistance to Nazism</button>
+                <button class="cat-btn" onclick="startGame('game4', this)">The Fall of Germany</button>
+            </div>
     </div>
 
     <main id="gameArea">
         <div class="score-board">
-            <div>Apples: <span id="appleCount">0</span> / 10</div>
+            <div>Questions: <span id="appleCount">0</span> / <span id="questionGoal">0</span></div>
             <div>Score: <span id="scoreText">0</span></div>
         </div>
-        
+
         <div class="canvas-container">
             <canvas id="gameCanvas" width="600" height="400"></canvas>
-            
+
             <div id="pauseOverlay">
                 Tap any direction below to resume slithering! 🐍
             </div>
         </div>
-        
+
         <div class="controls-container">
             <button class="control-btn" id="btnUp" onclick="handleInput('UP')">▲</button>
             <button class="control-btn" id="btnLeft" onclick="handleInput('LEFT')">◀</button>
@@ -135,7 +137,7 @@
 
     <div id="endScreen">
         <h2 id="endTitle" style="color: #28a745;">Level Complete!</h2>
-        <p id="endMessage">You successfully ate 10 apples.</p>
+        <p id="endMessage">You completed this learning challenge.</p>
         <p style="font-size: 1.5rem; margin: 1rem 0; font-weight: bold;">Final Score: <span id="finalScoreText" style="color:#004080;">0</span> Points</p>
         <button class="cat-btn" onclick="location.reload()" style="background:#3385ff; color:#fff;">Play Again</button>
     </div>
@@ -144,45 +146,13 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questionDB = {
-            'game1': [
-                { q: "What was the Nazi policy of seeking additional 'living space' in Eastern Europe called?", options: ["Lebensraum", "Blitzkrieg", "Socialism", "Annexation"], a: 0 },
-                { q: "In 1933, Nazi leaders secretly decided to begin re-arming Germany, which broke which agreement?", options: ["The India Act", "The Treaty of Versailles", "The Enabling Act", "The Great Trek"], a: 1 },
-                { q: "Which country did the Nazi army annex in 1938?", options: ["Poland", "France", "Austria", "Russia"], a: 2 },
-                { q: "On what date did Hitler's armies invade Poland, officially starting World War II?", options: ["Sept 1, 1939", "Sept 3, 1939", "Aug 15, 1940", "May 10, 1941"], a: 0 },
-                { q: "Britain and France declared war on Germany on Sept 3, 1939 after the invasion of which country?", options: ["Austria", "Poland", "Czechoslovakia", "Italy"], a: 1 },
-                { q: "In early 1939, part of which country was added to the German Reich while Britain and France did nothing?", options: ["Netherlands", "Czechoslovakia", "Hungary", "Switzerland"], a: 1 },
-                { q: "Germany's aggressive expansionist policy was driven by a desire for more land and strong armed forces.", options: ["True", "False"], a: 0 }
-            ],
-            'game2': [
-                { q: "What was the systematic genocide of six million Jewish people in Europe called?", options: ["The Holocaust", "The Great Depression", "The Cold War", "The Industrial Revolution"], a: 0 },
-                { q: "Who was the leader of the SS responsible for organizing the extermination camps?", options: ["Adolf Hitler", "Heinrich Himmler", "Benito Mussolini", "Hans Scholl"], a: 1 },
-                { q: "What were the mobile killing squads that followed the German army to shoot victims?", options: ["Gestapo", "Einsatzgruppen", "Luftwaffe", "Panzers"], a: 1 },
-                { q: "What was the Nazi code name for their plan for the systematic genocide of European Jews?", options: ["The Final Solution", "Operation Barbarossa", "The Blitz", "The Iron Curtain"], a: 0 },
-                { q: "Which poisonous gas was released into chambers disguised as shower rooms in extermination camps?", options: ["Mustard Gas", "Zyklon B", "Tear Gas", "Carbon Monoxide"], a: 1 },
-                { q: "What happened to the bodies of victims in extermination camps after they were gassed?", options: ["They were buried", "They were pushed into giant ovens", "They were sent to families", "They were left in the streets"], a: 1 },
-                { q: "The SS stands for Schutzstaffel, which means Protection Squad.", options: ["True", "False"], a: 0 }
-            ],
-            'game3': [
-                { q: "Which student-led resistance group was formed at the University of Munich?", options: ["The Hitler Youth", "The White Rose Movement", "The Panzers", "The SS"], a: 1 },
-                { q: "Who was the student leader of the White Rose Movement executed for distributing anti-Nazi pamphlets?", options: ["Sophie Scholl", "Eva Braun", "Maria Von Trapp", "Elizabeth I"], a: 0 },
-                { q: "Which religious group, led by Dietrich Bonhoeffer, opposed the Nazis?", options: ["The Catholic Church", "The Confessing Church", "The German Christians", "The Allied Forces"], a: 1 },
-                { q: "In April 1943, where did Jewish freedom fighters resist the Nazi army using smuggled weapons?", options: ["Berlin City Hall", "Milan Square", "Warsaw Ghetto", "University of Munich"], a: 2 },
-                { q: "Dietrich Bonhoeffer was executed for his role as a spy in a plot to assassinate Hitler.", options: ["True", "False"], a: 0 },
-                { q: "What method did the Nazis use to execute Sophie and Hans Scholl?", options: ["Firing Squad", "Guillotine", "Hanging", "Poison Gas"], a: 1 },
-                { q: "The Nazis eventually defeated the Warsaw Ghetto resistance by setting fire to the ghetto.", options: ["True", "False"], a: 0 }
-            ],
-            'game4': [
-                { q: "Which fascist dictator was killed and hung for public display in Milan in April 1945?", options: ["Adolf Hitler", "Benito Mussolini", "Heinrich Himmler", "Kaiser Wilhelm"], a: 1 },
-                { q: "On what date did Adolf Hitler commit suicide in his bunker in Berlin?", options: ["April 27, 1945", "April 30, 1945", "May 2, 1945", "May 8, 1945"], a: 1 },
-                { q: "The German army in Berlin surrendered to which specific Allied army on May 2, 1945?", options: ["British Army", "Russian Army", "American Army", "French Army"], a: 1 },
-                { q: "What is the celebration of the end of the war in Europe on May 8 called?", options: ["Armistice Day", "VE Day (Victory in Europe)", "Liberty Day", "Independence Day"], a: 1 },
-                { q: "The war between America and Japan ended at the same time Germany surrendered.", options: ["True", "False"], a: 1 },
-                { q: "Who did Hitler marry just before his suicide on April 30, 1945?", options: ["Sophie Scholl", "Eva Braun", "Maria Von Trapp", "Elizabeth I"], a: 1 },
-                { q: "When did the German army sign the final armistice where all their forces surrendered?", options: ["May 2", "May 7", "May 8", "April 30"], a: 1 }
-            ]
-        };
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="europe-war-data.js"></script>
+<script>
+        const questionDB = window.MayGrade9Term1Content.snake;
 
         const canvas = document.getElementById("gameCanvas");
         const ctx = canvas.getContext("2d");
@@ -200,13 +170,22 @@
         let gameLoop;
         let currentTopic = [];
         let isGoldenAppleActive = false;
-        let activeQuestionValue = 1; 
+        let activeQuestionValue = 1;
         let isPausedPendingInput = true;
+        let currentCategoryKey = null;
+        let correctAnswers = 0;
+        let totalQuestionsForGame = 10;
+        let certificateShown = false;
+        const snakeCategoryTitles = window.MayGrade9Term1Content.snakeTitles;
 
         function startGame(categoryKey) {
             document.getElementById('categorySelection').style.display = 'none';
             document.getElementById('gameArea').style.display = 'flex';
+            currentCategoryKey = categoryKey;
             currentTopic = [...questionDB[categoryKey]];
+            correctAnswers = 0;
+            totalQuestionsForGame = currentTopic.length;
+            certificateShown = false;
             snake = [{x: 15, y: 10}, {x: 15, y: 11}, {x: 15, y: 12}];
             dx = 0; dy = -1; score = 0; applesEaten = 0;
             updateScoreboard();
@@ -226,11 +205,7 @@
 
         function drawGame() {
             moveSnake();
-            if (applesEaten >= 10) {
-                clearInterval(gameLoop);
-                endGame(true);
-                return;
-            }
+            if (certificateShown) return;
             clearCanvas();
             drawFood();
             if (isGoldenAppleActive) drawBonusFood();
@@ -244,26 +219,26 @@
 
         function drawSnake() {
             snake.forEach((part, index) => {
-                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff"; 
+                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff";
                 ctx.fillRect(part.x * gridSize, part.y * gridSize, gridSize - 2, gridSize - 2);
             });
         }
 
         function drawFood() {
-            ctx.fillStyle = "#d32f2f"; 
+            ctx.fillStyle = "#d32f2f";
             ctx.beginPath();
             ctx.arc(foodX * gridSize + gridSize/2, foodY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
         }
 
         function drawBonusFood() {
-            ctx.fillStyle = "#ffc107"; 
+            ctx.fillStyle = "#ffc107";
             ctx.shadowBlur = 10;
             ctx.shadowColor = "#ffc107";
             ctx.beginPath();
             ctx.arc(bonusX * gridSize + gridSize/2, bonusY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
-            ctx.shadowBlur = 0; 
+            ctx.shadowBlur = 0;
         }
 
         function moveSnake() {
@@ -275,6 +250,7 @@
             for (let i = 0; i < snake.length; i++) {
                 if (head.x === snake[i].x && head.y === snake[i].y) {
                     clearInterval(gameLoop);
+                    MayHubSounds.stopSnakeMovement();
                     endGame(false);
                     return;
                 }
@@ -282,14 +258,18 @@
             snake.unshift(head);
             if (head.x === foodX && head.y === foodY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 1;
                 applesEaten++;
                 spawnFood();
                 triggerQuestion(1);
             } else if (isGoldenAppleActive && head.x === bonusX && head.y === bonusY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 3;
-                isGoldenAppleActive = false; 
+                isGoldenAppleActive = false;
                 triggerQuestion(3);
             } else {
                 snake.pop();
@@ -325,6 +305,7 @@
                 isPausedPendingInput = false;
                 document.getElementById('pauseOverlay').style.display = 'none';
                 gameLoop = setInterval(drawGame, 150);
+                MayHubSounds.startSnakeMovement();
             }
             if (dir === 'LEFT' && dx !== 1) { dx = -1; dy = 0; }
             if (dir === 'UP' && dy !== 1) { dx = 0; dy = -1; }
@@ -339,7 +320,7 @@
                 return;
             }
             const qIndex = Math.floor(Math.random() * currentTopic.length);
-            currentQuestionObj = currentTopic.splice(qIndex, 1)[0]; 
+            currentQuestionObj = currentTopic.splice(qIndex, 1)[0];
             document.getElementById('modalPoints').innerText = pointsValue === 3 ? "⭐ BONUS: 3 Points" : "🍎 Regular: 1 Point";
             document.getElementById('modalPoints').className = pointsValue === 3 ? "modal-points golden-text" : "modal-points";
             document.getElementById('modalQuestion').innerText = currentQuestionObj.q;
@@ -358,13 +339,16 @@
 
         function answerQuestion(clickedBtn, selectedIndex) {
             const allBtns = document.querySelectorAll('.option-btn');
-            allBtns.forEach(btn => btn.disabled = true); 
+            allBtns.forEach(btn => btn.disabled = true);
             if (selectedIndex === currentQuestionObj.a) {
+                MayHubSounds.playCorrect();
                 clickedBtn.classList.add('correct');
+                correctAnswers++;
                 score += activeQuestionValue;
                 updateScoreboard();
-                snake.push({ ...snake[snake.length - 1] }); 
+                snake.push({ ...snake[snake.length - 1] });
             } else {
+                MayHubSounds.playWrong();
                 clickedBtn.classList.add('incorrect');
                 allBtns[currentQuestionObj.a].classList.add('correct');
             }
@@ -375,7 +359,7 @@
             document.getElementById('questionModal').style.display = 'none';
             updateScoreboard();
             drawStaticBoard();
-            if (applesEaten < 10) {
+            if (currentTopic.length > 0) {
                 isPausedPendingInput = true;
                 document.getElementById('pauseOverlay').style.display = 'flex';
             } else {
@@ -384,11 +368,13 @@
         }
 
         function updateScoreboard() {
-            document.getElementById('appleCount').innerText = applesEaten;
+            document.getElementById('appleCount').innerText = totalQuestionsForGame - currentTopic.length;
+            document.getElementById('questionGoal').innerText = totalQuestionsForGame;
             document.getElementById('scoreText').innerText = score;
         }
 
         function endGame(didWin) {
+            MayHubSounds.stopSnakeMovement();
             document.getElementById('gameArea').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             document.getElementById('finalScoreText').innerText = score;
@@ -397,11 +383,23 @@
             if (didWin) {
                 title.innerText = "Level Complete!";
                 title.style.color = "#28a745";
-                msg.innerText = "Excellent! You've mastered the history of WWII in Europe!";
+                msg.innerText = "Excellent! You've mastered World War II in Europe!";
             } else {
                 title.innerText = "Game Over!";
                 title.style.color = "#dc3545";
-                msg.innerText = "The war was a long struggle—try again to master the facts!";
+                msg.innerText = "Learning takes practice. Try again and strengthen your understanding of this topic!";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'World War II in Europe Snake Challenge',
+                        category: snakeCategoryTitles[currentCategoryKey] || 'Content Game',
+                        correct: correctAnswers,
+                        total: totalQuestionsForGame,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
     </script>

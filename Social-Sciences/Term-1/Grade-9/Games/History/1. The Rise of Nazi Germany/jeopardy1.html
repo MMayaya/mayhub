@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 9 History Jeopardy</title>
+    <title>May Learning Hub | Grade 9 Social Sciences History Jeopardy</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 9" data-certificate-subject="Social Sciences History" data-certificate-term="Term 1" data-certificate-topic="The Rise of Nazi Germany" data-certificate-game="The Rise of Nazi Germany Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -114,8 +115,9 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Grade 9 History Jeopardy</h1>
-        <p class="game-subtitle">The Rise of Nazi Germany</p>
+        <h1 class="game-title">Grade 9 Social Sciences History Jeopardy</h1>
+        <p class="game-subtitle">Explore the Weimar Republic, Hitler’s rise, Nazi propaganda and persecution.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 9 Social Sciences History Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">Each player has unique questions about the document!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -179,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" id="stealTitle">STEAL!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -188,131 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Versailles Terms", questions: [
-                { points: 10, q: "In what year did World War I end?", a: "1918" },
-                { points: 20, q: "What was the name of the democratic government formed in the city of Weimar?", a: "Weimar Republic" },
-                { points: 30, q: "Under what clause did Germany admit that it was to blame for the war?", a: "War Guilt Clause" },
-                { points: 40, q: "Name a specific territory Germany lost to Belgium.", a: "Eupen-Malmedy" },
-                { points: 50, q: "Who was the Kaiser of Germany overthrown at the end of WWI?", a: "Kaiser Wilhelm II" }
-            ]},
-            { name: "Rise of Nazis", questions: [
-                { points: 10, q: "In what year did Hitler become the leader of the Nazi Party?", a: "1921" },
-                { points: 20, q: "What were Hitler's brown-shirted supporters called in German?", a: "Sturmabteilung (SA)" },
-                { points: 30, q: "What symbol was carried on flags during Nazi parades?", a: "The Swastika" },
-                { points: 40, q: "What is the name of the book Hitler wrote while in jail?", a: "Mein Kampf (My Struggle)" },
-                { points: 50, q: "What was the motto of the Nazi Storm Troopers (SA)?", a: "All opposition must be stamped into the ground" }
-            ]},
-            { name: "Great Depression", questions: [
-                { points: 10, q: "Which country's stock market collapse triggered the Great Depression?", a: "USA (United States of America)" },
-                { points: 20, q: "In which New York street was the stock market situated?", a: "Wall Street" },
-                { points: 30, q: "What year did the Wall Street stock market collapse occur?", a: "1929" },
-                { points: 40, q: "What happened to German businesses as a result of the American economic crash?", a: "Many closed or collapsed" },
-                { points: 50, q: "Why did businesses collapse more rapidly in Germany after the crash?", a: "USA wanted back the money it had lent to Germany" }
-            ]},
-            { name: "Nazi Dictatorship", questions: [
-                { points: 10, q: "What 1933 Act gave Hitler complete and total power?", a: "Enabling Act" },
-                { points: 20, q: "What title, meaning 'The Leader', did Hitler take as dictator?", a: "Der Führer" },
-                { points: 30, q: "Where was the first concentration camp set up in 1933?", a: "Dachau" },
-                { points: 40, q: "In a dictatorship, who makes all the rules?", a: "One person (The dictator)" },
-                { points: 50, q: "Who was the President who signed the Enabling Act into law?", a: "Hindenburg" }
-            ]}
-        ];
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="nazi-germany-data.js"></script>
+<script>
+        const questionBank = window.MayGrade9Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "Treaty Punishments", questions: [
-                { points: 10, q: "In what year was the Peace Treaty of Versailles signed?", a: "1919" },
-                { points: 20, q: "Were the Treaty terms discussed with Germany or dictated to them?", a: "Dictated" },
-                { points: 30, q: "Name the coalfields given to France for 15 years.", a: "Saar coalfields" },
-                { points: 40, q: "Which country was Germany forbidden from uniting with?", a: "Austria" },
-                { points: 50, q: "What term is used for the millions of dollars Germany had to pay for war damage?", a: "Reparations" }
-            ]},
-            { name: "Early Nazi Party", questions: [
-                { points: 10, q: "What color shirts did the Storm Troopers (SA) wear?", a: "Brown" },
-                { points: 20, q: "What was the name of the failed 1923 coup attempt by Hitler?", a: "Beer Hall Putsch (or military coup/putsch)" },
-                { points: 30, q: "How many months did Hitler spend in jail for the 1923 coup?", a: "Nine months" },
-                { points: 40, q: "Which group often beat up people who disagreed with the Nazis?", a: "The Storm Troopers (SA)" },
-                { points: 50, q: "What does 'Mein Kampf' mean in English?", a: "My Struggle" }
-            ]},
-            { name: "Economic Crisis", questions: [
-                { points: 10, q: "What term describes the rise in prices and fall in value of money in Weimar?", a: "Inflation" },
-                { points: 20, q: "What happened to the price of goods during the Great Depression?", a: "Became very high/inflated" },
-                { points: 30, q: "Who did the Nazis promise 'law and order' and jobs to?", a: "The German public/voters" },
-                { points: 40, q: "After WWI, who lent Germany money to help its economy recover?", a: "American government (USA)" },
-                { points: 50, q: "What fraction of Germans did NOT support the Nazis in 1933 according to the election?", a: "Many Germans (they didn't have a total majority)" }
-            ]},
-            { name: "Racial Obsession", questions: [
-                { points: 10, q: "What term did Hitler use for his 'pure' German race?", a: "Aryan" },
-                { points: 20, q: "What is the specific term for the hatred of Jewish people?", a: "Anti-Semitism" },
-                { points: 30, q: "What laws were passed in 1935 regarding Jewish rights?", a: "Nuremberg Laws" },
-                { points: 40, q: "What symbol were Jews forced to wear on their clothing?", a: "Yellow Star of David" },
-                { points: 50, q: "What is the term for a group blamed for a country's troubles for no reason?", a: "Scapegoat" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "Democracy Failure", questions: [
-                { points: 10, q: "Germany became a ____ in 1918 instead of being ruled by a king.", a: "Republic" },
-                { points: 20, q: "Why did many Germans struggle with democracy initially?", a: "No history of democracy/used to Kaiser/authoritarian rule" },
-                { points: 30, q: "What was the name for the German Parliament?", a: "Reichstag" },
-                { points: 40, q: "Rich farmland known as the 'corridor' was given to which country?", a: "Poland" },
-                { points: 50, q: "What specific group of elite black-uniformed guards used double lightning symbols?", a: "The SS (Schutzstaffel)" }
-            ]},
-            { name: "Hitler's Leadership", questions: [
-                { points: 10, q: "Hitler was a brilliant ____ speaker who could hold huge crowds.", a: "Public" },
-                { points: 20, q: "Where did the Nazis say the Weimar government 'stabbed Germany'?", a: "In the back" },
-                { points: 30, q: "Which elite group wore badges with skulls and silver daggers?", a: "The SS" },
-                { points: 40, q: "What did Hitler combine in 1934 to become a total dictator?", a: "Chancellor and President" },
-                { points: 50, q: "The SS is an abbreviation for what German name?", a: "Schutzstaffel" }
-            ]},
-            { name: "Public Support", questions: [
-                { points: 10, q: "Who gave financial support to the Nazis besides the military?", a: "Wealthy businessmen" },
-                { points: 20, q: "What was used at rallies and on radio to increase Anti-Semitism?", a: "Propaganda" },
-                { points: 30, q: "The Nazi Party was the only party allowed after the ____ Act.", a: "Enabling" },
-                { points: 40, q: "What did the Nazis use to control people's thoughts and actions?", a: "Propaganda" },
-                { points: 50, q: "Skillful use of ____ convinced many that the Nazis could save them.", a: "Propaganda" }
-            ]},
-            { name: "Concentration Camps", questions: [
-                { points: 10, q: "Prisoners at Dachau were subjected to military ____ and beatings.", a: "Drills" },
-                { points: 20, q: "Why were concentration camps built in 1933?", a: "Prisons became overcrowded with opponents" },
-                { points: 30, q: "Which camp town is specifically mentioned as the first one?", a: "Dachau" },
-                { points: 40, q: "A red triangle on a prisoner's uniform identified them as what?", a: "Political opponent" },
-                { points: 50, q: "A purple triangle identified which specific group of victims?", a: "Jehovah's Witnesses" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "German Losses", questions: [
-                { points: 10, q: "In what year did World War I start?", a: "1914" },
-                { points: 20, q: "Germany was not allowed to build up a ____ force again.", a: "Defence (or Military)" },
-                { points: 30, q: "Name the city run by the League of Nations as a free city.", a: "Danzig" },
-                { points: 40, q: "Territory known as Alsace-Lorraine was returned to which country?", a: "France" },
-                { points: 50, q: "Germany lost all her ____ in Africa and elsewhere.", a: "Colonies" }
-            ]},
-            { name: "Nazi Organization", questions: [
-                { points: 10, q: "What year was the Nazi Party considered very well organized?", a: "1932" },
-                { points: 20, q: "Hitler's title as the head of the Reichstag was ____.", a: "Chancellor" },
-                { points: 30, q: "Name a tool Nazis used to spread their message, such as posters or ____.", a: "Leaflets/Films/Radio" },
-                { points: 40, q: "What type of military group was the SA?", a: "Storm Troopers" },
-                { points: 50, q: "Nazis used ____ to persuade people Hitler had all the answers.", a: "Propaganda" }
-            ]},
-            { name: "Economy & Votes", questions: [
-                { points: 10, q: "In which year did Hitler win the largest number of votes?", a: "1933" },
-                { points: 20, q: "What did the US want from Germany after Wall Street crashed?", a: "Lent money back" },
-                { points: 30, q: "Banks and ____ closed in Germany during the Depression.", a: "Factories" },
-                { points: 40, q: "Did German big business support the Weimar democracy?", a: "No" },
-                { points: 50, q: "Inflation rose dramatically just after which major event ended?", a: "World War I" }
-            ]},
-            { name: "Fascist Features", questions: [
-                { points: 10, q: "In a fascist state, there is no freedom of speech or the ____.", a: "Press" },
-                { points: 20, q: "Fascism involves the belief in a great leader who holds all ____.", a: "Power" },
-                { points: 30, q: "What kind of police force spies on people in a fascist state?", a: "Secret police" },
-                { points: 40, q: "What was the Pink Triangle symbol used to identify?", a: "Homosexuals" },
-                { points: 50, q: "What did the brown triangle identify in concentration camps?", a: "Roma (Gypsies)" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -320,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'The Rise of Nazi Germany Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

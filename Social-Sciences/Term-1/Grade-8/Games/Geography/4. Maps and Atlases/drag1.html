@@ -13,9 +13,8 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning Hub | Geography Drag and Drop</title>
+    <title>Drag or Tap Match | Grade 8 Social Sciences Geography: Maps and Atlases</title>
     <style>
-        /* Styles maintained as per original request */
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
@@ -169,7 +168,7 @@
             border: 2px solid #d6e8ff;
             border-radius: 12px;
             padding: 1.2rem;
-            min-height: 420px;
+            min-height: 520px;
             box-shadow: 0 6px 15px rgba(0,0,0,0.05);
         }
 
@@ -191,8 +190,12 @@
             color: #004080;
             padding: 0.95rem 1rem;
             border-radius: 10px;
+            width: 100%;
+            font: inherit;
             font-weight: 600;
+            text-align: left;
             cursor: grab;
+            touch-action: manipulation;
             transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
             box-shadow: 0 2px 6px rgba(0,0,0,0.05);
         }
@@ -206,11 +209,18 @@
             opacity: 0.5;
         }
 
+        .drag-item.selected {
+            border-color: #0057a8;
+            background: #eaf4ff;
+            box-shadow: 0 0 0 3px rgba(0, 87, 168, 0.2);
+        }
+
         .drag-item.correct {
             background-color: #d4edda;
             border-color: #28a745;
             color: #155724;
             cursor: default;
+            opacity: 1;
         }
 
         .drop-zones {
@@ -226,7 +236,15 @@
             padding: 1rem;
             min-height: 90px;
             text-align: left;
+            cursor: pointer;
+            touch-action: manipulation;
             transition: all 0.2s ease;
+        }
+
+        .drop-zone:focus-visible,
+        .drag-item:focus-visible {
+            outline: 3px solid #0057a8;
+            outline-offset: 3px;
         }
 
         .drop-zone.drag-over {
@@ -336,10 +354,15 @@
             .board {
                 grid-template-columns: 1fr;
             }
+
+            .panel {
+                min-height: auto;
+            }
         }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 8" data-certificate-subject="Social Sciences Geography" data-certificate-term="Term 1" data-certificate-topic="Maps and Atlases" data-certificate-game="Maps and Atlases Drag-and-Drop Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -350,37 +373,38 @@
     </nav>
 
     <main class="game-container">
-        <h1 class="game-title">Geography: Maps and Atlases</h1>
-        <p class="game-subtitle">Test your knowledge of Latitude, Longitude, and Map Skills for Grade 8.</p>
+        <h1 class="game-title">Grade 8 Social Sciences Geography Drag or Tap Match: Maps and Atlases</h1>
+        <p class="game-subtitle">Practise atlas skills, latitude, longitude, map scales and geographical coordinates.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 8 Social Sciences Geography Term 1 revision</p>
 
         <div class="category-selection">
-            <h2>Step 1: Choose a Unit</h2>
+            <h2>Step 1: Choose a Topic</h2>
             <div class="cat-buttons" id="catButtons">
-                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Atlas Basics</button>
-                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Latitude & Longitude</button>
-                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Map Scales</button>
-                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Grid References</button>
+                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Recall</button>
+                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Interpret</button>
+                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Apply</button>
+                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Evaluate</button>
             </div>
         </div>
 
         <div id="gameArea">
             <h2 id="activeCategoryTitle">Category: None</h2>
-            <p class="instructions">Drag each blue card on the left and drop it onto the correct description on the right.</p>
+            <p class="instructions">Match each History answer with its correct question or description. Answers are randomized!</p>
 
             <div class="top-bar">
                 <div class="info-box" id="scoreBox">Score: 0</div>
                 <div class="info-box" id="remainingBox">Remaining: 0</div>
-                <div class="info-box" id="setBox">Set: 0 / 4</div>
+                <div class="info-box" id="setBox">Topic: 0 / 4</div>
             </div>
 
             <div class="board">
                 <div class="panel">
-                    <h3>Geography Terms</h3>
+                    <h3>History Answers</h3>
                     <div class="draggable-list" id="draggableList"></div>
                 </div>
 
                 <div class="panel">
-                    <h3>Correct Definitions</h3>
+                    <h3>Descriptions (Shuffled)</h3>
                     <div class="drop-zones" id="dropZones"></div>
                 </div>
             </div>
@@ -391,8 +415,8 @@
             </div>
 
             <div class="action-buttons">
-                <button class="action-btn" onclick="resetCurrentCategory()">Restart This Set</button>
-                <button class="action-btn secondary" onclick="loadNextCategory()">Next Set</button>
+                <button class="action-btn" onclick="resetCurrentCategory()">Restart Topic</button>
+                <button class="action-btn secondary" onclick="loadNextCategory()">Next Topic</button>
             </div>
         </div>
     </main>
@@ -401,88 +425,15 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const gameData = {
-            unit1: [
-                {
-                    item: "Atlas",
-                    match: "A collection of maps, tables, and charts bound in a book"
-                },
-                {
-                    item: "The Index",
-                    match: "Found at the back of the atlas; lists places in alphabetical order"
-                },
-                {
-                    item: "Grid References",
-                    match: "Provided in the index to help find specific locations using coordinates"
-                },
-                {
-                    item: "Alphabetical",
-                    match: "The specific order in which places are listed in an atlas index"
-                }
-            ],
-            unit2: [
-                {
-                    item: "Latitude",
-                    match: "Lines running West to East, measured North or South of the Equator"
-                },
-                {
-                    item: "Longitude",
-                    match: "Lines running North to South, measured East or West of the Greenwich Meridian"
-                },
-                {
-                    item: "60 Minutes",
-                    match: "The number of units each degree of latitude or longitude is divided into"
-                },
-                {
-                    item: "22° S and 35° S",
-                    match: "The approximate latitudinal location range for South Africa"
-                }
-            ],
-            unit3: [
-                {
-                    item: "Word Scale",
-                    match: "A statement like: 'One centimeter represents fifty thousand cm on the ground'"
-                },
-                {
-                    item: "Ratio Scale",
-                    match: "A numerical scale represented as 1:50 000"
-                },
-                {
-                    item: "Scale Factor",
-                    match: "The number used to multiply map measurement to find real-world distance"
-                },
-                {
-                    item: "Distance Formula",
-                    match: "Calculation: Map Measurement multiplied by the Scale Factor"
-                }
-            ],
-            unit4: [
-                {
-                    item: "Degrees (°)",
-                    match: "The primary unit of measurement for geographic coordinates"
-                },
-                {
-                    item: "Minutes (')",
-                    match: "Symbol used to represent the 60 smaller units within a degree"
-                },
-                {
-                    item: "Greenwich Meridian",
-                    match: "The 0° line of longitude used to measure East or West"
-                },
-                {
-                    item: "30° 18' S, 17° 10' E",
-                    match: "An example of a full coordinate format for a specific location"
-                }
-            ]
-        };
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="maps-atlases-data.js"></script>
+<script>
+        const gameData = window.MayGrade8Term1Content.drag;
 
-        const categoryTitles = {
-            unit1: "Introduction to Maps & Atlases",
-            unit2: "Latitude and Longitude Systems",
-            unit3: "Calculating Distance and Scale",
-            unit4: "Grid References & Coordinates"
-        };
+        const categoryTitles = window.MayGrade8Term1Content.dragTitles;
 
         const categoryOrder = ["unit1", "unit2", "unit3", "unit4"];
 
@@ -490,6 +441,8 @@
         let score = 0;
         let matchedCount = 0;
         let currentSetNumber = 1;
+        let selectedItem = null;
+        let attemptedItems = new Set();
 
         function shuffleArray(array) {
             const arr = [...array];
@@ -504,6 +457,7 @@
             currentCategoryKey = categoryKey;
             matchedCount = 0;
             score = 0;
+            attemptedItems = new Set();
 
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[categoryKey]}`;
@@ -523,21 +477,24 @@
 
             draggableList.innerHTML = "";
             dropZones.innerHTML = "";
+            selectedItem = null;
 
-            // RANDOMIZATION: Both items and matches are shuffled separately
             const shuffledItems = shuffleArray(data);
             const shuffledMatches = shuffleArray(data.map(entry => entry.match));
 
             shuffledItems.forEach(entry => {
-                const item = document.createElement('div');
+                const item = document.createElement('button');
+                item.type = 'button';
                 item.className = 'drag-item';
                 item.draggable = true;
                 item.id = `drag-${cleanId(entry.item)}`;
                 item.dataset.answer = entry.match;
                 item.textContent = entry.item;
+                item.setAttribute('aria-pressed', 'false');
 
                 item.addEventListener('dragstart', handleDragStart);
                 item.addEventListener('dragend', handleDragEnd);
+                item.addEventListener('click', handleItemSelect);
 
                 draggableList.appendChild(item);
             });
@@ -546,15 +503,20 @@
                 const zone = document.createElement('div');
                 zone.className = 'drop-zone';
                 zone.dataset.match = matchText;
+                zone.tabIndex = 0;
+                zone.setAttribute('role', 'button');
+                zone.setAttribute('aria-label', `Match with: ${matchText}`);
 
                 zone.innerHTML = `
                     <div class="drop-title">${matchText}</div>
-                    <div class="drop-desc">Drop the correct Geography term here.</div>
+                    <div class="drop-desc">Select the matching History answer.</div>
                 `;
 
                 zone.addEventListener('dragover', handleDragOver);
                 zone.addEventListener('dragleave', handleDragLeave);
                 zone.addEventListener('drop', handleDrop);
+                zone.addEventListener('click', handleZoneSelect);
+                zone.addEventListener('keydown', handleZoneKeydown);
 
                 dropZones.appendChild(zone);
             });
@@ -567,12 +529,40 @@
         }
 
         function handleDragStart(e) {
-            e.dataTransfer.setData('text/plain', e.target.id);
-            e.target.classList.add('dragging');
+            selectItem(e.currentTarget);
+            e.dataTransfer.setData('text/plain', e.currentTarget.id);
+            e.currentTarget.classList.add('dragging');
         }
 
         function handleDragEnd(e) {
-            e.target.classList.remove('dragging');
+            e.currentTarget.classList.remove('dragging');
+        }
+
+        function selectItem(item) {
+            if (!item || item.classList.contains('correct')) return;
+            if (selectedItem) {
+                selectedItem.classList.remove('selected');
+                selectedItem.setAttribute('aria-pressed', 'false');
+            }
+            selectedItem = item;
+            selectedItem.classList.add('selected');
+            selectedItem.setAttribute('aria-pressed', 'true');
+        }
+
+        function handleItemSelect(e) {
+            selectItem(e.currentTarget);
+        }
+
+        function handleZoneSelect(e) {
+            if (!selectedItem) return;
+            checkMatch(selectedItem, e.currentTarget);
+        }
+
+        function handleZoneKeydown(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                handleZoneSelect(e);
+            }
         }
 
         function handleDragOver(e) {
@@ -596,21 +586,36 @@
 
             if (!draggedItem || draggedItem.classList.contains('correct')) return;
 
+            checkMatch(draggedItem, zone);
+        }
+
+        function checkMatch(draggedItem, zone) {
+            if (zone.classList.contains('correct-zone')) return;
+
             const correctAnswer = draggedItem.dataset.answer;
             const zoneAnswer = zone.dataset.match;
+            const firstAttempt = !attemptedItems.has(draggedItem.id);
+            attemptedItems.add(draggedItem.id);
 
             if (correctAnswer === zoneAnswer) {
+                MayHubSounds.playCorrect();
                 zone.classList.remove('wrong-zone');
                 zone.classList.add('correct-zone');
 
                 draggedItem.classList.add('correct');
+                draggedItem.classList.remove('selected');
                 draggedItem.draggable = false;
+                draggedItem.disabled = true;
+                draggedItem.setAttribute('aria-pressed', 'false');
                 draggedItem.style.cursor = 'default';
 
                 zone.appendChild(draggedItem);
+                zone.tabIndex = -1;
+                zone.removeAttribute('role');
+                selectedItem = null;
 
                 matchedCount++;
-                score++;
+                if (firstAttempt) score++;
 
                 updateInfoBoxes(gameData[currentCategoryKey].length);
 
@@ -618,6 +623,7 @@
                     showCompletionMessage();
                 }
             } else {
+                MayHubSounds.playWrong();
                 zone.classList.add('wrong-zone');
                 setTimeout(() => {
                     zone.classList.remove('wrong-zone');
@@ -628,7 +634,7 @@
         function updateInfoBoxes(total) {
             document.getElementById('scoreBox').innerText = `Score: ${score}`;
             document.getElementById('remainingBox').innerText = `Remaining: ${total - matchedCount}`;
-            document.getElementById('setBox').innerText = `Unit: ${currentSetNumber} / ${categoryOrder.length}`;
+            document.getElementById('setBox').innerText = `Topic: ${currentSetNumber} / ${categoryOrder.length}`;
         }
 
         function showCompletionMessage() {
@@ -636,15 +642,25 @@
             const feedbackTitle = document.getElementById('feedbackTitle');
             const feedbackMessage = document.getElementById('feedbackMessage');
 
-            feedbackTitle.innerText = "Excellent Work!";
-            feedbackMessage.innerText = `You mastered the "${categoryTitles[currentCategoryKey]}" unit.`;
+            feedbackTitle.innerText = "History Master!";
+            feedbackMessage.innerText = `You correctly identified all terms for the "${categoryTitles[currentCategoryKey]}" topic!`;
             feedbackBox.style.display = 'block';
+            setTimeout(() => {
+                MayHubCertificates.showScored({
+                    gameTitle: 'Maps and Atlases Drag-and-Drop Challenge',
+                    category: categoryTitles[currentCategoryKey],
+                    correct: score,
+                    total: gameData[currentCategoryKey].length,
+                    onReplay: resetCurrentCategory
+                });
+            }, 700);
         }
 
         function resetCurrentCategory() {
             if (!currentCategoryKey) return;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             renderGame();
         }
@@ -668,6 +684,7 @@
             currentSetNumber = nextIndex + 1;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[nextKey]}`;

@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Fluvial Processes" data-certificate-game="Fluvial Processes Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 12 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Fluvial Processes (Chapter 7)</p>
+        <p class="game-subtitle">Explore river erosion, transport, deposition, landforms and river capture.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -163,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -172,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "River Profiles", questions: [
-                { points: 10, q: "Shows a river's length and its descent from source to mouth.", a: "Longitudinal profile" },
-                { points: 20, q: "Lowest level to which a river can flow (usually sea level).", a: "Base level" },
-                { points: 30, q: "A longitudinal profile that is smooth and concave.", a: "Graded profile" },
-                { points: 40, q: "A longitudinal profile with obstructions like waterfalls or lakes.", a: "Ungraded profile" },
-                { points: 50, q: "Obstructions on a longitudinal profile are also called _____.", a: "Temporary base levels (or knickpoints)" }
-            ]},
-            { name: "The Stages", questions: [
-                { points: 10, q: "Stage where vertical erosion dominates and valleys are V-shaped.", a: "Upper course (Source zone)" },
-                { points: 20, q: "Stage characterized by lateral erosion and meanders starting to form.", a: "Middle course (Transition zone)" },
-                { points: 30, q: "Stage where the gradient flattens out and deposition is common.", a: "Lower course (Floodplain zone)" },
-                { points: 40, q: "Course where you would typically find rapids and waterfalls.", a: "Upper course" },
-                { points: 50, q: "Course where you find oxbow lakes and deltas.", a: "Lower course" }
-            ]},
-            { name: "Superimposed", questions: [
-                { points: 10, q: "A river that develops on sediment and then erodes into older rock beneath.", a: "Superimposed drainage" },
-                { points: 20, q: "Is a superimposed river younger or older than the landscape it erodes into?", a: "Younger" },
-                { points: 30, q: "Feature created when a superimposed river cuts through a hard rock ridge.", a: "Poort (or Water gap)" },
-                { points: 40, q: "Sequence: What must happen before the older rock is exposed?", a: "The top layers of sediment must be eroded away" },
-                { points: 50, q: "True or False: A superimposed river changes its course to flow around hills.", a: "False (it maintains its course)" }
-            ]},
-            { name: "Transverse Profiles", questions: [
-                { points: 10, q: "Shows the shape of a river channel, including its width and depth.", a: "Transverse profile" },
-                { points: 20, q: "Common nickname for the transverse profile in the upper course.", a: "V-shaped valley" },
-                { points: 30, q: "Type of erosion that makes a river channel wider.", a: "Lateral erosion" },
-                { points: 40, q: "Type of erosion that makes a river channel deeper.", a: "Vertical erosion" },
-                { points: 50, q: "Reason why the lower course transverse profile has no steep sides.", a: "The valley flattens out into a floodplain" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="fluvial-processes-data.js"></script>
+<script>
+        const questionBank = window.MayGrade12Term1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const p2Cats = [
-            { name: "Longitudinal Stats", questions: [
-                { points: 10, q: "General shape of a graded longitudinal profile.", a: "Concave" },
-                { points: 20, q: "Common start point (source) of many longitudinal profiles.", a: "High ground / Mountains" },
-                { points: 30, q: "The end point of a longitudinal profile.", a: "Mouth" },
-                { points: 40, q: "Why is a graded profile called 'concave'?", a: "Because it is steep at the top and flat at the bottom" },
-                { points: 50, q: "Two examples of knickpoints on an ungraded profile.", a: "Waterfalls and Rapids" }
-            ]},
-            { name: "Antecedent Pattern", questions: [
-                { points: 10, q: "A river that maintains its course while land is being uplifted.", a: "Antecedent drainage" },
-                { points: 20, q: "Is an antecedent river younger or older than the structures it flows over?", a: "Older" },
-                { points: 30, q: "What tectonic movement causes land to rise beneath the river?", a: "Folding, faulting, or warping (Uplift)" },
-                { points: 40, q: "The river must erode _____ than the rate of uplift to keep its course.", a: "Faster" },
-                { points: 50, q: "Feature formed when an antecedent river cuts through a rising mountain.", a: "Gorge or Canyon" }
-            ]},
-            { name: "Upper Course", questions: [
-                { points: 10, q: "Primary direction of erosion in the upper course.", a: "Vertical (downwards)" },
-                { points: 20, q: "Amount of discharge (low or high) typically found at the source.", a: "Low" },
-                { points: 30, q: "Flow type common in the rocky upper course.", a: "Turbulent flow" },
-                { points: 40, q: "Channel width in the upper course (narrow or wide)?", a: "Narrow" },
-                { points: 50, q: "Velocity in the upper course is high due to the steep _____.", a: "Gradient" }
-            ]},
-            { name: "Lower Course", questions: [
-                { points: 10, q: "Primary fluvial process occurring in the lower course.", a: "Deposition" },
-                { points: 20, q: "Wide, flat area of land on either side of a lower course river.", a: "Floodplain" },
-                { points: 30, q: "Curved lake formed when a meander is cut off.", a: "Oxbow lake" },
-                { points: 40, q: "Triangular deposit at the mouth of some rivers.", a: "Delta" },
-                { points: 50, q: "Why does deposition happen in the lower course?", a: "The river loses energy/velocity due to a flat gradient" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const p3Cats = [
-            { name: "River Terminology", questions: [
-                { points: 10, q: "Force that causes a river to flow from high to low ground.", a: "Gravity" },
-                { points: 20, q: "Level representing the ultimate base level.", a: "Sea level" },
-                { points: 30, q: "A permanent lake acts as a _____ base level.", a: "Temporary" },
-                { points: 40, q: "The 'graded' state is a balance between erosion and _____.", a: "Deposition" },
-                { points: 50, q: "Nickname for a knickpoint where a river's gradient changes sharply.", a: "Waterfall" }
-            ]},
-            { name: "Drainage Logic", questions: [
-                { points: 10, q: "Does a superimposed river flow over a previously formed landscape?", a: "Yes (hidden by sediment)" },
-                { points: 20, q: "Does an antecedent river exist before the uplift happens?", a: "Yes" },
-                { points: 30, q: "Common feature shared by both superimposed and antecedent patterns.", a: "Gaps or Poorts" },
-                { points: 40, q: "Reason why superimposed rivers don't follow the 'easiest' path.", a: "They inherit their course from the sediment layer above" },
-                { points: 50, q: "Which pattern is linked specifically to active tectonic uplift?", a: "Antecedent" }
-            ]},
-            { name: "Middle Course", questions: [
-                { points: 10, q: "Main direction of erosion in the middle course.", a: "Lateral (sideways)" },
-                { points: 20, q: "Large bends or curves in a river.", a: "Meanders" },
-                { points: 30, q: "What happens to the discharge compared to the upper course?", a: "Increases (due to tributaries)" },
-                { points: 40, q: "The valley sides in the middle course are _____ compared to the source.", a: "Gentler" },
-                { points: 50, q: "Process where a river starts to form a small floodplain.", a: "Lateral planation (Lateral erosion)" }
-            ]},
-            { name: "Channel Shapes", questions: [
-                { points: 10, q: "Is the transverse profile in the lower course wide or narrow?", a: "Wide" },
-                { points: 20, q: "Where is the transverse profile deepest: Upper or Lower course?", a: "Lower (carries more discharge)" },
-                { points: 30, q: "Type of profile that shows cross-sectional shape.", a: "Transverse" },
-                { points: 40, q: "Why are upper course channels narrow?", a: "Vertical erosion cuts a narrow slot; lateral erosion is weak" },
-                { points: 50, q: "Physical form of sediment found deposited in the lower course.", a: "Alluvium / Silt" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const p4Cats = [
-            { name: "Base Levels", questions: [
-                { points: 10, q: "Ultimate base level for most rivers.", a: "The Ocean / Sea level" },
-                { points: 20, q: "What is a dam considered in terms of base levels?", a: "Temporary base level" },
-                { points: 30, q: "Effect of a waterfall on a river's longitudinal profile.", a: "Makes it ungraded / uneven" },
-                { points: 40, q: "How a river 'grades' its profile over time.", a: "Erodes high points and fills in low points" },
-                { points: 50, q: "Point on a longitudinal profile where a waterfall occurs.", a: "Knickpoint" }
-            ]},
-            { name: "River Evolution", questions: [
-                { points: 10, q: "Term for a river 'starting again' due to sea level fall (not in snippet, but relevant context for profiles).", a: "Rejuvenation (often inferred by knickpoints)" },
-                { points: 20, q: "Contrast: Is superimposed or antecedent older than the structures?", a: "Antecedent" },
-                { points: 30, q: "Contrast: Is superimposed or antecedent younger than the structures?", a: "Superimposed" },
-                { points: 40, q: "The 'buried' landscape is exposed by which process?", a: "Superimposed drainage" },
-                { points: 50, q: "The 'uplifted' landscape is cut through by which process?", a: "Antecedent drainage" }
-            ]},
-            { name: "Stage Summary", questions: [
-                { points: 10, q: "The 'Transition zone' is another name for which course?", a: "Middle course" },
-                { points: 20, q: "The 'Source zone' is another name for which course?", a: "Upper course" },
-                { points: 30, q: "The 'Floodplain zone' is another name for which course?", a: "Lower course" },
-                { points: 40, q: "Course with the highest total volume of water.", a: "Lower course" },
-                { points: 50, q: "Course where the river is most likely to flood.", a: "Lower course" }
-            ]},
-            { name: "Profile Review", questions: [
-                { points: 10, q: "Which profile looks like a graph from source to mouth?", a: "Longitudinal" },
-                { points: 20, q: "Which profile looks like a cross-section of the valley?", a: "Transverse" },
-                { points: 30, q: "Is the longitudinal profile of a young river smooth?", a: "No (it is ungraded)" },
-                { points: 40, q: "What happens to the V-shape in the middle course?", a: "It opens out / becomes U-shaped or gentle" },
-                { points: 50, q: "Why does the longitudinal profile flatten near the mouth?", a: "The river reaches base level" }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -324,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -333,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -355,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Fluvial Processes Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

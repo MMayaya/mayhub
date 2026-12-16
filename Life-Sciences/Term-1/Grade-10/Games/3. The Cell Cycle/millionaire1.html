@@ -13,36 +13,36 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 10 Life Sciences: Mitosis Quiz</title>
+    <title>May Learning Hub | Grade 10 Life Sciences: The Cell Cycle Quiz</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        
+
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 1.5rem; font-size: 1.1rem; }
 
         .game-wrapper { display: flex; max-width: 1100px; margin: 0 auto 3rem; gap: 2rem; padding: 0 20px; width: 100%; align-items: flex-start; }
-        
+
         .game-board { flex: 1; background: #fff; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.1); border-top: 6px solid #3385ff; padding: 2rem; display: flex; flex-direction: column; }
-        
+
         .lifelines { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
         .lifeline-btn { background: #002b5e; color: #fff; border: 2px solid #b3d4ff; padding: 0.8rem 1.5rem; border-radius: 30px; font-weight: bold; cursor: pointer; transition: all 0.3s; font-size: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
         .lifeline-btn:hover:not(:disabled) { background: #3385ff; transform: translateY(-2px); }
         .lifeline-btn:disabled { background: #ccc; border-color: #aaa; color: #666; cursor: not-allowed; transform: none; box-shadow: none; text-decoration: line-through; }
 
         .question-box { background: #004080; color: #fff; padding: 2rem; border-radius: 8px; font-size: 1.2rem; font-weight: bold; text-align: center; margin-bottom: 2rem; box-shadow: inset 0 0 10px rgba(0,0,0,0.3); min-height: 120px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-        
+
         .answers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
         .answer-btn { background: #f0f7ff; border: 2px solid #3385ff; color: #002b5e; padding: 1.2rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.2s; text-align: left; position: relative; overflow: hidden; }
         .answer-btn::before { content: attr(data-letter) ": "; color: #3385ff; margin-right: 0.5rem; }
         .answer-btn:hover:not(:disabled) { background: #e6f0fa; border-color: #004080; transform: scale(1.02); }
-        
+
         .answer-btn.selected { background: #ffc107; border-color: #d39e00; color: #000; }
         .answer-btn.correct { background: #28a745 !important; border-color: #1e7e34 !important; color: #fff !important; }
         .answer-btn.incorrect { background: #dc3545 !important; border-color: #bd2130 !important; color: #fff !important; }
@@ -52,7 +52,7 @@
         .ladder-step { display: flex; justify-content: space-between; padding: 0.2rem 0.6rem; color: #66a3ff; font-weight: bold; border-radius: 4px; transition: all 0.3s; font-size: 0.85rem; }
         .ladder-step.active { background: #ffc107; color: #000; transform: scale(1.05); }
         .ladder-step.passed { color: #28a745; }
-        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); } 
+        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); }
 
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endMessage { font-size: 1.8rem; color: #004080; margin-bottom: 1rem; }
@@ -60,14 +60,15 @@
 
         @media (max-width: 850px) {
             .game-wrapper { flex-direction: column; }
-            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; } 
+            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; }
             .answers-grid { grid-template-columns: 1fr; }
         }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="The Cell Cycle" data-certificate-game="The Cell Cycle Millionaire Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -79,7 +80,8 @@
 
     <header class="game-header">
         <h1 class="game-title">R1,000,000 Life Sciences Challenge</h1>
-        <p class="game-subtitle">The Cell Cycle & Mitosis (Grade 10 CAPS)</p>
+        <p class="game-subtitle">Explore interphase, mitosis, chromosome behaviour and the roles of cell division.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Life Sciences Term 1 revision</p>
     </header>
 
     <main class="game-wrapper">
@@ -115,54 +117,23 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questions = [
-            { q: "What is the longest phase of the cell cycle where the cell grows and replicates its DNA?", options: ["Prophase", "Interphase", "Telophase", "Cytokinesis"], a: 1, hint: "It includes the G1, S, and G2 phases." },
-            { q: "During which sub-phase of Interphase is DNA synthesized (copied)?", options: ["G1 phase", "G2 phase", "S phase", "Mitosis"], a: 2, hint: "The 'S' stands for Synthesis." },
-            { q: "What is the division of the nucleus called?", options: ["Mitosis", "Cytokinesis", "Interphase", "Binary Fission"], a: 0, hint: "It consists of four main stages: P, M, A, and T." },
-            { q: "What is the division of the cytoplasm into two separate cells called?", options: ["Mitosis", "Telophase", "Cytokinesis", "Anaphase"], a: 2, hint: "It happens right after telophase." },
-            { q: "One parent cell divides via mitosis to form how many daughter cells?", options: ["One", "Two", "Four", "Eight"], a: 1, hint: "The cells produced are genetically identical." },
-            { q: "Which of the following is a primary role of mitosis in multicellular organisms?", options: ["Producing gametes", "Growth and repair", "Creating genetic variation", "Storing energy"], a: 1, hint: "Think about how a cut on your skin heals." },
-            { q: "During which phase of mitosis do chromosomes line up at the center (equator) of the cell?", options: ["Prophase", "Metaphase", "Anaphase", "Telophase"], a: 1, hint: "Think 'M' for Middle." },
-            { q: "During which phase do the sister chromatids separate and move toward opposite poles?", options: ["Prophase", "Metaphase", "Anaphase", "Telophase"], a: 2, hint: "Think 'A' for Away." },
-            { q: "In which phase does the nuclear membrane reappear and two new nuclei form?", options: ["Prophase", "Metaphase", "Anaphase", "Telophase"], a: 3, hint: "It is the final stage of mitosis." },
-            { q: "What happens to the chromosome number in daughter cells after mitosis?", options: ["It is halved", "It is doubled", "It remains the same", "It becomes zero"], a: 2, hint: "If a human cell has 46 chromosomes, the daughter cells will also have 46." },
-            { q: "During Prophase, the chromatin network condenses to form visible...", options: ["Vacuoles", "Ribosomes", "Chromosomes", "Centrioles"], a: 2, hint: "These contain the genetic information." },
-            { q: "What structure joins two sister chromatids together?", options: ["Centriole", "Centromere", "Spindle fiber", "Nucleolus"], a: 1, hint: "It is the central attachment point." },
-            { q: "In animal cells, what structures help organize the spindle fibers during division?", options: ["Chloroplasts", "Cell walls", "Centrioles", "Large vacuoles"], a: 2, hint: "They are found at the poles of the cell." },
-            { q: "How does cytokinesis differ in plant cells?", options: ["A cleavage furrow forms", "The cell explodes", "A cell plate forms", "No cytokinesis occurs"], a: 2, hint: "This plate eventually becomes a new cell wall." },
-            { q: "What is the resting state of a cell that is not preparing to divide called?", options: ["G1", "S", "G2", "G0"], a: 3, hint: "The cell performs its normal functions here." },
-            { q: "Cancer is defined as...", options: ["Controlled cell division", "Uncontrolled cell division", "The death of all cells", "A viral infection only"], a: 1, hint: "It happens when DNA damage disrupts the cell cycle." },
-            { q: "A mass of cells formed by uncontrolled division is called a...", options: ["Tissue", "Organ", "Tumor", "Vessel"], a: 2, hint: "It can be benign or malignant." },
-            { q: "What do we call agents that cause cancer, such as UV rays or cigarette smoke?", options: ["Pathogens", "Carcinogens", "Antibiotics", "Hormones"], a: 1, hint: "They cause damage to the DNA." },
-            { q: "Which cancer treatment uses drugs to destroy cancer cells?", options: ["Radiotherapy", "Surgery", "Chemotherapy", "Physiotherapy"], a: 2, hint: "It often targets rapidly dividing cells." },
-            { q: "Which treatment uses high-energy rays to kill cancer cells in a specific area?", options: ["Chemotherapy", "Radiotherapy", "Antibiotics", "Hormones"], a: 1, hint: "It is similar to an X-ray but much more powerful." },
-            { q: "During which phase do spindle fibers disappear?", options: ["Prophase", "Metaphase", "Anaphase", "Telophase"], a: 3, hint: "The task of moving chromosomes is finished." },
-            { q: "The two identical 'arms' of a replicated chromosome are called...", options: ["Genes", "Sister Chromatids", "Centrioles", "Spindles"], a: 1, hint: "They are exact copies of each other." },
-            { q: "Why is it important that mitosis produces genetically identical cells?", options: ["To make different tissues", "To ensure daughter cells function exactly like the parent cell", "To create new species", "To reduce the amount of DNA"], a: 1, hint: "Your new skin cells need to act like skin cells." },
-            { q: "A human cell has 46 chromosomes. After mitosis, how many chromosomes will each daughter cell have?", options: ["23", "46", "92", "0"], a: 1, hint: "Mitosis maintains the diploid number." },
-            { q: "In which phase does the nuclear membrane disappear and the nucleolus vanish?", options: ["Prophase", "Metaphase", "Anaphase", "Telophase"], a: 0, hint: "It is the very first stage of mitosis." },
-            { q: "Which of the following is NOT a stage of mitosis?", options: ["Prophase", "Interphase", "Anaphase", "Metaphase"], a: 1, hint: "Interphase is the preparation period before mitosis starts." },
-            { q: "What is 'cleavage furrow'?", options: ["The way plant cells divide", "The pinching inward of the cell membrane in animal cells", "A type of chromosome", "A cancer treatment"], a: 1, hint: "This happens during cytokinesis in animals." },
-            { q: "Biological technology used to treat cancer includes...", options: ["Making new blood", "Chemotherapy and Radiotherapy", "Only drinking water", "Exercising"], a: 1, hint: "These are medical applications of biology." },
-            { q: "Which phase comes immediately after Metaphase?", options: ["Prophase", "Anaphase", "Telophase", "Interphase"], a: 1, hint: "Remember the order PMAT." },
-            { q: "The cell cycle consists of Interphase, Mitosis, and...", options: ["Respiration", "Digestion", "Cytokinesis", "Evolution"], a: 2, hint: "This is the final step where the one cell becomes two." }
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="cell-cycle-data.js"></script>
+<script>
+        const questions = window.MayGrade10LifeSciencesTerm1Content.millionaire;
 
-        const prizes = [
-            "R100", "R200", "R300", "R500", "R1,000",
-            "R2,000", "R3,000", "R4,000", "R5,000", "R10,000",
-            "R15,000", "R20,000", "R25,000", "R30,000", "R40,000",
-            "R50,000", "R60,000", "R70,000", "R80,000", "R100,000",
-            "R150,000", "R200,000", "R250,000", "R300,000", "R400,000",
-            "R500,000", "R600,000", "R750,000", "R850,000", "R1,000,000"
-        ];
+        const prizes = ["R100","R200","R300","R400","R500","R750","R1,000","R1,500","R2,000","R3,000","R4,000","R5,000","R7,500","R10,000","R15,000","R20,000","R30,000","R40,000","R50,000","R75,000","R100,000","R125,000","R150,000","R200,000","R250,000","R350,000","R500,000","R650,000","R800,000","R1,000,000"];
 
         let currentLevel = 0;
         let isWaiting = false;
+        let fiftyFiftyUsed = false;
+        let certificateShown = false;
 
         const ladderContainer = document.getElementById('prizeLadder');
-        for (let i = 0; i < 30; i++) {
+        for (let i = 0; i < questions.length; i++) {
             let step = document.createElement('div');
             step.className = 'ladder-step';
             step.id = `ladder-${i}`;
@@ -180,17 +151,19 @@
             document.getElementById(`ladder-${currentLevel}`).classList.add('active');
 
             const qData = questions[currentLevel];
-            document.getElementById('questionText').innerText = `Q${currentLevel + 1}: ${qData.q}`;
+            document.getElementById('questionText').innerText = qData.q;
 
             let options = [...qData.options];
             let correctText = options[qData.a];
             options.sort(() => Math.random() - 0.5);
             let correctIdx = options.indexOf(correctText);
+            document.getElementById('btn5050').disabled = fiftyFiftyUsed || options.length < 4;
 
             for (let i = 0; i < 4; i++) {
                 let btn = document.getElementById(`btn${i}`);
-                btn.innerText = options[i];
-                btn.className = 'answer-btn'; 
+                btn.innerText = options[i] || '';
+                btn.style.display = i < options.length ? '' : 'none';
+                btn.className = 'answer-btn';
                 btn.disabled = false;
                 btn.classList.remove('hidden', 'selected', 'correct', 'incorrect');
                 btn.setAttribute('data-correct', i === correctIdx);
@@ -203,7 +176,9 @@
 
             const selectedBtn = document.getElementById(`btn${selectedIndex}`);
             const isCorrect = selectedBtn.getAttribute('data-correct') === 'true';
-            
+            if (isCorrect) MayHubSounds.playCorrect();
+            else MayHubSounds.playWrong();
+
             for (let i = 0; i < 4; i++) {
                 document.getElementById(`btn${i}`).disabled = true;
             }
@@ -217,9 +192,9 @@
                     selectedBtn.classList.add('correct');
                     setTimeout(() => {
                         currentLevel++;
-                        if (currentLevel >= 30) endGame(true);
+                        if (currentLevel >= questions.length) endGame(true);
                         else loadQuestion();
-                    }, 1000); 
+                    }, 1000);
                 } else {
                     selectedBtn.classList.add('incorrect');
                     for (let i = 0; i < 4; i++) {
@@ -233,7 +208,8 @@
         }
 
         function use5050() {
-            if (isWaiting) return;
+            if (isWaiting || questions[currentLevel].options.length < 4) return;
+            fiftyFiftyUsed = true;
             document.getElementById('btn5050').disabled = true;
             let hiddenCount = 0;
             for(let i=0; i<4; i++){
@@ -248,18 +224,30 @@
         function useHint() {
             if (isWaiting) return;
             document.getElementById('btnHint').disabled = true;
-            alert("Life Sciences Teacher Hint: " + questions[currentLevel].hint);
+            alert("Hint: " + questions[currentLevel].hint);
         }
 
         function endGame(won) {
             document.getElementById('gameBoard').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             if (won) {
-                document.getElementById('endMessage').innerText = "Science Legend!";
+                document.getElementById('endMessage').innerText = "Challenge Complete!";
                 document.getElementById('endPrize').innerText = "R1,000,000";
             } else {
                 document.getElementById('endMessage').innerText = "Final Winnings:";
                 document.getElementById('endPrize').innerText = currentLevel > 0 ? prizes[currentLevel - 1] : "R0";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'The Cell Cycle Millionaire Challenge',
+                        category: 'Millionaire Quiz',
+                        correct: currentLevel,
+                        total: questions.length,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
         loadQuestion();

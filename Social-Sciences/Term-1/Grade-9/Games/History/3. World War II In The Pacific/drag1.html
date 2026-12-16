@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning Hub | Diamond Rush Drag and Drop</title>
+    <title>Drag or Tap Match | Grade 9 Social Sciences History: World War II in the Pacific</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -168,7 +168,7 @@
             border: 2px solid #d6e8ff;
             border-radius: 12px;
             padding: 1.2rem;
-            min-height: 420px;
+            min-height: 520px;
             box-shadow: 0 6px 15px rgba(0,0,0,0.05);
         }
 
@@ -190,8 +190,12 @@
             color: #004080;
             padding: 0.95rem 1rem;
             border-radius: 10px;
+            width: 100%;
+            font: inherit;
             font-weight: 600;
+            text-align: left;
             cursor: grab;
+            touch-action: manipulation;
             transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
             box-shadow: 0 2px 6px rgba(0,0,0,0.05);
         }
@@ -205,11 +209,18 @@
             opacity: 0.5;
         }
 
+        .drag-item.selected {
+            border-color: #0057a8;
+            background: #eaf4ff;
+            box-shadow: 0 0 0 3px rgba(0, 87, 168, 0.2);
+        }
+
         .drag-item.correct {
             background-color: #d4edda;
             border-color: #28a745;
             color: #155724;
             cursor: default;
+            opacity: 1;
         }
 
         .drop-zones {
@@ -225,7 +236,15 @@
             padding: 1rem;
             min-height: 90px;
             text-align: left;
+            cursor: pointer;
+            touch-action: manipulation;
             transition: all 0.2s ease;
+        }
+
+        .drop-zone:focus-visible,
+        .drag-item:focus-visible {
+            outline: 3px solid #0057a8;
+            outline-offset: 3px;
         }
 
         .drop-zone.drag-over {
@@ -335,10 +354,15 @@
             .board {
                 grid-template-columns: 1fr;
             }
+
+            .panel {
+                min-height: auto;
+            }
         }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 9" data-certificate-subject="Social Sciences History" data-certificate-term="Term 1" data-certificate-topic="World War II in the Pacific" data-certificate-game="World War II in the Pacific Drag-and-Drop Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -349,22 +373,23 @@
     </nav>
 
     <main class="game-container">
-        <h1 class="game-title">Grade 8 History: The Diamond Rush</h1>
-        <p class="game-subtitle">Match key terms from Kimberley's history to their correct descriptions.</p>
+        <h1 class="game-title">Grade 9 Social Sciences History Drag or Tap Match: World War II in the Pacific</h1>
+        <p class="game-subtitle">Explore Pearl Harbor, Japanese American incarceration, Japanese expansion and the treatment of prisoners of war.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 9 Social Sciences History Term 1 revision</p>
 
         <div class="category-selection">
             <h2>Step 1: Choose a Topic</h2>
             <div class="cat-buttons" id="catButtons">
-                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Early Discoveries</button>
-                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Claims & Disputes</button>
-                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Mining Challenges</button>
-                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Monopolies & Control</button>
+                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Recall</button>
+                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Interpret</button>
+                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Apply</button>
+                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Evaluate</button>
             </div>
         </div>
 
         <div id="gameArea">
             <h2 id="activeCategoryTitle">Category: None</h2>
-            <p class="instructions">Drag each blue term and drop it onto the randomized description box.</p>
+            <p class="instructions">Match each History answer with its correct question or description. Answers are randomized!</p>
 
             <div class="top-bar">
                 <div class="info-box" id="scoreBox">Score: 0</div>
@@ -374,12 +399,12 @@
 
             <div class="board">
                 <div class="panel">
-                    <h3>Terms to Match</h3>
+                    <h3>History Answers</h3>
                     <div class="draggable-list" id="draggableList"></div>
                 </div>
 
                 <div class="panel">
-                    <h3>Descriptions</h3>
+                    <h3>Descriptions (Shuffled)</h3>
                     <div class="drop-zones" id="dropZones"></div>
                 </div>
             </div>
@@ -390,7 +415,7 @@
             </div>
 
             <div class="action-buttons">
-                <button class="action-btn" onclick="resetCurrentCategory()">Restart Set</button>
+                <button class="action-btn" onclick="resetCurrentCategory()">Restart Topic</button>
                 <button class="action-btn secondary" onclick="loadNextCategory()">Next Topic</button>
             </div>
         </div>
@@ -400,88 +425,15 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const gameData = {
-            unit1: [
-                {
-                    item: "Hopetown (1867)",
-                    match: "Site where the first diamonds were found along the Orange and Vaal Rivers"
-                },
-                {
-                    item: "Alluvial Diggings",
-                    match: "'Wet' diggings where diamonds were found near the surface of river banks"
-                },
-                {
-                    item: "The Big Hole",
-                    match: "A dry digging site in an extinct volcano pipe, also known as the Kimberley Mine"
-                },
-                {
-                    item: "Diggers",
-                    match: "Black and white miners who hurried to find wealth as news of diamonds spread"
-                }
-            ],
-            unit2: [
-                {
-                    item: "One Person One Claim",
-                    match: "A law designed to protect small, independent diggers from wealthy buyers"
-                },
-                {
-                    item: "Land Dispute",
-                    match: "Arguments over who owned territory and had the right to collect taxes and give claims"
-                },
-                {
-                    item: "Illegal Claim Ownership",
-                    match: "A British law passed in the 1870s that banned black people from owning mining claims"
-                },
-                {
-                    item: "Griqualand West",
-                    match: "The territory where major diamond discoveries led to a rush of thousands in 1872"
-                }
-            ],
-            unit3: [
-                {
-                    item: "Collapsing Walls",
-                    match: "A danger created when diggers went deeper, causing claim boundaries to fall"
-                },
-                {
-                    item: "Amalgamation",
-                    match: "The process of joining small companies to afford the machinery needed for deep mining"
-                },
-                {
-                    item: "Economic Depression",
-                    match: "A period (1881-82) when businesses closed and small diggers were forced to sell claims"
-                },
-                {
-                    item: "Pumping Companies",
-                    match: "Businesses formed to solve the problem of water flooding the deep mine shafts"
-                }
-            ],
-            unit4: [
-                {
-                    item: "Cecil John Rhodes",
-                    match: "A businessman who formed De Beers and eventually controlled almost all mining"
-                },
-                {
-                    item: "Barney Barnato",
-                    match: "A former comedian who became the owner of the massive Kimberley Central Mining Company"
-                },
-                {
-                    item: "Closed Compounds",
-                    match: "Restricted housing for black workers used to prevent illicit diamond buying (theft)"
-                },
-                {
-                    item: "Monopoly",
-                    match: "When one company, such as De Beers, has total control over the supply and price of goods"
-                }
-            ]
-        };
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="pacific-war-data.js"></script>
+<script>
+        const gameData = window.MayGrade9Term1Content.drag;
 
-        const categoryTitles = {
-            unit1: "Early Discoveries & River Diggings",
-            unit2: "Claims, Laws & Land Ownership",
-            unit3: "Deep Mining & Economic Struggles",
-            unit4: "The Rise of Monopolies & Compounds"
-        };
+        const categoryTitles = window.MayGrade9Term1Content.dragTitles;
 
         const categoryOrder = ["unit1", "unit2", "unit3", "unit4"];
 
@@ -489,6 +441,8 @@
         let score = 0;
         let matchedCount = 0;
         let currentSetNumber = 1;
+        let selectedItem = null;
+        let attemptedItems = new Set();
 
         function shuffleArray(array) {
             const arr = [...array];
@@ -503,6 +457,7 @@
             currentCategoryKey = categoryKey;
             matchedCount = 0;
             score = 0;
+            attemptedItems = new Set();
 
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[categoryKey]}`;
@@ -522,21 +477,24 @@
 
             draggableList.innerHTML = "";
             dropZones.innerHTML = "";
+            selectedItem = null;
 
-            // Shuffling items and matches separately to ensure the 'answer' isn't predictable
             const shuffledItems = shuffleArray(data);
             const shuffledMatches = shuffleArray(data.map(entry => entry.match));
 
             shuffledItems.forEach(entry => {
-                const item = document.createElement('div');
+                const item = document.createElement('button');
+                item.type = 'button';
                 item.className = 'drag-item';
                 item.draggable = true;
                 item.id = `drag-${cleanId(entry.item)}`;
                 item.dataset.answer = entry.match;
                 item.textContent = entry.item;
+                item.setAttribute('aria-pressed', 'false');
 
                 item.addEventListener('dragstart', handleDragStart);
                 item.addEventListener('dragend', handleDragEnd);
+                item.addEventListener('click', handleItemSelect);
 
                 draggableList.appendChild(item);
             });
@@ -545,15 +503,20 @@
                 const zone = document.createElement('div');
                 zone.className = 'drop-zone';
                 zone.dataset.match = matchText;
+                zone.tabIndex = 0;
+                zone.setAttribute('role', 'button');
+                zone.setAttribute('aria-label', `Match with: ${matchText}`);
 
                 zone.innerHTML = `
                     <div class="drop-title">${matchText}</div>
-                    <div class="drop-desc">Drop the matching history term here.</div>
+                    <div class="drop-desc">Select the matching History answer.</div>
                 `;
 
                 zone.addEventListener('dragover', handleDragOver);
                 zone.addEventListener('dragleave', handleDragLeave);
                 zone.addEventListener('drop', handleDrop);
+                zone.addEventListener('click', handleZoneSelect);
+                zone.addEventListener('keydown', handleZoneKeydown);
 
                 dropZones.appendChild(zone);
             });
@@ -566,12 +529,40 @@
         }
 
         function handleDragStart(e) {
-            e.dataTransfer.setData('text/plain', e.target.id);
-            e.target.classList.add('dragging');
+            selectItem(e.currentTarget);
+            e.dataTransfer.setData('text/plain', e.currentTarget.id);
+            e.currentTarget.classList.add('dragging');
         }
 
         function handleDragEnd(e) {
-            e.target.classList.remove('dragging');
+            e.currentTarget.classList.remove('dragging');
+        }
+
+        function selectItem(item) {
+            if (!item || item.classList.contains('correct')) return;
+            if (selectedItem) {
+                selectedItem.classList.remove('selected');
+                selectedItem.setAttribute('aria-pressed', 'false');
+            }
+            selectedItem = item;
+            selectedItem.classList.add('selected');
+            selectedItem.setAttribute('aria-pressed', 'true');
+        }
+
+        function handleItemSelect(e) {
+            selectItem(e.currentTarget);
+        }
+
+        function handleZoneSelect(e) {
+            if (!selectedItem) return;
+            checkMatch(selectedItem, e.currentTarget);
+        }
+
+        function handleZoneKeydown(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                handleZoneSelect(e);
+            }
         }
 
         function handleDragOver(e) {
@@ -595,21 +586,36 @@
 
             if (!draggedItem || draggedItem.classList.contains('correct')) return;
 
+            checkMatch(draggedItem, zone);
+        }
+
+        function checkMatch(draggedItem, zone) {
+            if (zone.classList.contains('correct-zone')) return;
+
             const correctAnswer = draggedItem.dataset.answer;
             const zoneAnswer = zone.dataset.match;
+            const firstAttempt = !attemptedItems.has(draggedItem.id);
+            attemptedItems.add(draggedItem.id);
 
             if (correctAnswer === zoneAnswer) {
+                MayHubSounds.playCorrect();
                 zone.classList.remove('wrong-zone');
                 zone.classList.add('correct-zone');
 
                 draggedItem.classList.add('correct');
+                draggedItem.classList.remove('selected');
                 draggedItem.draggable = false;
+                draggedItem.disabled = true;
+                draggedItem.setAttribute('aria-pressed', 'false');
                 draggedItem.style.cursor = 'default';
 
                 zone.appendChild(draggedItem);
+                zone.tabIndex = -1;
+                zone.removeAttribute('role');
+                selectedItem = null;
 
                 matchedCount++;
-                score++;
+                if (firstAttempt) score++;
 
                 updateInfoBoxes(gameData[currentCategoryKey].length);
 
@@ -617,6 +623,7 @@
                     showCompletionMessage();
                 }
             } else {
+                MayHubSounds.playWrong();
                 zone.classList.add('wrong-zone');
                 setTimeout(() => {
                     zone.classList.remove('wrong-zone');
@@ -627,7 +634,7 @@
         function updateInfoBoxes(total) {
             document.getElementById('scoreBox').innerText = `Score: ${score}`;
             document.getElementById('remainingBox').innerText = `Remaining: ${total - matchedCount}`;
-            document.getElementById('setBox').innerText = `Set: ${currentSetNumber} / ${categoryOrder.length}`;
+            document.getElementById('setBox').innerText = `Topic: ${currentSetNumber} / ${categoryOrder.length}`;
         }
 
         function showCompletionMessage() {
@@ -636,14 +643,24 @@
             const feedbackMessage = document.getElementById('feedbackMessage');
 
             feedbackTitle.innerText = "History Master!";
-            feedbackMessage.innerText = `Great work! You finished the "${categoryTitles[currentCategoryKey]}" topic. Ready for the exam?`;
+            feedbackMessage.innerText = `You correctly identified all terms for the "${categoryTitles[currentCategoryKey]}" topic!`;
             feedbackBox.style.display = 'block';
+            setTimeout(() => {
+                MayHubCertificates.showScored({
+                    gameTitle: 'World War II in the Pacific Drag-and-Drop Challenge',
+                    category: categoryTitles[currentCategoryKey],
+                    correct: score,
+                    total: gameData[currentCategoryKey].length,
+                    onReplay: resetCurrentCategory
+                });
+            }, 700);
         }
 
         function resetCurrentCategory() {
             if (!currentCategoryKey) return;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             renderGame();
         }
@@ -667,6 +684,7 @@
             currentSetNumber = nextIndex + 1;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[nextKey]}`;

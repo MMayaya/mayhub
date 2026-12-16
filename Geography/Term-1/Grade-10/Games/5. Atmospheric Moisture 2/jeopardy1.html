@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Atmospheric Moisture 2" data-certificate-game="Atmospheric Moisture 2 Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,7 +116,8 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 10 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Atmospheric Moisture (Types of Precipitation)</p>
+        <p class="game-subtitle">Explore forms of precipitation and the formation of convectional, relief and frontal rainfall.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">80 unique questions covering types of rain and solid/liquid precipitation!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,131 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Precip Basics", questions: [
-                { points: 10, q: "Define precipitation as per the document.", a: "The falling of water or ice from a cloud to the ground." },
-                { points: 20, q: "Precipitation occurs in two broad physical forms. Name them.", a: "Liquid and Solid" },
-                { points: 30, q: "If the dew point is above 0°C, what form of precipitation typically results?", a: "Liquid (raindrops and dew)" },
-                { points: 40, q: "Name a solid form of precipitation that forms directly from vapour.", a: "Snow (or Frost)" },
-                { points: 50, q: "True or False: Clouds can consist of both liquid water and ice particles.", a: "True (where temperatures are below freezing)" }
-            ]},
-            { name: "Ice & Snow", questions: [
-                { points: 10, q: "What solid precipitation is formed from frozen raindrops?", a: "Hail" },
-                { points: 20, q: "What are combined minute ice crystals called?", a: "A snowflake" },
-                { points: 30, q: "How many degrees Celsius must the dew point be below for snow to form?", a: "0 degrees Celsius" },
-                { points: 40, q: "What causes a snowflake to finally fall to the ground?", a: "It gets too heavy for the up draught" },
-                { points: 50, q: "Describe the first step in hail formation within a cloud.", a: "Rising air currents carry raindrops higher into the cloud" }
-            ]},
-            { name: "Surface Moisture", questions: [
-                { points: 10, q: "In which season does dew typically occur?", a: "Summer" },
-                { points: 20, q: "In which season does frost typically occur?", a: "Winter" },
-                { points: 30, q: "What is the term for a severe frost that freezes the sap of plants?", a: "Black frost" },
-                { points: 40, q: "Is the dew point above or below 0°C during dew formation?", a: "Above 0°C" },
-                { points: 50, q: "Where does frost form according to the text?", a: "On the Earth's surface and objects on the ground" }
-            ]},
-            { name: "Rain Types", questions: [
-                { points: 10, q: "What is the specific name for rain caused by mountains?", a: "Relief rain (or Orographic precipitation)" },
-                { points: 20, q: "Which type of rain is common on the South African plateau in summer?", a: "Convection rain" },
-                { points: 30, q: "What type of rain occurs in the Western Cape during winter?", a: "Frontal rain" },
-                { points: 40, q: "What is the dry side of a mountain called?", a: "The rain shadow (or Leeward side)" },
-                { points: 50, q: "What type of clouds are associated with convection rain and thunderstorms?", a: "Cumulonimbus clouds" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="atmospheric-moisture-2-data.js"></script>
+<script>
+        const questionBank = window.MayGrade10Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "Definitions", questions: [
-                { points: 10, q: "According to the chapter, what is falling water or ice called?", a: "Precipitation" },
-                { points: 20, q: "What is liquid vapour condensation on surface objects called?", a: "Dew" },
-                { points: 30, q: "What determines if precipitation will be liquid or solid?", a: "The dew point temperature (above or below 0°C)" },
-                { points: 40, q: "What is the name for ice crystals that fall when they become too heavy?", a: "Snowflakes" },
-                { points: 50, q: "What happens to the temperature of rising air for rain to form?", a: "It must cool to the dew point" }
-            ]},
-            { name: "The Ice Cycle", questions: [
-                { points: 10, q: "What process allows a hailstone to grow larger layers?", a: "Being carried upwards again by air currents" },
-                { points: 20, q: "What forms on a frozen raindrop as it falls before being pushed back up?", a: "A layer of dew" },
-                { points: 30, q: "At what temperature does a raindrop freeze in a cloud?", a: "Below 0°C" },
-                { points: 40, q: "True or False: Hail requires rising air currents to form.", a: "True" },
-                { points: 50, q: "What is the specific term for raindrops that have frozen?", a: "Hail" }
-            ]},
-            { name: "Plant Impacts", questions: [
-                { points: 10, q: "Which form of surface moisture is generally good for plants?", a: "Dew" },
-                { points: 20, q: "Which form of surface moisture can cause damage to plants in winter?", a: "Frost" },
-                { points: 30, q: "When does 'black frost' occur specifically?", a: "When the dew point is well below freezing" },
-                { points: 40, q: "What part of the plant freezes during a black frost?", a: "The sap" },
-                { points: 50, q: "Contrast the dew point of dew vs frost.", a: "Dew point is above 0°C for dew, below 0°C for frost" }
-            ]},
-            { name: "SA Patterns", questions: [
-                { points: 10, q: "In which SA province is relief rain common in the Drakensberg?", a: "KwaZulu-Natal" },
-                { points: 20, q: "What time of day do convection thunderstorms usually occur?", a: "Late afternoon" },
-                { points: 30, q: "Frontal rain occurs when warm air rises over what?", a: "Cold air (at a front)" },
-                { points: 40, q: "What is the side of the mountain facing the sea called?", a: "The windward side" },
-                { points: 50, q: "What happens to heated air in the convection process?", a: "It expands, rises, and cools" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "Water States", questions: [
-                { points: 10, q: "Name a liquid form of precipitation mentioned in Chapter 5.", a: "Raindrops (or Dew)" },
-                { points: 20, q: "Name two solid forms of precipitation formed when dew point is below 0°C.", a: "Snow and Frost" },
-                { points: 30, q: "What must happen to water vapour for dew to form?", a: "It must condense into small droplets on a surface" },
-                { points: 40, q: "How are solid forms of precipitation defined in terms of origin?", a: "Formed from frozen raindrops or vapour condensing straight to ice" },
-                { points: 50, q: "At what specific point does rain finally occur in any mechanism?", a: "When air cools to the dew point temperature" }
-            ]},
-            { name: "Snow & Hail", questions: [
-                { points: 10, q: "What is the core of a hailstone before it grows?", a: "A raindrop" },
-                { points: 20, q: "How many times can the hail-forming process continue?", a: "Many times (until it falls to the ground)" },
-                { points: 30, q: "Snow is vapour changing into what minute structures?", a: "Ice crystals" },
-                { points: 40, q: "True or False: Snow forms from frozen raindrops.", a: "False (vapour to crystals)" },
-                { points: 50, q: "What is the force that opposes the up draught to bring snow down?", a: "Gravity/Weight (getting heavier)" }
-            ]},
-            { name: "Winter vs Summer", questions: [
-                { points: 10, q: "Which rainfall type is a winter feature of the Western Cape?", a: "Frontal rain" },
-                { points: 20, q: "Which rainfall type is a summer feature of the plateau?", a: "Convection rain" },
-                { points: 30, q: "Does frost occur in summer or winter?", a: "Winter" },
-                { points: 40, q: "Which mechanism heats the land to start convection?", a: "The Sun" },
-                { points: 50, q: "When does the sap of plants freeze?", a: "During a black frost" }
-            ]},
-            { name: "Fronts & Mountains", questions: [
-                { points: 10, q: "What is the 'dry side' of the mountain also called?", a: "Leeward side" },
-                { points: 20, q: "Where does it rain heavily during the frontal mechanism?", a: "Along the front" },
-                { points: 30, q: "What causes air to rise in the relief rain process?", a: "It is forced up the windward side of a mountain" },
-                { points: 40, q: "What region of SA is used as an example for relief rain?", a: "The Drakensberg region" },
-                { points: 50, q: "Explain why the leeward side remains dry.", a: "Air has lost its moisture on the windward side (Rain shadow)" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "Atmosphere Drops", questions: [
-                { points: 10, q: "Falling ice from a cloud is a form of what?", a: "Precipitation" },
-                { points: 20, q: "What temperature boundary is critical for liquid vs solid forms?", a: "0 degrees Celsius" },
-                { points: 30, q: "Condensation on windows is an example of what?", a: "Dew (if above freezing) or Frost (if below)" },
-                { points: 40, q: "What determines the different types of rain according to the text?", a: "What caused the air to rise" },
-                { points: 50, q: "True or False: Dew only forms in the clouds.", a: "False (forms on the surface/objects)" }
-            ]},
-            { name: "Solid Water", questions: [
-                { points: 10, q: "Ice crystals combined form a _______.", a: "Snowflake" },
-                { points: 20, q: "Raindrops that freeze are called _______.", a: "Hail" },
-                { points: 30, q: "Vapour condensing straight into ice is called _______ or _______.", a: "Snow or Frost" },
-                { points: 40, q: "What is the role of air currents in hail formation?", a: "Carrying drops to freezing levels and keeping stones aloft" },
-                { points: 50, q: "If the dew point is below 0°C, will you see dew or frost?", a: "Frost" }
-            ]},
-            { name: "Frosty Facts", questions: [
-                { points: 10, q: "True or False: Dew is bad for plants.", a: "False (it is good for them)" },
-                { points: 20, q: "What is the most dangerous type of frost for a farmer's crop?", a: "Black frost" },
-                { points: 30, q: "Why is black frost called 'black'?", a: "Because it kills the plant from the inside (sap freezes)" },
-                { points: 40, q: "At what time of year would you expect to see dew in SA?", a: "Summer" },
-                { points: 50, q: "At what time of year would you expect to see frost in SA?", a: "Winter" }
-            ]},
-            { name: "Provincial Rain", questions: [
-                { points: 10, q: "Which province features Frontal rain in winter?", a: "Western Cape" },
-                { points: 20, q: "Which region features Convection rain in summer?", a: "The Plateau region" },
-                { points: 30, q: "Which province features Relief rain in the Drakensberg?", a: "KwaZulu-Natal" },
-                { points: 40, q: "Describe the air on the leeward side of the mountain.", a: "Dry air / Rain shadow" },
-                { points: 50, q: "Which rainfall type is associated with 'warm air forced over cold air'?", a: "Frontal rain" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -320,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Atmospheric Moisture 2 Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

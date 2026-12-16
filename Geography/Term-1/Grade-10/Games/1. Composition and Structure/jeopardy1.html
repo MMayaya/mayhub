@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Composition and Structure of the Atmosphere" data-certificate-game="Composition and Structure of the Atmosphere Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,7 +116,8 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 10 Geography Jeopardy</h1>
-        <p class="game-subtitle">The Atmosphere: Structure, Heating & Moisture</p>
+        <p class="game-subtitle">Explore atmospheric layers, gases, ozone and the atmosphere’s role in supporting life.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">Covering Composition, Heating, Moisture, and Synoptic Maps!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,131 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Atmosphere Structure", questions: [
-                { points: 10, q: "In which layer of the atmosphere does all weather occur?", a: "Troposphere" },
-                { points: 20, q: "Name the layer of the atmosphere where the ozone layer is found.", a: "Stratosphere" },
-                { points: 30, q: "What is the name of the boundary that separates the Troposphere and the Stratosphere?", a: "Tropopause" },
-                { points: 40, q: "Does the temperature increase or decrease with height in the Mesosphere?", a: "Decreases" },
-                { points: 50, q: "Which layer is responsible for absorbing the Sun's X-rays and ultraviolet rays?", a: "Thermosphere" }
-            ]},
-            { name: "Heating Processes", questions: [
-                { points: 10, q: "What is the process called where the Earth's surface absorbs solar energy and heats the air above it?", a: "Conduction" },
-                { points: 20, q: "What is the primary source of heat for the Earth's atmosphere?", a: "The Sun" },
-                { points: 30, q: "Which gas is the most abundant in our atmosphere?", a: "Nitrogen" },
-                { points: 40, q: "Define the 'Greenhouse Effect'.", a: "The process where certain gases trap heat in the atmosphere to keep Earth warm." },
-                { points: 50, q: "Name one factor that affects the amount of solar radiation received at the Earth's surface.", a: "Latitude (or Season/Cloud cover)" }
-            ]},
-            { name: "Ozone Layer", questions: [
-                { points: 10, q: "Ozone is a gas made up of how many molecules of oxygen?", a: "Three (O3)" },
-                { points: 20, q: "Why is the ozone layer important for life on Earth?", a: "It absorbs harmful ultraviolet (UV) radiation." },
-                { points: 30, q: "What chemicals are primarily responsible for destroying the ozone layer?", a: "Chlorofluorocarbons (CFCs)" },
-                { points: 40, q: "Name one household item that previously used CFCs.", a: "Aerosol sprays (or Refrigerants/Air cons)" },
-                { points: 50, q: "What international protocol was adopted to phase out the use of CFCs?", a: "Montreal Protocol" }
-            ]},
-            { name: "General Knowledge", questions: [
-                { points: 10, q: "True or False: The atmosphere consists only of Oxygen and Nitrogen.", a: "False (contains other gases like CO2, Argon, etc.)" },
-                { points: 20, q: "What do we call the layer of air surrounding the Earth?", a: "Atmosphere" },
-                { points: 30, q: "Name the highest layer of the atmosphere listed in the diagram.", a: "Exosphere (or Thermosphere)" },
-                { points: 40, q: "Which gas in the atmosphere is essential for human respiration?", a: "Oxygen" },
-                { points: 50, q: "At what height range is the Stratosphere found?", a: "10-12 km to 50 km" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="atmosphere-structure-data.js"></script>
+<script>
+        const questionBank = window.MayGrade10Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "Ozone Depletion", questions: [
-                { points: 10, q: "When CFCs split ozone molecules, they break O3 into O2 and what?", a: "O (Single oxygen atom)" },
-                { points: 20, q: "Identify one medical effect of increased UV radiation on humans.", a: "Skin cancer (or Eye cataracts)" },
-                { points: 30, q: "How does ozone depletion affect the marine food chain?", a: "Reduces production of phytoplankton" },
-                { points: 40, q: "Which atmospheric layer receives more UV radiation due to ozone depletion?", a: "Troposphere" },
-                { points: 50, q: "Name one way individuals can help reduce ozone depletion.", a: "Recycle old refrigerants (or use public transport)" }
-            ]},
-            { name: "Global Warming", questions: [
-                { points: 10, q: "What is the term for the long-term increase in Earth's average temperature?", a: "Global Warming" },
-                { points: 20, q: "Name a human activity that contributes to the increase of greenhouse gases.", a: "Burning fossil fuels (or Deforestation/Industries)" },
-                { points: 30, q: "How does deforestation lead to an increase in Global Warming?", a: "Trees absorb CO2; fewer trees means more CO2 stays in the air." },
-                { points: 40, q: "Which gas is considered the main contributor to the enhanced greenhouse effect?", a: "Carbon Dioxide (CO2)" },
-                { points: 50, q: "What is the difference between the 'Natural' and 'Enhanced' Greenhouse Effect?", a: "Natural keeps Earth habitable; Enhanced is caused by human activity leading to overheating." }
-            ]},
-            { name: "Atmospheric Moisture", questions: [
-                { points: 10, q: "What is the name for water in its gaseous form in the atmosphere?", a: "Water vapour" },
-                { points: 20, q: "Which form of moisture is necessary for the production of rain?", a: "Water vapour" },
-                { points: 30, q: "Name one type of precipitation.", a: "Rain (or Snow/Hail/Sleet)" },
-                { points: 40, q: "What process turns water vapour into liquid water droplets to form clouds?", a: "Condensation" },
-                { points: 50, q: "Where does the energy come from to evaporate water into the atmosphere?", a: "The Sun" }
-            ]},
-            { name: "Synoptic Maps", questions: [
-                { points: 10, q: "What is the name of the map that shows weather conditions over a large area at a specific time?", a: "Synoptic Weather Map" },
-                { points: 20, q: "On a synoptic map, what do we call the lines that join places of equal atmospheric pressure?", a: "Isobars" },
-                { points: 30, q: "What does an 'H' symbol represent on a synoptic weather map?", a: "High-pressure system" },
-                { points: 40, q: "What does an 'L' symbol represent on a synoptic weather map?", a: "Low-pressure system" },
-                { points: 50, q: "If isobars are very close together on a map, what does this indicate about the wind speed?", a: "Wind speed is high/strong winds" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "Layers & Pauses", questions: [
-                { points: 10, q: "What is the upper limit of the Stratosphere called?", a: "Stratopause" },
-                { points: 20, q: "In which layer do commercial airplanes usually fly to avoid weather?", a: "Stratosphere" },
-                { points: 30, q: "What is the temperature change in the Troposphere as altitude increases?", a: "It decreases" },
-                { points: 40, q: "Which layer is the coldest part of the Earth's atmosphere?", a: "Mesosphere" },
-                { points: 50, q: "The 'Ionosphere' is found within which broader atmospheric layer?", a: "Thermosphere" }
-            ]},
-            { name: "Atmosphere Gases", questions: [
-                { points: 10, q: "What percentage of the atmosphere is made up of Nitrogen?", a: "78%" },
-                { points: 20, q: "What percentage of the atmosphere is made up of Oxygen?", a: "21%" },
-                { points: 30, q: "Which minor gas is vital for photosynthesis in plants?", a: "Carbon Dioxide" },
-                { points: 40, q: "Name a 'variable gas' whose concentration changes from place to place.", a: "Water vapour" },
-                { points: 50, q: "Why are aerosols (like dust and smoke) important in the atmosphere?", a: "They act as cooling agents or nuclei for condensation." }
-            ]},
-            { name: "Heating & Energy", questions: [
-                { points: 10, q: "What is 'Insolation'?", a: "Incoming Solar Radiation" },
-                { points: 20, q: "What do we call the heat energy that is radiated back from the Earth into the atmosphere?", a: "Terrestrial radiation" },
-                { points: 30, q: "Does land or water heat up faster during the day?", a: "Land" },
-                { points: 40, q: "How does cloud cover affect the temperature during the day?", a: "It lowers the temperature by reflecting sunlight." },
-                { points: 50, q: "What is the term for the percentage of solar radiation reflected back into space by a surface?", a: "Albedo" }
-            ]},
-            { name: "Weather Elements", questions: [
-                { points: 10, q: "Which instrument is used to measure air pressure?", a: "Barometer" },
-                { points: 20, q: "What unit is typically used to measure atmospheric pressure on a weather map?", a: "Hectopascals (hPa) or Millibars" },
-                { points: 30, q: "Which instrument is used to measure wind speed?", a: "Anemometer" },
-                { points: 40, q: "Name the instrument used to measure humidity.", a: "Hygrometer" },
-                { points: 50, q: "In which direction does air move: from High pressure to Low, or Low to High?", a: "High pressure to Low pressure" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "Environmental Issues", questions: [
-                { points: 10, q: "Name one strategy to reduce the impact of Global Warming.", a: "Use of renewable energy (or planting trees/reducing emissions)" },
-                { points: 20, q: "What is 'Ozone' chemically denoted as?", a: "O3" },
-                { points: 30, q: "Why is the troposphere's temperature decrease important for weather?", a: "It allows for convection and cloud formation." },
-                { points: 40, q: "How does industrialization lead to the destruction of the ozone layer?", a: "Release of harmful chemicals like CFCs and Halons." },
-                { points: 50, q: "What is the relationship between the Greenhouse Effect and Global Warming?", a: "The greenhouse effect is the process; global warming is the result of that process being too strong." }
-            ]},
-            { name: "Structure & Limits", questions: [
-                { points: 10, q: "What is the upper limit of the Mesosphere called?", a: "Mesopause" },
-                { points: 20, q: "Where is the 'Thermopause' located?", a: "At the top of the Thermosphere" },
-                { points: 30, q: "True or False: The Exosphere is the outermost layer of the atmosphere.", a: "True" },
-                { points: 40, q: "Which layer contains the most mass of the atmosphere?", a: "Troposphere" },
-                { points: 50, q: "Why does the temperature increase in the Stratosphere?", a: "Because the ozone layer absorbs UV radiation, which generates heat." }
-            ]},
-            { name: "Map Interpretation", questions: [
-                { points: 10, q: "What weather feature is shown by a line with blue triangles on a synoptic map?", a: "Cold front" },
-                { points: 20, q: "What weather feature is shown by a line with red semi-circles?", a: "Warm front" },
-                { points: 30, q: "If a station model on a map is completely shaded, what is the cloud cover?", a: "8/8 (Overcast)" },
-                { points: 40, q: "What do 'Wind Barbs' indicate on a synoptic map?", a: "Wind direction and speed" },
-                { points: 50, q: "South African synoptic maps often show a 'Coastal Low'. In which direction does it typically move?", a: "Eastwards/Along the coast" }
-            ]},
-            { name: "Earth's Shield", questions: [
-                { points: 10, q: "What would happen to Earth's temperature without the natural greenhouse effect?", a: "It would be too cold for life (approx -18°C)." },
-                { points: 20, q: "Which gas acts as a shield against UV rays in the Stratosphere?", a: "Ozone" },
-                { points: 30, q: "Name the process where plants use CO2 to make food, helping regulate the atmosphere.", a: "Photosynthesis" },
-                { points: 40, q: "Why is the atmosphere important for meteoroids?", a: "Most burn up in the atmosphere (specifically the Mesosphere) before hitting Earth." },
-                { points: 50, q: "How does the atmosphere enable sound to travel?", a: "It provides a medium (air molecules) for sound waves to move through." }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -320,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Composition and Structure of the Atmosphere Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

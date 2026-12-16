@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning Hub | Grade 11 Geography: Droughts & Desertification</title>
+    <title>Drag or Tap Match | Grade 11 Geography: Drought and Desertification</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -190,8 +190,12 @@
             color: #004080;
             padding: 0.95rem 1rem;
             border-radius: 10px;
+            width: 100%;
+            font: inherit;
             font-weight: 600;
+            text-align: left;
             cursor: grab;
+            touch-action: manipulation;
             transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
             box-shadow: 0 2px 6px rgba(0,0,0,0.05);
         }
@@ -205,11 +209,18 @@
             opacity: 0.5;
         }
 
+        .drag-item.selected {
+            border-color: #0057a8;
+            background: #eaf4ff;
+            box-shadow: 0 0 0 3px rgba(0, 87, 168, 0.2);
+        }
+
         .drag-item.correct {
             background-color: #d4edda;
             border-color: #28a745;
             color: #155724;
             cursor: default;
+            opacity: 1;
         }
 
         .drop-zones {
@@ -225,7 +236,15 @@
             padding: 1rem;
             min-height: 90px;
             text-align: left;
+            cursor: pointer;
+            touch-action: manipulation;
             transition: all 0.2s ease;
+        }
+
+        .drop-zone:focus-visible,
+        .drag-item:focus-visible {
+            outline: 3px solid #0057a8;
+            outline-offset: 3px;
         }
 
         .drop-zone.drag-over {
@@ -335,10 +354,15 @@
             .board {
                 grid-template-columns: 1fr;
             }
+
+            .panel {
+                min-height: auto;
+            }
         }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Drought and Desertification" data-certificate-game="Drought and Desertification Drag-and-Drop Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -349,22 +373,23 @@
     </nav>
 
     <main class="game-container">
-        <h1 class="game-title">Geography: Droughts & Desertification</h1>
-        <p class="game-subtitle">Explore the environmental challenges facing Africa and learn how to manage them.</p>
+        <h1 class="game-title">Grade 11 Geography Drag or Tap Match: Drought and Desertification</h1>
+        <p class="game-subtitle">Explore drought, land degradation, their impacts and practical management strategies.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Geography Term 1 revision</p>
 
         <div class="category-selection">
             <h2>Step 1: Choose a Topic</h2>
             <div class="cat-buttons" id="catButtons">
-                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Definitions & Causes</button>
-                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Environmental Impacts</button>
-                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Socio-Economic Impacts</button>
-                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Management Strategies</button>
+                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Recall</button>
+                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Interpret</button>
+                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Apply</button>
+                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Evaluate</button>
             </div>
         </div>
 
         <div id="gameArea">
             <h2 id="activeCategoryTitle">Category: None</h2>
-            <p class="instructions">Drag each Geography term and drop it into its matching description. Answers are randomized!</p>
+            <p class="instructions">Match each History answer with its correct question or description. Answers are randomized!</p>
 
             <div class="top-bar">
                 <div class="info-box" id="scoreBox">Score: 0</div>
@@ -374,7 +399,7 @@
 
             <div class="board">
                 <div class="panel">
-                    <h3>Geography Terms</h3>
+                    <h3>History Answers</h3>
                     <div class="draggable-list" id="draggableList"></div>
                 </div>
 
@@ -400,104 +425,15 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const gameData = {
-            unit1: [
-                {
-                    item: "Drought",
-                    match: "A prolonged period of abnormally low rainfall leading to water shortages"
-                },
-                {
-                    item: "Desertification",
-                    match: "The process by which fertile land becomes desert due to human or natural factors"
-                },
-                {
-                    item: "El Niño",
-                    match: "A climate variability phenomenon that can significantly reduce rainfall in Africa"
-                },
-                {
-                    item: "Overgrazing",
-                    match: "A human cause where livestock remove too much vegetation, exposing soil to erosion"
-                },
-                {
-                    item: "Deforestation",
-                    match: "Removing trees, which reduces water retention in the soil and contributes to aridity"
-                }
-            ],
-            unit2: [
-                {
-                    item: "Soil Degradation",
-                    match: "The loss of soil quality and nutrients, making land unsuitable for farming"
-                },
-                {
-                    item: "Loss of Biodiversity",
-                    match: "The death of various plant and animal species as their habitats dry up"
-                },
-                {
-                    item: "Sahel Region",
-                    match: "A semi-arid area in Africa highly vulnerable to expanding desertification"
-                },
-                {
-                    item: "Aquifer Depletion",
-                    match: "The drying up of underground water sources due to high evaporation and lack of rain"
-                },
-                {
-                    item: "Contour Plowing",
-                    match: "A farming technique used to prevent soil erosion by following the land's shape"
-                }
-            ],
-            unit3: [
-                {
-                    item: "Food Insecurity",
-                    match: "Shortages of crops and livestock leading to malnutrition and hunger"
-                },
-                {
-                    item: "Rural-Urban Migration",
-                    match: "The movement of people to cities as they lose their farming livelihoods"
-                },
-                {
-                    item: "Hydropower Reduction",
-                    match: "Decreased electricity generation due to low water levels in dams like Kariba"
-                },
-                {
-                    item: "Waterborne Diseases",
-                    match: "Health risks like Cholera that increase when people use contaminated water sources"
-                },
-                {
-                    item: "Conflict over Resources",
-                    match: "Competition and tension between communities for remaining fertile grazing land"
-                }
-            ],
-            unit4: [
-                {
-                    item: "UNCCD",
-                    match: "A global international agreement focused on combating desertification"
-                },
-                {
-                    item: "Afforestation",
-                    match: "A regional strategy involving large-scale planting of trees to restore ecosystems"
-                },
-                {
-                    item: "Water Harvesting",
-                    match: "Local collection of rainwater in tanks or ponds for domestic and agricultural use"
-                },
-                {
-                    item: "Crop Rotation",
-                    match: "Sustainable farming practice of alternating crops to maintain soil health"
-                },
-                {
-                    item: "China's Green Wall",
-                    match: "A famous large-scale project to reduce desertification through massive tree planting"
-                }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="drought-desertification-data.js"></script>
+<script>
+        const gameData = window.MayGrade11Term1Content.drag;
 
-        const categoryTitles = {
-            unit1: "Definitions & Causes",
-            unit2: "Environmental & Regional Impact",
-            unit3: "Socio-Economic Consequences",
-            unit4: "Global & Local Management"
-        };
+        const categoryTitles = window.MayGrade11Term1Content.dragTitles;
 
         const categoryOrder = ["unit1", "unit2", "unit3", "unit4"];
 
@@ -505,6 +441,8 @@
         let score = 0;
         let matchedCount = 0;
         let currentSetNumber = 1;
+        let selectedItem = null;
+        let attemptedItems = new Set();
 
         function shuffleArray(array) {
             const arr = [...array];
@@ -519,6 +457,7 @@
             currentCategoryKey = categoryKey;
             matchedCount = 0;
             score = 0;
+            attemptedItems = new Set();
 
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[categoryKey]}`;
@@ -538,20 +477,24 @@
 
             draggableList.innerHTML = "";
             dropZones.innerHTML = "";
+            selectedItem = null;
 
             const shuffledItems = shuffleArray(data);
             const shuffledMatches = shuffleArray(data.map(entry => entry.match));
 
             shuffledItems.forEach(entry => {
-                const item = document.createElement('div');
+                const item = document.createElement('button');
+                item.type = 'button';
                 item.className = 'drag-item';
                 item.draggable = true;
                 item.id = `drag-${cleanId(entry.item)}`;
                 item.dataset.answer = entry.match;
                 item.textContent = entry.item;
+                item.setAttribute('aria-pressed', 'false');
 
                 item.addEventListener('dragstart', handleDragStart);
                 item.addEventListener('dragend', handleDragEnd);
+                item.addEventListener('click', handleItemSelect);
 
                 draggableList.appendChild(item);
             });
@@ -560,15 +503,20 @@
                 const zone = document.createElement('div');
                 zone.className = 'drop-zone';
                 zone.dataset.match = matchText;
+                zone.tabIndex = 0;
+                zone.setAttribute('role', 'button');
+                zone.setAttribute('aria-label', `Match with: ${matchText}`);
 
                 zone.innerHTML = `
                     <div class="drop-title">${matchText}</div>
-                    <div class="drop-desc">Drop the matching term here.</div>
+                    <div class="drop-desc">Select the matching History answer.</div>
                 `;
 
                 zone.addEventListener('dragover', handleDragOver);
                 zone.addEventListener('dragleave', handleDragLeave);
                 zone.addEventListener('drop', handleDrop);
+                zone.addEventListener('click', handleZoneSelect);
+                zone.addEventListener('keydown', handleZoneKeydown);
 
                 dropZones.appendChild(zone);
             });
@@ -581,12 +529,40 @@
         }
 
         function handleDragStart(e) {
-            e.dataTransfer.setData('text/plain', e.target.id);
-            e.target.classList.add('dragging');
+            selectItem(e.currentTarget);
+            e.dataTransfer.setData('text/plain', e.currentTarget.id);
+            e.currentTarget.classList.add('dragging');
         }
 
         function handleDragEnd(e) {
-            e.target.classList.remove('dragging');
+            e.currentTarget.classList.remove('dragging');
+        }
+
+        function selectItem(item) {
+            if (!item || item.classList.contains('correct')) return;
+            if (selectedItem) {
+                selectedItem.classList.remove('selected');
+                selectedItem.setAttribute('aria-pressed', 'false');
+            }
+            selectedItem = item;
+            selectedItem.classList.add('selected');
+            selectedItem.setAttribute('aria-pressed', 'true');
+        }
+
+        function handleItemSelect(e) {
+            selectItem(e.currentTarget);
+        }
+
+        function handleZoneSelect(e) {
+            if (!selectedItem) return;
+            checkMatch(selectedItem, e.currentTarget);
+        }
+
+        function handleZoneKeydown(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                handleZoneSelect(e);
+            }
         }
 
         function handleDragOver(e) {
@@ -610,21 +586,36 @@
 
             if (!draggedItem || draggedItem.classList.contains('correct')) return;
 
+            checkMatch(draggedItem, zone);
+        }
+
+        function checkMatch(draggedItem, zone) {
+            if (zone.classList.contains('correct-zone')) return;
+
             const correctAnswer = draggedItem.dataset.answer;
             const zoneAnswer = zone.dataset.match;
+            const firstAttempt = !attemptedItems.has(draggedItem.id);
+            attemptedItems.add(draggedItem.id);
 
             if (correctAnswer === zoneAnswer) {
+                MayHubSounds.playCorrect();
                 zone.classList.remove('wrong-zone');
                 zone.classList.add('correct-zone');
 
                 draggedItem.classList.add('correct');
+                draggedItem.classList.remove('selected');
                 draggedItem.draggable = false;
+                draggedItem.disabled = true;
+                draggedItem.setAttribute('aria-pressed', 'false');
                 draggedItem.style.cursor = 'default';
 
                 zone.appendChild(draggedItem);
+                zone.tabIndex = -1;
+                zone.removeAttribute('role');
+                selectedItem = null;
 
                 matchedCount++;
-                score++;
+                if (firstAttempt) score++;
 
                 updateInfoBoxes(gameData[currentCategoryKey].length);
 
@@ -632,6 +623,7 @@
                     showCompletionMessage();
                 }
             } else {
+                MayHubSounds.playWrong();
                 zone.classList.add('wrong-zone');
                 setTimeout(() => {
                     zone.classList.remove('wrong-zone');
@@ -650,15 +642,25 @@
             const feedbackTitle = document.getElementById('feedbackTitle');
             const feedbackMessage = document.getElementById('feedbackMessage');
 
-            feedbackTitle.innerText = "Geography Expert!";
-            feedbackMessage.innerText = `You correctly identified all terms for "${categoryTitles[currentCategoryKey]}"!`;
+            feedbackTitle.innerText = "History Master!";
+            feedbackMessage.innerText = `You correctly identified all terms for the "${categoryTitles[currentCategoryKey]}" topic!`;
             feedbackBox.style.display = 'block';
+            setTimeout(() => {
+                MayHubCertificates.showScored({
+                    gameTitle: 'Drought and Desertification Drag-and-Drop Challenge',
+                    category: categoryTitles[currentCategoryKey],
+                    correct: score,
+                    total: gameData[currentCategoryKey].length,
+                    onReplay: resetCurrentCategory
+                });
+            }, 700);
         }
 
         function resetCurrentCategory() {
             if (!currentCategoryKey) return;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             renderGame();
         }
@@ -682,6 +684,7 @@
             currentSetNumber = nextIndex + 1;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[nextKey]}`;

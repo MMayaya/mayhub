@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning Hub | Grade 9 History: WWII in Europe</title>
+    <title>Drag or Tap Match | Grade 9 Social Sciences History: World War II in Europe</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -190,8 +190,12 @@
             color: #004080;
             padding: 0.95rem 1rem;
             border-radius: 10px;
+            width: 100%;
+            font: inherit;
             font-weight: 600;
+            text-align: left;
             cursor: grab;
+            touch-action: manipulation;
             transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
             box-shadow: 0 2px 6px rgba(0,0,0,0.05);
         }
@@ -205,11 +209,18 @@
             opacity: 0.5;
         }
 
+        .drag-item.selected {
+            border-color: #0057a8;
+            background: #eaf4ff;
+            box-shadow: 0 0 0 3px rgba(0, 87, 168, 0.2);
+        }
+
         .drag-item.correct {
             background-color: #d4edda;
             border-color: #28a745;
             color: #155724;
             cursor: default;
+            opacity: 1;
         }
 
         .drop-zones {
@@ -225,7 +236,15 @@
             padding: 1rem;
             min-height: 90px;
             text-align: left;
+            cursor: pointer;
+            touch-action: manipulation;
             transition: all 0.2s ease;
+        }
+
+        .drop-zone:focus-visible,
+        .drag-item:focus-visible {
+            outline: 3px solid #0057a8;
+            outline-offset: 3px;
         }
 
         .drop-zone.drag-over {
@@ -335,10 +354,15 @@
             .board {
                 grid-template-columns: 1fr;
             }
+
+            .panel {
+                min-height: auto;
+            }
         }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 9" data-certificate-subject="Social Sciences History" data-certificate-term="Term 1" data-certificate-topic="World War II in Europe" data-certificate-game="World War II in Europe Drag-and-Drop Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -349,22 +373,23 @@
     </nav>
 
     <main class="game-container">
-        <h1 class="game-title">Grade 9 History: WWII in Europe</h1>
-        <p class="game-subtitle">Match key historical concepts from the start to the end of World War II in Europe.</p>
+        <h1 class="game-title">Grade 9 Social Sciences History Drag or Tap Match: World War II in Europe</h1>
+        <p class="game-subtitle">Explore the causes of war in Europe, the Allied and Axis powers, the Holocaust and the war’s end.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 9 Social Sciences History Term 1 revision</p>
 
         <div class="category-selection">
             <h2>Step 1: Choose a Topic</h2>
             <div class="cat-buttons" id="catButtons">
-                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. The Road to War</button>
-                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Allied vs Axis Powers</button>
-                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. The Holocaust & Ghettos</button>
-                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. End of the War (1945)</button>
+                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Recall</button>
+                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Interpret</button>
+                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Apply</button>
+                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Evaluate</button>
             </div>
         </div>
 
         <div id="gameArea">
             <h2 id="activeCategoryTitle">Category: None</h2>
-            <p class="instructions">Drag each blue History term on the left and drop it into its randomized description. Every set has 5 questions!</p>
+            <p class="instructions">Match each History answer with its correct question or description. Answers are randomized!</p>
 
             <div class="top-bar">
                 <div class="info-box" id="scoreBox">Score: 0</div>
@@ -374,7 +399,7 @@
 
             <div class="board">
                 <div class="panel">
-                    <h3>History Terms</h3>
+                    <h3>History Answers</h3>
                     <div class="draggable-list" id="draggableList"></div>
                 </div>
 
@@ -390,7 +415,7 @@
             </div>
 
             <div class="action-buttons">
-                <button class="action-btn" onclick="resetCurrentCategory()">Restart This Topic</button>
+                <button class="action-btn" onclick="resetCurrentCategory()">Restart Topic</button>
                 <button class="action-btn secondary" onclick="loadNextCategory()">Next Topic</button>
             </div>
         </div>
@@ -400,104 +425,15 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const gameData = {
-            unit1: [
-                {
-                    item: "Lebensraum",
-                    match: "The Nazi policy of seeking 'living space' to expand Germany into Europe"
-                },
-                {
-                    item: "Secret Re-armament",
-                    match: "A 1933 decision to build military forces in defiance of the Treaty of Versailles"
-                },
-                {
-                    item: "Austria (1938)",
-                    match: "The first independent nation to be annexed by the Nazi army before the war"
-                },
-                {
-                    item: "1 September 1939",
-                    match: "The specific date Germany invaded Poland, starting World War II"
-                },
-                {
-                    item: "Czechoslovakia",
-                    match: "The country that was partially added to the German Reich in early 1939"
-                }
-            ],
-            unit2: [
-                {
-                    item: "The Axis Powers",
-                    match: "The military alliance consisting of Germany, Italy, and Japan"
-                },
-                {
-                    item: "The Allied Powers",
-                    match: "The group initially formed by Britain and France, later joined by Russia and America"
-                },
-                {
-                    item: "Benito Mussolini",
-                    match: "The fascist dictator of Italy who attempted to flee but was captured in 1945"
-                },
-                {
-                    item: "Adolf Hitler",
-                    match: "The German dictator who realized defeat was near as Allies closed in on Berlin"
-                },
-                {
-                    item: "Poland",
-                    match: "The country Britain and France promised to help if Germany invaded its borders"
-                }
-            ],
-            unit3: [
-                {
-                    item: "Warsaw Ghetto",
-                    match: "The site of a 1943 uprising where resistance fighters used smuggled weapons"
-                },
-                {
-                    item: "Ghettoization",
-                    match: "The Nazi practice of forcing Jews into walled-off, overcrowded areas of cities"
-                },
-                {
-                    item: "Death Camps",
-                    match: "The final destinations for survivors of ghetto liquidations during the Holocaust"
-                },
-                {
-                    item: "Final Solution",
-                    match: "The Nazi plan to murder all Jews within the territories they occupied"
-                },
-                {
-                    item: "Concentration Camps",
-                    match: "Prisons used for political opponents and 'enemies' before the transition to extermination"
-                }
-            ],
-            unit4: [
-                {
-                    item: "Suicide",
-                    match: "The method by which Hitler and Eva Braun ended their lives on 30 April 1945"
-                },
-                {
-                    item: "Milan",
-                    match: "The Italian city where Mussolini's body was hung for public display in a square"
-                },
-                {
-                    item: "Russian Army",
-                    match: "The specific force to which the German army in Berlin surrendered on 2 May 1945"
-                },
-                {
-                    item: "7 May 1945",
-                    match: "The date the Germans signed an armistice and all their forces surrendered"
-                },
-                {
-                    item: "VE Day",
-                    match: "The celebration in the West that erupted on 8 May after news of the surrender"
-                }
-            ]
-        };
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="europe-war-data.js"></script>
+<script>
+        const gameData = window.MayGrade9Term1Content.drag;
 
-        const categoryTitles = {
-            unit1: "The Road to War (1933-1939)",
-            unit2: "Allied vs Axis Powers",
-            unit3: "The Holocaust & Resistance",
-            unit4: "The End of WWII in Europe"
-        };
+        const categoryTitles = window.MayGrade9Term1Content.dragTitles;
 
         const categoryOrder = ["unit1", "unit2", "unit3", "unit4"];
 
@@ -505,6 +441,8 @@
         let score = 0;
         let matchedCount = 0;
         let currentSetNumber = 1;
+        let selectedItem = null;
+        let attemptedItems = new Set();
 
         function shuffleArray(array) {
             const arr = [...array];
@@ -519,6 +457,7 @@
             currentCategoryKey = categoryKey;
             matchedCount = 0;
             score = 0;
+            attemptedItems = new Set();
 
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[categoryKey]}`;
@@ -538,21 +477,24 @@
 
             draggableList.innerHTML = "";
             dropZones.innerHTML = "";
+            selectedItem = null;
 
-            // RANDOMIZATION: Shuffling items and matches separately
             const shuffledItems = shuffleArray(data);
             const shuffledMatches = shuffleArray(data.map(entry => entry.match));
 
             shuffledItems.forEach(entry => {
-                const item = document.createElement('div');
+                const item = document.createElement('button');
+                item.type = 'button';
                 item.className = 'drag-item';
                 item.draggable = true;
                 item.id = `drag-${cleanId(entry.item)}`;
                 item.dataset.answer = entry.match;
                 item.textContent = entry.item;
+                item.setAttribute('aria-pressed', 'false');
 
                 item.addEventListener('dragstart', handleDragStart);
                 item.addEventListener('dragend', handleDragEnd);
+                item.addEventListener('click', handleItemSelect);
 
                 draggableList.appendChild(item);
             });
@@ -561,15 +503,20 @@
                 const zone = document.createElement('div');
                 zone.className = 'drop-zone';
                 zone.dataset.match = matchText;
+                zone.tabIndex = 0;
+                zone.setAttribute('role', 'button');
+                zone.setAttribute('aria-label', `Match with: ${matchText}`);
 
                 zone.innerHTML = `
                     <div class="drop-title">${matchText}</div>
-                    <div class="drop-desc">Drop the matching History term here.</div>
+                    <div class="drop-desc">Select the matching History answer.</div>
                 `;
 
                 zone.addEventListener('dragover', handleDragOver);
                 zone.addEventListener('dragleave', handleDragLeave);
                 zone.addEventListener('drop', handleDrop);
+                zone.addEventListener('click', handleZoneSelect);
+                zone.addEventListener('keydown', handleZoneKeydown);
 
                 dropZones.appendChild(zone);
             });
@@ -582,12 +529,40 @@
         }
 
         function handleDragStart(e) {
-            e.dataTransfer.setData('text/plain', e.target.id);
-            e.target.classList.add('dragging');
+            selectItem(e.currentTarget);
+            e.dataTransfer.setData('text/plain', e.currentTarget.id);
+            e.currentTarget.classList.add('dragging');
         }
 
         function handleDragEnd(e) {
-            e.target.classList.remove('dragging');
+            e.currentTarget.classList.remove('dragging');
+        }
+
+        function selectItem(item) {
+            if (!item || item.classList.contains('correct')) return;
+            if (selectedItem) {
+                selectedItem.classList.remove('selected');
+                selectedItem.setAttribute('aria-pressed', 'false');
+            }
+            selectedItem = item;
+            selectedItem.classList.add('selected');
+            selectedItem.setAttribute('aria-pressed', 'true');
+        }
+
+        function handleItemSelect(e) {
+            selectItem(e.currentTarget);
+        }
+
+        function handleZoneSelect(e) {
+            if (!selectedItem) return;
+            checkMatch(selectedItem, e.currentTarget);
+        }
+
+        function handleZoneKeydown(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                handleZoneSelect(e);
+            }
         }
 
         function handleDragOver(e) {
@@ -611,21 +586,36 @@
 
             if (!draggedItem || draggedItem.classList.contains('correct')) return;
 
+            checkMatch(draggedItem, zone);
+        }
+
+        function checkMatch(draggedItem, zone) {
+            if (zone.classList.contains('correct-zone')) return;
+
             const correctAnswer = draggedItem.dataset.answer;
             const zoneAnswer = zone.dataset.match;
+            const firstAttempt = !attemptedItems.has(draggedItem.id);
+            attemptedItems.add(draggedItem.id);
 
             if (correctAnswer === zoneAnswer) {
+                MayHubSounds.playCorrect();
                 zone.classList.remove('wrong-zone');
                 zone.classList.add('correct-zone');
 
                 draggedItem.classList.add('correct');
+                draggedItem.classList.remove('selected');
                 draggedItem.draggable = false;
+                draggedItem.disabled = true;
+                draggedItem.setAttribute('aria-pressed', 'false');
                 draggedItem.style.cursor = 'default';
 
                 zone.appendChild(draggedItem);
+                zone.tabIndex = -1;
+                zone.removeAttribute('role');
+                selectedItem = null;
 
                 matchedCount++;
-                score++;
+                if (firstAttempt) score++;
 
                 updateInfoBoxes(gameData[currentCategoryKey].length);
 
@@ -633,6 +623,7 @@
                     showCompletionMessage();
                 }
             } else {
+                MayHubSounds.playWrong();
                 zone.classList.add('wrong-zone');
                 setTimeout(() => {
                     zone.classList.remove('wrong-zone');
@@ -651,15 +642,25 @@
             const feedbackTitle = document.getElementById('feedbackTitle');
             const feedbackMessage = document.getElementById('feedbackMessage');
 
-            feedbackTitle.innerText = "Excellent History Knowledge!";
-            feedbackMessage.innerText = `You finished the "${categoryTitles[currentCategoryKey]}" topic with 5/5!`;
+            feedbackTitle.innerText = "History Master!";
+            feedbackMessage.innerText = `You correctly identified all terms for the "${categoryTitles[currentCategoryKey]}" topic!`;
             feedbackBox.style.display = 'block';
+            setTimeout(() => {
+                MayHubCertificates.showScored({
+                    gameTitle: 'World War II in Europe Drag-and-Drop Challenge',
+                    category: categoryTitles[currentCategoryKey],
+                    correct: score,
+                    total: gameData[currentCategoryKey].length,
+                    onReplay: resetCurrentCategory
+                });
+            }, 700);
         }
 
         function resetCurrentCategory() {
             if (!currentCategoryKey) return;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             renderGame();
         }
@@ -683,6 +684,7 @@
             currentSetNumber = nextIndex + 1;
             score = 0;
             matchedCount = 0;
+            attemptedItems = new Set();
             document.getElementById('feedbackBox').style.display = 'none';
             document.getElementById('gameArea').style.display = 'block';
             document.getElementById('activeCategoryTitle').innerText = `Topic: ${categoryTitles[nextKey]}`;

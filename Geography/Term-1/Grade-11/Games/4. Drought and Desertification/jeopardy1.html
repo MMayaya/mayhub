@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Drought and Desertification" data-certificate-game="Drought and Desertification Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,24 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 11 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Droughts & Desertification (Chapter 4)</p>
+        <p class="game-subtitle">Explore drought, land degradation, their impacts and practical management strategies.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">80 questions spread across 4 unique boards. Every player gets different clues!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,135 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1: Core Definitions & Natural Causes ---
-        const player1Cats = [
-            { name: "Definitions", questions: [
-                { points: 10, q: "A prolonged period of abnormally low rainfall that causes water shortages.", a: "Drought" },
-                { points: 20, q: "The process by which fertile land becomes desert.", a: "Desertification" },
-                { points: 30, q: "Type of drought involving reduced river flow and falling water tables.", a: "Hydrological Drought" },
-                { points: 40, q: "A drought that specifically impacts the supply and demand of goods.", a: "Socio-economic Drought" },
-                { points: 50, q: "The term for the degree to which a community is likely to be affected by hazards.", a: "Vulnerability" }
-            ]},
-            { name: "Nature's Role", questions: [
-                { points: 10, q: "Specific climate pattern in the Pacific that can lead to drought in Africa.", a: "El Niño" },
-                { points: 20, q: "Factor that increases evaporation and depletes water sources.", a: "High Temperatures" },
-                { points: 30, q: "Natural variation in weather patterns over long periods.", a: "Climate Variability" },
-                { points: 40, q: "Interaction between these two global systems can trigger long-term drought.", a: "Ocean and Atmosphere" },
-                { points: 50, q: "Result of prolonged dry seasons in semi-arid regions.", a: "Drought conditions" }
-            ]},
-            { name: "Land Degradation", questions: [
-                { points: 10, q: "Common environmental result of losing vegetation cover.", a: "Soil Erosion" },
-                { points: 20, q: "A major consequence of desertification on plant and animal variety.", a: "Loss of Biodiversity" },
-                { points: 30, q: "Land that can no longer be used for growing crops.", a: "Loss of Arable Land" },
-                { points: 40, q: "The term for land losing its ability to support ecosystems.", a: "Degradation" },
-                { points: 50, q: "How droughts lead to desertification in semi-arid areas.", a: "Drying of soil and loss of plant roots" }
-            ]},
-            { name: "Management A", questions: [
-                { points: 10, q: "Local strategy: Planting trees to restore vegetation.", a: "Reforestation / Afforestation" },
-                { points: 20, q: "Agricultural technique: Plowing along the curves of the land.", a: "Contour plowing" },
-                { points: 30, q: "Sustainable practice: Rotating different crops to maintain soil.", a: "Crop rotation" },
-                { points: 40, q: "The collection of rainwater in tanks for farm use.", a: "Water Harvesting" },
-                { points: 50, q: "Regional strategy: Building these to store water during wet times.", a: "Dams and Reservoirs" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="drought-desertification-data.js"></script>
+<script>
+        const questionBank = window.MayGrade11Term1Content.jeopardy;
 
-        // --- PLAYER 2: Human Causes & Economic Impacts ---
-        const player2Cats = [
-            { name: "The Human Factor", questions: [
-                { points: 10, q: "Cutting down forests for fuel or farmland, reducing moisture.", a: "Deforestation" },
-                { points: 20, q: "Too many animals grazing on a small patch of land.", a: "Overgrazing" },
-                { points: 30, q: "Improper farming that exhausts soil nutrients over time.", a: "Over-cultivation" },
-                { points: 40, q: "Result of excessive groundwater pumping during a drought.", a: "Depletion of water tables" },
-                { points: 50, q: "How industrial greenhouse gas emissions worsen drought.", a: "Global Warming / Climate Change" }
-            ]},
-            { name: "Economic Costs", questions: [
-                { points: 10, q: "Term for the lack of reliable access to affordable, nutritious food.", a: "Food Insecurity" },
-                { points: 20, q: "Impact on farming income when crop yields fail.", a: "Livelihood loss" },
-                { points: 30, q: "The result of widespread death of farm animals in a drought.", a: "Livestock loss" },
-                { points: 40, q: "Type of energy production that decreases when dam levels drop.", a: "Hydropower" },
-                { points: 50, q: "Specific dam mentioned that suffered reduced power due to drought.", a: "Kariba Dam" }
-            ]},
-            { name: "Types of Drought", questions: [
-                { points: 10, q: "Drought defined solely by a lack of rain over a period.", a: "Meteorological Drought" },
-                { points: 20, q: "Drought that farmers notice when soil moisture disappears.", a: "Agricultural Drought" },
-                { points: 30, q: "Drought seen when rivers and reservoirs start drying up.", a: "Hydrological Drought" },
-                { points: 40, q: "Sequence: Which type of drought usually happens FIRST?", a: "Meteorological" },
-                { points: 50, q: "Which type of drought involves rising food prices in cities?", a: "Socio-economic" }
-            ]},
-            { name: "Management B", questions: [
-                { points: 10, q: "Hillside technique: Creating steps to stop water runoff.", a: "Terracing" },
-                { points: 20, q: "Practice of leaving soil mostly undisturbed during planting.", a: "Reduced tillage" },
-                { points: 30, q: "Full name of the UN convention focused on land health.", a: "UN Convention to Combat Desertification (UNCCD)" },
-                { points: 40, q: "Global strategy: Sharing knowledge with developing nations.", a: "Technology Transfer" },
-                { points: 50, q: "Agricultural method: Growing trees and crops together.", a: "Agroforestry" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3: Specific Regions & Social Impacts ---
-        const player3Cats = [
-            { name: "Regional Focus", questions: [
-                { points: 10, q: "African region most famously cited for desertification.", a: "The Sahel" },
-                { points: 20, q: "Developed nation that uses advanced efficient irrigation.", a: "Australia" },
-                { points: 30, q: "Specific large afforestation project in China to stop deserts.", a: "China's Green Wall" },
-                { points: 40, q: "Sahel strategy: Letting communities lead their own projects.", a: "Community-led sustainable agriculture" },
-                { points: 50, q: "Why is the Sahel so vulnerable to desertification?", a: "It is a semi-arid zone with high population pressure" }
-            ]},
-            { name: "Social Hardship", questions: [
-                { points: 10, q: "Farmers moving to cities because they can no longer farm.", a: "Rural-Urban Migration" },
-                { points: 20, q: "Potential result of people fighting over remaining grazing land.", a: "Conflict" },
-                { points: 30, q: "Social term for the inability to buy enough food.", a: "Food Insecurity" },
-                { points: 40, q: "Why are children in poor regions often more affected by drought?", a: "Malnutrition / lack of clean water" },
-                { points: 50, q: "The impact of drought on domestic water use in cities.", a: "Water Scarcity / Rationing" }
-            ]},
-            { name: "Drought Logic", questions: [
-                { points: 10, q: "True or False: A drought is just a normal dry season.", a: "False (it is abnormal/prolonged)" },
-                { points: 20, q: "Concept of how well a nation can 'cope' with a drought.", a: "Resilience / Mitigation capacity" },
-                { points: 30, q: "The relationship between high population and drought impact.", a: "Higher demand for limited resources" },
-                { points: 40, q: "Process: How overgrazing leads to more soil erosion.", a: "Roots no longer hold soil in place" },
-                { points: 50, q: "Link: Why climate change increases drought frequency.", a: "Shifting global weather and higher heat" }
-            ]},
-            { name: "Strategy Lab", questions: [
-                { points: 10, q: "Technique: Digging ponds to collect rain for livestock.", a: "Water Harvesting" },
-                { points: 20, q: "Management: Planting fast-growing trees to stop wind erosion.", a: "Afforestation" },
-                { points: 30, q: "Strategic goal: Reducing global GHG emissions.", a: "Mitigation of Climate Change" },
-                { points: 40, q: "Resource shared by developed nations to help poor farmers.", a: "Technology / Funds" },
-                { points: 50, q: "Farming method: Planting different crops in a field annually.", a: "Crop rotation" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4: Environmental Costs & Advanced Management ---
-        const player4Cats = [
-            { name: "Nature at Risk", questions: [
-                { points: 10, q: "What happens to animal habitats during desertification?", a: "They are lost / destroyed" },
-                { points: 20, q: "How high heat affects the moisture in plants specifically.", a: "Increases Transpiration" },
-                { points: 30, q: "What happens to the quality of soil in desertified land?", a: "It becomes nutrient-poor / infertile" },
-                { points: 40, q: "The term for air being unable to hold more moisture.", a: "Saturation" },
-                { points: 50, q: "Primary reason drought kills aquatic life in rivers.", a: "Loss of flow and higher concentration of pollutants" }
-            ]},
-            { name: "Human Mistakes", questions: [
-                { points: 10, q: "Monoculture: Growing only one type of crop makes farms more _____.", a: "Vulnerable" },
-                { points: 20, q: "Removing trees for firewood specifically impacts soil _____.", a: "Moisture / Stability" },
-                { points: 30, q: "Agricultural pressure: Why over-cultivation is common.", a: "Need to feed growing populations" },
-                { points: 40, q: "Human cause: Poor maintenance of water infrastructure.", a: "Waste of existing water resources" },
-                { points: 50, q: "Why are developed nations less vulnerable to land degradation?", a: "Better resources and mitigation funds" }
-            ]},
-            { name: "Impact Tally", questions: [
-                { points: 10, q: "Impact on the national economy: Loss of export revenue from _____.", a: "Agriculture" },
-                { points: 20, q: "Social cost: The mental/physical stress of losing a farm.", a: "Livelihood stress" },
-                { points: 30, q: "Impact: Rising prices of basic staples like maize.", a: "Food inflation" },
-                { points: 40, q: "Environmental: The expansion of these dry biomes.", a: "Deserts" },
-                { points: 50, q: "Result of hydrological drought on urban water supply.", a: "Empty reservoirs / Day Zero" }
-            ]},
-            { name: "Policy & Tech", questions: [
-                { points: 10, q: "Global policy: The UNCCD aims to stop land _____.", a: "Degradation" },
-                { points: 20, q: "Modern tech: Satellites used for early _____ of drought.", a: "Warning / Monitoring" },
-                { points: 30, q: "Local management: Using organic matter to cover soil.", a: "Mulching" },
-                { points: 40, q: "Agroforestry combines crops with what?", a: "Trees" },
-                { points: 50, q: "Regional policy: Laws to prevent overgrazing in sensitive zones.", a: "Grazing management / Land use laws" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -324,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -404,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -421,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -433,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Drought and Desertification Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

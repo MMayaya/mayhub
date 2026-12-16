@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 9 Geography Jeopardy</title>
+    <title>May Learning Hub | Grade 9 Social Sciences Geography Jeopardy</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 9" data-certificate-subject="Social Sciences Geography" data-certificate-term="Term 1" data-certificate-topic="Orthophoto Maps" data-certificate-game="Orthophoto Maps Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -114,8 +115,9 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Grade 9 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Orthophoto Maps (80 Unique Questions)</p>
+        <h1 class="game-title">Grade 9 Social Sciences Geography Jeopardy</h1>
+        <p class="game-subtitle">Explore vertical aerial photographs, orthophoto maps, scale and land-use interpretation.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 9 Social Sciences Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,6 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -145,19 +148,19 @@
     <div class="carousel-container">
         <div class="carousel-track" id="carouselTrack">
             <div class="player-slide">
-                <div class="score-board"><span id="label-0">Player 1</span> Score: <span id="score-0">0</span></div>
+                <div class="score-board"><span id="label-0">Player 1</span>: <span id="score-0">0</span></div>
                 <div class="jeopardy-board" id="board-0"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-1">Player 2</span> Score: <span id="score-1">0</span></div>
+                <div class="score-board"><span id="label-1">Player 2</span>: <span id="score-1">0</span></div>
                 <div class="jeopardy-board" id="board-1"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-2">Player 3</span> Score: <span id="score-2">0</span></div>
+                <div class="score-board"><span id="label-2">Player 3</span>: <span id="score-2">0</span></div>
                 <div class="jeopardy-board" id="board-2"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-3">Player 4</span> Score: <span id="score-3">0</span></div>
+                <div class="score-board"><span id="label-3">Player 4</span>: <span id="score-3">0</span></div>
                 <div class="jeopardy-board" id="board-3"></div>
             </div>
         </div>
@@ -187,138 +190,52 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const p1Cats = [
-            { name: "Aerial Photography", questions: [
-                { points: 10, q: "What is an aerial photograph?", a: "A picture of the Earth's surface taken from the air using aircraft or drones." },
-                { points: 20, q: "Name the two main types of aerial photographs.", a: "Vertical and Oblique." },
-                { points: 30, q: "What is the specific camera angle for a vertical aerial photo?", a: "Straight down (90 degrees)." },
-                { points: 40, q: "Which type of photo is primarily used for creating accurate maps?", a: "Vertical aerial photographs." },
-                { points: 50, q: "True or False: Vertical photos show the true position of features relative to each other.", a: "True." }
-            ]},
-            { name: "Orthophoto Basics", questions: [
-                { points: 10, q: "What is an orthophoto map?", a: "A corrected aerial photograph adjusted to remove distortions." },
-                { points: 20, q: "What two main components does an orthophoto map combine?", a: "Aerial photographs and map information." },
-                { points: 30, q: "Instead of symbols, what does an orthophoto show for land cover?", a: "Real images of the landscape." },
-                { points: 40, q: "Name one map information feature added to orthophoto imagery.", a: "Contour lines (or Grid references)." },
-                { points: 50, q: "What is the primary benefit of 'correcting' the photograph?", a: "It allows for accurate map measurements." }
-            ]},
-            { name: "Scale Calculations", questions: [
-                { points: 10, q: "What is the standard ratio scale for South African orthophoto maps?", a: "1:10 000." },
-                { points: 20, q: "In the 1:10 000 scale, 1 cm on the map equals how many cm on the ground?", a: "10 000 cm." },
-                { points: 30, q: "In this scale, 1 cm on the map is exactly how many meters on the ground?", a: "100 meters." },
-                { points: 40, q: "Is 1:10 000 a larger or smaller scale than 1:50 000?", a: "Larger scale." },
-                { points: 50, q: "If a feature is 5 cm on the map, what is its real distance in meters?", a: "500 meters." }
-            ]},
-            { name: "Identifying Features", questions: [
-                { points: 10, q: "Name a natural feature easily identified on these maps.", a: "Rivers (or Hills, Forests, Mountains)." },
-                { points: 20, q: "Name a human feature commonly seen from the vertical view.", a: "Roads (or Buildings, Bridges, Farms)." },
-                { points: 30, q: "Which landform would appear as circular/oval brown lines?", a: "A hill or mountain." },
-                { points: 40, q: "Is a farm considered a natural or human feature?", a: "Human feature." },
-                { points: 50, q: "What do geographers use to identify different types of land use like mining?", a: "Detail from the large-scale orthophoto imagery." }
-            ]}
-        ];
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="orthophoto-maps-data.js"></script>
+<script>
+        const questionBank = window.MayGrade9Term1Content.jeopardy;
 
-        const p2Cats = [
-            { name: "Vertical vs Oblique", questions: [
-                { points: 10, q: "Which photo type is taken from the side at an angle?", a: "Oblique aerial photograph." },
-                { points: 20, q: "Vertical photos are taken from ____ the ground.", a: "Directly above." },
-                { points: 30, q: "In which grade was vertical aerial photography first reviewed?", a: "Grade 8." },
-                { points: 40, q: "Which type covers a larger area of land for mapping?", a: "Vertical." },
-                { points: 50, q: "What orientation does the camera have in a vertical photo?", a: "Pointing straight down." }
-            ]},
-            { name: "Map Information", questions: [
-                { points: 10, q: "What color are contour lines typically drawn in?", a: "Brown." },
-                { points: 20, q: "What represents the height of a specific point on the map?", a: "Spot height." },
-                { points: 30, q: "What is the symbol for a trigonometrical station?", a: "A triangle (with a dot/number)." },
-                { points: 40, q: "What do grid references help us do?", a: "Locate features accurately." },
-                { points: 50, q: "What term describes the height of the land above sea level?", a: "Elevation." }
-            ]},
-            { name: "The 1:10 000 Scale", questions: [
-                { points: 10, q: "What does 'large scale' mean in terms of detail?", a: "It shows very detailed features." },
-                { points: 20, q: "If 1 cm = 100 m, how many cm represent 1 km?", a: "10 cm." },
-                { points: 30, q: "What is the ratio scale for the Topographical Map series?", a: "1:50 000." },
-                { points: 40, q: "In a 1:10k scale, what does the '1' represent?", a: "1 unit on the map." },
-                { points: 50, q: "How many meters is a 15 cm map measurement at 1:10 000?", a: "1 500 meters (1.5 km)." }
-            ]},
-            { name: "Relief and Elevation", questions: [
-                { points: 10, q: "What connects points of equal height above sea level?", a: "Contour lines." },
-                { points: 20, q: "What is relief on a map?", a: "The shape of the land." },
-                { points: 30, q: "What does MSL stand for in mapping?", a: "Mean Sea Level." },
-                { points: 40, q: "What happens to the height between 200m and 300m contours?", a: "It increases (uphill)." },
-                { points: 50, q: "Which tool on an orthophoto shows the 'lay of the land'?", a: "Contour lines." }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const p3Cats = [
-            { name: "Mapping Tools", questions: [
-                { points: 10, q: "Is a raw aerial photo used as a map immediately?", a: "No (it must be corrected first)." },
-                { points: 20, q: "What is the resulting 'corrected' document called?", a: "An orthophoto map." },
-                { points: 30, q: "What specific perspective does a vertical photo offer?", a: "A 'birds-eye' or vertical view." },
-                { points: 40, q: "What location markers are used to find coordinates?", a: "Grid references (latitude/longitude)." },
-                { points: 50, q: "What technology is often used today instead of manned aircraft for photos?", a: "Drones." }
-            ]},
-            { name: "Removing Distortions", questions: [
-                { points: 10, q: "Why do raw photos have distortions?", a: "Due to camera angle, terrain variations, or lens effects." },
-                { points: 20, q: "What is 'rectification' in this context?", a: "Adjusting the image to remove distortions (making it an orthophoto)." },
-                { points: 30, q: "Can you measure distance accurately on a raw photo?", a: "No." },
-                { points: 40, q: "What is a 'hybrid' map component of an orthophoto?", a: "The combination of photography and cartographic symbols." },
-                { points: 50, q: "What is the final perspective of an orthophoto after adjustment?", a: "True vertical (orthogonal)." }
-            ]},
-            { name: "Calculations (Detailed)", questions: [
-                { points: 10, q: "At 1:10 000, 2 cm = ____ meters.", a: "200." },
-                { points: 20, q: "At 1:10 000, 500 meters ground = ____ cm on map.", a: "5." },
-                { points: 30, q: "Is a smaller scale like 1:50k more detailed than 1:10k?", a: "No (less detailed)." },
-                { points: 40, q: "The denominator in 1:10 000 represents units on the ____.", a: "Ground." },
-                { points: 50, q: "If 1 cm = 100m, what is the ground distance for a 0.5 cm map measurement?", a: "50 meters." }
-            ]},
-            { name: "Natural Landmarks", questions: [
-                { points: 10, q: "What natural feature flows through valleys on a map?", a: "Rivers." },
-                { points: 20, q: "What natural feature consists of dense trees?", a: "Forests." },
-                { points: 30, q: "Large masses of high land are called mountains or ____.", a: "Hills." },
-                { points: 40, q: "How do we distinguish forests from buildings on an orthophoto?", a: "Visual texture/real image detail." },
-                { points: 50, q: "Name a natural relief feature that shows steepness.", a: "Cliffs (or Steep slopes shown by close contours)." }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const p4Cats = [
-            { name: "Airborne Imagery", questions: [
-                { points: 10, q: "Are orthophotos 'photos' in the traditional sense?", a: "Technically digital images recording energy reflections." },
-                { points: 20, q: "What is recorded from the surface to create these images?", a: "Energy reflections." },
-                { points: 30, q: "What can we monitor about mining via satellites?", a: "Land use patterns." },
-                { points: 40, q: "What characterizes a vertical view of a city?", a: "Roofs of buildings and straight roads are visible." },
-                { points: 50, q: "Why is mapping from the air efficient?", a: "It covers large, often inaccessible areas quickly." }
-            ]},
-            { name: "Contour Rules", questions: [
-                { points: 10, q: "What is Rule #1 for contour lines?", a: "They never cross each other." },
-                { points: 20, q: "If contours are very close, the slope is ____.", a: "Steep." },
-                { points: 30, q: "If contours are far apart, the slope is ____.", a: "Gentle or flat." },
-                { points: 40, q: "What do V-shaped contours pointing upstream signify?", a: "A valley." },
-                { points: 50, q: "What connects a series of circular contours?", a: "A hill or peak." }
-            ]},
-            { name: "Measuring the Ground", questions: [
-                { points: 10, q: "What is the Scale Factor for a 1:10 000 map to get meters?", a: "100 (Map cm x 100)." },
-                { points: 20, q: "To get kilometers, multiply map cm by ____.", a: "0.1." },
-                { points: 30, q: "What is the map series name for 1:10 000 maps in SA?", a: "Orthophoto Map Series." },
-                { points: 40, q: "A ruler measurement of 20 cm equals how many km?", a: "2 km." },
-                { points: 50, q: "Does a ratio scale have specific units like 'cm' in the ratio itself?", a: "No (it applies to any units)." }
-            ]},
-            { name: "Human Landmarks", questions: [
-                { points: 10, q: "Identify a human transport feature visible on a map.", a: "Roads (or Railways, Bridges)." },
-                { points: 20, q: "Identify a human shelter feature.", a: "Buildings (or Houses)." },
-                { points: 30, q: "Identify a human food-production feature.", a: "Farms." },
-                { points: 40, q: "What defines an urban area on a map?", a: "Built-up areas (many buildings/roads)." },
-                { points: 50, q: "What defines rural land on a map?", a: "Open land (few buildings)." }
-            ]}
-        ];
-
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -399,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -416,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -428,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Orthophoto Maps Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Tropical Cyclones" data-certificate-game="Tropical Cyclones Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,24 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 12 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Tropical Cyclones (Chapter 2)</p>
+        <p class="game-subtitle">Explore tropical cyclone formation, structure, stages, impacts and management.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p style="margin-top:10px; font-size:0.9rem; color:#666;">80 unique questions spread over 4 boards, strictly following Chapter 2!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -164,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" style="font-weight:bold; color:#856404; margin-bottom:10px;">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -173,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "Structure", questions: [
-                { points: 10, q: "The calm, cloudless center of a tropical cyclone.", a: "The eye" },
-                { points: 20, q: "Dense wall of cumulonimbus clouds surrounding the eye.", a: "The eyewall" },
-                { points: 30, q: "Swirling bands of rain-filled clouds surrounding the eyewall.", a: "Spiral rain bands" },
-                { points: 40, q: "True or False: Winds are strongest in the eye of the storm.", a: "False (Strongest in the eyewall)" },
-                { points: 50, q: "Air pressure status (High or Low) at the center of the system.", a: "Intense Low Pressure" }
-            ]},
-            { name: "Global Terms", questions: [
-                { points: 10, q: "What these systems are called in the Atlantic Ocean.", a: "Hurricanes" },
-                { points: 20, q: "What these systems are called in the Indian Ocean.", a: "Cyclones" },
-                { points: 30, q: "What these systems are called in the Pacific Ocean.", a: "Typhoons" },
-                { points: 40, q: "General term for these powerful spiraling storm systems.", a: "Tropical Cyclones" },
-                { points: 50, q: "The wind speed range (km/h) required for these systems.", a: "120 - 320 km/h" }
-            ]},
-            { name: "Formation", questions: [
-                { points: 10, q: "Latitude range (North/South) where they usually form.", a: "5° to 30°" },
-                { points: 20, q: "General direction (East or West) they move as they travel.", a: "Westwards" },
-                { points: 30, q: "Why don't they form directly at the equator (0°-5°)?", a: "Lack of Coriolis force" },
-                { points: 40, q: "Winds that help these systems travel westwards.", a: "Tropical easterly winds" },
-                { points: 50, q: "The approximate travel speed of the system itself (not winds).", a: "15 - 50 km/h" }
-            ]},
-            { name: "Lifecycle", questions: [
-                { points: 10, q: "Typical lifespan (in days) of a tropical cyclone.", a: "4 to 7 days" },
-                { points: 20, q: "Term for the system 'dying' out.", a: "Dissipate" },
-                { points: 30, q: "What happens to energy when the cyclone crosses onto land?", a: "It dissipates / loses energy (friction/lack of moisture)" },
-                { points: 40, q: "What happens to the cyclone if it reaches cooler latitudes?", a: "It dissipates / dies" },
-                { points: 50, q: "How many parts does a tropical cyclone consist of?", a: "Three (Eye, Eyewall, Spiral bands)" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="tropical-cyclones-data.js"></script>
+<script>
+        const questionBank = window.MayGrade12Term1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const p2Cats = [
-            { name: "Core Features", questions: [
-                { points: 10, q: "Are tropical cyclones intense High or Low pressure systems?", a: "Intense Low pressure" },
-                { points: 20, q: "Where does the heaviest rain occur in the storm?", a: "The eyewall" },
-                { points: 30, q: "Where are wind speeds recorded at their maximum?", a: "The eyewall" },
-                { points: 40, q: "The visual appearance of rain bands as they swirl.", a: "Spiral" },
-                { points: 50, q: "The temperature of the air in the eye compared to the surroundings.", a: "Warm" }
-            ]},
-            { name: "Geography", questions: [
-                { points: 10, q: "Specific Ocean where 'Typhoons' occur.", a: "Pacific Ocean" },
-                { points: 20, q: "Specific Ocean where 'Hurricanes' occur.", a: "Atlantic Ocean" },
-                { points: 30, q: "Specific Ocean where 'Cyclones' occur.", a: "Indian Ocean" },
-                { points: 40, q: "The direction they travel: East to West or West to East?", a: "East to West" },
-                { points: 50, q: "Latitude belt (N/S) where formation is impossible.", a: "Equator / 0° to 5°" }
-            ]},
-            { name: "Development", questions: [
-                { points: 10, q: "Stage where the cyclone is at its strongest.", a: "Mature stage" },
-                { points: 20, q: "Stage where the system first begins as a cluster of storms.", a: "Formative stage" },
-                { points: 30, q: "What provides the primary energy for a tropical cyclone?", a: "Warm ocean water / Latent heat" },
-                { points: 40, q: "What happens to the eye as the storm weakens?", a: "It fills with clouds / disappears" },
-                { points: 50, q: "Rotation direction in the Southern Hemisphere.", a: "Clockwise" }
-            ]},
-            { name: "Cyclone Funso", questions: [
-                { points: 10, q: "The year Cyclone Funso occurred.", a: "2012" },
-                { points: 20, q: "The lowest pressure (hPa) recorded for Cyclone Funso.", a: "936 hPa" },
-                { points: 30, q: "Highest wind speed (km/h) recorded for Funso.", a: "220 km/h" },
-                { points: 40, q: "Name one of the two main countries affected by Funso.", a: "Mozambique or Malawi" },
-                { points: 50, q: "Approximate number of Mozambicans affected by this storm.", a: "Three million" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const p3Cats = [
-            { name: "Inside the Storm", questions: [
-                { points: 10, q: "The only part of the storm that is relatively calm.", a: "The eye" },
-                { points: 20, q: "Type of clouds that form the massive eyewall.", a: "Cumulonimbus" },
-                { points: 30, q: "Are spiral rain bands filled with rain or just ice crystals?", a: "Rain-filled clouds" },
-                { points: 40, q: "Why is the eye warm?", a: "Subsiding / sinking air" },
-                { points: 50, q: "The direction winds spiral in the Northern Hemisphere.", a: "Anticlockwise" }
-            ]},
-            { name: "Movement & Path", questions: [
-                { points: 10, q: "Winds that 'push' the cyclone across the tropics.", a: "Tropical easterly winds" },
-                { points: 20, q: "Speed range of the cyclone's forward movement (km/h).", a: "15 to 50 km/h" },
-                { points: 30, q: "Does a cyclone get stronger or weaker over land?", a: "Weaker" },
-                { points: 40, q: "Term for the system reaching the coast.", a: "Landfall" },
-                { points: 50, q: "Primary reason for dissipation over land (besides lack of moisture).", a: "Friction" }
-            ]},
-            { name: "Social Impact", questions: [
-                { points: 10, q: "Total fatalities mentioned for Cyclone Funso.", a: "At least 40" },
-                { points: 20, q: "Type of disease that breaks out due to lack of clean water.", a: "Water-borne disease (e.g., Cholera)" },
-                { points: 30, q: "Problem of thousands being left without this basic human need.", a: "Clean drinking water / Housing" },
-                { points: 40, q: "Impact on people's homes when infrastructure is destroyed.", a: "Left homeless" },
-                { points: 50, q: "Why do cyclones often disrupt emergency rescues?", a: "Damaged roads and bridges" }
-            ]},
-            { name: "Environment", questions: [
-                { points: 10, q: "Sudden rise in sea level resulting from a cyclone.", a: "Storm surge" },
-                { points: 20, q: "Type of weather that causes 'swollen rivers'.", a: "Heavy rains" },
-                { points: 30, q: "Threat to trade and tourism in coastal areas.", a: "Economic disruption / Damage" },
-                { points: 40, q: "Impact on the 'sewage system' after a cyclone.", a: "Damage / Overflow" },
-                { points: 50, q: "Impact on electricity supplies during strong winds.", a: "Damage / Power outages" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const p4Cats = [
-            { name: "Cyclone Specs", questions: [
-                { points: 10, q: "Minimum wind speed (km/h) for a Tropical Cyclone.", a: "120 km/h" },
-                { points: 20, q: "Max wind speed (km/h) mentioned in general traits.", a: "320 km/h" },
-                { points: 30, q: "Is the eye of the storm high or low pressure?", a: "Low pressure" },
-                { points: 40, q: "What happens to winds as they move toward the eye?", a: "They spiral / get stronger" },
-                { points: 50, q: "What happens to the central pressure as the storm matures?", a: "It drops / gets lower" }
-            ]},
-            { name: "Terminology", questions: [
-                { points: 10, q: "Which ocean uses the term 'Hurricane'?", a: "Atlantic Ocean" },
-                { points: 20, q: "Which ocean uses the term 'Typhoon'?", a: "Pacific Ocean" },
-                { points: 30, q: "Which ocean uses the term 'Cyclone'?", a: "Indian Ocean" },
-                { points: 40, q: "General name for the warm, cloudless center.", a: "The eye" },
-                { points: 50, q: "Term for the energy released from condensing water.", a: "Latent heat" }
-            ]},
-            { name: "Case Study: Funso", questions: [
-                { points: 10, q: "Month and day Funso reached peak intensity.", a: "24 January 2012" },
-                { points: 20, q: "The start date of Cyclone Funso.", a: "19 January 2012" },
-                { points: 30, q: "The final date Funso dissipated.", a: "28 January 2012" },
-                { points: 40, q: "Body of water where Funso traveled (between Madagascar/Africa).", a: "Mozambique Channel" },
-                { points: 50, q: "Was Funso part of the 2011-2012 or 2012-2013 season?", a: "2011-2012 season" }
-            ]},
-            { name: "Safety & Strategy", questions: [
-                { points: 10, q: "Strategy: Using satellites to follow the storm path.", a: "Tracking cyclones" },
-                { points: 20, q: "Strategy: Alerting the public before the storm hits.", a: "Early warnings" },
-                { points: 30, q: "Economic sector disrupted along with trade and agriculture.", a: "Tourism" },
-                { points: 40, q: "Category of strategies like rescuing people and medical aid.", a: "Management strategies" },
-                { points: 50, q: "Why is tracking essential for preventing loss of life?", a: "Allows for evacuation / preparation time" }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -325,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -334,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -356,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Tropical Cyclones Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

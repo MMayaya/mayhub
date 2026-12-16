@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Drainage Systems in South Africa" data-certificate-game="Drainage Systems in South Africa Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 12 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Drainage Systems in South Africa (Chapter 6)</p>
+        <p class="game-subtitle">Explore drainage basins, river patterns, stream order and river flow.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -163,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" style="font-weight:bold; color:#856404; margin-bottom:10px;">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -172,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "Basin Basics", questions: [
-                { points: 10, q: "An area of land drained by a river system.", a: "Drainage basin (or catchment)" },
-                { points: 20, q: "The high land area separating one drainage basin from another.", a: "Watershed" },
-                { points: 30, q: "Place where a river flows into another body of water, like a lake or ocean.", a: "River mouth" },
-                { points: 40, q: "The starting point of a river, furthest from the mouth.", a: "Source" },
-                { points: 50, q: "High lying area separating two streams of the same river system.", a: "Interfluve" }
-            ]},
-            { name: "Stream Orders", questions: [
-                { points: 10, q: "A stream with no tributaries feeding into it.", a: "First order stream" },
-                { points: 20, q: "Formed when two first order streams join.", a: "Second order stream" },
-                { points: 30, q: "If a 1st order joins a 2nd order, what is the resulting order?", a: "Second order (stays the same)" },
-                { points: 40, q: "Term for the method of numbering stream segments in a basin.", a: "Stream ordering" },
-                { points: 50, q: "Formed when two second order streams join.", a: "Third order stream" }
-            ]},
-            { name: "River Flow", questions: [
-                { points: 10, q: "Smooth water flow where water moves in layers or sheets.", a: "Laminar flow" },
-                { points: 20, q: "Type of flow where water moves in bubbles and swirls (eddies).", a: "Turbulent flow" },
-                { points: 30, q: "The amount of water passing a point in a certain time.", a: "Discharge" },
-                { points: 40, q: "Unit used to measure river discharge.", a: "Cumecs (cubic metres per second)" },
-                { points: 50, q: "Factor that causes air friction on the top of laminar flow.", a: "Friction with air" }
-            ]},
-            { name: "Water Table", questions: [
-                { points: 10, q: "The top level of the groundwater.", a: "Water table" },
-                { points: 20, q: "Water that flows on the earth's surface.", a: "Surface runoff" },
-                { points: 30, q: "Water found under the earth's surface.", a: "Groundwater" },
-                { points: 40, q: "Does the water table rise or fall during a wet season?", a: "Rise" },
-                { points: 50, q: "Where any two or more rivers meet.", a: "Confluence" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="drainage-systems-data.js"></script>
+<script>
+        const questionBank = window.MayGrade12Term1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const p2Cats = [
-            { name: "The Network", questions: [
-                { points: 10, q: "Network of little streams and rivers funneling into a single main river.", a: "River system" },
-                { points: 20, q: "Smaller rivers that feed into a larger main river.", a: "Tributaries" },
-                { points: 30, q: "Area of high land separating drainage basins.", a: "Watershed" },
-                { points: 40, q: "Point where two streams converge.", a: "Confluence" },
-                { points: 50, q: "The 'catchment area' catches what?", a: "Rain that falls" }
-            ]},
-            { name: "Ordering Rules", questions: [
-                { points: 10, q: "Highest stream order segment in a simple basin with only two 1st order streams.", a: "Second order" },
-                { points: 20, q: "True or False: A 3rd order stream is always larger than a 1st order stream.", a: "True" },
-                { points: 30, q: "Does adding a 1st order tributary to a 3rd order stream change its order?", a: "No" },
-                { points: 40, q: "Joining two 3rd order streams creates a stream of this order.", a: "Fourth order" },
-                { points: 50, q: "Stream order is used to describe the _____ of a drainage basin.", a: "Complexity / Size" }
-            ]},
-            { name: "Discharge Stats", questions: [
-                { points: 10, q: "What does 1 cumec represent?", a: "1 cubic metre per second" },
-                { points: 20, q: "Formula: Discharge = (Cross-sectional area) x _____.", a: "Velocity" },
-                { points: 30, q: "Will a wider and deeper channel have greater or lesser discharge?", a: "Greater" },
-                { points: 40, q: "Two factors affecting cross-sectional area.", a: "Width and Depth" },
-                { points: 50, q: "If discharge is constant, and a river narrows, what happens to velocity?", a: "Increases" }
-            ]},
-            { name: "Friction & Speed", questions: [
-                { points: 10, q: "Where is velocity generally greatest in a laminar flow?", a: "In the middle, just below the surface" },
-                { points: 20, q: "Does a rough riverbed increase or decrease turbulent flow?", a: "Increase" },
-                { points: 30, q: "Type of flow common in high-gradient, rocky mountain streams.", a: "Turbulent" },
-                { points: 40, q: "Type of flow found in calm, deep, smooth-bedded rivers.", a: "Laminar" },
-                { points: 50, q: "Flow where water moves in 'layers'.", a: "Laminar" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const p3Cats = [
-            { name: "Basin Features", questions: [
-                { points: 10, q: "The end point of a river system.", a: "Mouth" },
-                { points: 20, q: "Ridge of land separating two streams.", a: "Interfluve" },
-                { points: 30, q: "A 'river system' includes main rivers and _____.", a: "Tributaries" },
-                { points: 40, q: "Watersheds follow the lines of _____ land.", a: "High / Mountainous" },
-                { points: 50, q: "What is 'surface runoff' also called?", a: "Overland flow" }
-            ]},
-            { name: "Ranking Streams", questions: [
-                { points: 10, q: "What order is the main river if its highest tributaries are 2nd order?", a: "Third order" },
-                { points: 20, q: "What is required to increase a stream from 2nd to 3rd order?", a: "Joining another 2nd order stream" },
-                { points: 30, q: "Are most small mountain 'fingertip' streams 1st or 4th order?", a: "1st order" },
-                { points: 40, q: "Joining a 2nd order and 1st order stream results in a _____.", a: "Second order" },
-                { points: 50, q: "Why is stream ordering helpful for geographers?", a: "Helps classify and compare different river systems" }
-            ]},
-            { name: "Water Dynamics", questions: [
-                { points: 10, q: "Does discharge decrease or increase downstream in most permanent rivers?", a: "Increase" },
-                { points: 20, q: "Is laminar or turbulent flow more efficient for transporting fine silt?", a: "Laminar" },
-                { points: 30, q: "Eddies are characteristic of which flow type?", a: "Turbulent" },
-                { points: 40, q: "What happens to water velocity at the riverbed due to friction?", a: "Decreases" },
-                { points: 50, q: "What determines if flow is laminar or turbulent?", a: "Velocity, gradient, and channel surface" }
-            ]},
-            { name: "Catchment Info", questions: [
-                { points: 10, q: "Groundwater is found in the _____ zone below the water table.", a: "Saturated" },
-                { points: 20, q: "Watershed is the _____ of a drainage basin.", a: "Boundary" },
-                { points: 30, q: "South Africa's largest drainage basin belongs to this river.", a: "The Orange River" },
-                { points: 40, q: "What does 'discharge' measure?", a: "Volume of water moving past a point" },
-                { points: 50, q: "The place where a river system starts.", a: "Source" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const p4Cats = [
-            { name: "River Terminology", questions: [
-                { points: 10, q: "Where a river meets the sea.", a: "Mouth" },
-                { points: 20, q: "High ground between two river basins.", a: "Watershed" },
-                { points: 30, q: "The meeting point of two tributaries.", a: "Confluence" },
-                { points: 40, q: "The name for water held in soil and rocks.", a: "Groundwater" },
-                { points: 50, q: "Space between two streams of the same system.", a: "Interfluve" }
-            ]},
-            { name: "Basin Math", questions: [
-                { points: 10, q: "Start of the stream numbering system.", a: "First order" },
-                { points: 20, q: "Result of 3rd order + 3rd order.", a: "Fourth order" },
-                { points: 30, q: "Result of 3rd order + 1st order.", a: "Third order" },
-                { points: 40, q: "Total number of segments in a system with three 1st order streams and one confluence.", a: "Varies (minimum 4 segments)" },
-                { points: 50, q: "Highest stream order listed in the provided images.", a: "Fourth order" }
-            ]},
-            { name: "Velocity & Flow", questions: [
-                { points: 10, q: "Type of flow seen in a plumbing pipe (ideal).", a: "Laminar" },
-                { points: 20, q: "Type of flow that looks like it is 'boiling' or white water.", a: "Turbulent" },
-                { points: 30, q: "Does friction increase or decrease velocity?", a: "Decrease" },
-                { points: 40, q: "Cross-sectional area x velocity = _____.", a: "Discharge" },
-                { points: 50, q: "Why is water slower near the banks of a river?", a: "Friction with the channel sides" }
-            ]},
-            { name: "SA Systems", questions: [
-                { points: 10, q: "Can we find watersheds on flat plains or high mountains?", a: "High mountains (usually)" },
-                { points: 20, q: "Does SA's runoff increase in the east or west?", a: "East (higher rainfall)" },
-                { points: 30, q: "Source of a river is found at the _____ altitude.", a: "Highest" },
-                { points: 40, q: "Unit: cubic meters per second.", a: "Cumecs" },
-                { points: 50, q: "True or False: The mouth of a river is its highest point.", a: "False" }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -324,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -333,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -355,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Drainage Systems in South Africa Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

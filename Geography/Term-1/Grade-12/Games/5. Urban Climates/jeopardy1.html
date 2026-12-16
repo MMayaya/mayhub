@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Urban Climates" data-certificate-game="Urban Climates Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 12 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Urban Climates (Chapter 5)</p>
+        <p class="game-subtitle">Explore heat islands, pollution domes, urban surfaces and climate management.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -163,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" style="font-weight:bold; color:#856404; margin-bottom:10px;">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -172,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "Heat Island Basics", questions: [
-                { points: 10, q: "The phenomenon where cities are hotter than surrounding rural areas.", a: "Urban Heat Island" },
-                { points: 20, q: "Three main reasons cities are hotter than rural areas.", a: "Devegetation, air pollution, and large population activity" },
-                { points: 30, q: "Term for the shape of the warm air layer above a city.", a: "Heat dome" },
-                { points: 40, q: "General weather trend: Are cities wetter or drier than rural areas?", a: "Wetter" },
-                { points: 50, q: "Effect of tall buildings on wind speed in a city.", a: "Slower wind speeds (due to friction)" }
-            ]},
-            { name: "Urban Surfaces", questions: [
-                { points: 10, q: "The ability of a surface to reflect sunlight.", a: "Albedo" },
-                { points: 20, q: "Do concrete and tar have a high or low albedo?", a: "Low albedo" },
-                { points: 30, q: "Materials used in city construction that replace vegetation.", a: "Tarmac, bricks, and stone" },
-                { points: 40, q: "Impact of high-rise buildings on surface area for heat absorption.", a: "Creates a larger surface area to absorb rays" },
-                { points: 50, q: "How tall buildings affect heat trapped near the ground.", a: "They trap heat by blocking its escape" }
-            ]},
-            { name: "Pollution Domes", questions: [
-                { points: 10, q: "A trapped mass of polluted air over a city or industrial area.", a: "Pollution dome" },
-                { points: 20, q: "Layer above the city that prevents polluted air from rising.", a: "Inversion layer" },
-                { points: 30, q: "Primary cause of pollution domes.", a: "Air pollution" },
-                { points: 40, q: "Why does precipitation increase over cities due to pollution?", a: "Particles act as condensation nuclei" },
-                { points: 50, q: "Impact of a pollution dome on incoming sunlight (insolation) during the day.", a: "It is blocked" }
-            ]},
-            { name: "Solutions", questions: [
-                { points: 10, q: "The process of replanting trees in city spaces.", a: "Reforestation / Revegetation" },
-                { points: 20, q: "Strategy: Using lighter-coloured materials for paving. Why?", a: "They absorb less heat" },
-                { points: 30, q: "A financial incentive offered to businesses for planting greenery.", a: "Tax rebates" },
-                { points: 40, q: "Management: How to keep building interiors cool without machines.", a: "Don't lay large hard surfaces near the buildings" },
-                { points: 50, q: "Benefit of shading parking areas and hard surfaces.", a: "Reduces heat absorption and heat island effect" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="urban-climates-data.js"></script>
+<script>
+        const questionBank = window.MayGrade12Term1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const p2Cats = [
-            { name: "City Temperatures", questions: [
-                { points: 10, q: "Are urban climates specific to small towns or large cities?", a: "Large cities" },
-                { points: 20, q: "At what time (day or night) is the heat island effect most intense?", a: "Night" },
-                { points: 30, q: "Heat generated from domestic fires and car exhausts falls under which cause?", a: "Air pollution" },
-                { points: 40, q: "True or False: Heat fatigue is common in rural areas more than cities.", a: "False" },
-                { points: 50, q: "Impact of heat islands on electricity demand.", a: "Increased demand for air conditioning" }
-            ]},
-            { name: "The Albedo Effect", questions: [
-                { points: 10, q: "Does vegetation reflect more heat than tar?", a: "Yes (Higher albedo)" },
-                { points: 20, q: "The reason dark surfaces like tarmac get so hot.", a: "Low albedo / they absorb more solar energy" },
-                { points: 30, q: "Contrast: Do rural areas have higher or lower albedo than cities?", a: "Higher" },
-                { points: 40, q: "Sustainable paving alternative to reduce heat.", a: "Lighter-coloured materials" },
-                { points: 50, q: "How surface area changes when we build high-rise buildings.", a: "Increases significantly" }
-            ]},
-            { name: "Urban Health", questions: [
-                { points: 10, q: "Respiratory condition often triggered by city pollution.", a: "Asthma" },
-                { points: 20, q: "The economic impact of high city pollution on families.", a: "Rising healthcare costs" },
-                { points: 30, q: "Two other physical symptoms caused by pollution mentioned in the text.", a: "Allergic reactions and breathing difficulties" },
-                { points: 40, q: "Why is heat trapped at night in a pollution dome?", a: "Pollutants act like a greenhouse, trapping outgoing radiation" },
-                { points: 50, q: "The link between pollution and 'condensation nuclei'.", a: "Smoke/dust particles help form raindrops" }
-            ]},
-            { name: "Management", questions: [
-                { points: 10, q: "Global goal: Is reducing the heat island effect for comfort or energy?", a: "Both" },
-                { points: 20, q: "Why is 'shading' hard surfaces important?", a: "Prevents them from absorbing heat in the first place" },
-                { points: 30, q: "Simple strategy to cool city parking lots.", a: "Shade them (trees or covers)" },
-                { points: 40, q: "What is 'heat fatigue'?", a: "Tiredness/illness caused by extreme city heat" },
-                { points: 50, q: "Why do governments use tax rebates for greenery?", a: "To encourage property owners to plant more trees" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const p3Cats = [
-            { name: "Urban vs Rural", questions: [
-                { points: 10, q: "Are cities generally less windy or more windy than rural areas?", a: "Less windy" },
-                { points: 20, q: "Reason why rural areas are cooler: Presence of _____.", a: "Vegetation" },
-                { points: 30, q: "Does water evaporate more slowly or quickly in a city?", a: "Slowly (due to less vegetation/soil)" },
-                { points: 40, q: "Comparison: Is the temperature gradient steeper in the CBD or the suburbs?", a: "CBD" },
-                { points: 50, q: "Role of population density in creating urban heat.", a: "More human activity = more heat generated" }
-            ]},
-            { name: "Heat Trapping", questions: [
-                { points: 10, q: "What role do tall buildings play in heat trap logic?", a: "They create a surface area that traps heat/blocks wind" },
-                { points: 20, q: "Name for the 'dome' of heat specifically centered over the CBD.", a: "Urban heat dome" },
-                { points: 30, q: "Does a heat dome dissipate more easily during the day or night?", a: "Day (convection can sometimes break it)" },
-                { points: 40, q: "The link between fossil fuels and heat islands.", a: "Burning them creates heat and pollution" },
-                { points: 50, q: "Physical property of bricks and concrete regarding heat.", a: "They retain heat for longer (low albedo)" }
-            ]},
-            { name: "Atmospheric Layers", questions: [
-                { points: 10, q: "A state where warm air sits on top of cold air.", a: "Inversion" },
-                { points: 20, q: "Where is the 'cold' air found in a pollution dome scenario?", a: "Near the surface" },
-                { points: 30, q: "What happens to the inversion layer as the city heats up?", a: "It can be lifted or broken" },
-                { points: 40, q: "The relationship between 'dome height' and city size.", a: "Larger/hotter cities usually have taller domes" },
-                { points: 50, q: "How wind speeds are affected inside the 'canyons' of tall buildings.", a: "Slowed down by friction" }
-            ]},
-            { name: "Eco-Planning", questions: [
-                { points: 10, q: "One way to make city life 'more comfortable' for inhabitants.", a: "Reduce the heat island effect" },
-                { points: 20, q: "Should paving be dark or light in a sustainable city?", a: "Light" },
-                { points: 30, q: "Advantage of ridding a city of 'large areas of hard surface'.", a: "Less heat absorption/cooler surroundings" },
-                { points: 40, q: "What percentage of a property might need plants for a rebate?", a: "A certain designated percentage (varies by law)" },
-                { points: 50, q: "Ultimate goal of revegetating a city.", a: "To lower temperatures and increase biodiversity" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const p4Cats = [
-            { name: "The Big Picture", questions: [
-                { points: 10, q: "Term for the specific climates of large metropolitan areas.", a: "Urban Climates" },
-                { points: 20, q: "Three descriptors for city weather: Hotter, Wetter, and _____.", a: "Less windy" },
-                { points: 30, q: "The 'CBD' stands for what?", a: "Central Business District" },
-                { points: 40, q: "Main factor that prevents air circulation from dispersing pollution.", a: "The inversion layer" },
-                { points: 50, q: "Definition: The mass of polluted air over an industrial zone.", a: "Pollution dome" }
-            ]},
-            { name: "Urban Physics", questions: [
-                { points: 10, q: "Does tarmac absorb or reflect more heat than grass?", a: "Absorb" },
-                { points: 20, q: "What happens to solar rays when they hit tall skyscrapers?", a: "They are absorbed by the large vertical surface areas" },
-                { points: 30, q: "Source of heat: human activity and _____.", a: "Burning of fossil fuels" },
-                { points: 40, q: "Concept: Albedo is measured from 0 to 1. Which is more reflective?", a: "1 (closer to white/light)" },
-                { points: 50, q: "Why is the heat island most noticeable in the CBD?", a: "Highest density of buildings and activity" }
-            ]},
-            { name: "Climatic Effects", questions: [
-                { points: 10, q: "Why do cities have more rain than farms?", a: "Pollution particles/heat-triggered convection" },
-                { points: 20, q: "What happens to 'heat fatigue' risks in green cities?", a: "They decrease" },
-                { points: 30, q: "Role of dust and smoke in city rainfall.", a: "They act as condensation nuclei" },
-                { points: 40, q: "Effect: Does heat escape the city faster or slower at night?", a: "Slower" },
-                { points: 50, q: "Impact: How does the heat island affect the need for heating in winter?", a: "Reduces the need (unintended benefit)" }
-            ]},
-            { name: "Urban Design", questions: [
-                { points: 10, q: "Should new cities use concrete or trees for cooling?", a: "Trees (Reforestation)" },
-                { points: 20, q: "The purpose of lighter-coloured paving material.", a: "Reflect heat (higher albedo)" },
-                { points: 30, q: "How to reduce energy demand for cooling in buildings.", a: "Strategic shading/greening" },
-                { points: 40, q: "Why is 'revegetation' the most popular strategy?", a: "Natural cooling + air filtration" },
-                { points: 50, q: "Strategy: Is it better to build upwards or outwards to manage heat?", a: "Upwards can trap more heat; Outwards can remove more nature (Debatable, but relevant)" }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -324,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -333,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -355,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Urban Climates Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

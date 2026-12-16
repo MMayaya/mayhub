@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Earth’s Energy Balance" data-certificate-game="Earth’s Energy Balance Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,7 +116,8 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 11 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Earth's Energy Balance</p>
+        <p class="game-subtitle">Explore solar energy, Earth’s tilt, seasonal differences and the redistribution of heat.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">80 unique clues aligned with Grade 11 CAPS Geography! </p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -167,10 +169,10 @@
     <div class="modal" id="questionModal">
         <div class="modal-content">
             <div class="modal-category" id="modalCategory">Category</div>
-            <div class="modal-question" id="modalQuestion">Clue</div>
-            <button class="btn-reveal" id="btnReveal" onclick="revealAnswer()">Reveal Correct Question</button>
+            <div class="modal-question" id="modalQuestion">Question</div>
+            <button class="btn-reveal" id="btnReveal" onclick="revealAnswer()">Reveal Answer</button>
             <div class="modal-answer-area" id="answerArea">
-                <div class="modal-answer" id="modalAnswer">Correct Question</div>
+                <div class="modal-answer" id="modalAnswer">Answer</div>
                 <div class="judgement-area" id="judgementArea">
                     <p>Did <strong id="activePlayerName">Player</strong> get it right?</p>
                     <div class="judgement-buttons">
@@ -188,73 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Solar & Greenhouse", questions: [
-                { points: 10, q: "Combined word for 'incoming solar radiation' .", a: "What is Insolation? " },
-                { points: 20, q: "Material in a greenhouse that allows light in but slows heat escape .", a: "What is Glass? " },
-                { points: 30, q: "Atmospheric gases like CO2 that trap terrestrial heat .", a: "What are Greenhouse Gases? " },
-                { points: 40, q: "The wave type of solar radiation that passes easily through the atmosphere .", a: "What is Short-wave radiation? " },
-                { points: 50, q: "Process where greenhouse gases absorb and re-radiate infrared energy .", a: "What is the Greenhouse Effect? " }
-            ]},
-            { name: "Global Tilt", questions: [
-                { points: 10, q: "The specific angle of Earth's axial tilt from the vertical .", a: "What is 23.5 degrees? " },
-                { points: 20, q: "Event when day and night are of equal length globally .", a: "What is an Equinox? " },
-                { points: 30, q: "Month of the Summer Solstice in the Southern Hemisphere .", a: "What is December? " },
-                { points: 40, q: "Earth's 365.25-day path around the Sun .", a: "What is Revolution? " },
-                { points: 50, q: "Lines of latitude where the Sun is directly overhead during solstices .", a: "What are the Tropics of Cancer and Capricorn? " }
-            ]},
-            { name: "Wind Patterns", questions: [
-                { points: 10, q: "Abbreviation for the equatorial zone where trade winds converge .", a: "What is the ITCZ? " },
-                { points: 20, q: "Global winds driving equatorial heat toward higher latitudes .", a: "What are Trade Winds? " },
-                { points: 30, q: "High-altitude winds that redistribute energy globally .", a: "What are Jet Streams? " },
-                { points: 40, q: "Wind belt between 30° and 60° South, known for strength .", a: "What are the Westerlies (or Roaring Forties)? " },
-                { points: 50, q: "Direction toward which trade winds move heat from the tropics .", a: "What are higher latitudes (or Polar regions)? " }
-            ]},
-            { name: "Ocean Currents", questions: [
-                { points: 10, q: "Cold ocean current found on the west coast of Southern Africa .", a: "What is the Benguela Current? " },
-                { points: 20, q: "Warm ocean current found on the east coast of Southern Africa .", a: "What is the Agulhas (or Mozambique) Current? " },
-                { points: 30, q: "Current warming Europe by transporting tropical heat north .", a: "What is the Gulf Stream? " },
-                { points: 40, q: "Effect of cold currents on the humidity of the air mass above them .", a: "What is decreasing humidity? " },
-                { points: 50, q: "How oceans act for heat energy in the global system .", a: "What is a reservoir? " }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="energy-balance-data.js"></script>
+<script>
+        const questionBank = window.MayGrade11Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "Energy Waves", questions: [
-                { points: 10, q: "Radiation type emitted by the Sun .", a: "What is Short-wave radiation? " },
-                { points: 20, q: "Heat energy emitted by the Earth's surface .", a: "What is Terrestrial Radiation (or Infrared)? " },
-                { points: 30, q: "Property of the atmosphere to short-wave radiation .", a: "What is Transparent? " },
-                { points: 40, q: "Radiation absorbed and re-radiated by greenhouse gases .", a: "What is Long-wave (or Infrared) radiation? " },
-                { points: 50, q: "Energy balance is insolation equaling this outgoing type .", a: "What is Terrestrial Radiation? " }
-            ]},
-            { name: "Earth's Motion", questions: [
-                { points: 10, q: "Term for Earth's path around the Sun .", a: "What is Revolution? " },
-                { points: 20, q: "Primary cause of uneven distribution of solar energy .", a: "What is Axial Tilt? " },
-                { points: 30, q: "Revolution period of Earth in days .", a: "What is 365.25 days? " },
-                { points: 40, q: "What seasons are created by axial tilt and this motion .", a: "What is Revolution? " },
-                { points: 50, q: "Angle of Earth's tilt away from the vertical .", a: "What is 23.5 degrees? " }
-            ]},
-            { name: "Global Air", questions: [
-                { points: 10, q: "ITCZ full name .", a: "What is Intertropical Convergence Zone? " },
-                { points: 20, q: "Winds located between 60 and 90 degrees latitude .", a: "What are Polar Easterlies? " },
-                { points: 30, q: "Mechanism where land heats the air via direct contact .", a: "What is Conduction? " },
-                { points: 40, q: "Heat transfer involving vertical movement of heated air .", a: "What is Convection? " },
-                { points: 50, q: "Type of pressure systems formed by rising warm air .", a: "What are Low-pressure systems? " }
-            ]},
-            { name: "Heating Factors", questions: [
-                { points: 10, q: "Regions receiving direct sunlight year-round .", a: "What are Equatorial Regions? " },
-                { points: 20, q: "Regions receiving angled sunlight year-round .", a: "What are Polar Regions? " },
-                { points: 30, q: "Term for varying solar energy received at different latitudes .", a: "What are Latitudinal Differences? " },
-                { points: 40, q: "Biome supported at the equator by high evaporation .", a: "What is Rainforest? " },
-                { points: 50, q: "Primary energy source for the Earth's atmosphere .", a: "What is the Sun? " }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // Additional data for Players 3 and 4 following similar structure 
-        const player3Cats = JSON.parse(JSON.stringify(player1Cats)).map(c => { c.name += " II"; return c; });
-        const player4Cats = JSON.parse(JSON.stringify(player2Cats)).map(c => { c.name += " II"; return c; });
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -262,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -342,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -359,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -371,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Earth’s Energy Balance Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Synoptic Weather Maps" data-certificate-game="Synoptic Weather Maps Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,7 +116,8 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 10 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Synoptic Weather Maps</p>
+        <p class="game-subtitle">Read station models, pressure patterns, fronts and South Africa’s seasonal weather.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">80 unique questions covering Map Reading, Air Processes, and Climate Influences!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,131 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Air & Rain", questions: [
-                { points: 10, q: "What is the downward movement of air that causes high pressure at the surface called?", a: "Subsidence" },
-                { points: 20, q: "Does subsidence usually lead to cloudy or dry conditions?", a: "Dry conditions" },
-                { points: 30, q: "What is the meeting of air masses at low-pressure zones called?", a: "Convergence" },
-                { points: 40, q: "Why does convergence cause rainfall?", a: "It forces air to rise, cool, and condense" },
-                { points: 50, q: "Name a specific dry example of a subsidence zone in Southern Africa.", a: "The Kalahari Desert" }
-            ]},
-            { name: "Atlantic Flow", questions: [
-                { points: 10, q: "Name the cold ocean current found on the west coast of South Africa.", a: "Benguela Current" },
-                { points: 20, q: "Which desert's arid conditions are influenced by the Benguela Current?", a: "The Namib Desert" },
-                { points: 30, q: "Does a cold current usually increase or decrease rainfall on the adjacent coast?", a: "Decrease" },
-                { points: 40, q: "Which current influences the Sahara's dry climate in the north?", a: "Canary Current" },
-                { points: 50, q: "True or False: The Atlantic Ocean acts as a heat reservoir for African coastal climates.", a: "True" }
-            ]},
-            { name: "El Niño Cycle", questions: [
-                { points: 10, q: "El Niño involves the warming of surface waters in which ocean?", a: "Pacific Ocean" },
-                { points: 20, q: "During El Niño, does Southern Africa usually experience floods or droughts?", a: "Droughts" },
-                { points: 30, q: "Which part of Africa experiences increased rainfall and floods during El Niño?", a: "East Africa" },
-                { points: 40, q: "How does El Niño impact southern Africa's food security?", a: "It reduces maize production/disrupts agricultural cycles" },
-                { points: 50, q: "What is the cooling of surface waters in the Pacific called?", a: "La Niña" }
-            ]},
-            { name: "Map Basics", questions: [
-                { points: 10, q: "What are the lines of equal air pressure on a synoptic map called?", a: "Isobars" },
-                { points: 20, q: "If isobars are closely spaced, what does this indicate about the wind?", a: "Strong winds" },
-                { points: 30, q: "What letter represents a High-pressure system on a map?", a: "H" },
-                { points: 40, q: "What kind of weather is associated with a Low-pressure (L) system?", a: "Cloudy skies and potential rainfall" },
-                { points: 50, q: "In which hemisphere does air move clockwise around a Low-pressure system?", a: "Northern Hemisphere (as per the diagram logic provided)" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="synoptic-weather-data.js"></script>
+<script>
+        const questionBank = window.MayGrade10Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "High & Low", questions: [
-                { points: 10, q: "In the Southern Hemisphere, air moves ______ around a High-pressure cell.", a: "Anti-clockwise" },
-                { points: 20, q: "Is air rising or descending in a High-pressure system?", a: "Descending/Subsiding" },
-                { points: 30, q: "Is air rising or descending in a Low-pressure system?", a: "Rising" },
-                { points: 40, q: "Which pressure system is associated with clear skies?", a: "High-pressure (H)" },
-                { points: 50, q: "What is the isobar interval typically used on South African maps?", a: "4 hPa" }
-            ]},
-            { name: "Frontal Weather", questions: [
-                { points: 10, q: "Which front is represented by a line with triangles?", a: "Cold Front" },
-                { points: 20, q: "Do cold fronts typically bring storms or steady rain?", a: "Storms" },
-                { points: 30, q: "Which front marks advancing warm air and steady rain?", a: "Warm Front" },
-                { points: 40, q: "In South Africa, which front is often seen passing over the interior in winter maps?", a: "Cold Front" },
-                { points: 50, q: "A 'Coastal Low' is typically found ahead of which type of front?", a: "Cold Front" }
-            ]},
-            { name: "Station Models", questions: [
-                { points: 10, q: "In a weather station model, what does the number at the top left represent?", a: "Air Temperature (TT)" },
-                { points: 20, q: "What does the number at the bottom left represent?", a: "Dew Point Temperature (Td)" },
-                { points: 30, q: "If the TT and Td are very close together, is the air dry or moist?", a: "Moist/Damp" },
-                { points: 40, q: "How is a wind speed of 15 knots shown on the wind tail?", a: "One long feather and one short feather" },
-                { points: 50, q: "What does a completely shaded circle in a station model mean?", a: "8/8 Cloud cover (Overcast)" }
-            ]},
-            { name: "Winter Signs", questions: [
-                { points: 10, q: "Name a month likely found on a South African Winter synoptic map.", a: "June, July, or August" },
-                { points: 20, q: "Is there a High or Low pressure system typically over the land in winter?", a: "High-pressure (Continental High)" },
-                { points: 30, q: "Where have the South Atlantic and South Indian Highs migrated in winter?", a: "Northwards (to about 30°S)" },
-                { points: 40, q: "Does a winter map show a 'Thermal Low' over the interior?", a: "No (No heat/thermal low)" },
-                { points: 50, q: "Why do cold fronts pass over the land more easily in winter?", a: "High-pressure cells have migrated north, opening the path" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "Summer Signs", questions: [
-                { points: 10, q: "Name a month likely found on a South African Summer synoptic map.", a: "December, January, or February" },
-                { points: 20, q: "Which type of low-pressure system is present over the interior in summer?", a: "Thermal/Heat Low or Tropical Low" },
-                { points: 30, q: "Is there a strong High-pressure cell over the land in summer?", a: "No" },
-                { points: 40, q: "Where have the High-pressure cells migrated in summer?", a: "Southwards (to about 35°S)" },
-                { points: 50, q: "What feature 'ridges' below the Western Cape in summer due to migration?", a: "South Atlantic High" }
-            ]},
-            { name: "Indian Ocean", questions: [
-                { points: 10, q: "Name the warm current found on the east coast of Africa.", a: "Mozambique Current (or Agulhas)" },
-                { points: 20, q: "Do warm currents bring humid or dry conditions to the coast?", a: "Humid conditions" },
-                { points: 30, q: "Which ocean drives the monsoonal winds critical for East Africa?", a: "Indian Ocean" },
-                { points: 40, q: "How do oceans help regulate Africa's coastal climates?", a: "They act as heat reservoirs (absorb/release heat)" },
-                { points: 50, q: "What effect do oceans have on temperature extremes near coasts?", a: "They reduce/moderate extremes" }
-            ]},
-            { name: "Weather Symbols", questions: [
-                { points: 10, q: "What is the symbol for Fog on a synoptic map?", a: "Three horizontal lines" },
-                { points: 20, q: "What is the symbol for Snow?", a: "An asterisk (*)" },
-                { points: 30, q: "What does a comma-like symbol represent?", a: "Drizzle" },
-                { points: 40, q: "What is the symbol for a Thunderstorm?", a: "A 'pointed' arrow/lightning-like shape" },
-                { points: 50, q: "What does the symbol 'R' (or similar dot patterns) represent?", a: "Rain" }
-            ]},
-            { name: "Regional Interpretation", questions: [
-                { points: 10, q: "Which convergence zone is responsible for Africa's central rainfall?", a: "ITCZ (Intertropical Convergence Zone)" },
-                { points: 20, q: "In which season does the Western Cape receive most of its frontal rain?", a: "Winter" },
-                { points: 30, q: "What determines if air will be dry or wet on a station model?", a: "The difference between TT and Td" },
-                { points: 40, q: "Which sea moderates temperatures in Northern Africa?", a: "Mediterranean Sea" },
-                { points: 50, q: "Why is the interior of SA dry when air descends?", a: "Descending air warms and prevents cloud formation" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "La Niña Effects", questions: [
-                { points: 10, q: "Does La Niña involve warming or cooling of Pacific waters?", a: "Cooling" },
-                { points: 20, q: "Does Southern Africa see increased or decreased rainfall during La Niña?", a: "Increased rainfall" },
-                { points: 30, q: "What is a potential negative impact of La Niña in Southern Africa?", a: "Floods" },
-                { points: 40, q: "Does East Africa experience wetter or drier conditions during La Niña?", a: "Drier conditions" },
-                { points: 50, q: "Which cycle is considered the 'opposite' of El Niño?", a: "La Niña" }
-            ]},
-            { name: "Marine & Arid", questions: [
-                { points: 10, q: "Why is the west coast of SA so arid?", a: "Cold Benguela current suppresses moisture/rain" },
-                { points: 20, q: "Which current cools the west coast of Southern Africa?", a: "Benguela Current" },
-                { points: 30, q: "The Agulhas current is a ______ current.", a: "Warm" },
-                { points: 40, q: "What is the primary heat source for evaporation over the Indian Ocean?", a: "The Sun/Warm water" },
-                { points: 50, q: "Oceans help keep coastal winters ______ than inland winters.", a: "Milder/Warmer" }
-            ]},
-            { name: "Data Points", questions: [
-                { points: 10, q: "What unit is wind speed measured in on a synoptic map?", a: "Knots" },
-                { points: 20, q: "What is 10 knots represented by on a wind model?", a: "One long feather" },
-                { points: 30, q: "If the dew point is 18 and air temp is 20, is the air very humid?", a: "Yes (small difference)" },
-                { points: 40, q: "How is 'Overcast' cloud cover represented as a fraction?", a: "8/8" },
-                { points: 50, q: "What does the line pointing away from the station model circle show?", a: "Wind Direction" }
-            ]},
-            { name: "Map Analysis", questions: [
-                { points: 10, q: "What feature usually blocks cold fronts from reaching SA in summer?", a: "South Atlantic High migrated southwards" },
-                { points: 20, q: "Predict the weather: A station model shows 8/8 cloud and a Thunderstorm symbol.", a: "Stormy/Heavy rain" },
-                { points: 30, q: "Where is the 'Coastal Low' usually located relative to the cold front?", a: "Ahead of the cold front" },
-                { points: 40, q: "Widely spaced isobars mean ______ wind speed.", a: "Light/Low" },
-                { points: 50, q: "Explain 'Divergence' relative to a High-pressure system.", a: "Air moving away from the center at the surface" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -320,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Synoptic Weather Maps Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

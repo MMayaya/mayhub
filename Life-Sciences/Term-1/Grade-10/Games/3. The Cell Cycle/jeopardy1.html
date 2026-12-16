@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="The Cell Cycle" data-certificate-game="The Cell Cycle Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 10 Life Sciences Jeopardy</h1>
-        <p class="game-subtitle">Topic: The Cell Cycle & Mitosis (Chapter 3)</p>
+        <p class="game-subtitle">Explore interphase, mitosis, chromosome behaviour and the roles of cell division.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Life Sciences Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -163,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" style="font-weight:bold; color:#856404; margin-bottom:10px;">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -172,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "The Cell Cycle", questions: [
-                { points: 10, q: "The longest phase of the cell cycle where the cell grows and copies its DNA.", a: "Interphase" },
-                { points: 20, q: "The process where the nucleus of a cell divides.", a: "Mitosis" },
-                { points: 30, q: "Term for the division of the cytoplasm.", a: "Cytokinesis" },
-                { points: 40, q: "Phase where the cell is in a resting state and not preparing to divide.", a: "G0 phase" },
-                { points: 50, q: "What is specifically replicated during the 'S' phase of interphase?", a: "DNA" }
-            ]},
-            { name: "Mitosis Stages", questions: [
-                { points: 10, q: "The first stage of mitosis where chromatin condenses into chromosomes.", a: "Prophase" },
-                { points: 20, q: "Phase where chromosomes line up at the cell's equator.", a: "Metaphase" },
-                { points: 30, q: "Phase where chromatids are pulled apart to opposite poles.", a: "Anaphase" },
-                { points: 40, q: "Final phase of mitosis where two nuclear membranes form.", a: "Telophase" },
-                { points: 50, q: "Structure that forms in plant cells during telophase to divide the cell.", a: "Cell plate" }
-            ]},
-            { name: "Role of Mitosis", questions: [
-                { points: 10, q: "Reason mitosis is needed for organisms to heal a cut.", a: "Repair" },
-                { points: 20, q: "Reason mitosis is needed for a baby to become an adult.", a: "Growth" },
-                { points: 30, q: "Type of reproduction where mitosis is used to produce identical offspring.", a: "Asexual reproduction" },
-                { points: 40, q: "True or False: Mitosis results in cells with half the number of chromosomes.", a: "False (number remains the same)" },
-                { points: 50, q: "Mitosis ensures that genetic information remains _____.", a: "Unchanged / Identical" }
-            ]},
-            { name: "Cancer Facts", questions: [
-                { points: 10, q: "Term for uncontrolled cell division.", a: "Cancer" },
-                { points: 20, q: "A mass of cells formed by uncontrolled division.", a: "A tumour" },
-                { points: 30, q: "General name for substances like cigarette smoke that cause cancer.", a: "Carcinogens" },
-                { points: 40, q: "Treatment using drugs to destroy cancer cells.", a: "Chemotherapy" },
-                { points: 50, q: "Treatment using radiation to kill cancer cells.", a: "Radiotherapy" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="cell-cycle-data.js"></script>
+<script>
+        const questionBank = window.MayGrade10LifeSciencesTerm1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const p2Cats = [
-            { name: "Interphase Logic", questions: [
-                { points: 10, q: "Sub-phase of Interphase focusing on cell growth and performing normal functions.", a: "G1 phase" },
-                { points: 20, q: "What does the 'S' stand for in S-phase?", a: "Synthesis" },
-                { points: 30, q: "Phase where the cell prepares for mitosis after copying DNA.", a: "G2 phase" },
-                { points: 40, q: "Is Interphase considered a stage of Mitosis?", a: "No (it is the preparation phase)" },
-                { points: 50, q: "When DNA replicates, are two identical or different copies made?", a: "Identical" }
-            ]},
-            { name: "Inside the Nucleus", questions: [
-                { points: 10, q: "The two identical 'arms' of a replicated chromosome.", a: "Sister chromatids" },
-                { points: 20, q: "Specialized sequence that joins sister chromatids together.", a: "Centromere" },
-                { points: 30, q: "Fibres that pull chromosomes to opposite sides of the cell.", a: "Spindle fibres" },
-                { points: 40, q: "What disappears during Prophase to allow chromosomes to move?", a: "Nuclear membrane / Nucleolus" },
-                { points: 50, q: "The condenced form of chromatin.", a: "Chromosomes" }
-            ]},
-            { name: "Plant vs Animal", questions: [
-                { points: 10, q: "Does a plant cell divide its cytoplasm using a cleavage furrow?", a: "No (uses a cell plate)" },
-                { points: 20, q: "Structure used by animal cells to 'pinch' the membrane inward.", a: "Cleavage furrow" },
-                { points: 30, q: "The cell plate in plants eventually becomes a new...", a: "Cell wall" },
-                { points: 40, q: "Organelle that helps pull chromatids in animal cells but is absent in plants.", a: "Centrioles (Centrosome)" },
-                { points: 50, q: "Does mitosis happen in the roots of a plant?", a: "Yes (for growth)" }
-            ]},
-            { name: "Cancer Causes", questions: [
-                { points: 10, q: "Damage to which molecule in the cell leads to cancer?", a: "DNA" },
-                { points: 20, q: "The type of radiation from the sun that can cause skin cancer.", a: "UV rays" },
-                { points: 30, q: "Are all tumours cancerous?", a: "No (some are benign)" },
-                { points: 40, q: "What do we call genetic changes that can trigger cancer?", a: "Mutations" },
-                { points: 50, q: "Example of a virus mentioned that might contribute to cancer.", a: "Certain viruses (HPV etc.)" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const p3Cats = [
-            { name: "Cycle Summary", questions: [
-                { points: 10, q: "Does the cell cycle happen once or continuously?", a: "Continuously" },
-                { points: 20, q: "Which process creates two identical daughter cells?", a: "Mitosis" },
-                { points: 30, q: "What happens to the number of cells in an organism during growth?", a: "It increases" },
-                { points: 40, q: "If a parent cell has 46 chromosomes, how many do the daughter cells have?", a: "46" },
-                { points: 50, q: "Term for the actual division of the cell itself after the nucleus divides.", a: "Cytokinesis" }
-            ]},
-            { name: "PMAT Order", questions: [
-                { points: 10, q: "Which letter in PMAT stands for the phase where DNA condensation is finished?", a: "M (Metaphase)" },
-                { points: 20, q: "During Anaphase, are whole chromosomes or individual chromatids pulled?", a: "Individual chromatids" },
-                { points: 30, q: "Which phase is the 'reverse' of Prophase?", a: "Telophase" },
-                { points: 40, q: "Attachment point for spindle fibres.", a: "Centromere" },
-                { points: 50, q: "Stage where the 'equator' is important.", a: "Metaphase" }
-            ]},
-            { name: "Maintenance", questions: [
-                { points: 10, q: "Mitosis replaces damaged cells like healing a...", a: "Cut / Wound" },
-                { points: 20, q: "Are daughter cells genetically different from the parent cell?", a: "No (identical)" },
-                { points: 30, q: "Cells being added to a multicellular organism allow it to get...", a: "Larger / Grow" },
-                { points: 40, q: "Is the genetic information changed during mitosis?", a: "No (remains unchanged)" },
-                { points: 50, q: "The phase between divisions.", a: "Interphase" }
-            ]},
-            { name: "MedTech & Cancer", questions: [
-                { points: 10, q: "General term for the medical study/use of living systems to treat cancer.", a: "Medical Biotechnology" },
-                { points: 20, q: "Does chemotherapy use radiation or drugs?", a: "Drugs" },
-                { points: 30, q: "Does radiotherapy use chemicals or rays?", a: "Radiation / Rays" },
-                { points: 40, q: "In cancer, do cells divide regulated or continuously?", a: "Continuously" },
-                { points: 50, q: "Common chemical carcinogen found in cigarettes.", a: "Nicotine / Tar (Chemicals in smoke)" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const p4Cats = [
-            { name: "Cellular Life", questions: [
-                { points: 10, q: "Phase where the cell performs its normal functions.", a: "Interphase" },
-                { points: 20, q: "Does Cytokinesis happen before or after Mitosis?", a: "After" },
-                { points: 30, q: "Preparation for mitosis happens during...", a: "G2 phase" },
-                { points: 40, q: "The longest part of a cell's life.", a: "Interphase" },
-                { points: 50, q: "Synthesis of DNA occurs in which interphase part?", a: "S phase" }
-            ]},
-            { name: "Advanced Mitosis", questions: [
-                { points: 10, q: "When do chromatids become chromosomes in their own right?", a: "Anaphase" },
-                { points: 20, q: "Chromosomes are pulled toward the ___ of the cell.", a: "Poles" },
-                { points: 30, q: "Where does the nuclear envelope reform?", a: "Telophase" },
-                { points: 40, q: "Where does the nucleolus reappear?", a: "Telophase" },
-                { points: 50, q: "Stage where spindle fibres begin to form.", a: "Prophase" }
-            ]},
-            { name: "Cell Division Results", questions: [
-                { points: 10, q: "Number of parent cells in one cycle of mitosis.", a: "One" },
-                { points: 20, q: "Number of daughter cells produced.", a: "Two" },
-                { points: 30, q: "Are the daughter cells identical to each other?", a: "Yes" },
-                { points: 40, q: "Primary function of mitosis in a lizard growing a new tail.", a: "Repair / Regeneration" },
-                { points: 50, q: "Why is asexual reproduction linked to mitosis?", a: "Offspring are clones / identical" }
-            ]},
-            { name: "Oncology", questions: [
-                { points: 10, q: "Can environmental factors cause cancer?", a: "Yes (Radiation, chemicals)" },
-                { points: 20, q: "Does cancer result from regulated or unregulated growth?", a: "Unregulated" },
-                { points: 30, q: "What is the goal of cancer treatment?", a: "To destroy/kill cancer cells" },
-                { points: 40, q: "True or False: Most viruses cause cancer.", a: "False (only some)" },
-                { points: 50, q: "What happens to the cell cycle in a tumor?", a: "It is uncontrolled" }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -324,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -333,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -355,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'The Cell Cycle Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

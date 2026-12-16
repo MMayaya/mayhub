@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 9 History Jeopardy</title>
+    <title>May Learning Hub | Grade 9 Social Sciences History Jeopardy</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 9" data-certificate-subject="Social Sciences History" data-certificate-term="Term 1" data-certificate-topic="World War II in Europe" data-certificate-game="World War II in Europe Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -114,8 +115,9 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Grade 9 History Jeopardy</h1>
-        <p class="game-subtitle">Topic: World War II in Europe</p>
+        <h1 class="game-title">Grade 9 Social Sciences History Jeopardy</h1>
+        <p class="game-subtitle">Explore the causes of war in Europe, the Allied and Axis powers, the Holocaust and the war’s end.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 9 Social Sciences History Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">Unique 20-question boards for each of the 4 players!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,138 +190,52 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const p1Cats = [
-            { name: "Outbreak Basics", questions: [
-                { points: 10, q: "On what date did Hitler's armies invade Poland?", a: "September 1, 1939" },
-                { points: 20, q: "What German term means 'living space' for expansion?", a: "Lebensraum" },
-                { points: 30, q: "On what date did Britain and France declare war on Germany?", a: "September 3, 1939" },
-                { points: 40, q: "In which direction did the Nazis look to enlarge Germany within Europe?", a: "East" },
-                { points: 50, q: "Which 1933 secret decision by Nazi leaders broke the Treaty of Versailles?", a: "Secretly re-arming/building a defence force" }
-            ]},
-            { name: "Discrimination", questions: [
-                { points: 10, q: "Approximately what percentage of the German population was Jewish?", a: "1%" },
-                { points: 20, q: "In what year did laws deprive Jews of their citizenship rights?", a: "1935" },
-                { points: 30, q: "What was the only difference German Jews saw between themselves and other Germans?", a: "Religion" },
-                { points: 40, q: "What specific type of marriages were banned by the 1935 Nuremberg laws?", a: "Intermarriages" },
-                { points: 50, q: "True or False: By the time WWII broke out, Jews had no rights at all.", a: "True" }
-            ]},
-            { name: "The Killing Plan", questions: [
-                { points: 10, q: "What 1942 name was given to the systematic genocide of Jews?", a: "The 'Final Solution'" },
-                { points: 20, q: "Why did the Nazis use the term 'Final Solution' instead of 'Annihilation'?", a: "To disguise the true nature of their crimes" },
-                { points: 30, q: "Who was the leader of the SS in charge of the killing operations?", a: "Heinrich Himmler" },
-                { points: 40, q: "What was the primary reason the Nazis switched from shooting to gas?", a: "Shooting was inefficient and psychologically hard on the killers" },
-                { points: 50, q: "What were the special mobile killing squads of SS men called?", a: "Einsatzgruppen" }
-            ]},
-            { name: "Resistance", questions: [
-                { points: 10, q: "What was the name of the non-violent resistance group at the University of Munich?", a: "The White Rose Movement" },
-                { points: 20, q: "Which student and her brother Hans were leaders of the White Rose?", a: "Sophie Scholl" },
-                { points: 30, q: "What was the name of the 'Confessing Church' leader who opposed Hitler?", a: "Dietrich Bonhoeffer" },
-                { points: 40, q: "How were Sophie and Hans Scholl executed after being caught?", a: "Guillotine" },
-                { points: 50, q: "What did the Allies do with the White Rose leaflets smuggled out of Germany?", a: "Dropped copies from aircraft over Germany" }
-            ]}
-        ];
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="europe-war-data.js"></script>
+<script>
+        const questionBank = window.MayGrade9Term1Content.jeopardy;
 
-        const p2Cats = [
-            { name: "Expansion", questions: [
-                { points: 10, q: "In what year did the Nazi army annex Austria?", a: "1938" },
-                { points: 20, q: "Which country was partially added to the German Reich in early 1939?", a: "Czechoslovakia" },
-                { points: 30, q: "To whom did Britain and France promise help if they were invaded?", a: "Poland" },
-                { points: 40, q: "What did Hitler assure Britain he would NOT do after taking Czechoslovakia?", a: "Expand borders any further" },
-                { points: 50, q: "Why did Hitler believe he needed strong armed forces?", a: "To achieve his expansionist aims" }
-            ]},
-            { name: "Camp Procedures", questions: [
-                { points: 10, q: "What poisonous gas was released into the chambers?", a: "Zyklon B" },
-                { points: 20, q: "What type of transportation was used to take victims to the camps?", a: "Cattle trucks" },
-                { points: 30, q: "Approximately how long did it take for victims to die from the gas?", a: "Fifteen minutes" },
-                { points: 40, q: "What were the gas chambers disguised as to trick victims?", a: "Shower rooms" },
-                { points: 50, q: "What happened to valuable items like rings after the gassing?", a: "They were taken from the bodies" }
-            ]},
-            { name: "White Rose", questions: [
-                { points: 10, q: "At which German university was the White Rose based?", a: "University of Munich" },
-                { points: 20, q: "What did Sophie Scholl carry the leaflets in to the university?", a: "A suitcase" },
-                { points: 30, q: "Where did Sophie drop the leaflets for students to find?", a: "Empty hallways" },
-                { points: 40, q: "Which secret police force took Sophie into custody?", a: "The Gestapo" },
-                { points: 50, q: "What was the main method the White Rose used to resist Nazism?", a: "Printing and distributing pamphlets" }
-            ]},
-            { name: "Mussolini", questions: [
-                { points: 10, q: "Who was the fascist dictator of Italy during WWII?", a: "Benito Mussolini" },
-                { points: 20, q: "On what date in April 1945 did the fascist Italian army surrender?", a: "April 27" },
-                { points: 30, q: "Where was Mussolini's body publicly displayed after his death?", a: "A square in Milan" },
-                { points: 40, q: "Who captured Mussolini as he tried to flee Italy?", a: "Italian resisters" },
-                { points: 50, q: "Why did Hitler choose suicide over surrender?", a: "He did not want to suffer Mussolini's fate" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const p3Cats = [
-            { name: "Warsaw Ghetto", questions: [
-                { points: 10, q: "In which country is the city of Warsaw located?", a: "Poland" },
-                { points: 20, q: "What was built by the Nazis to enclose Jews in Warsaw?", a: "A wall" },
-                { points: 30, q: "What policy describes the starvation and disease in the ghetto?", a: "'Slow and natural extinction'" },
-                { points: 40, q: "In what year did the remaining Ghetto Jews rise up in armed resistance?", a: "1943" },
-                { points: 50, q: "What happened to Jews who left the ghetto without permission?", a: "They were shot" }
-            ]},
-            { name: "The SS", questions: [
-                { points: 10, q: "What were SS men taught to do regarding human suffering?", a: "Harden their hearts" },
-                { points: 20, q: "To whom did SS members declare absolute loyalty and obedience?", a: "The Führer (Hitler)" },
-                { points: 30, q: "In what year did the Einsatzgruppen mobile squads begin their work?", a: "1941" },
-                { points: 40, q: "How were victims killed by the SS before gas was invented?", a: "By firing squads into mass graves" },
-                { points: 50, q: "What was the primary purpose of the Einsatzgruppen mobile squads?", a: "Special mobile killing" }
-            ]},
-            { name: "Church Resistance", questions: [
-                { points: 10, q: "Which church group signed an agreement not to interfere with Nazis?", a: "The Catholic Church" },
-                { points: 20, q: "Who was the pro-Hitler 'Reich Bishop' that led German Christians?", a: "Ludwig Muller" },
-                { points: 30, q: "What was Dietrich Bonhoeffer forbidden from doing as punishment?", a: "Speaking in public or publishing" },
-                { points: 40, q: "Bonhoeffer was a spy part of a failed plot to do what?", a: "Assassinate Hitler" },
-                { points: 50, q: "How was Dietrich Bonhoeffer executed after his arrest?", a: "Hanging" }
-            ]},
-            { name: "Fall of Berlin", questions: [
-                { points: 10, q: "What capital city did the Allies close in on in 1945?", a: "Berlin" },
-                { points: 20, q: "On what date did Hitler commit suicide?", a: "April 30, 1945" },
-                { points: 30, q: "Who was Hitler's mistress that died with him?", a: "Eva Braun" },
-                { points: 40, q: "To which army did the Berlin forces surrender on May 2?", a: "The Russian army" },
-                { points: 50, q: "What happened to the body of Mussolini after his capture?", a: "He was killed and hung in a Milan square" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const p4Cats = [
-            { name: "Genocide Stats", questions: [
-                { points: 10, q: "Approximately how many Jews were killed in the Holocaust?", a: "Six million" },
-                { points: 20, q: "How many non-Jews lost their lives in the genocide?", a: "Five million" },
-                { points: 30, q: "What fraction of Germans did NOT vote for Nazis in 1932?", a: "About half (18/35 million)" },
-                { points: 40, q: "True or False: The Holocaust was the end of a long process of anti-Semitism.", a: "True" },
-                { points: 50, q: "What was the ultimate goal of the Nazi racial policies?", a: "Complete annihilation of the Jews" }
-            ]},
-            { name: "Final Days", questions: [
-                { points: 10, q: "On what date was the armistice signed by Germany?", a: "May 7, 1945" },
-                { points: 20, q: "Which date is celebrated as surrender day in the West?", a: "May 8" },
-                { points: 30, q: "Which country was the US still at war with after Germany fell?", a: "Japan" },
-                { points: 40, q: "What term describes the ceasefire signed on May 7?", a: "Armistice" },
-                { points: 50, q: "In which month and year did the Warsaw Ghetto Uprising begin?", a: "April 1943" }
-            ]},
-            { name: "Ghetto Fighting", questions: [
-                { points: 10, q: "What did ghetto survivors use to smuggle in weapons?", a: "Tunnels/sewer pipes" },
-                { points: 20, q: "What did Nazis throw into sewers to force fighters out?", a: "Poison gas" },
-                { points: 30, q: "In April 1943, what did Nazis do to the ghetto after the retreat?", a: "Set fire to it" },
-                { points: 40, q: "Where were survivors of the uprising sent?", a: "Death camps" },
-                { points: 50, q: "Why did the freedom fighters dig escape tunnels?", a: "To smuggle weapons and hide" }
-            ]},
-            { name: "Process of Death", questions: [
-                { points: 10, q: "Where were the bodies pushed to be disposed of?", a: "Giant ovens" },
-                { points: 20, q: "What was the name of the gas pellets used?", a: "Zyklon B" },
-                { points: 30, q: "Why were chambers disguised as shower rooms?", a: "To deceive and trick the victims" },
-                { points: 40, q: "How were victims taken to the extermination camps?", a: "Cattle trucks" },
-                { points: 50, q: "What valuable items were taken from bodies after gassing?", a: "Wedding rings/jewelry" }
-            ]}
-        ];
-
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'World War II in Europe Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

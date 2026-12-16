@@ -13,36 +13,36 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 10 Life Sciences: Chemistry of Life Quiz</title>
+    <title>May Learning Hub | Grade 10 Life Sciences: The Chemistry of Life Quiz</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        
+
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 1.5rem; font-size: 1.1rem; }
 
         .game-wrapper { display: flex; max-width: 1100px; margin: 0 auto 3rem; gap: 2rem; padding: 0 20px; width: 100%; align-items: flex-start; }
-        
+
         .game-board { flex: 1; background: #fff; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.1); border-top: 6px solid #3385ff; padding: 2rem; display: flex; flex-direction: column; }
-        
+
         .lifelines { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
         .lifeline-btn { background: #002b5e; color: #fff; border: 2px solid #b3d4ff; padding: 0.8rem 1.5rem; border-radius: 30px; font-weight: bold; cursor: pointer; transition: all 0.3s; font-size: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
         .lifeline-btn:hover:not(:disabled) { background: #3385ff; transform: translateY(-2px); }
         .lifeline-btn:disabled { background: #ccc; border-color: #aaa; color: #666; cursor: not-allowed; transform: none; box-shadow: none; text-decoration: line-through; }
 
         .question-box { background: #004080; color: #fff; padding: 2rem; border-radius: 8px; font-size: 1.2rem; font-weight: bold; text-align: center; margin-bottom: 2rem; box-shadow: inset 0 0 10px rgba(0,0,0,0.3); min-height: 120px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-        
+
         .answers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
         .answer-btn { background: #f0f7ff; border: 2px solid #3385ff; color: #002b5e; padding: 1.2rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.2s; text-align: left; position: relative; overflow: hidden; }
         .answer-btn::before { content: attr(data-letter) ": "; color: #3385ff; margin-right: 0.5rem; }
         .answer-btn:hover:not(:disabled) { background: #e6f0fa; border-color: #004080; transform: scale(1.02); }
-        
+
         .answer-btn.selected { background: #ffc107; border-color: #d39e00; color: #000; }
         .answer-btn.correct { background: #28a745 !important; border-color: #1e7e34 !important; color: #fff !important; }
         .answer-btn.incorrect { background: #dc3545 !important; border-color: #bd2130 !important; color: #fff !important; }
@@ -52,7 +52,7 @@
         .ladder-step { display: flex; justify-content: space-between; padding: 0.2rem 0.6rem; color: #66a3ff; font-weight: bold; border-radius: 4px; transition: all 0.3s; font-size: 0.85rem; }
         .ladder-step.active { background: #ffc107; color: #000; transform: scale(1.05); }
         .ladder-step.passed { color: #28a745; }
-        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); } 
+        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); }
 
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endMessage { font-size: 1.8rem; color: #004080; margin-bottom: 1rem; }
@@ -60,14 +60,15 @@
 
         @media (max-width: 850px) {
             .game-wrapper { flex-direction: column; }
-            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; } 
+            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; }
             .answers-grid { grid-template-columns: 1fr; }
         }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="The Chemistry of Life" data-certificate-game="The Chemistry of Life Millionaire Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -79,7 +80,8 @@
 
     <header class="game-header">
         <h1 class="game-title">R1,000,000 Life Sciences Challenge</h1>
-        <p class="game-subtitle">The Chemistry of Life (Grade 10 CAPS)</p>
+        <p class="game-subtitle">Explore biological molecules, water, minerals, vitamins and enzymes.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Life Sciences Term 1 revision</p>
     </header>
 
     <main class="game-wrapper">
@@ -115,54 +117,23 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questions = [
-            { q: "What is the smallest unit of matter (living or non-living)?", options: ["Molecule", "Atom", "Compound", "Element"], a: 1, hint: "It consists of protons, neutrons, and electrons." },
-            { q: "Which of the following consists of two or more chemically joined atoms?", options: ["Atom", "Molecule", "Ion", "Proton"], a: 1, hint: "Water (H2O) is a common example." },
-            { q: "What is a pure substance made of only one type of atom?", options: ["Compound", "Element", "Mix", "Salt"], a: 1, hint: "Oxygen (O2) and Helium (He) are examples." },
-            { q: "Organic compounds primarily contain which element?", options: ["Nitrogen", "Oxygen", "Carbon", "Helium"], a: 2, hint: "This element is the basis of life on Earth." },
-            { q: "Which inorganic compound is essential for all life and makes up 70-95% of most organisms?", options: ["Glucose", "Carbon Dioxide", "Water", "Lipids"], a: 2, hint: "Its chemical formula is H2O." },
-            { q: "What term describes molecules like water that do not contain carbon?", options: ["Organic", "Inorganic", "Polymer", "Protein"], a: 1, hint: "These are usually small molecules with few atoms." },
-            { q: "Why is water called a 'universal solvent'?", options: ["Because it is found everywhere", "Because many substances can dissolve in it", "Because it is liquid", "Because it contains oxygen"], a: 1, hint: "Chemical reactions in the body happen in solution." },
-            { q: "What is the main function of mineral salts in the body?", options: ["Providing energy", "Regulating body processes and building structures", "Storing genetic info", "Forming cell walls"], a: 1, hint: "Examples include calcium for bones and iron for blood." },
-            { q: "Which mineral is required for the formation of hemoglobin to carry oxygen?", options: ["Calcium", "Iron", "Iodine", "Sodium"], a: 1, hint: "A deficiency leads to Anemia." },
-            { q: "Which vitamin is essential for healthy skin and good vision (dim light)?", options: ["Vitamin C", "Vitamin D", "Vitamin A", "Vitamin E"], a: 2, hint: "Deficiency causes 'Night blindness'." },
-            { q: "A deficiency in Vitamin C leads to which disease?", options: ["Rickets", "Beriberi", "Scurvy", "Pellagra"], a: 2, hint: "Symptoms include bleeding gums and loose teeth." },
-            { q: "Which vitamin promotes the absorption of calcium for strong bones?", options: ["Vitamin A", "Vitamin D", "Vitamin B", "Vitamin E"], a: 1, hint: "You can get it from sunlight or egg yolks." },
-            { q: "Rickets in children is caused by a deficiency in which vitamin?", options: ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin B1"], a: 2, hint: "It results in soft and deformed bones." },
-            { q: "Which mineral is found in table salt and is important for nerve functioning?", options: ["Iron", "Iodine", "Sodium", "Magnesium"], a: 2, hint: "The chemical symbol is Na." },
-            { q: "Macronutrients are nutrients that plants need in...", options: ["Tiny amounts", "Large amounts", "Only during the day", "Only in winter"], a: 1, hint: "Nitrogen and Potassium are examples." },
-            { q: "Which mineral is necessary for the production of Thyroxin in the thyroid gland?", options: ["Iron", "Iodine", "Calcium", "Zinc"], a: 1, hint: "A deficiency causes a Goitre (swelling of the neck)." },
-            { q: "What is the problem caused by excessive fertiliser leaching into rivers?", options: ["Photosynthesis", "Eutrophication", "Decomposition", "Respiration"], a: 1, hint: "It causes massive algal blooms that kill aquatic life." },
-            { q: "Which type of fertiliser is made from mineral salts in factories?", options: ["Organic fertiliser", "Compost", "Inorganic fertiliser", "Manure"], a: 2, hint: "They are also known as commercial or chemical fertilisers." },
-            { q: "Vitamins are required by the body in small amounts. They are classified as...", options: ["Micronutrients", "Macronutrients", "Carbohydrates", "Proteins"], a: 0, hint: "Micro- means small." },
-            { q: "Which vitamin has antioxidant properties and stabilises cell membranes?", options: ["Vitamin A", "Vitamin B", "Vitamin E", "Vitamin C"], a: 2, hint: "It is found in seeds and leafy green vegetables." },
-            { q: "Pellagra is a deficiency disease of which vitamin group?", options: ["Vitamin A", "Vitamin B (B3)", "Vitamin D", "Vitamin K"], a: 1, hint: "Symptoms include dermatitis and mental disorders." },
-            { q: "What is the chemical symbol for Potassium, an essential plant nutrient?", options: ["P", "Po", "K", "Ka"], a: 2, hint: "Look for the primary nutrients listed in fertilisers." },
-            { q: "Calcium is an example of a mineral that is a component of...", options: ["Cell walls in plants", "Bones and teeth in animals", "Chlorophyll", "DNA"], a: 1, hint: "It keeps the skeleton strong." },
-            { q: "Why must soil be fertilised continually if crops are harvested from it?", options: ["To make the water cleaner", "To replace nutrients taken up by the harvested plants", "To kill weeds", "To attract insects"], a: 1, hint: "Plants act as 'pumps' that remove minerals from the soil." },
-            { q: "What is the main role of water in transporting substances in the body?", options: ["It provides oxygen", "It acts as a medium for transport in blood and lymph", "It gives the body energy", "It makes the body light"], a: 1, hint: "Substances travel dissolved in water." },
-            { q: "Which of these is a characteristic of water as a lubricant?", options: ["It breaks down food", "It prevents friction in joints and eyes", "It makes the heart beat", "It provides structural support"], a: 1, hint: "Think of tears or fluid in your knees." },
-            { q: "A compound consists of two or more different elements chemically joined in...", options: ["Random amounts", "Fixed proportions", "Only liquid form", "Only gas form"], a: 1, hint: "H2O is always 2 Hydrogen to 1 Oxygen." },
-            { q: "What are the chemical symbols for the three primary nutrients in mineral fertilisers?", options: ["C, H, O", "N, P, K", "Ca, Mg, S", "Fe, Zn, Cu"], a: 1, hint: "Nitrogen, Phosphorus, Potassium." },
-            { q: "Which vitamin group includes substances like Thiamine and Riboflavin?", options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"], a: 1, hint: "They are important for nerve and heart function." },
-            { q: "What is the result of a 'Megaloblastic Anemia' caused by Vitamin B12 deficiency?", options: ["Weak bones", "Bleeding gums", "Abnormally large red blood cells", "Hair loss"], a: 2, hint: "It affects the blood's ability to function normally." }
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="chemistry-life-data.js"></script>
+<script>
+        const questions = window.MayGrade10LifeSciencesTerm1Content.millionaire;
 
-        const prizes = [
-            "R100", "R200", "R300", "R500", "R1,000",
-            "R2,000", "R3,000", "R4,000", "R5,000", "R10,000",
-            "R15,000", "R20,000", "R25,000", "R30,000", "R40,000",
-            "R50,000", "R60,000", "R70,000", "R80,000", "R100,000",
-            "R150,000", "R200,000", "R250,000", "R300,000", "R400,000",
-            "R500,000", "R600,000", "R750,000", "R850,000", "R1,000,000"
-        ];
+        const prizes = ["R100","R200","R300","R400","R500","R750","R1,000","R1,500","R2,000","R3,000","R4,000","R5,000","R7,500","R10,000","R15,000","R20,000","R30,000","R40,000","R50,000","R75,000","R100,000","R125,000","R150,000","R200,000","R250,000","R350,000","R500,000","R650,000","R800,000","R1,000,000"];
 
         let currentLevel = 0;
         let isWaiting = false;
+        let fiftyFiftyUsed = false;
+        let certificateShown = false;
 
         const ladderContainer = document.getElementById('prizeLadder');
-        for (let i = 0; i < 30; i++) {
+        for (let i = 0; i < questions.length; i++) {
             let step = document.createElement('div');
             step.className = 'ladder-step';
             step.id = `ladder-${i}`;
@@ -180,17 +151,19 @@
             document.getElementById(`ladder-${currentLevel}`).classList.add('active');
 
             const qData = questions[currentLevel];
-            document.getElementById('questionText').innerText = `Q${currentLevel + 1}: ${qData.q}`;
+            document.getElementById('questionText').innerText = qData.q;
 
             let options = [...qData.options];
             let correctText = options[qData.a];
             options.sort(() => Math.random() - 0.5);
             let correctIdx = options.indexOf(correctText);
+            document.getElementById('btn5050').disabled = fiftyFiftyUsed || options.length < 4;
 
             for (let i = 0; i < 4; i++) {
                 let btn = document.getElementById(`btn${i}`);
-                btn.innerText = options[i];
-                btn.className = 'answer-btn'; 
+                btn.innerText = options[i] || '';
+                btn.style.display = i < options.length ? '' : 'none';
+                btn.className = 'answer-btn';
                 btn.disabled = false;
                 btn.classList.remove('hidden', 'selected', 'correct', 'incorrect');
                 btn.setAttribute('data-correct', i === correctIdx);
@@ -203,7 +176,9 @@
 
             const selectedBtn = document.getElementById(`btn${selectedIndex}`);
             const isCorrect = selectedBtn.getAttribute('data-correct') === 'true';
-            
+            if (isCorrect) MayHubSounds.playCorrect();
+            else MayHubSounds.playWrong();
+
             for (let i = 0; i < 4; i++) {
                 document.getElementById(`btn${i}`).disabled = true;
             }
@@ -217,9 +192,9 @@
                     selectedBtn.classList.add('correct');
                     setTimeout(() => {
                         currentLevel++;
-                        if (currentLevel >= 30) endGame(true);
+                        if (currentLevel >= questions.length) endGame(true);
                         else loadQuestion();
-                    }, 1000); 
+                    }, 1000);
                 } else {
                     selectedBtn.classList.add('incorrect');
                     for (let i = 0; i < 4; i++) {
@@ -233,7 +208,8 @@
         }
 
         function use5050() {
-            if (isWaiting) return;
+            if (isWaiting || questions[currentLevel].options.length < 4) return;
+            fiftyFiftyUsed = true;
             document.getElementById('btn5050').disabled = true;
             let hiddenCount = 0;
             for(let i=0; i<4; i++){
@@ -248,18 +224,30 @@
         function useHint() {
             if (isWaiting) return;
             document.getElementById('btnHint').disabled = true;
-            alert("Life Sciences Teacher Hint: " + questions[currentLevel].hint);
+            alert("Hint: " + questions[currentLevel].hint);
         }
 
         function endGame(won) {
             document.getElementById('gameBoard').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             if (won) {
-                document.getElementById('endMessage').innerText = "Science Legend!";
+                document.getElementById('endMessage').innerText = "Challenge Complete!";
                 document.getElementById('endPrize').innerText = "R1,000,000";
             } else {
                 document.getElementById('endMessage').innerText = "Final Winnings:";
                 document.getElementById('endPrize').innerText = currentLevel > 0 ? prizes[currentLevel - 1] : "R0";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'The Chemistry of Life Millionaire Challenge',
+                        category: 'Millionaire Quiz',
+                        correct: currentLevel,
+                        total: questions.length,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
         loadQuestion();

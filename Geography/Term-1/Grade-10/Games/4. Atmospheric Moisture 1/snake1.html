@@ -13,17 +13,17 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Smart Snake - Atmospheric Moisture</title>
+    <title>May Learning Hub | Grade 10 Geography Smart Snake - Atmospheric Moisture 1</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; touch-action: manipulation; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Game Header */
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
@@ -37,7 +37,7 @@
 
         /* --- Game Area --- */
         #gameArea { display: none; flex-direction: column; align-items: center; width: 100%; padding: 0 10px; }
-        
+
         .score-board { display: flex; justify-content: space-between; width: 100%; max-width: 600px; background: #002b5e; color: #fff; padding: 0.8rem 1.5rem; border-radius: 8px 8px 0 0; font-size: 1.2rem; font-weight: bold; }
         .score-board span { color: #ffc107; }
 
@@ -50,7 +50,7 @@
         .controls-container { display: grid; grid-template-columns: repeat(3, 60px); grid-template-rows: repeat(2, 60px); gap: 10px; margin-top: 2rem; justify-content: center; }
         .control-btn { background: #3385ff; color: #fff; border: none; border-radius: 12px; font-size: 1.5rem; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; user-select: none; }
         .control-btn:active { background: #004080; transform: translateY(2px); box-shadow: 0 2px 3px rgba(0,0,0,0.2); }
-        
+
         #btnUp { grid-column: 2; grid-row: 1; }
         #btnLeft { grid-column: 1; grid-row: 2; }
         #btnDown { grid-column: 2; grid-row: 2; }
@@ -58,11 +58,11 @@
 
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,26,51,0.9); align-items: center; justify-content: center; z-index: 100; padding: 1rem; }
         .modal-content { background: #fff; padding: 2rem; border-radius: 12px; text-align: center; max-width: 500px; width: 100%; border-top: 6px solid #ffc107; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
-        
+
         .modal-points { color: #d32f2f; font-weight: bold; font-size: 1.2rem; margin-bottom: 0.5rem; }
         .golden-text { color: #d39e00; }
         .modal-question { font-size: 1.4rem; color: #002b5e; font-weight: bold; margin-bottom: 1.5rem; }
-        
+
         .mc-options { display: flex; flex-direction: column; gap: 0.8rem; }
         .option-btn { background: #f0f7ff; border: 2px solid #b3d4ff; padding: 1rem; font-size: 1.1rem; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-align: left; font-weight: bold; color: #004080; }
         .option-btn:hover:not(:disabled) { background: #3385ff; color: #fff; border-color: #002b5e; }
@@ -74,11 +74,12 @@
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endTitle { font-size: 2.5rem; margin-bottom: 1rem; }
         #endMessage { font-size: 1.2rem; color: #555; }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Atmospheric Moisture 1" data-certificate-game="Atmospheric Moisture 1 Snake Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -89,33 +90,34 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Smart Snake: Atmospheric Moisture</h1>
-        <p class="game-subtitle">Grade 10 Geography - CAPS Edition. Master the forms of water and moisture processes!</p>
+        <h1 class="game-title">Grade 10 Geography Smart Snake: Atmospheric Moisture 1</h1>
+        <p class="game-subtitle">Explore states of water, evaporation, condensation, humidity and dew point.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 1 revision</p>
     </header>
 
     <div class="category-selection" id="categorySelection">
         <div class="cat-buttons">
-            <button class="cat-btn" onclick="startGame('game1')">Three States of Water</button>
-            <button class="cat-btn" onclick="startGame('game2')">Evaporation & Condensation</button>
-            <button class="cat-btn" onclick="startGame('game3')">Humidity & RH%</button>
-            <button class="cat-btn" onclick="startGame('game4')">Dew Point & Precipitation</button>
-        </div>
+                <button class="cat-btn" onclick="startGame('game1', this)">Three States of Water</button>
+                <button class="cat-btn" onclick="startGame('game2', this)">Evaporation &amp; Condensation</button>
+                <button class="cat-btn" onclick="startGame('game3', this)">Humidity &amp; RH%</button>
+                <button class="cat-btn" onclick="startGame('game4', this)">Dew Point &amp; Precipitation</button>
+            </div>
     </div>
 
     <main id="gameArea">
         <div class="score-board">
-            <div>Apples: <span id="appleCount">0</span> / 10</div>
+            <div>Questions: <span id="appleCount">0</span> / <span id="questionGoal">0</span></div>
             <div>Score: <span id="scoreText">0</span></div>
         </div>
-        
+
         <div class="canvas-container">
             <canvas id="gameCanvas" width="600" height="400"></canvas>
-            
+
             <div id="pauseOverlay">
                 Tap any direction below to resume slithering! 🐍
             </div>
         </div>
-        
+
         <div class="controls-container">
             <button class="control-btn" id="btnUp" onclick="handleInput('UP')">▲</button>
             <button class="control-btn" id="btnLeft" onclick="handleInput('LEFT')">◀</button>
@@ -135,7 +137,7 @@
 
     <div id="endScreen">
         <h2 id="endTitle" style="color: #28a745;">Level Complete!</h2>
-        <p id="endMessage">You successfully ate 10 apples.</p>
+        <p id="endMessage">You completed this learning challenge.</p>
         <p style="font-size: 1.5rem; margin: 1rem 0; font-weight: bold;">Final Score: <span id="finalScoreText" style="color:#004080;">0</span> Points</p>
         <button class="cat-btn" onclick="location.reload()" style="background:#3385ff; color:#fff;">Play Again</button>
     </div>
@@ -144,45 +146,13 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questionDB = {
-            'game1': [
-                { q: "Which state of water has a definite volume but no definite shape?", options: ["Gas", "Solid", "Liquid", "Vapour"], a: 2 },
-                { q: "At what temperature does water turn into its solid state (Ice)?", options: ["100°C", "0°C (Freezing point)", "25°C", "50°C"], a: 1 },
-                { q: "Which of the following is an example of water in its solid state?", options: ["Rain", "Rivers", "Snow and Hail", "Mist"], a: 2 },
-                { q: "What is water in its gas state called?", options: ["Water Vapour", "Dew", "Ice particles", "Liquid air"], a: 0 },
-                { q: "Water in the atmosphere is mainly in the form of...", options: ["Clouds", "Ice", "Water Vapour", "Snow"], a: 2 },
-                { q: "True or False: Water vapour has a definite volume and shape.", options: ["True", "False"], a: 1 },
-                { q: "What do clouds consist of?", options: ["Only air", "Liquid water and ice particles", "Solid dust only", "Gas molecules"], a: 1 }
-            ],
-            'game2': [
-                { q: "What is the process of changing from a liquid state to a gas state?", options: ["Condensation", "Precipitation", "Evaporation", "Freezing"], a: 2 },
-                { q: "What is the heat kept by rising water during evaporation called?", options: ["Sensible heat", "Latent heat", "Solar heat", "Ground heat"], a: 1 },
-                { q: "Which of these factors affects the speed of evaporation?", options: ["Wind speed", "Soil type", "Ocean depth", "Gravity"], a: 0 },
-                { q: "Condensation occurs when water vapour changes from...", options: ["Liquid to solid", "Gas to liquid form", "Solid to gas", "Liquid to gas"], a: 1 },
-                { q: "What is released when condensation occurs?", options: ["Solar energy", "Latent heat", "Oxygen", "Water vapour"], a: 1 },
-                { q: "For condensation to take place, the atmosphere must be...", options: ["Dry", "Saturated", "Hot", "Clear"], a: 1 },
-                { q: "What are the solid substances like dust and salt called in the atmosphere?", options: ["Atmospheric rocks", "Condensation nuclei", "Liquid cores", "Vapour particles"], a: 1 }
-            ],
-            'game3': [
-                { q: "What term refers to the amount of water vapour in the atmosphere?", options: ["Precipitation", "Humidity", "Temperature", "Pressure"], a: 1 },
-                { q: "Relative Humidity (RH) is expressed as a...", options: ["Kilogram", "Decimal", "Percentage (%)", "Degrees Celsius"], a: 2 },
-                { q: "In the RH formula, Actual Humidity is divided by...", options: ["Temperature", "100", "Water Vapour Capacity", "Pressure"], a: 2 },
-                { q: "If the air holds as much water vapour as it possibly can, it is...", options: ["Saturated", "Evaporated", "Condensed", "Solidified"], a: 0 },
-                { q: "Relative humidity is expressed in relation to the _____ of the air.", options: ["Volume", "Wind speed", "Temperature", "Density"], a: 2 },
-                { q: "True or False: There is a limit to the amount of water vapour the air can hold.", options: ["True", "False"], a: 0 },
-                { q: "What happens to water vapour capacity when air temperature increases?", options: ["It decreases", "It increases", "It stays the same", "It vanishes"], a: 1 }
-            ],
-            'game4': [
-                { q: "What is the temperature at which air becomes saturated called?", options: ["Boiling point", "Freezing point", "Dew point", "Melting point"], a: 2 },
-                { q: "What term refers to the altitude at which condensation begins?", options: ["Cloud base", "Condensation level", "Sea level", "Stratosphere"], a: 1 },
-                { q: "What is the deposition of water in a liquid or solid state on the Earth's surface?", options: ["Run off", "Precipitation", "Evaporation", "Conduction"], a: 1 },
-                { q: "Which of these is an example of precipitation?", options: ["Dew", "Clouds", "Rain, Snow, Hail", "Mist"], a: 2 },
-                { q: "For condensation to occur, air must cool and reach the...", options: ["Boiling point", "Dew point", "Insolation level", "Lapse rate"], a: 1 },
-                { q: "True or False: Condensation nuclei must be present for condensation to occur.", options: ["True", "False"], a: 0 },
-                { q: "Precipitation is water that reaches the surface from the...", options: ["Ground", "Ocean", "Atmosphere", "Plants"], a: 2 }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="atmospheric-moisture-1-data.js"></script>
+<script>
+        const questionDB = window.MayGrade10Term1Content.snake;
 
         const canvas = document.getElementById("gameCanvas");
         const ctx = canvas.getContext("2d");
@@ -200,13 +170,22 @@
         let gameLoop;
         let currentTopic = [];
         let isGoldenAppleActive = false;
-        let activeQuestionValue = 1; 
+        let activeQuestionValue = 1;
         let isPausedPendingInput = true;
+        let currentCategoryKey = null;
+        let correctAnswers = 0;
+        let totalQuestionsForGame = 10;
+        let certificateShown = false;
+        const snakeCategoryTitles = window.MayGrade10Term1Content.snakeTitles;
 
         function startGame(categoryKey) {
             document.getElementById('categorySelection').style.display = 'none';
             document.getElementById('gameArea').style.display = 'flex';
+            currentCategoryKey = categoryKey;
             currentTopic = [...questionDB[categoryKey]];
+            correctAnswers = 0;
+            totalQuestionsForGame = currentTopic.length;
+            certificateShown = false;
             snake = [{x: 15, y: 10}, {x: 15, y: 11}, {x: 15, y: 12}];
             dx = 0; dy = -1; score = 0; applesEaten = 0;
             updateScoreboard();
@@ -226,11 +205,7 @@
 
         function drawGame() {
             moveSnake();
-            if (applesEaten >= 10) {
-                clearInterval(gameLoop);
-                endGame(true);
-                return;
-            }
+            if (certificateShown) return;
             clearCanvas();
             drawFood();
             if (isGoldenAppleActive) drawBonusFood();
@@ -244,26 +219,26 @@
 
         function drawSnake() {
             snake.forEach((part, index) => {
-                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff"; 
+                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff";
                 ctx.fillRect(part.x * gridSize, part.y * gridSize, gridSize - 2, gridSize - 2);
             });
         }
 
         function drawFood() {
-            ctx.fillStyle = "#d32f2f"; 
+            ctx.fillStyle = "#d32f2f";
             ctx.beginPath();
             ctx.arc(foodX * gridSize + gridSize/2, foodY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
         }
 
         function drawBonusFood() {
-            ctx.fillStyle = "#ffc107"; 
+            ctx.fillStyle = "#ffc107";
             ctx.shadowBlur = 10;
             ctx.shadowColor = "#ffc107";
             ctx.beginPath();
             ctx.arc(bonusX * gridSize + gridSize/2, bonusY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
-            ctx.shadowBlur = 0; 
+            ctx.shadowBlur = 0;
         }
 
         function moveSnake() {
@@ -275,6 +250,7 @@
             for (let i = 0; i < snake.length; i++) {
                 if (head.x === snake[i].x && head.y === snake[i].y) {
                     clearInterval(gameLoop);
+                    MayHubSounds.stopSnakeMovement();
                     endGame(false);
                     return;
                 }
@@ -282,14 +258,18 @@
             snake.unshift(head);
             if (head.x === foodX && head.y === foodY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 1;
                 applesEaten++;
                 spawnFood();
                 triggerQuestion(1);
             } else if (isGoldenAppleActive && head.x === bonusX && head.y === bonusY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 3;
-                isGoldenAppleActive = false; 
+                isGoldenAppleActive = false;
                 triggerQuestion(3);
             } else {
                 snake.pop();
@@ -325,6 +305,7 @@
                 isPausedPendingInput = false;
                 document.getElementById('pauseOverlay').style.display = 'none';
                 gameLoop = setInterval(drawGame, 150);
+                MayHubSounds.startSnakeMovement();
             }
             if (dir === 'LEFT' && dx !== 1) { dx = -1; dy = 0; }
             if (dir === 'UP' && dy !== 1) { dx = 0; dy = -1; }
@@ -339,7 +320,7 @@
                 return;
             }
             const qIndex = Math.floor(Math.random() * currentTopic.length);
-            currentQuestionObj = currentTopic.splice(qIndex, 1)[0]; 
+            currentQuestionObj = currentTopic.splice(qIndex, 1)[0];
             document.getElementById('modalPoints').innerText = pointsValue === 3 ? "⭐ BONUS: 3 Points" : "🍎 Regular: 1 Point";
             document.getElementById('modalPoints').className = pointsValue === 3 ? "modal-points golden-text" : "modal-points";
             document.getElementById('modalQuestion').innerText = currentQuestionObj.q;
@@ -358,13 +339,16 @@
 
         function answerQuestion(clickedBtn, selectedIndex) {
             const allBtns = document.querySelectorAll('.option-btn');
-            allBtns.forEach(btn => btn.disabled = true); 
+            allBtns.forEach(btn => btn.disabled = true);
             if (selectedIndex === currentQuestionObj.a) {
+                MayHubSounds.playCorrect();
                 clickedBtn.classList.add('correct');
+                correctAnswers++;
                 score += activeQuestionValue;
                 updateScoreboard();
-                snake.push({ ...snake[snake.length - 1] }); 
+                snake.push({ ...snake[snake.length - 1] });
             } else {
+                MayHubSounds.playWrong();
                 clickedBtn.classList.add('incorrect');
                 allBtns[currentQuestionObj.a].classList.add('correct');
             }
@@ -375,7 +359,7 @@
             document.getElementById('questionModal').style.display = 'none';
             updateScoreboard();
             drawStaticBoard();
-            if (applesEaten < 10) {
+            if (currentTopic.length > 0) {
                 isPausedPendingInput = true;
                 document.getElementById('pauseOverlay').style.display = 'flex';
             } else {
@@ -384,24 +368,38 @@
         }
 
         function updateScoreboard() {
-            document.getElementById('appleCount').innerText = applesEaten;
+            document.getElementById('appleCount').innerText = totalQuestionsForGame - currentTopic.length;
+            document.getElementById('questionGoal').innerText = totalQuestionsForGame;
             document.getElementById('scoreText').innerText = score;
         }
 
         function endGame(didWin) {
+            MayHubSounds.stopSnakeMovement();
             document.getElementById('gameArea').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             document.getElementById('finalScoreText').innerText = score;
             const title = document.getElementById('endTitle');
             const msg = document.getElementById('endMessage');
             if (didWin) {
-                title.innerText = "Weather Expert!";
+                title.innerText = "Level Complete!";
                 title.style.color = "#28a745";
-                msg.innerText = "Incredible! You've mastered the geography of atmospheric moisture!";
+                msg.innerText = "Excellent! You've mastered Atmospheric Moisture 1!";
             } else {
                 title.innerText = "Game Over!";
                 title.style.color = "#dc3545";
-                msg.innerText = "The water cycle is complex—try again to learn more about our planet!";
+                msg.innerText = "Learning takes practice. Try again and strengthen your understanding of this topic!";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'Atmospheric Moisture 1 Snake Challenge',
+                        category: snakeCategoryTitles[currentCategoryKey] || 'Content Game',
+                        correct: correctAnswers,
+                        total: totalQuestionsForGame,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
     </script>

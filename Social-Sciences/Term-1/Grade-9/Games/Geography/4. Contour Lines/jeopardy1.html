@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 9 Geography Jeopardy</title>
+    <title>May Learning Hub | Grade 9 Social Sciences Geography Jeopardy</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 9" data-certificate-subject="Social Sciences Geography" data-certificate-term="Term 1" data-certificate-topic="Contour Lines" data-certificate-game="Contour Lines Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -114,8 +115,9 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Grade 9 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Contour Lines</p>
+        <h1 class="game-title">Grade 9 Social Sciences Geography Jeopardy</h1>
+        <p class="game-subtitle">Interpret contours, heights, slopes, valleys, hills, ridges and spurs.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 9 Social Sciences Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">Unique 20-question boards for each of the 4 players!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,131 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Basics", questions: [
-                { points: 10, q: "What is the general name for a map that shows the shape and height of the land?", a: "Topographic map" },
-                { points: 20, q: "What term describes the shape of the land on a map?", a: "Relief" },
-                { points: 30, q: "What color are contour lines traditionally drawn on a map?", a: "Brown" },
-                { points: 40, q: "True or False: Contour lines can cross each other to show cliffs.", a: "False (they never cross)" },
-                { points: 50, q: "What geometric shape do all contour lines eventually form on a map?", a: "Closed shapes" }
-            ]},
-            { name: "Height Clues", questions: [
-                { points: 10, q: "What is the map symbol for a trigonometrical station?", a: "A small triangle with a dot in the center" },
-                { points: 20, q: "What is the map symbol for a spot height?", a: "A small black dot followed by a number" },
-                { points: 30, q: "Where are Trig Beacons usually located on the terrain?", a: "At the highest point of a hill or mountain" },
-                { points: 40, q: "On a trig station symbol, what does the bottom number represent?", a: "The exact height in meters" },
-                { points: 50, q: "Which height clue is the most accurate on a map?", a: "Trigonometrical stations" }
-            ]},
-            { name: "Slopes & Scale", questions: [
-                { points: 10, q: "What does it mean when contour lines are drawn very close together?", a: "The slope is steep" },
-                { points: 20, q: "What does it mean when contour lines are spaced far apart?", a: "The slope is gentle" },
-                { points: 30, q: "What is the definition of gradient?", a: "The steepness of a slope" },
-                { points: 40, q: "In the 1:50 000 scale, what is the reality of 1 cm on the map in meters?", a: "500 meters" },
-                { points: 50, q: "Besides geography studies, name one activity where topographic maps are useful.", a: "Hiking, navigation, or planning" }
-            ]},
-            { name: "Landforms", questions: [
-                { points: 10, q: "What specific shape do contour lines form when crossing a river valley?", a: "A V-shape" },
-                { points: 20, q: "In a river valley, which direction does the 'V' point towards?", a: "Upstream (towards higher land)" },
-                { points: 30, q: "What contour pattern represents a hill or mountain?", a: "Circular or oval lines with heights increasing to the center" },
-                { points: 40, q: "What is a long, narrow area of high land called?", a: "A ridge" },
-                { points: 50, q: "What shape do contour lines take when showing a spur?", a: "U or V shapes pointing downhill" }
-            ]}
-        ];
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="contour-lines-data.js"></script>
+<script>
+        const questionBank = window.MayGrade9Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "The Rules", questions: [
-                { points: 10, q: "A contour line connects points of equal ____ above sea level.", a: "Height" },
-                { points: 20, q: "If you stand on a 200m contour line, what is your height at every point on that line?", a: "200 meters" },
-                { points: 30, q: "Are contour lines natural features on the ground or human-made for maps?", a: "Human-made (symbolic)" },
-                { points: 40, q: "What is the definition of elevation?", a: "The height of land above sea level" },
-                { points: 50, q: "How do topographic maps help us visualize the landscape?", a: "They show how the land rises and falls" }
-            ]},
-            { name: "Map Symbols", questions: [
-                { points: 10, q: "What is the symbol for a benchmark?", a: "An arrow pointing to a horizontal line" },
-                { points: 20, q: "Benchmarks are usually found along human-made features like roads or ____.", a: "Railways or bridges" },
-                { points: 30, q: "On a trig station symbol, what does the top number represent?", a: "The station number" },
-                { points: 40, q: "To what decimal accuracy do benchmarks often show height?", a: "To the nearest centimeter (decimals)" },
-                { points: 50, q: "Does a spot height represent a physical concrete beacon on the ground?", a: "No (just a measured point)" }
-            ]},
-            { name: "Intervals", questions: [
-                { points: 10, q: "What is the definition of a contour interval?", a: "The difference in height between two contour lines" },
-                { points: 20, q: "If contour lines are 100m, 120m, and 140m, what is the interval?", a: "20 meters" },
-                { points: 30, q: "How do contour lines show land that rises quickly?", a: "Lines are close together (steep)" },
-                { points: 40, q: "How do contour lines show land that rises slowly?", a: "Lines are far apart (gentle)" },
-                { points: 50, q: "In South Africa, what is the standard scale for topographic maps?", a: "1:50 000" }
-            ]},
-            { name: "Features", questions: [
-                { points: 10, q: "In a hill pattern, where is the highest contour line located?", a: "In the center" },
-                { points: 20, q: "What landform often has V-shaped contours pointing upstream?", a: "A river valley" },
-                { points: 30, q: "What contour shape represents a ridge?", a: "Elongated shapes" },
-                { points: 40, q: "What is the term for a smaller ridge extending from a hill?", a: "A spur" },
-                { points: 50, q: "When contour lines form a 'V' pointing downhill, what landform is it?", a: "A spur" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "Map Relief", questions: [
-                { points: 10, q: "What type of map shows both natural and human features?", a: "Topographic map" },
-                { points: 20, q: "Name a natural feature shown on topographic maps.", a: "Rivers or mountains" },
-                { points: 30, q: "Name a human feature shown on topographic maps.", a: "Roads or buildings" },
-                { points: 40, q: "Which height clue uses an arrow and line symbol?", a: "Benchmark" },
-                { points: 50, q: "Contour lines never ____ each other.", a: "Cross" }
-            ]},
-            { name: "Beacons & Dots", questions: [
-                { points: 10, q: "What is the common name for a trigonometrical station?", a: "Trig Beacon" },
-                { points: 20, q: "What is the physical marker of a Trig Beacon on the ground?", a: "Concrete pillar with metal blades" },
-                { points: 30, q: "What shows the altitude of specific points that are not necessarily peaks?", a: "Spot heights" },
-                { points: 40, q: "Who uses benchmarks to know ground height during construction?", a: "Engineers and surveyors" },
-                { points: 50, q: "On a map, how is a spot height indicated?", a: "By a black dot followed by a label" }
-            ]},
-            { name: "Gradients", questions: [
-                { points: 10, q: "Steep gradients occur when contour lines are ____.", a: "Very close together" },
-                { points: 20, q: "Gentle gradients occur when contour lines are ____.", a: "Widely spaced" },
-                { points: 30, q: "What does a 1:50 000 scale mean for 1 cm on the map in centimeters?", a: "50 000 cm" },
-                { points: 40, q: "If the contour interval is 10, what is the next line after 150?", a: "160" },
-                { points: 50, q: "Why are topographic maps useful for planning and development?", a: "They show the shape and slope of the ground" }
-            ]},
-            { name: "Landform IQ", questions: [
-                { points: 10, q: "What landform separates two valleys?", a: "A ridge" },
-                { points: 20, q: "If the V-shape points to 500m from 300m, is it a valley or a spur?", a: "A river valley (points to higher ground)" },
-                { points: 30, q: "Hill contours are roughly ____ in shape.", a: "Circular or oval" },
-                { points: 40, q: "Spurs extend away from which two higher landforms?", a: "Hills or mountains" },
-                { points: 50, q: "If the V-shape points downhill, is it a valley or a spur?", a: "A spur" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "The Map Guide", questions: [
-                { points: 10, q: "What do contour lines connect?", a: "Points of equal height" },
-                { points: 20, q: "How are topographic maps useful for navigation?", a: "They show height and terrain features" },
-                { points: 30, q: "What is the height of land above sea level called?", a: "Elevation" },
-                { points: 40, q: "Each contour line represents a ____ height.", a: "Specific" },
-                { points: 50, q: "Contour lines form ____ shapes.", a: "Closed" }
-            ]},
-            { name: "Station Info", questions: [
-                { points: 10, q: "A small triangle with a dot represents a ____ station.", a: "Trigonometrical" },
-                { points: 20, q: "What color are the symbols for spot heights?", a: "Black" },
-                { points: 30, q: "Where are benchmarks usually found?", a: "Along roads, railways, or bridges" },
-                { points: 40, q: "What do engineers use to know exact ground height?", a: "Benchmarks" },
-                { points: 50, q: "Spot heights are used for specific points that are not always ____.", a: "Peaks" }
-            ]},
-            { name: "Topography Math", questions: [
-                { points: 10, q: "How many meters is 100 000 cm?", a: "1000 meters" },
-                { points: 20, q: "If a map is 1:50 000, 2 cm equals how many kilometers?", a: "1 kilometer" },
-                { points: 30, q: "What does the contour interval describe?", a: "Vertical difference in height" },
-                { points: 40, q: "Wide spacing between lines means a ____ slope.", a: "Gentle" },
-                { points: 50, q: "Close spacing between lines means a ____ slope.", a: "Steep" }
-            ]},
-            { name: "Valley vs Spur", questions: [
-                { points: 10, q: "Which landform uses V-shapes to point to high ground?", a: "River valley" },
-                { points: 20, q: "Which landform uses V-shapes to point to low ground?", a: "Spur" },
-                { points: 30, q: "What do we call the line of high ground on a ridge?", a: "Ridge line" },
-                { points: 40, q: "What do we call the line of low ground in a valley?", a: "Valley line" },
-                { points: 50, q: "Contour lines for ridges form ____ shapes.", a: "Elongated" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -320,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Contour Lines Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

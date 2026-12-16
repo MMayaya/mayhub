@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Atmospheric Moisture 1" data-certificate-game="Atmospheric Moisture 1 Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,7 +116,8 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 10 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Atmospheric Moisture</p>
+        <p class="game-subtitle">Explore states of water, evaporation, condensation, humidity and dew point.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">80 unique questions spread across all players based on the document!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,131 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Forms of Water", questions: [
-                { points: 10, q: "Does liquid water have a definite shape?", a: "No (it takes the shape of its container)" },
-                { points: 20, q: "At what point does water turn into a solid state (ice)?", a: "Freezing point (below 0°C)" },
-                { points: 30, q: "What is the common name for water in its gas state?", a: "Water vapour" },
-                { points: 40, q: "Name a solid state of water mentioned in the document besides ice.", a: "Snow, hail, or glaciers" },
-                { points: 50, q: "In what form is water mainly found in the atmosphere?", a: "Water vapour" }
-            ]},
-            { name: "Evaporation Speed", questions: [
-                { points: 10, q: "Define the process of evaporation.", a: "Change in state from a liquid to a gas" },
-                { points: 20, q: "What heat energy does water keep as it rises during evaporation?", a: "Latent heat" },
-                { points: 30, q: "Name one of the three factors affecting evaporation speed.", a: "Air temperature, Water vapour in air, or Wind speed" },
-                { points: 40, q: "How does high wind speed affect the rate of evaporation?", a: "It increases the speed" },
-                { points: 50, q: "How does air temperature affect evaporation?", a: "Higher temperature increases evaporation speed" }
-            ]},
-            { name: "Condensation Facts", questions: [
-                { points: 10, q: "Define the process of condensation.", a: "Water vapour joining/condensing from gas to liquid form" },
-                { points: 20, q: "What happens to latent heat during condensation?", a: "It is released" },
-                { points: 30, q: "What must the state of the atmosphere be for condensation to occur?", a: "Saturated" },
-                { points: 40, q: "On what type of substances (solid or liquid) does condensation take place in the air?", a: "Solid substances" },
-                { points: 50, q: "What is the collective term for dust, smoke, and salt particles in the air?", a: "Condensation nuclei" }
-            ]},
-            { name: "Moisture Concepts", questions: [
-                { points: 10, q: "What term refers to the amount of water vapour in the atmosphere at a particular time?", a: "Humidity" },
-                { points: 20, q: "In what unit (e.g. degrees, percentage) is Relative Humidity expressed?", a: "Percentage (%)" },
-                { points: 30, q: "What is the temperature at which air becomes saturated called?", a: "Dew point" },
-                { points: 40, q: "What is the deposition of water in liquid or solid state on Earth's surface called?", a: "Precipitation" },
-                { points: 50, q: "Name three examples of precipitation.", a: "Rain, snow, and hail" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="atmospheric-moisture-1-data.js"></script>
+<script>
+        const questionBank = window.MayGrade10Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "Liquid, Solid, Gas", questions: [
-                { points: 10, q: "What state of water has a definite volume but no definite shape?", a: "Liquid water" },
-                { points: 20, q: "True or False: Clouds consist only of water in its liquid state.", a: "False (can also contain ice particles)" },
-                { points: 30, q: "Does water vapour have a definite volume?", a: "No" },
-                { points: 40, q: "What three things does water vapour do with heat in the atmosphere?", a: "Absorbs, scatters, and reflects" },
-                { points: 50, q: "Water in its solid state has a definite volume and a definite ____.", a: "Shape" }
-            ]},
-            { name: "Factors & Heat", questions: [
-                { points: 10, q: "Which process is the change from liquid state to gas state?", a: "Evaporation" },
-                { points: 20, q: "What energy is kept by rising water vapour?", a: "Latent heat" },
-                { points: 30, q: "How does the amount of water vapour already in the air affect evaporation speed?", a: "More vapour in air slows down evaporation" },
-                { points: 40, q: "High air temperature means ____ evaporation speed.", a: "Higher / Increased" },
-                { points: 50, q: "Which factor involving air movement speeds up evaporation?", a: "Wind speed" }
-            ]},
-            { name: "Becoming Saturated", questions: [
-                { points: 10, q: "What process is the opposite of evaporation?", a: "Condensation" },
-                { points: 20, q: "What is released when water vapour turns back into liquid?", a: "Latent heat" },
-                { points: 30, q: "For condensation to occur, air must cool and reach ____.", a: "Dew point" },
-                { points: 40, q: "Name a solid condensation nucleus found in the atmosphere starting with 'S'.", a: "Smoke or Salt particles" },
-                { points: 50, q: "What is the specific altitude at which condensation begins called?", a: "Condensation level" }
-            ]},
-            { name: "Types of Drops", questions: [
-                { points: 10, q: "What refers to water vapour amount in air relative to temperature?", a: "Relative humidity" },
-                { points: 20, q: "Is rain a liquid or solid state of precipitation?", a: "Liquid state" },
-                { points: 30, q: "At what point does air reach its limit for water vapour?", a: "Saturation" },
-                { points: 40, q: "When air is saturated, what process begins?", a: "Condensation" },
-                { points: 50, q: "What is the term for water falling from the atmosphere to the surface?", a: "Precipitation" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "State Properties", questions: [
-                { points: 10, q: "What state of water turns to ice?", a: "Solid water" },
-                { points: 20, q: "Does water vapour have a definite shape?", a: "No" },
-                { points: 30, q: "Water in the atmosphere is mainly in which form?", a: "Water vapour" },
-                { points: 40, q: "What allows liquid water to take the shape of its container?", a: "It is fluid / Has no definite shape" },
-                { points: 50, q: "Where temperatures are below freezing, clouds contain ____ particles.", a: "Ice" }
-            ]},
-            { name: "The Hydro-Cycle", questions: [
-                { points: 10, q: "What is the change from gas into liquid called?", a: "Condensation" },
-                { points: 20, q: "Which process involves water changing from liquid to gas?", a: "Evaporation" },
-                { points: 30, q: "What is 'Run off' in the hydrological cycle?", a: "Water flowing over the land surface" },
-                { points: 40, q: "What type of heat is released into the air during condensation?", a: "Latent heat" },
-                { points: 50, q: "What is the general name for rain, snow, and hail?", a: "Precipitation" }
-            ]},
-            { name: "Dew Point & Nuclei", questions: [
-                { points: 10, q: "At what temperature does air reach saturation?", a: "Dew point" },
-                { points: 20, q: "What are the solid particles required for condensation called?", a: "Condensation nuclei" },
-                { points: 30, q: "Give an example of a condensation nucleus mentioned in the text.", a: "Dust, Smoke, or Salt" },
-                { points: 40, q: "True or False: Condensation can take place without any solids present.", a: "False (solid substances/nuclei must be present)" },
-                { points: 50, q: "When air cools to its dew point, ____ begins.", a: "Condensation" }
-            ]},
-            { name: "Relative Humidity", questions: [
-                { points: 10, q: "What is Relative Humidity a percentage of?", a: "Water vapour capacity / Amount air can hold" },
-                { points: 20, q: "Does air temperature affect how much water vapour it can hold?", a: "Yes" },
-                { points: 30, q: "Is humidity a measure of liquid water or water vapour?", a: "Water vapour" },
-                { points: 40, q: "What is the term for the altitude where condensation starts?", a: "Condensation level" },
-                { points: 50, q: "If actual humidity is equal to water vapour capacity, what is the RH?", a: "100%" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "Water Vapour & Air", questions: [
-                { points: 10, q: "True or False: Water vapour has a definite volume.", a: "False" },
-                { points: 20, q: "Water vapour ____, ____, and ____ heat in the atmosphere.", a: "Absorbs, scatters, and reflects" },
-                { points: 30, q: "What is the fluid state of water called?", a: "Liquid water" },
-                { points: 40, q: "Solid water has both a definite volume and a definite ____.", a: "Shape" },
-                { points: 50, q: "Ice, snow, and hail are all forms of ____ state water.", a: "Solid" }
-            ]},
-            { name: "Heat in the Air", questions: [
-                { points: 10, q: "What kind of heat is released when air condenses?", a: "Latent heat" },
-                { points: 20, q: "Which process uses heat energy to change liquid to gas?", a: "Evaporation" },
-                { points: 30, q: "What energy does rising water vapour keep?", a: "Latent heat" },
-                { points: 40, q: "Is evaporation faster or slower in windy conditions?", a: "Faster" },
-                { points: 50, q: "How does the amount of vapour in the air affect the speed of evaporation?", a: "Decreases speed (more vapour slows it down)" }
-            ]},
-            { name: "Saturation Altitude", questions: [
-                { points: 10, q: "What is the 'Condensation level'?", a: "The altitude at which condensation begins" },
-                { points: 20, q: "Air must ____ to reach its dew point.", a: "Cool" },
-                { points: 30, q: "Besides cooling, what must be present in the atmosphere for condensation?", a: "Condensation nuclei" },
-                { points: 40, q: "Name a solid substance condensation nuclei starting with 'D'.", a: "Dust" },
-                { points: 50, q: "Saturation means the air is holding its ____ amount of vapour.", a: "Maximum / Limit" }
-            ]},
-            { name: "Precipitation Rules", questions: [
-                { points: 10, q: "Is hail an example of liquid or solid precipitation?", a: "Solid precipitation" },
-                { points: 20, q: "What is the general term for deposition of water from the air?", a: "Precipitation" },
-                { points: 30, q: "Name the temperature at which condensation begins.", a: "Dew point" },
-                { points: 40, q: "Does humidity refer to water on the ground or in the air?", a: "In the air (atmosphere)" },
-                { points: 50, q: "Relative Humidity is a percentage comparison to air ____.", a: "Temperature / Capacity" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -320,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Atmospheric Moisture 1 Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

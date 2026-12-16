@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Global Air Circulation" data-certificate-game="Global Air Circulation Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,24 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 11 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Global Air Circulation (Chapter 2)</p>
+        <p class="game-subtitle">Explore pressure belts, circulation cells, global winds, monsoons and local winds.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">80 completely unique questions spread across all 4 players based on Chapter 2!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -167,10 +169,10 @@
     <div class="modal" id="questionModal">
         <div class="modal-content">
             <div class="modal-category" id="modalCategory">Category</div>
-            <div class="modal-question" id="modalQuestion">Clue</div>
-            <button class="btn-reveal" id="btnReveal" onclick="revealAnswer()">Reveal Correct Answer</button>
+            <div class="modal-question" id="modalQuestion">Question</div>
+            <button class="btn-reveal" id="btnReveal" onclick="revealAnswer()">Reveal Answer</button>
             <div class="modal-answer-area" id="answerArea">
-                <div class="modal-answer" id="modalAnswer">Correct Answer</div>
+                <div class="modal-answer" id="modalAnswer">Answer</div>
                 <div class="judgement-area" id="judgementArea">
                     <p>Did <strong id="activePlayerName">Player</strong> get it right?</p>
                     <div class="judgement-buttons">
@@ -188,135 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // Player 1: Basic Cells & Pressure
-        const player1Cats = [
-            { name: "The Hadley Cell", questions: [
-                { points: 10, q: "What is the latitude range of the Hadley Cell?", a: "0° to 30°" },
-                { points: 20, q: "What type of energy fundamentally drives the Hadley Cell?", a: "Thermal energy (heat at the equator)" },
-                { points: 30, q: "Does air rise or sink at the equator in the Hadley Cell?", a: "Rise" },
-                { points: 40, q: "Does air rise or sink at 30° latitude?", a: "Sink" },
-                { points: 50, q: "Which global winds are part of the Hadley Cell?", a: "Trade Winds" }
-            ]},
-            { name: "The Polar Cell", questions: [
-                { points: 10, q: "Between which latitudes is the Polar Cell found?", a: "60° and 90°" },
-                { points: 20, q: "Is the Polar Cell driven by rising hot air or sinking cold air?", a: "Sinking cold air" },
-                { points: 30, q: "At what latitude does air rise in the Polar Cell?", a: "60°" },
-                { points: 40, q: "What type of pressure belt exists at 90° (the poles)?", a: "Polar High" },
-                { points: 50, q: "Which wind belt is generated by the Polar Cell?", a: "Polar Easterlies" }
-            ]},
-            { name: "Pressure Belts", questions: [
-                { points: 10, q: "What does ITCZ stand for?", a: "Intertropical Convergence Zone" },
-                { points: 20, q: "What type of pressure is found at 30° North and South?", a: "Subtropical High" },
-                { points: 30, q: "What is another common historical name for the Subtropical High belt?", a: "Horse Latitudes" },
-                { points: 40, q: "What type of pressure belt is found at 60° latitude?", a: "Subpolar Low" },
-                { points: 50, q: "Is the Equatorial Low belt associated with wet or dry conditions?", a: "Wet conditions" }
-            ]},
-            { name: "Forces of Wind", questions: [
-                { points: 10, q: "Which force drives air directly from high to low pressure?", a: "Pressure Gradient Force (PGF)" },
-                { points: 20, q: "What do we call the lines on a map that connect areas of equal air pressure?", a: "Isobars" },
-                { points: 30, q: "What do closely spaced isobars (a steep gradient) indicate about the wind?", a: "Strong/fast winds" },
-                { points: 40, q: "Wind always blows from an area of _____ pressure to _____ pressure.", a: "High to Low" },
-                { points: 50, q: "What fundamentally creates the pressure differences that cause wind?", a: "Unequal heating of the atmosphere" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="global-air-circulation-data.js"></script>
+<script>
+        const questionBank = window.MayGrade11Term1Content.jeopardy;
 
-        // Player 2: Winds & Monsoons
-        const player2Cats = [
-            { name: "The Ferrel Cell", questions: [
-                { points: 10, q: "What is the latitude range of the Ferrel Cell?", a: "30° to 60°" },
-                { points: 20, q: "Is the Ferrel Cell considered a direct thermal cell or an indirect cell?", a: "An indirect cell" },
-                { points: 30, q: "Which wind belt is associated with the Ferrel Cell?", a: "The Westerlies" },
-                { points: 40, q: "Where does the air for the Ferrel Cell sink?", a: "30° latitude" },
-                { points: 50, q: "Where does the air for the Ferrel Cell rise?", a: "60° latitude" }
-            ]},
-            { name: "Wind Belts", questions: [
-                { points: 10, q: "Which winds blow between 0° and 30° latitude?", a: "Trade Winds" },
-                { points: 20, q: "Which winds blow between 30° and 60° latitude?", a: "The Westerlies" },
-                { points: 30, q: "Which winds blow from the poles toward 60° latitude?", a: "Polar Easterlies" },
-                { points: 40, q: "What is the famous maritime nickname for the Westerlies in the Southern Hemisphere?", a: "The Roaring Forties" },
-                { points: 50, q: "What are the high-altitude, fast-moving winds that redistribute energy globally?", a: "Jet Streams" }
-            ]},
-            { name: "Summer Monsoon", questions: [
-                { points: 10, q: "In summer, which heats up faster: the land or the ocean?", a: "The land" },
-                { points: 20, q: "Because land heats quickly in summer, what type of pressure forms over it?", a: "Low pressure" },
-                { points: 30, q: "During a summer monsoon, do winds blow from sea-to-land or land-to-sea?", a: "Sea-to-land" },
-                { points: 40, q: "Are summer monsoon winds generally moist or dry?", a: "Moist" },
-                { points: 50, q: "What is the term for moist air being forced up a mountain, causing heavy rain?", a: "Orographic lifting" }
-            ]},
-            { name: "Winter Monsoon", questions: [
-                { points: 10, q: "In winter, which cools down faster: the land or the ocean?", a: "The land" },
-                { points: 20, q: "Because the land is very cold in winter, what type of pressure forms over it?", a: "High pressure" },
-                { points: 30, q: "During a winter monsoon, do winds blow from sea-to-land or land-to-sea?", a: "Land-to-sea" },
-                { points: 40, q: "Are winter monsoon winds generally moist or dry?", a: "Dry" },
-                { points: 50, q: "Between which months does the Winter Monsoon typically occur?", a: "October to February" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // Player 3: Coriolis, Föhn & Advanced Concepts
-        const player3Cats = [
-            { name: "Coriolis Effect", questions: [
-                { points: 10, q: "What physical action of the Earth causes the Coriolis force?", a: "Earth's rotation" },
-                { points: 20, q: "In the Southern Hemisphere, which way does the Coriolis force deflect wind?", a: "To the left" },
-                { points: 30, q: "In the Northern Hemisphere, which way does the Coriolis force deflect wind?", a: "To the right" },
-                { points: 40, q: "At what latitude is the Coriolis effect zero?", a: "The Equator (0°)" },
-                { points: 50, q: "Where on Earth is the Coriolis effect at its maximum strength?", a: "The Poles (90°)" }
-            ]},
-            { name: "Föhn Winds", questions: [
-                { points: 10, q: "What are the temperature and moisture characteristics of a Föhn wind?", a: "Warm and dry" },
-                { points: 20, q: "On which side of a mountain do Föhn winds descend?", a: "The leeward side" },
-                { points: 30, q: "What physical process causes descending Föhn winds to heat up rapidly?", a: "Compression (adiabatic heating)" },
-                { points: 40, q: "In which European mountain range are Föhn winds famous?", a: "The Alps" },
-                { points: 50, q: "What natural hazard is accelerated by Föhn winds melting snow quickly?", a: "Avalanches" }
-            ]},
-            { name: "Monsoon Geography", questions: [
-                { points: 10, q: "Which southeast Indian coast is the exception and gets rain during the winter monsoon?", a: "Tamil Nadu" },
-                { points: 20, q: "Which body of water do the North-East monsoons cross to pick up moisture in winter?", a: "The Bay of Bengal" },
-                { points: 30, q: "Which massive Asian region develops a strong high-pressure system during winter?", a: "Siberia / Tibetan Plateau" },
-                { points: 40, q: "What is the primary positive result of the summer monsoon for South Asia?", a: "Massive rainfall for agriculture/water" },
-                { points: 50, q: "What nickname is given to the Winter Monsoon period due to its lack of rain?", a: "The dry season" }
-            ]},
-            { name: "Air Circulation Overview", questions: [
-                { points: 10, q: "What is the main goal of global air circulation?", a: "To distribute heat from the equator to the poles" },
-                { points: 20, q: "What percentage of global heat transfer is carried out by winds?", a: "80%" },
-                { points: 30, q: "How many major circulation cells exist in EACH hemisphere?", a: "Three" },
-                { points: 40, q: "Which region of the globe possesses a positive heat balance (energy surplus)?", a: "The Tropics / Equator" },
-                { points: 50, q: "Which region of the globe possesses a negative heat balance (energy deficit)?", a: "The Polar regions" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // Player 4: Berg Winds, Interactions & Definitions
-        const player4Cats = [
-            { name: "Berg Winds", questions: [
-                { points: 10, q: "In which country do Berg winds occur?", a: "South Africa" },
-                { points: 20, q: "In which specific mountain region are Berg winds most common?", a: "The Drakensberg region" },
-                { points: 30, q: "Why are Berg winds dangerous for farmers?", a: "They dry out crops" },
-                { points: 40, q: "What environmental disaster is a high risk during Berg winds?", a: "Veld fires" },
-                { points: 50, q: "Berg winds are the local equivalent of which European wind?", a: "Föhn winds" }
-            ]},
-            { name: "Friction & Balance", questions: [
-                { points: 10, q: "What force slows down wind speed as it moves across land?", a: "Friction" },
-                { points: 20, q: "Because friction slows wind down, what happens to the Coriolis effect?", a: "It is reduced" },
-                { points: 30, q: "Where is the force of friction highest?", a: "Near the Earth's surface" },
-                { points: 40, q: "What type of wind blows perfectly parallel to straight isobars?", a: "Geostrophic wind" },
-                { points: 50, q: "A geostrophic wind is the exact balance of which two forces?", a: "Pressure Gradient Force and Coriolis Force" }
-            ]},
-            { name: "Highs & Lows", questions: [
-                { points: 10, q: "Does rising air generally create high or low pressure at the surface?", a: "Low pressure" },
-                { points: 20, q: "Does sinking air generally create high or low pressure at the surface?", a: "High pressure" },
-                { points: 30, q: "What causes a 'thermal low' to form?", a: "Intense surface heating" },
-                { points: 40, q: "Because air rises at the ITCZ, what weather is expected there?", a: "Heavy rain / storms" },
-                { points: 50, q: "Because air sinks at the Subtropical High, what is the typical climate there?", a: "Dry / Clear / Desert-like" }
-            ]},
-            { name: "Cells & Belts Mixed", questions: [
-                { points: 10, q: "Which cell is situated exactly between the Hadley Cell and the Polar Cell?", a: "The Ferrel Cell" },
-                { points: 20, q: "Which winds converge from both hemispheres to meet at the ITCZ?", a: "The Trade Winds" },
-                { points: 30, q: "Which of the three cells is directly driven by intense heat at the equator?", a: "The Hadley Cell" },
-                { points: 40, q: "Which pressure belt is located exactly at 60° latitude?", a: "The Subpolar Low" },
-                { points: 50, q: "True or False: Monsoons are considered part of large-scale global air circulation.", a: "True" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -324,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -404,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -421,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -433,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Global Air Circulation Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

@@ -13,36 +13,36 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 10 Life Sciences: Cell Structure Quiz</title>
+    <title>May Learning Hub | Grade 10 Life Sciences: Tour of the Cell Quiz</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        
+
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 1.5rem; font-size: 1.1rem; }
 
         .game-wrapper { display: flex; max-width: 1100px; margin: 0 auto 3rem; gap: 2rem; padding: 0 20px; width: 100%; align-items: flex-start; }
-        
+
         .game-board { flex: 1; background: #fff; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.1); border-top: 6px solid #3385ff; padding: 2rem; display: flex; flex-direction: column; }
-        
+
         .lifelines { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
         .lifeline-btn { background: #002b5e; color: #fff; border: 2px solid #b3d4ff; padding: 0.8rem 1.5rem; border-radius: 30px; font-weight: bold; cursor: pointer; transition: all 0.3s; font-size: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
         .lifeline-btn:hover:not(:disabled) { background: #3385ff; transform: translateY(-2px); }
         .lifeline-btn:disabled { background: #ccc; border-color: #aaa; color: #666; cursor: not-allowed; transform: none; box-shadow: none; text-decoration: line-through; }
 
         .question-box { background: #004080; color: #fff; padding: 2rem; border-radius: 8px; font-size: 1.2rem; font-weight: bold; text-align: center; margin-bottom: 2rem; box-shadow: inset 0 0 10px rgba(0,0,0,0.3); min-height: 120px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-        
+
         .answers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
         .answer-btn { background: #f0f7ff; border: 2px solid #3385ff; color: #002b5e; padding: 1.2rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.2s; text-align: left; position: relative; overflow: hidden; }
         .answer-btn::before { content: attr(data-letter) ": "; color: #3385ff; margin-right: 0.5rem; }
         .answer-btn:hover:not(:disabled) { background: #e6f0fa; border-color: #004080; transform: scale(1.02); }
-        
+
         .answer-btn.selected { background: #ffc107; border-color: #d39e00; color: #000; }
         .answer-btn.correct { background: #28a745 !important; border-color: #1e7e34 !important; color: #fff !important; }
         .answer-btn.incorrect { background: #dc3545 !important; border-color: #bd2130 !important; color: #fff !important; }
@@ -52,7 +52,7 @@
         .ladder-step { display: flex; justify-content: space-between; padding: 0.2rem 0.6rem; color: #66a3ff; font-weight: bold; border-radius: 4px; transition: all 0.3s; font-size: 0.85rem; }
         .ladder-step.active { background: #ffc107; color: #000; transform: scale(1.05); }
         .ladder-step.passed { color: #28a745; }
-        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); } 
+        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); }
 
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endMessage { font-size: 1.8rem; color: #004080; margin-bottom: 1rem; }
@@ -60,14 +60,15 @@
 
         @media (max-width: 850px) {
             .game-wrapper { flex-direction: column; }
-            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; } 
+            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; }
             .answers-grid { grid-template-columns: 1fr; }
         }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Tour of the Cell" data-certificate-game="Tour of the Cell Millionaire Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -79,7 +80,8 @@
 
     <header class="game-header">
         <h1 class="game-title">R1,000,000 Life Sciences Challenge</h1>
-        <p class="game-subtitle">The Cell: Structure and Function (Grade 10 CAPS)</p>
+        <p class="game-subtitle">Explore cell structures, organelle functions and movement across membranes.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Life Sciences Term 1 revision</p>
     </header>
 
     <main class="game-wrapper">
@@ -115,54 +117,23 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questions = [
-            { q: "According to the Cell Theory, all living organisms are made of...", options: ["Only one cell", "One or more cells", "Only many cells", "Atoms only"], a: 1, hint: "This applies to bacteria as well as humans." },
-            { q: "The specialized structures inside a cell that perform specific functions are called...", options: ["Tissues", "Organs", "Organelles", "Systems"], a: 2, hint: "Think of them as 'little organs'." },
-            { q: "Which part of the cell controls all activities and plays a role in cell division?", options: ["Cytoplasm", "Nucleus", "Ribosome", "Vacuole"], a: 1, hint: "It contains the cell's genetic material." },
-            { q: "The cell membrane is 'selectively permeable'. What does this mean?", options: ["It lets everything through", "It lets nothing through", "It controls which substances enter and leave", "It only lets water through"], a: 2, hint: "It acts like a security gate for the cell." },
-            { q: "Which organelle is known as the 'powerhouse' of the cell because it produces energy?", options: ["Mitochondrion", "Chloroplast", "Golgi Body", "Lysosome"], a: 0, hint: "It is the site of cellular respiration." },
-            { q: "Where does photosynthesis occur in a plant cell?", options: ["Mitochondria", "Chloroplasts", "Nucleus", "Vacuole"], a: 1, hint: "These contain the green pigment chlorophyll." },
-            { q: "Which structure provides support and protection to plant cells but is absent in animal cells?", options: ["Cell Membrane", "Cytoplasm", "Cell Wall", "Nucleus"], a: 2, hint: "It is made of cellulose and gives the cell a regular shape." },
-            { q: "The watery fluid in which organelles are suspended is called the...", options: ["Nucleoplasm", "Cytoplasm", "Sap", "Lymph"], a: 1, hint: "Most metabolic reactions occur here." },
-            { q: "Which organelle is responsible for protein synthesis?", options: ["Ribosome", "Smooth ER", "Lysosome", "Vacuole"], a: 0, hint: "These are small, grain-like structures often found on the Rough ER." },
-            { q: "Which part of the cell stores water, salts, and nutrients?", options: ["Mitochondrion", "Ribosome", "Vacuole", "Centriole"], a: 2, hint: "Plant cells usually have one large central one." },
-            { q: "The two identical arms of a replicated chromosome are called...", options: ["Centromeres", "Genes", "Sister Chromatids", "Nucleoli"], a: 2, hint: "They are joined together by a centromere." },
-            { q: "Which organelle is involved in modifying, sorting, and packaging proteins?", options: ["Rough ER", "Golgi Apparatus", "Mitochondrion", "Cell Wall"], a: 1, hint: "It looks like a stack of flattened sacs." },
-            { q: "Animal cells have these structures to help in cell division, but plant cells do not:", options: ["Plastids", "Large Vacuoles", "Centrioles/Centrosomes", "Cell Walls"], a: 2, hint: "They help organize spindle fibers during mitosis." },
-            { q: "What is the pigment that gives plants their green color?", options: ["Haemoglobin", "Melanin", "Chlorophyll", "Glucose"], a: 2, hint: "It is essential for capturing sunlight energy." },
-            { q: "The specialized sequence that joins two sister chromatids is the...", options: ["Gene", "Centromere", "Spindle", "DNA"], a: 1, hint: "It serves as the attachment point for spindle fibers." },
-            { q: "Which organelle contains digestive enzymes to break down waste?", options: ["Ribosome", "Mitochondrion", "Lysosome", "Cell Membrane"], a: 2, hint: "These are absent in most plant cells but common in animal cells." },
-            { q: "Plastids that store starch are known as...", options: ["Chloroplasts", "Chromoplasts", "Leucoplasts", "Protoplasts"], a: 2, hint: "Leuco- means white/clear." },
-            { q: "The double membrane that surrounds the nucleus is called the...", options: ["Cell Wall", "Plasma Membrane", "Nuclear Membrane", "Tonoplast"], a: 2, hint: "It has pores to allow substances to move in and out." },
-            { q: "Short segments of DNA that determine particular traits are called...", options: ["Chromatids", "Centromeres", "Genes", "Pores"], a: 2, hint: "They are the units of heredity." },
-            { q: "Rough Endoplasmic Reticulum is 'rough' because it is covered with...", options: ["Enzymes", "Lipids", "Ribosomes", "Glucose"], a: 2, hint: "These organelles make proteins." },
-            { q: "The membrane surrounding the large central vacuole in plants is the...", options: ["Nuclear Envelope", "Plasma Membrane", "Tonoplast", "Cell Wall"], a: 2, hint: "It helps maintain the pressure (turgidity) of the cell." },
-            { q: "Which part of the mitochondrion contains folds called cristae to increase surface area?", options: ["Outer membrane", "Inner membrane", "Matrix", "Intermembrane space"], a: 1, hint: "More surface area allows for more energy production." },
-            { q: "Plastids that give flowers and fruits their yellow, orange, or red colors are...", options: ["Chloroplasts", "Chromoplasts", "Leucoplasts", "Ribosomes"], a: 1, hint: "Chromo- refers to color." },
-            { q: "What is the cell wall of a plant primarily made of?", options: ["Protein", "Lipids", "Cellulose", "Starch"], a: 2, hint: "It is a tough, fibrous carbohydrate." },
-            { q: "A cell that lacks a nucleus and membrane-bound organelles is called...", options: ["Eukaryotic", "Prokaryotic", "Multicellular", "Animalian"], a: 1, hint: "Bacteria are the most common example." },
-            { q: "The cell membrane is composed of a double layer of...", options: ["Proteins only", "Phospholipids", "Cellulose", "Sugar"], a: 1, hint: "It has embedded proteins but the 'sheet' is made of these fats." },
-            { q: "Which organelle is involved in the synthesis of lipids (fats)?", options: ["Rough ER", "Smooth ER", "Nucleus", "Lysosome"], a: 1, hint: "Unlike its 'Rough' counterpart, it lacks ribosomes." },
-            { q: "What describes the shape of an animal cell compared to a plant cell?", options: ["It is always square", "It is usually irregular/variable", "It is fixed and rigid", "It has no shape"], a: 1, hint: "Animals lack a rigid cell wall." },
-            { q: "Cells only come from...", options: ["Non-living matter", "Pre-existing cells", "Chemicals in the ocean", "The air"], a: 1, hint: "This is a key point of the Cell Theory." },
-            { q: "Which of these is the 'basic unit of structure and function' in living things?", options: ["The Atom", "The Tissue", "The Cell", "The Organ"], a: 2, hint: "It is the lowest level of organization that can perform all life processes." }
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="cell-tour-data.js"></script>
+<script>
+        const questions = window.MayGrade10LifeSciencesTerm1Content.millionaire;
 
-        const prizes = [
-            "R100", "R200", "R300", "R500", "R1,000",
-            "R2,000", "R3,000", "R4,000", "R5,000", "R10,000",
-            "R15,000", "R20,000", "R25,000", "R30,000", "R40,000",
-            "R50,000", "R60,000", "R70,000", "R80,000", "R100,000",
-            "R150,000", "R200,000", "R250,000", "R300,000", "R400,000",
-            "R500,000", "R600,000", "R750,000", "R850,000", "R1,000,000"
-        ];
+        const prizes = ["R100","R200","R300","R400","R500","R750","R1,000","R1,500","R2,000","R3,000","R4,000","R5,000","R7,500","R10,000","R15,000","R20,000","R30,000","R40,000","R50,000","R75,000","R100,000","R125,000","R150,000","R200,000","R250,000","R350,000","R500,000","R650,000","R800,000","R1,000,000"];
 
         let currentLevel = 0;
         let isWaiting = false;
+        let fiftyFiftyUsed = false;
+        let certificateShown = false;
 
         const ladderContainer = document.getElementById('prizeLadder');
-        for (let i = 0; i < 30; i++) {
+        for (let i = 0; i < questions.length; i++) {
             let step = document.createElement('div');
             step.className = 'ladder-step';
             step.id = `ladder-${i}`;
@@ -180,17 +151,19 @@
             document.getElementById(`ladder-${currentLevel}`).classList.add('active');
 
             const qData = questions[currentLevel];
-            document.getElementById('questionText').innerText = `Q${currentLevel + 1}: ${qData.q}`;
+            document.getElementById('questionText').innerText = qData.q;
 
             let options = [...qData.options];
             let correctText = options[qData.a];
             options.sort(() => Math.random() - 0.5);
             let correctIdx = options.indexOf(correctText);
+            document.getElementById('btn5050').disabled = fiftyFiftyUsed || options.length < 4;
 
             for (let i = 0; i < 4; i++) {
                 let btn = document.getElementById(`btn${i}`);
-                btn.innerText = options[i];
-                btn.className = 'answer-btn'; 
+                btn.innerText = options[i] || '';
+                btn.style.display = i < options.length ? '' : 'none';
+                btn.className = 'answer-btn';
                 btn.disabled = false;
                 btn.classList.remove('hidden', 'selected', 'correct', 'incorrect');
                 btn.setAttribute('data-correct', i === correctIdx);
@@ -203,7 +176,9 @@
 
             const selectedBtn = document.getElementById(`btn${selectedIndex}`);
             const isCorrect = selectedBtn.getAttribute('data-correct') === 'true';
-            
+            if (isCorrect) MayHubSounds.playCorrect();
+            else MayHubSounds.playWrong();
+
             for (let i = 0; i < 4; i++) {
                 document.getElementById(`btn${i}`).disabled = true;
             }
@@ -217,9 +192,9 @@
                     selectedBtn.classList.add('correct');
                     setTimeout(() => {
                         currentLevel++;
-                        if (currentLevel >= 30) endGame(true);
+                        if (currentLevel >= questions.length) endGame(true);
                         else loadQuestion();
-                    }, 1000); 
+                    }, 1000);
                 } else {
                     selectedBtn.classList.add('incorrect');
                     for (let i = 0; i < 4; i++) {
@@ -233,7 +208,8 @@
         }
 
         function use5050() {
-            if (isWaiting) return;
+            if (isWaiting || questions[currentLevel].options.length < 4) return;
+            fiftyFiftyUsed = true;
             document.getElementById('btn5050').disabled = true;
             let hiddenCount = 0;
             for(let i=0; i<4; i++){
@@ -248,18 +224,30 @@
         function useHint() {
             if (isWaiting) return;
             document.getElementById('btnHint').disabled = true;
-            alert("Life Sciences Teacher Hint: " + questions[currentLevel].hint);
+            alert("Hint: " + questions[currentLevel].hint);
         }
 
         function endGame(won) {
             document.getElementById('gameBoard').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             if (won) {
-                document.getElementById('endMessage').innerText = "Science Legend!";
+                document.getElementById('endMessage').innerText = "Challenge Complete!";
                 document.getElementById('endPrize').innerText = "R1,000,000";
             } else {
                 document.getElementById('endMessage').innerText = "Final Winnings:";
                 document.getElementById('endPrize').innerText = currentLevel > 0 ? prizes[currentLevel - 1] : "R0";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'Tour of the Cell Millionaire Challenge',
+                        category: 'Millionaire Quiz',
+                        correct: currentLevel,
+                        total: questions.length,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
         loadQuestion();

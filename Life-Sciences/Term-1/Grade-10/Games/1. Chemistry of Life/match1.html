@@ -13,54 +13,60 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 10 Life Sciences: Chemistry of Life</title>
+    <title>May Learning Hub | Grade 10 Life Sciences: The Chemistry of Life</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Header */
         .game-header { text-align: center; padding: 3rem 1rem 1rem; max-width: 900px; margin: 0 auto; }
         .game-title { color: #004080; font-size: 2.5rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 2rem; font-size: 1.1rem; }
-        
+
         /* Categories */
         .category-selection { margin-bottom: 2.5rem; }
         .cat-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
         .cat-btn { background-color: #f0f4f8; border: 2px solid #004080; color: #004080; padding: 0.8rem 1.5rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s ease; }
         .cat-btn:hover, .cat-btn.active { background-color: #004080; color: #fff; transform: translateY(-3px); box-shadow: 0 4px 10px rgba(0,64,128,0.2); }
 
-        .controls { display: none; justify-content: center; align-items: center; gap: 2rem; margin-bottom: 2rem; }
-        .move-counter { font-size: 1.2rem; font-weight: bold; color: #004080; background: #fff; padding: 0.6rem 1.8rem; border-radius: 50px; border: 2px solid #3385ff; }
+        .controls { display: none; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+        .stat-pill { min-width: 126px; font-size: 1rem; font-weight: bold; color: #004080; background: #fff; padding: 0.55rem 1rem; border-radius: 50px; border: 2px solid #3385ff; }
         .restart-btn { background-color: #3385ff; color: #fff; border: none; padding: 0.7rem 1.8rem; font-size: 1rem; font-weight: bold; border-radius: 50px; cursor: pointer; border-bottom: 3px solid #004080; }
+        .mastery-status { display: none; max-width: 760px; margin: 0 auto 1.4rem; padding: 0.75rem 1rem; border-radius: 12px; background: #fff; border: 1px solid #b8d4f2; color: #173b63; font-weight: 650; }
 
         /* Memory Grid */
         .memory-game { display: none; width: 100%; max-width: 1200px; margin: 0 auto 4rem; grid-template-columns: repeat(5, 1fr); gap: 15px; padding: 0 20px; perspective: 1000px; }
-        
+
         @media (max-width: 950px) { .memory-game { grid-template-columns: repeat(4, 1fr); } }
-        @media (max-width: 650px) { .memory-game { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 650px) {
+            .memory-game { grid-template-columns: repeat(2, 1fr); }
+            .controls { gap: 0.5rem; }
+            .stat-pill { min-width: 102px; padding: 0.45rem 0.7rem; font-size: 0.9rem; }
+            .restart-btn { padding: 0.58rem 1rem; font-size: 0.9rem; }
+        }
 
         .memory-card { position: relative; width: 100%; aspect-ratio: 1 / 1.2; transform-style: preserve-3d; transition: transform 0.5s; cursor: pointer; }
         .memory-card.flip { transform: rotateY(180deg); }
-        
-        .front-face, .back-face { 
-            position: absolute; 
-            width: 100%; 
-            height: 100%; 
-            backface-visibility: hidden; 
-            border-radius: 12px; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            padding: 15px; 
-            text-align: center; 
-            font-size: 0.95rem; 
-            line-height: 1.4; 
+
+        .front-face, .back-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.4;
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
 
@@ -70,8 +76,9 @@
 
         footer { text-align: center; padding: 1.5rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="The Chemistry of Life" data-certificate-game="The Chemistry of Life Memory Game" data-certificate-layout="compact-subject" data-certificate-preview-preset="memory-mastery" data-certificate-metric-style="split-duration">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -82,22 +89,26 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Grade 10 Life Sciences: Chemistry of Life</h1>
-        <p class="game-subtitle">Match the molecules, minerals, and vitamins essential for life!</p>
-        
+        <h1 class="game-title">Grade 10 Life Sciences: The Chemistry of Life</h1>
+        <p class="game-subtitle">Explore biological molecules, water, minerals, vitamins and enzymes.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Life Sciences Term 1 revision</p>
+
         <div class="category-selection">
             <div class="cat-buttons">
                 <button class="cat-btn" onclick="selectCategory('topic1', this)">Basic Compounds</button>
-                <button class="cat-btn" onclick="selectCategory('topic2', this)">Water & Mineral Salts</button>
+                <button class="cat-btn" onclick="selectCategory('topic2', this)">Water &amp; Mineral Salts</button>
                 <button class="cat-btn" onclick="selectCategory('topic3', this)">Vitamin Functions</button>
                 <button class="cat-btn" onclick="selectCategory('topic4', this)">Deficiency Diseases</button>
             </div>
         </div>
 
         <div class="controls" id="gameControls">
-            <div class="move-counter">Moves: <span id="moves">0</span></div>
+            <div class="stat-pill">Time: <span id="elapsedTime">00:00</span></div>
+            <div class="stat-pill">Moves: <span id="moves">0</span></div>
+            <div class="stat-pill">Best: <span id="bestTime">--</span></div>
             <button class="restart-btn" onclick="initGame()">Restart Level</button>
         </div>
+        <div class="mastery-status" id="masteryStatus" role="status" aria-live="polite"></div>
     </header>
 
     <main class="memory-game" id="gameBoard"></main>
@@ -106,68 +117,192 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const gameData = {
-            'topic1': [
-                { id: 1, text: "Small unit of matter consisting of protons, neutrons, and electrons." }, { id: 1, text: "Atom" },
-                { id: 2, text: "Pure substance made of only one type of atom." }, { id: 2, text: "Element" },
-                { id: 3, text: "Molecule made of two or more different elements chemically joined." }, { id: 3, text: "Compound" },
-                { id: 4, text: "Compounds that generally do not contain carbon." }, { id: 4, text: "Inorganic Compounds" },
-                { id: 5, text: "Complex compounds that always contain carbon (C) and hydrogen (H)." }, { id: 5, text: "Organic Compounds" },
-                { id: 6, text: "Smallest unit of a compound that maintains its properties." }, { id: 6, text: "Molecule" },
-                { id: 7, text: "A substance like water ($H_2O$) is an example of this." }, { id: 7, text: "Inorganic Compound" },
-                { id: 8, text: "A substance like glucose ($C_6H_{12}O_6$) is an example of this." }, { id: 8, text: "Organic Compound" },
-                { id: 9, text: "Consists of two or more chemically joined atoms." }, { id: 9, text: "Molecule" },
-                { id: 10, text: "Fixed proportions of different elements." }, { id: 10, text: "Compound" }
-            ],
-            'topic2': [
-                { id: 1, text: "The most important inorganic compound for life." }, { id: 1, text: "Water ($H_2O$)" },
-                { id: 2, text: "Minerals needed in small quantities (e.g., Sodium, Calcium)." }, { id: 2, text: "Macro-nutrients" },
-                { id: 3, text: "Minerals needed in very small quantities (e.g., Iron, Iodine)." }, { id: 3, text: "Micro-nutrients" },
-                { id: 4, text: "A fluid used to dissolve other substances." }, { id: 4, text: "Solvent" },
-                { id: 5, text: "Important for strong bones, teeth, and blood clotting." }, { id: 5, text: "Calcium (Ca)" },
-                { id: 6, text: "Essential for the formation of hemoglobin in red blood cells." }, { id: 6, text: "Iron (Fe)" },
-                { id: 7, text: "Component of the thyroid hormone, thyroxin." }, { id: 7, text: "Iodine (I)" },
-                { id: 8, text: "Inorganic nutrients added to soil to improve plant growth." }, { id: 8, text: "Fertilisers" },
-                { id: 9, text: "Process where excess fertilisers cause algal blooms in rivers." }, { id: 9, text: "Eutrophication" },
-                { id: 10, text: "Symbol for Phosphorus, a primary plant nutrient." }, { id: 10, text: "P" }
-            ],
-            'topic3': [
-                { id: 1, text: "Vitamins that can be stored in the body (A, D, E, K)." }, { id: 1, text: "Fat-soluble" },
-                { id: 2, text: "Vitamins that must be taken daily as they aren't stored (B, C)." }, { id: 2, text: "Water-soluble" },
-                { id: 3, text: "Vitamin A: Essential for healthy skin and..." }, { id: 3, text: "Good Vision" },
-                { id: 4, text: "Vitamin B: Required for normal nerve and heart function." }, { id: 4, text: "Metabolism" },
-                { id: 5, text: "Vitamin C: Promotes wound healing and healthy..." }, { id: 5, text: "Gums and Teeth" },
-                { id: 6, text: "Vitamin D: Essential for the absorption of..." }, { id: 6, text: "Calcium" },
-                { id: 7, text: "Vitamin E: Acts as an antioxidant to stabilize membranes." }, { id: 7, text: "Antioxidant" },
-                { id: 8, text: "A source of Vitamin C found in citrus fruits." }, { id: 8, text: "Guavas/Tomatoes" },
-                { id: 9, text: "A source of Vitamin D produced by skin in sunlight." }, { id: 9, text: "Sunlight/Egg Yolk" },
-                { id: 10, text: "A source of Vitamin A found in yellow vegetables." }, { id: 10, text: "Carrots/Pumpkin" }
-            ],
-            'topic4': [
-                { id: 1, text: "Disease caused by a lack of Vitamin A (poor dim light vision)." }, { id: 1, text: "Night Blindness" },
-                { id: 2, text: "Condition caused by lack of Vitamin B1 (nerve disorders)." }, { id: 2, text: "Beriberi" },
-                { id: 3, text: "Disease caused by lack of Vitamin C (bleeding gums)." }, { id: 3, text: "Scurvy" },
-                { id: 4, text: "Childhood disease causing soft, deformed bones (lack of Vit D)." }, { id: 4, text: "Rickets" },
-                { id: 5, text: "Adult version of rickets (soft and weak bones)." }, { id: 5, text: "Osteomalacia" },
-                { id: 6, text: "Disease from lack of Vitamin B3 (dermatitis and diarrhea)." }, { id: 6, text: "Pellagra" },
-                { id: 7, text: "Condition caused by a lack of Iron (Fe)." }, { id: 7, text: "Anaemia" },
-                { id: 8, text: "Swelling of the thyroid gland due to lack of Iodine (I)." }, { id: 8, text: "Goitre" },
-                { id: 9, text: "Vitamin A deficiency increases risk of these infections." }, { id: 9, text: "Respiratory" },
-                { id: 10, text: "General term for a lack of essential nutrients in the diet." }, { id: 10, text: "Deficiency Disease" }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="chemistry-life-data.js"></script>
+<script>
+        const gameData = window.MayGrade10LifeSciencesTerm1Content.memory;
 
         const gameBoard = document.getElementById('gameBoard');
         const movesDisplay = document.getElementById('moves');
+        const elapsedTimeDisplay = document.getElementById('elapsedTime');
+        const bestTimeDisplay = document.getElementById('bestTime');
+        const masteryStatus = document.getElementById('masteryStatus');
         const gameControls = document.getElementById('gameControls');
-        
+
         let currentCategory = null;
         let hasFlippedCard = false;
         let lockBoard = false;
         let firstCard, secondCard;
         let moves = 0;
         let matchedPairs = 0;
+        let timerStarted = false;
+        let gameCompleted = false;
+        let activeStartedAt = null;
+        let accumulatedTime = 0;
+        let timerInterval = null;
+
+        const masteryAwards = [
+            {
+                maxTime: 90000,
+                maxMoves: 18,
+                className: 'tier-platinum',
+                label: 'Platinum Rapid Recall Award',
+                shortLabel: 'Platinum – Rapid Recall',
+                message: 'RAPID RECALL — Exceptional focus, memory and matching efficiency.'
+            },
+            {
+                maxTime: 150000,
+                maxMoves: 24,
+                className: 'tier-gold',
+                label: 'Gold Excellent Recall Award',
+                shortLabel: 'Gold – Excellent Recall',
+                message: 'EXCELLENT RECALL — Impressive concentration and memory performance.'
+            },
+            {
+                maxTime: 240000,
+                maxMoves: 34,
+                className: 'tier-silver',
+                label: 'Silver Strong Recall Award',
+                shortLabel: 'Silver – Strong Recall',
+                message: 'STRONG RECALL — A focused and thoughtful memory performance.'
+            },
+            {
+                maxTime: Infinity,
+                maxMoves: Infinity,
+                className: 'tier-bronze',
+                label: 'Bronze Determined Recall Award',
+                shortLabel: 'Bronze – Determined Recall',
+                message: 'DETERMINED RECALL — Persistence and concentration completed the challenge.'
+            }
+        ];
+
+        function getLearnerId() {
+            for (const storage of [window.localStorage, window.sessionStorage]) {
+                try {
+                    const saved = JSON.parse(storage.getItem('mayhubActivityAccess') || 'null');
+                    const identity = saved?.uid || saved?.email;
+                    if (identity) return String(identity);
+                } catch {}
+            }
+            return 'guest';
+        }
+
+        function storageKeyPart(value) {
+            return encodeURIComponent(String(value || 'unknown').trim().toLowerCase().replace(/\s+/g, '-'));
+        }
+
+        function bestTimeStorageKey() {
+            const metadata = document.body.dataset;
+            const gameKey = [currentCategory,
+                metadata.certificateGrade,
+                metadata.certificateSubject,
+                metadata.certificateTerm,
+                metadata.certificateTopic,
+                metadata.certificateGame
+            ].map(storageKeyPart).join(':');
+            return 'mayhubMemoryMasteryBest:v1:' + gameKey + ':' + encodeURIComponent(getLearnerId());
+        }
+
+        function memoryChallengeTitle() {
+            const topic = document.body.dataset.certificateTopic || 'Assessment';
+            return topic + ' Memory Match Challenge';
+        }
+
+        function readBestTime() {
+            try {
+                const saved = JSON.parse(window.localStorage.getItem(bestTimeStorageKey()) || 'null');
+                return saved && Number.isFinite(saved.elapsedMs) ? saved : null;
+            } catch {
+                return null;
+            }
+        }
+
+        function saveBestTime(elapsedMs, completedMoves) {
+            const previous = readBestTime();
+            const isNewBest = !previous || elapsedMs < previous.elapsedMs;
+            if (isNewBest) {
+                try {
+                    window.localStorage.setItem(bestTimeStorageKey(), JSON.stringify({
+                        elapsedMs,
+                        moves: completedMoves,
+                        achievedAt: new Date().toISOString()
+                    }));
+                } catch {}
+            }
+            return isNewBest;
+        }
+
+        function formatClock(milliseconds) {
+            const totalSeconds = Math.max(0, Math.floor(milliseconds / 1000));
+            const minutes = Math.floor(totalSeconds / 60);
+            const seconds = totalSeconds % 60;
+            return String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+        }
+
+        function formatDuration(milliseconds) {
+            const totalSeconds = Math.max(1, Math.round(milliseconds / 1000));
+            const minutes = Math.floor(totalSeconds / 60);
+            const seconds = totalSeconds % 60;
+            const parts = [];
+            if (minutes) parts.push(minutes + ' minute' + (minutes === 1 ? '' : 's'));
+            if (seconds || !minutes) parts.push(seconds + ' second' + (seconds === 1 ? '' : 's'));
+            return parts.join(' ');
+        }
+
+        function currentElapsedTime() {
+            return accumulatedTime + (activeStartedAt === null ? 0 : performance.now() - activeStartedAt);
+        }
+
+        function updateTimerDisplay() {
+            elapsedTimeDisplay.innerText = formatClock(currentElapsedTime());
+        }
+
+        function resumeTimer() {
+            if (!timerStarted || gameCompleted || document.hidden || activeStartedAt !== null) return;
+            activeStartedAt = performance.now();
+        }
+
+        function pauseTimer() {
+            if (activeStartedAt === null) return;
+            accumulatedTime += performance.now() - activeStartedAt;
+            activeStartedAt = null;
+            updateTimerDisplay();
+        }
+
+        function startTimer() {
+            if (timerStarted) return;
+            timerStarted = true;
+            resumeTimer();
+            timerInterval = window.setInterval(updateTimerDisplay, 250);
+        }
+
+        function stopTimer() {
+            pauseTimer();
+            if (timerInterval) window.clearInterval(timerInterval);
+            timerInterval = null;
+            return accumulatedTime;
+        }
+
+        function calculateMasteryAward(elapsedMs, completedMoves) {
+            const scale = gameData[currentCategory].length / 20;
+            return masteryAwards.find(award => elapsedMs <= award.maxTime * scale && completedMoves <= Math.ceil(award.maxMoves * scale))
+                || masteryAwards[masteryAwards.length - 1];
+        }
+
+        function nextAwardMessage(award) {
+            if (award.className === 'tier-platinum') return 'Top level achieved — replay to improve your personal best.';
+            if (award.className === 'tier-gold') return 'Next target: Platinum within 01:30 and 18 moves.';
+            if (award.className === 'tier-silver') return 'Next target: Gold within 02:30 and 24 moves.';
+            return 'Next target: Silver within 04:00 and 34 moves.';
+        }
+
+        function renderBestTime() {
+            const best = readBestTime();
+            bestTimeDisplay.innerText = best ? formatClock(best.elapsedMs) : '--';
+        }
 
         function selectCategory(categoryKey, btnElement) {
             currentCategory = categoryKey;
@@ -179,10 +314,20 @@
         }
 
         function initGame() {
+            if (timerInterval) window.clearInterval(timerInterval);
             gameBoard.innerHTML = '';
             moves = 0;
             matchedPairs = 0;
+            timerStarted = false;
+            gameCompleted = false;
+            activeStartedAt = null;
+            accumulatedTime = 0;
+            timerInterval = null;
             movesDisplay.innerText = moves;
+            elapsedTimeDisplay.innerText = '00:00';
+            masteryStatus.style.display = 'none';
+            masteryStatus.textContent = '';
+            renderBestTime();
             hasFlippedCard = false;
             lockBoard = false;
 
@@ -193,12 +338,12 @@
                 const cardElement = document.createElement('div');
                 cardElement.classList.add('memory-card');
                 cardElement.dataset.pairId = card.id;
-                
+
                 cardElement.innerHTML = `
                     <div class="front-face">?</div>
                     <div class="back-face">${card.text}</div>
                 `;
-                
+
                 cardElement.addEventListener('click', flipCard);
                 gameBoard.appendChild(cardElement);
             });
@@ -207,6 +352,8 @@
         function flipCard() {
             if (lockBoard) return;
             if (this === firstCard) return;
+
+            startTimer();
 
             this.classList.add('flip');
 
@@ -224,7 +371,13 @@
 
         function checkForMatch() {
             let isMatch = firstCard.dataset.pairId === secondCard.dataset.pairId;
-            isMatch ? disableCards() : unflipCards();
+            if (isMatch) {
+                MayHubSounds.playCorrect();
+                disableCards();
+            } else {
+                MayHubSounds.playWrong();
+                unflipCards();
+            }
         }
 
         function disableCards() {
@@ -234,7 +387,29 @@
             secondCard.removeEventListener('click', flipCard);
             matchedPairs++;
             if (matchedPairs === (gameData[currentCategory].length / 2)) {
-                setTimeout(() => alert(`Fantastic job! Life Sciences Revision Complete in ${moves} moves.`), 500);
+                gameCompleted = true;
+                const elapsedMs = stopTimer();
+                const award = calculateMasteryAward(elapsedMs, moves);
+                const isNewBest = saveBestTime(elapsedMs, moves);
+                const duration = formatDuration(elapsedMs);
+                renderBestTime();
+                masteryStatus.style.display = 'block';
+                masteryStatus.textContent = award.shortLabel + ' • ' + duration + ' • ' + moves + ' moves. '
+                    + (isNewBest ? 'New personal best! ' : '') + nextAwardMessage(award);
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: memoryChallengeTitle(),
+                        category: window.MayGrade10LifeSciencesTerm1Content.memoryTitles[currentCategory].replace(/^The /, '') + ' · ' + (gameData[currentCategory].length / 2) + ' Pairs',
+                        certificateTitle: 'Certificate of Memory Mastery',
+                        awardLabel: award.label,
+                        tierClass: award.className,
+                        metricLabel: 'Completed in',
+                        metricValue: formatClock(elapsedMs),
+                        metricStyle: document.body.dataset.certificateMetricStyle || '',
+                        message: award.message,
+                        onReplay: initGame
+                    });
+                }, 500);
             }
             resetBoard();
         }
@@ -252,6 +427,11 @@
             [hasFlippedCard, lockBoard] = [false, false];
             [firstCard, secondCard] = [null, null];
         }
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) pauseTimer();
+            else resumeTimer();
+        });
     </script>
 </body>
 </html>

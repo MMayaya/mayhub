@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 8 History Jeopardy</title>
+    <title>May Learning Hub | Grade 8 Social Sciences History Jeopardy</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
@@ -25,7 +25,6 @@
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 1.5rem; font-size: 1.1rem; }
 
-        /* Player name setup */
         .name-setup { max-width: 1000px; margin: 0 auto 1rem; padding: 0 10px; }
         .name-box {
             background: #ffffff;
@@ -50,49 +49,17 @@
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
-        .btn-save {
-            background: #28a745;
-            color: #fff;
-            border: none;
-            padding: 0.75rem 1rem;
-            border-radius: 10px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: 0.2s;
-        }
+        .btn-save { background: #28a745; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-save:hover { background: #1e7e34; }
-
-        .btn-edit {
-            background: #004080;
-            color: #fff;
-            border: none;
-            padding: 0.75rem 1rem;
-            border-radius: 10px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: 0.2s;
-            display: none;
-        }
+        .btn-edit { background: #004080; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; display: none; }
         .btn-edit:hover { background: #3385ff; }
-
-        .btn-reset {
-            background: #dc3545;
-            color: #fff;
-            border: none;
-            padding: 0.75rem 1rem;
-            border-radius: 10px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: 0.2s;
-        }
+        .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
 
         .hint { color: #555; font-size: 0.95rem; }
         .hidden { display: none !important; }
 
-        @media (max-width: 800px) {
-            .name-grid { grid-template-columns: repeat(2, 1fr); }
-        }
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -105,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -135,20 +102,22 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 8" data-certificate-subject="Social Sciences History" data-certificate-term="Term 1" data-certificate-topic="Kimberley Diamond Mining" data-certificate-game="Kimberley Diamond Mining Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
         <div class="nav-links">
             <a href="../../../../../../index.html">Home</a>
-            <a href="../../../../../../html">About</a>
+            <a href="../../../../../../about.html">About</a>
         </div>
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Grade 8 History Jeopardy</h1>
-        <p class="game-subtitle">Diamond Mining In Kimberley From 1867 Onwards</p>
+        <h1 class="game-title">Grade 8 Social Sciences History Jeopardy</h1>
+        <p class="game-subtitle">Explore diamond discoveries, mining claims, companies and the lives of mine workers.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 8 Social Sciences History Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -160,14 +129,12 @@
                 <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
                 <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
-
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-
-            <p class="hint" id="nameHint">After you save, this section will disappear to create space.</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -181,19 +148,19 @@
     <div class="carousel-container">
         <div class="carousel-track" id="carouselTrack">
             <div class="player-slide">
-                <div class="score-board"><span id="label-0">Player 1</span> Score: <span id="score-0">0</span></div>
+                <div class="score-board"><span id="label-0">Player 1</span>: <span id="score-0">0</span></div>
                 <div class="jeopardy-board" id="board-0"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-1">Player 2</span> Score: <span id="score-1">0</span></div>
+                <div class="score-board"><span id="label-1">Player 2</span>: <span id="score-1">0</span></div>
                 <div class="jeopardy-board" id="board-1"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-2">Player 3</span> Score: <span id="score-2">0</span></div>
+                <div class="score-board"><span id="label-2">Player 3</span>: <span id="score-2">0</span></div>
                 <div class="jeopardy-board" id="board-2"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-3">Player 4</span> Score: <span id="score-3">0</span></div>
+                <div class="score-board"><span id="label-3">Player 4</span>: <span id="score-3">0</span></div>
                 <div class="jeopardy-board" id="board-3"></div>
             </div>
         </div>
@@ -207,7 +174,7 @@
             <div class="modal-answer-area" id="answerArea">
                 <div class="modal-answer" id="modalAnswer">Answer</div>
                 <div class="judgement-area" id="judgementArea">
-                    <p>Did <strong id="activePlayerName">Player X</strong> get it right?</p>
+                    <p>Did <strong id="activePlayerName">Player</strong> get it right?</p>
                     <div class="judgement-buttons">
                         <button class="btn-incorrect" onclick="judgeActivePlayer(false)">Wrong</button>
                         <button class="btn-correct" onclick="judgeActivePlayer(true)">Correct!</button>
@@ -223,47 +190,52 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const historyCategories = [
-            { name: "Discovery & Disputes", questions: [
-                { points: 10, q: "In what year and at which town were the first diamonds discovered in Southern Africa?", a: "1867, at Hopetown" },
-                { points: 20, q: "What do we call the miners who hurried to the river banks when the news of diamonds spread?", a: "Diggers" },
-                { points: 30, q: "Along which two major rivers were the first 'wet' or alluvial diamonds found?", a: "The Orange/Gariep and Vaal Rivers" },
-                { points: 40, q: "Why was there a major dispute (argument) between groups in the Northern Cape in the 1860s?", a: "Because multiple groups claimed rights to the land where diamonds were found" },
-                { points: 50, q: "Name two administrative problems that only a government could sort out at the diamond fields.", a: "Law and order, sanitation/water, claim rights, and taxes" }
-            ]},
-            { name: "Claims & Discrimination", questions: [
-                { points: 10, q: "For the first ten years of mining, how many claims was a single individual allowed to own?", a: "Only one claim" },
-                { points: 20, q: "Why was the size of claims limited in the early days of Kimberley mining?", a: "To stop wealthy people from buying up all the land and to protect small, independent diggers" },
-                { points: 30, q: "Approximately what fraction of the people who came to the diamond fields were black?", a: "Two-thirds" },
-                { points: 40, q: "What happened to black claim holders in the early 1870s as a result of white diggers ganging up against them?", a: "They were attacked, and a law was eventually passed making it illegal for black people to own claims" },
-                { points: 50, q: "How did wealthier diggers change the laws in 1876 regarding claim holding?", a: "They pressured the government to lift all restrictions so they could buy more claims" }
-            ]},
-            { name: "Digging Deep & Machinery", questions: [
-                { points: 10, q: "What was the original name of the biggest 'dry' digging that later became the Kimberley Mine (Big Hole)?", a: "New Rush" },
-                { points: 20, q: "What geological feature contained large quantities of diamonds in the 'dry' diggings?", a: "Extinct volcano pipes" },
-                { points: 30, q: "What happened to the 'walls' between claims as diggers dug deeper into the mines?", a: "They gradually collapsed and filled the mines with falling rock" },
-                { points: 40, q: "By the late 1870s, why could small diggers with only a few workers no longer mine successfully?", a: "They needed expensive machinery to pull buckets of soil out and drain water from deep mines" },
-                { points: 50, q: "What happened to businesses and the cost of living during the Economic Depression of 1881-82?", a: "Businesses closed, people lost jobs, and the cost of living increased" }
-            ]},
-            { name: "Monopoly: Rhodes & Barnato", questions: [
-                { points: 10, q: "Which clever businessman started a company in 1880 that eventually bought all claims in the De Beers Mine?", a: "Cecil John Rhodes" },
-                { points: 20, q: "What was the name of the rival company owned by Barney Barnato that Rhodes eventually bought?", a: "Kimberley Central Mining Company (Kimberley Mine)" },
-                { points: 30, q: "What term is used to describe the joining together of companies into a single large one?", a: "Amalgamation" },
-                { points: 40, q: "Why did Cecil Rhodes keep a careful balance between how many diamonds were produced and how many were sold?", a: "To regulate the supply and keep prices high for bigger profits" },
-                { points: 50, q: "To limit the theft of diamonds, where were black workers forced to live during their contracts?", a: "Closed compounds" }
-            ]}
-        ];
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="diamond-mining-data.js"></script>
+<script>
+        const questionBank = window.MayGrade8Term1Content.jeopardy;
 
-        const gameData = [historyCategories, historyCategories, historyCategories, historyCategories];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
+
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
+
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
-
-        const defaultNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
-        let playerNames = [...defaultNames];
+        let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -273,226 +245,141 @@
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
         const judgementArea = document.getElementById('judgementArea');
-        const activePlayerName = document.getElementById('activePlayerName');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
         const stealArea = document.getElementById('stealArea');
-        const stealTitle = document.getElementById('stealTitle');
         const stealButtonsContainer = document.getElementById('stealButtons');
 
-        const nameSetupSection = document.getElementById('nameSetupSection');
-        const btnSaveNames = document.getElementById('btnSaveNames');
-        const btnEditNames = document.getElementById('btnEditNames');
-
-        function sanitizeName(name, fallback) {
-            const cleaned = (name || "").trim().replace(/\s+/g, " ");
-            const safe = cleaned.replace(/[^a-zA-Z0-9 \-'.]/g, "");
-            return safe.length ? safe.slice(0, 20) : fallback;
-        }
-
-        function applyNamesToUI() {
+        function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
+                const val = document.getElementById(`nameInput-${i}`).value.trim();
+                if (val) playerNames[i] = val;
                 document.getElementById(`tab-${i}`).innerText = playerNames[i];
                 document.getElementById(`label-${i}`).innerText = playerNames[i];
             }
-        }
-
-        function loadPlayerNames() {
-            try {
-                const saved = localStorage.getItem("jeopardyPlayerNames");
-                if (saved) {
-                    const arr = JSON.parse(saved);
-                    if (Array.isArray(arr) && arr.length === 4) {
-                        playerNames = arr.map((n, i) => sanitizeName(n, defaultNames[i]));
-                    }
-                }
-            } catch (e) { }
-
-            for (let i = 0; i < 4; i++) {
-                document.getElementById(`nameInput-${i}`).value = playerNames[i];
-            }
-
-            applyNamesToUI();
-
-            const hasSaved = !!localStorage.getItem("jeopardyPlayerNames");
-            if (hasSaved) hideNameEditor();
-        }
-
-        function hideNameEditor() {
-            nameSetupSection.classList.add('hidden');
-            btnEditNames.style.display = 'inline-block';
-            ensureEditNamesButtonNearTabs();
+            document.getElementById('nameSetupSection').classList.add('hidden');
+            document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
         function showNameEditor() {
-            nameSetupSection.classList.remove('hidden');
-            for (let i = 0; i < 4; i++) {
-                document.getElementById(`nameInput-${i}`).value = playerNames[i];
-            }
-            const floating = document.getElementById('floatingEditNames');
-            if (floating) floating.remove();
-        }
-
-        function ensureEditNamesButtonNearTabs() {
-            if (document.getElementById('floatingEditNames')) return;
-
-            const tabs = document.querySelector('.player-tabs');
-            const wrap = document.createElement('div');
-            wrap.id = 'floatingEditNames';
-            wrap.style.maxWidth = '1000px';
-            wrap.style.margin = '0 auto 0.8rem';
-            wrap.style.padding = '0 10px';
-            wrap.style.display = 'flex';
-            wrap.style.justifyContent = 'center';
-
-            const btn = document.createElement('button');
-            btn.className = 'btn-edit';
-            btn.style.display = 'inline-block';
-            btn.innerText = 'Edit Player Names';
-            btn.onclick = showNameEditor;
-
-            wrap.appendChild(btn);
-            tabs.parentNode.insertBefore(wrap, tabs);
-        }
-
-        function savePlayerNames() {
-            const newNames = [];
-            for (let i = 0; i < 4; i++) {
-                const raw = document.getElementById(`nameInput-${i}`).value;
-                newNames.push(sanitizeName(raw, defaultNames[i]));
-            }
-            playerNames = newNames;
-
-            try {
-                localStorage.setItem("jeopardyPlayerNames", JSON.stringify(playerNames));
-            } catch (e) { }
-
-            applyNamesToUI();
-            hideNameEditor();
-        }
-
-        function resetPlayerNames() {
-            playerNames = [...defaultNames];
-            try { localStorage.removeItem("jeopardyPlayerNames"); } catch (e) { }
-
-            for (let i = 0; i < 4; i++) {
-                document.getElementById(`nameInput-${i}`).value = playerNames[i];
-            }
-
-            applyNamesToUI();
-            showNameEditor();
+            document.getElementById('nameSetupSection').classList.remove('hidden');
         }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
-                const boardElement = document.getElementById(`board-${p}`);
-                boardElement.innerHTML = '';
-                const pCats = gameData[p];
-
-                pCats.forEach(cat => {
-                    let header = document.createElement('div');
-                    header.className = 'category-header';
-                    header.innerText = cat.name;
-                    boardElement.appendChild(header);
+                const board = document.getElementById(`board-${p}`);
+                board.innerHTML = '';
+                const cats = gameData[p];
+                cats.forEach(c => {
+                    let h = document.createElement('div');
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
-
-                for (let row = 0; row < 5; row++) {
-                    pCats.forEach(cat => {
+                for (let r = 0; r < 5; r++) {
+                    cats.forEach(c => {
                         let btn = document.createElement('button');
-                        let qData = cat.questions[row];
                         btn.className = 'point-btn';
-                        btn.innerText = qData.points;
-                        btn.onclick = () => openQuestion(cat.name, qData, btn, p);
-                        boardElement.appendChild(btn);
+                        btn.innerText = c.questions[r].points;
+                        btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
+                        board.appendChild(btn);
                     });
                 }
             }
         }
 
-        function switchPlayer(index) {
-            currentPlayerIndex = index;
-            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
-            document.getElementById(`tab-${index}`).classList.add('active');
-            carouselTrack.style.transform = `translateX(-${index * 25}%)`;
+        function switchPlayer(idx) {
+            currentPlayerIndex = idx;
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(`tab-${idx}`).classList.add('active');
+            carouselTrack.style.transform = `translateX(-${idx * 25}%)`;
         }
 
-        function openQuestion(categoryName, qData, btnElement, pIndex) {
-            if (pIndex !== currentPlayerIndex) return;
-
+        function openQuestion(catName, qData, btn, pIdx) {
+            if (pIdx !== currentPlayerIndex) return;
             activePointValue = qData.points;
-            activeTileButton = btnElement;
-
-            modalCategory.innerText = `${playerNames[pIndex]} | ${categoryName}`;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
             modalQuestion.innerText = qData.q;
             modalAnswer.innerText = qData.a;
-
+            activePlayerNameLabel.innerText = playerNames[pIdx];
             btnReveal.style.display = 'block';
             answerArea.style.display = 'none';
-            judgementArea.style.display = 'flex';
             stealArea.style.display = 'none';
-
-            activePlayerName.innerText = playerNames[pIndex];
-
             modal.style.display = 'flex';
         }
 
         function revealAnswer() {
             btnReveal.style.display = 'none';
             answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
         }
 
-        function judgeActivePlayer(isCorrect) {
-            if (isCorrect) {
+        function judgeActivePlayer(correct) {
+            if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
-                updateScoreUI(currentPlayerIndex);
-                closeAndDisable();
+                updateScore(currentPlayerIndex);
+                closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
-                setupStealPhase();
+                showSteal();
             }
         }
 
-        function setupStealPhase() {
+        function showSteal() {
             stealArea.style.display = 'block';
-            const stealPoints = Math.floor(activePointValue / 2);
-            stealTitle.innerText = `STEAL OPPORTUNITY! (+${stealPoints})`;
             stealButtonsContainer.innerHTML = '';
-
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let btn = document.createElement('button');
-                    btn.className = 'btn-steal';
-                    btn.innerText = playerNames[i];
-                    btn.onclick = () => awardSteal(i, stealPoints);
-                    stealButtonsContainer.appendChild(btn);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-
-            let btnNone = document.createElement('button');
-            btnNone.className = 'btn-incorrect';
-            btnNone.innerText = "No One";
-            btnNone.onclick = () => awardSteal(null, 0);
-            stealButtonsContainer.appendChild(btnNone);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
-        function awardSteal(stealerIndex, points) {
-            if (stealerIndex !== null) {
-                scores[stealerIndex] += points;
-                updateScoreUI(stealerIndex);
+        function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
             }
-            closeAndDisable();
-        }
-
-        function updateScoreUI(index) {
-            document.getElementById(`score-${index}`).innerText = scores[index];
-        }
-
-        function closeAndDisable() {
             activeTileButton.innerText = "";
             activeTileButton.disabled = true;
+            activeTileButton = null;
             modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Kimberley Diamond Mining Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
 
         buildBoards();
-        loadPlayerNames();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

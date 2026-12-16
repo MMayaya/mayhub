@@ -13,17 +13,17 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Smart Snake - Tropical Cyclones</title>
+    <title>May Learning Hub | Grade 12 Geography Smart Snake - Tropical Cyclones</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; touch-action: manipulation; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Game Header */
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
@@ -37,7 +37,7 @@
 
         /* --- Game Area --- */
         #gameArea { display: none; flex-direction: column; align-items: center; width: 100%; padding: 0 10px; }
-        
+
         .score-board { display: flex; justify-content: space-between; width: 100%; max-width: 600px; background: #002b5e; color: #fff; padding: 0.8rem 1.5rem; border-radius: 8px 8px 0 0; font-size: 1.2rem; font-weight: bold; }
         .score-board span { color: #ffc107; }
 
@@ -50,7 +50,7 @@
         .controls-container { display: grid; grid-template-columns: repeat(3, 60px); grid-template-rows: repeat(2, 60px); gap: 10px; margin-top: 2rem; justify-content: center; }
         .control-btn { background: #3385ff; color: #fff; border: none; border-radius: 12px; font-size: 1.5rem; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; user-select: none; }
         .control-btn:active { background: #004080; transform: translateY(2px); box-shadow: 0 2px 3px rgba(0,0,0,0.2); }
-        
+
         #btnUp { grid-column: 2; grid-row: 1; }
         #btnLeft { grid-column: 1; grid-row: 2; }
         #btnDown { grid-column: 2; grid-row: 2; }
@@ -58,11 +58,11 @@
 
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,26,51,0.9); align-items: center; justify-content: center; z-index: 100; padding: 1rem; }
         .modal-content { background: #fff; padding: 2rem; border-radius: 12px; text-align: center; max-width: 500px; width: 100%; border-top: 6px solid #ffc107; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
-        
+
         .modal-points { color: #d32f2f; font-weight: bold; font-size: 1.2rem; margin-bottom: 0.5rem; }
         .golden-text { color: #d39e00; }
         .modal-question { font-size: 1.4rem; color: #002b5e; font-weight: bold; margin-bottom: 1.5rem; }
-        
+
         .mc-options { display: flex; flex-direction: column; gap: 0.8rem; }
         .option-btn { background: #f0f7ff; border: 2px solid #b3d4ff; padding: 1rem; font-size: 1.1rem; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-align: left; font-weight: bold; color: #004080; }
         .option-btn:hover:not(:disabled) { background: #3385ff; color: #fff; border-color: #002b5e; }
@@ -74,11 +74,12 @@
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endTitle { font-size: 2.5rem; margin-bottom: 1rem; }
         #endMessage { font-size: 1.2rem; color: #555; }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Tropical Cyclones" data-certificate-game="Tropical Cyclones Snake Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -89,33 +90,34 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Smart Snake: Tropical Cyclones</h1>
-        <p class="game-subtitle">Grade 12 Geography - CAPS Edition. Master the powerful storms of the tropics!</p>
+        <h1 class="game-title">Grade 12 Geography Smart Snake: Tropical Cyclones</h1>
+        <p class="game-subtitle">Explore tropical cyclone formation, structure, stages, impacts and management.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Geography Term 1 revision</p>
     </header>
 
     <div class="category-selection" id="categorySelection">
         <div class="cat-buttons">
-            <button class="cat-btn" onclick="startGame('game1')">Structure & Characteristics</button>
-            <button class="cat-btn" onclick="startGame('game2')">Formation & Stages</button>
-            <button class="cat-btn" onclick="startGame('game3')">Naming & Movement</button>
-            <button class="cat-btn" onclick="startGame('game4')">Impacts & Strategies</button>
-        </div>
+                <button class="cat-btn" onclick="startGame('game1', this)">Structure &amp; Characteristics</button>
+                <button class="cat-btn" onclick="startGame('game2', this)">Formation &amp; Stages</button>
+                <button class="cat-btn" onclick="startGame('game3', this)">Naming &amp; Movement</button>
+                <button class="cat-btn" onclick="startGame('game4', this)">Impacts &amp; Strategies</button>
+            </div>
     </div>
 
     <main id="gameArea">
         <div class="score-board">
-            <div>Apples: <span id="appleCount">0</span> / 10</div>
+            <div>Questions: <span id="appleCount">0</span> / <span id="questionGoal">0</span></div>
             <div>Score: <span id="scoreText">0</span></div>
         </div>
-        
+
         <div class="canvas-container">
             <canvas id="gameCanvas" width="600" height="400"></canvas>
-            
+
             <div id="pauseOverlay">
                 Tap any direction below to resume slithering! 🐍
             </div>
         </div>
-        
+
         <div class="controls-container">
             <button class="control-btn" id="btnUp" onclick="handleInput('UP')">▲</button>
             <button class="control-btn" id="btnLeft" onclick="handleInput('LEFT')">◀</button>
@@ -134,8 +136,8 @@
     </div>
 
     <div id="endScreen">
-        <h2 id="endTitle" style="color: #28a745;">Cyclone Expert!</h2>
-        <p id="endMessage">You successfully ate 10 apples.</p>
+        <h2 id="endTitle" style="color: #28a745;">Level Complete!</h2>
+        <p id="endMessage">You completed this learning challenge.</p>
         <p style="font-size: 1.5rem; margin: 1rem 0; font-weight: bold;">Final Score: <span id="finalScoreText" style="color:#004080;">0</span> Points</p>
         <button class="cat-btn" onclick="location.reload()" style="background:#3385ff; color:#fff;">Play Again</button>
     </div>
@@ -144,45 +146,13 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questionDB = {
-            'game1': [
-                { q: "What is the calm, cloudless center of a tropical cyclone called?", options: ["The Core", "The Eye", "The Eyewall", "The Vortex"], a: 1 },
-                { q: "Where does the heaviest rain and strongest winds occur in a cyclone?", options: ["The Eye", "The Rain Bands", "The Eyewall", "The Outflow"], a: 2 },
-                { q: "In the Southern Hemisphere, in which direction do cyclone winds spiral?", options: ["Clockwise", "Anticlockwise", "Vertically", "They don't spiral"], a: 0 },
-                { q: "What is the typical wind speed range for a tropical cyclone?", options: ["20-50 km/h", "60-100 km/h", "120-320 km/h", "Over 500 km/h"], a: 2 },
-                { q: "True or False: The air in the eye of a tropical cyclone is subsiding (sinking).", options: ["True", "False"], a: 0 },
-                { q: "What type of clouds form the eyewall of a tropical cyclone?", options: ["Cirrus", "Stratus", "Cumulonimbus", "Altocumulus"], a: 2 },
-                { q: "Tropical cyclones are described as being ____ pressure systems.", options: ["High", "Intense low", "Variable", "Neutral"], a: 1 }
-            ],
-            'game2': [
-                { q: "What is the minimum ocean surface temperature required for a cyclone to form?", options: ["15°C", "20°C", "27°C", "35°C"], a: 2 },
-                { q: "Between which latitudes do tropical cyclones typically form?", options: ["0° and 5°", "5° and 30°", "30° and 60°", "At the Poles"], a: 1 },
-                { q: "Why don't tropical cyclones form exactly on the Equator?", options: ["It's too cold", "Lack of Coriolis force", "Too much land", "Too much rain"], a: 1 },
-                { q: "In which stage does the eye first become visible and pressure drops below 1000hPa?", options: ["Formative Stage", "Immature Stage", "Mature Stage", "Dissipating Stage"], a: 1 },
-                { q: "Which stage represents the cyclone at its peak intensity and largest size?", options: ["Initial Stage", "Immature Stage", "Mature Stage", "Degenerating Stage"], a: 2 },
-                { q: "What causes a tropical cyclone to dissipate (die)?", options: ["Moving over warm water", "Moving over land or cooler water", "Reaching the Equator", "Daylight"], a: 1 },
-                { q: "What provides the energy (latent heat) for a tropical cyclone?", options: ["Wind", "Evaporation from warm oceans", "Solar flares", "Friction"], a: 1 }
-            ],
-            'game3': [
-                { q: "What are tropical cyclones called in the Atlantic Ocean?", options: ["Typhoons", "Hurricanes", "Willy-Willies", "Cyclones"], a: 1 },
-                { q: "How are tropical cyclones named within a season?", options: ["Randomly", "After the first scientist who saw them", "Alphabetically", "By the country they hit"], a: 2 },
-                { q: "In which direction do tropical cyclones generally move?", options: ["Westwards", "Eastwards", "Northwards", "Southwards"], a: 0 },
-                { q: "Which global wind belt is responsible for moving cyclones westwards?", options: ["Westerlies", "Polar Easterlies", "Tropical Easterlies (Trade Winds)", "Jet Streams"], a: 2 },
-                { q: "True or False: A cyclone named 'Favio' would occur before a cyclone named 'Guambe'.", options: ["True", "False"], a: 0 },
-                { q: "What is the typical lifespan of a tropical cyclone?", options: ["1 day", "4-7 days", "2 weeks", "1 month"], a: 1 },
-                { q: "When a cyclone changes direction and moves away from the equator, it is called...", options: ["Dissipation", "Occlusion", "Recurvature", "Subduction"], a: 2 }
-            ],
-            'game4': [
-                { q: "Which of these is a major environmental impact of a tropical cyclone?", options: ["Drought", "Storm surges and flooding", "Earthquakes", "Tornadoes"], a: 1 },
-                { q: "What is a common water-borne disease that breaks out after a cyclone?", options: ["Flu", "Cholera", "Malaria", "Scurvy"], a: 1 },
-                { q: "Which of these is a precautionary strategy for managing cyclones?", options: ["Building on floodplains", "Tracking and early warning systems", "Ignoring weather reports", "Increasing deforestation"], a: 1 },
-                { q: "How do cyclones affect the economy?", options: ["Boost tourism", "Damage infrastructure and disrupt trade", "Increase crop yields", "Lower taxes"], a: 1 },
-                { q: "Case Study: Cyclone Funso (2012) primarily affected which two countries?", options: ["South Africa and Namibia", "Mozambique and Malawi", "Madagascar and Mauritius", "Zimbabwe and Botswana"], a: 1 },
-                { q: "True or False: Mangroves and coastal wetlands can help reduce the impact of storm surges.", options: ["True", "False"], a: 0 },
-                { q: "What is the name of the scale used to categorize cyclone intensity?", options: ["Richter Scale", "Saffir-Simpson Scale", "Beaufort Scale", "Celsius Scale"], a: 1 }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="tropical-cyclones-data.js"></script>
+<script>
+        const questionDB = window.MayGrade12Term1Content.snake;
 
         const canvas = document.getElementById("gameCanvas");
         const ctx = canvas.getContext("2d");
@@ -200,13 +170,22 @@
         let gameLoop;
         let currentTopic = [];
         let isGoldenAppleActive = false;
-        let activeQuestionValue = 1; 
+        let activeQuestionValue = 1;
         let isPausedPendingInput = true;
+        let currentCategoryKey = null;
+        let correctAnswers = 0;
+        let totalQuestionsForGame = 10;
+        let certificateShown = false;
+        const snakeCategoryTitles = window.MayGrade12Term1Content.snakeTitles;
 
         function startGame(categoryKey) {
             document.getElementById('categorySelection').style.display = 'none';
             document.getElementById('gameArea').style.display = 'flex';
+            currentCategoryKey = categoryKey;
             currentTopic = [...questionDB[categoryKey]];
+            correctAnswers = 0;
+            totalQuestionsForGame = currentTopic.length;
+            certificateShown = false;
             snake = [{x: 15, y: 10}, {x: 15, y: 11}, {x: 15, y: 12}];
             dx = 0; dy = -1; score = 0; applesEaten = 0;
             updateScoreboard();
@@ -226,11 +205,7 @@
 
         function drawGame() {
             moveSnake();
-            if (applesEaten >= 10) {
-                clearInterval(gameLoop);
-                endGame(true);
-                return;
-            }
+            if (certificateShown) return;
             clearCanvas();
             drawFood();
             if (isGoldenAppleActive) drawBonusFood();
@@ -244,26 +219,26 @@
 
         function drawSnake() {
             snake.forEach((part, index) => {
-                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff"; 
+                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff";
                 ctx.fillRect(part.x * gridSize, part.y * gridSize, gridSize - 2, gridSize - 2);
             });
         }
 
         function drawFood() {
-            ctx.fillStyle = "#d32f2f"; 
+            ctx.fillStyle = "#d32f2f";
             ctx.beginPath();
             ctx.arc(foodX * gridSize + gridSize/2, foodY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
         }
 
         function drawBonusFood() {
-            ctx.fillStyle = "#ffc107"; 
+            ctx.fillStyle = "#ffc107";
             ctx.shadowBlur = 10;
             ctx.shadowColor = "#ffc107";
             ctx.beginPath();
             ctx.arc(bonusX * gridSize + gridSize/2, bonusY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
-            ctx.shadowBlur = 0; 
+            ctx.shadowBlur = 0;
         }
 
         function moveSnake() {
@@ -275,6 +250,7 @@
             for (let i = 0; i < snake.length; i++) {
                 if (head.x === snake[i].x && head.y === snake[i].y) {
                     clearInterval(gameLoop);
+                    MayHubSounds.stopSnakeMovement();
                     endGame(false);
                     return;
                 }
@@ -282,14 +258,18 @@
             snake.unshift(head);
             if (head.x === foodX && head.y === foodY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 1;
                 applesEaten++;
                 spawnFood();
                 triggerQuestion(1);
             } else if (isGoldenAppleActive && head.x === bonusX && head.y === bonusY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 3;
-                isGoldenAppleActive = false; 
+                isGoldenAppleActive = false;
                 triggerQuestion(3);
             } else {
                 snake.pop();
@@ -325,6 +305,7 @@
                 isPausedPendingInput = false;
                 document.getElementById('pauseOverlay').style.display = 'none';
                 gameLoop = setInterval(drawGame, 150);
+                MayHubSounds.startSnakeMovement();
             }
             if (dir === 'LEFT' && dx !== 1) { dx = -1; dy = 0; }
             if (dir === 'UP' && dy !== 1) { dx = 0; dy = -1; }
@@ -339,7 +320,7 @@
                 return;
             }
             const qIndex = Math.floor(Math.random() * currentTopic.length);
-            currentQuestionObj = currentTopic.splice(qIndex, 1)[0]; 
+            currentQuestionObj = currentTopic.splice(qIndex, 1)[0];
             document.getElementById('modalPoints').innerText = pointsValue === 3 ? "⭐ BONUS: 3 Points" : "🍎 Regular: 1 Point";
             document.getElementById('modalPoints').className = pointsValue === 3 ? "modal-points golden-text" : "modal-points";
             document.getElementById('modalQuestion').innerText = currentQuestionObj.q;
@@ -358,13 +339,16 @@
 
         function answerQuestion(clickedBtn, selectedIndex) {
             const allBtns = document.querySelectorAll('.option-btn');
-            allBtns.forEach(btn => btn.disabled = true); 
+            allBtns.forEach(btn => btn.disabled = true);
             if (selectedIndex === currentQuestionObj.a) {
+                MayHubSounds.playCorrect();
                 clickedBtn.classList.add('correct');
+                correctAnswers++;
                 score += activeQuestionValue;
                 updateScoreboard();
-                snake.push({ ...snake[snake.length - 1] }); 
+                snake.push({ ...snake[snake.length - 1] });
             } else {
+                MayHubSounds.playWrong();
                 clickedBtn.classList.add('incorrect');
                 allBtns[currentQuestionObj.a].classList.add('correct');
             }
@@ -375,7 +359,7 @@
             document.getElementById('questionModal').style.display = 'none';
             updateScoreboard();
             drawStaticBoard();
-            if (applesEaten < 10) {
+            if (currentTopic.length > 0) {
                 isPausedPendingInput = true;
                 document.getElementById('pauseOverlay').style.display = 'flex';
             } else {
@@ -384,24 +368,38 @@
         }
 
         function updateScoreboard() {
-            document.getElementById('appleCount').innerText = applesEaten;
+            document.getElementById('appleCount').innerText = totalQuestionsForGame - currentTopic.length;
+            document.getElementById('questionGoal').innerText = totalQuestionsForGame;
             document.getElementById('scoreText').innerText = score;
         }
 
         function endGame(didWin) {
+            MayHubSounds.stopSnakeMovement();
             document.getElementById('gameArea').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             document.getElementById('finalScoreText').innerText = score;
             const title = document.getElementById('endTitle');
             const msg = document.getElementById('endMessage');
             if (didWin) {
-                title.innerText = "Cyclone Expert!";
+                title.innerText = "Level Complete!";
                 title.style.color = "#28a745";
-                msg.innerText = "Excellent! You've mastered the geography of Tropical Cyclones!";
+                msg.innerText = "Excellent! You've mastered Tropical Cyclones!";
             } else {
                 title.innerText = "Game Over!";
                 title.style.color = "#dc3545";
-                msg.innerText = "The tropics are powerful—try again to master the storm!";
+                msg.innerText = "Learning takes practice. Try again and strengthen your understanding of this topic!";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'Tropical Cyclones Snake Challenge',
+                        category: snakeCategoryTitles[currentCategoryKey] || 'Content Game',
+                        correct: correctAnswers,
+                        total: totalQuestionsForGame,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
     </script>

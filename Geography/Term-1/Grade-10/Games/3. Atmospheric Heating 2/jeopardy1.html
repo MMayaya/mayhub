@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Geography" data-certificate-term="Term 1" data-certificate-topic="Atmospheric Heating 2" data-certificate-game="Atmospheric Heating 2 Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -115,7 +116,8 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 10 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Global Warming & The Greenhouse Effect</p>
+        <p class="game-subtitle">Explore the greenhouse effect, global warming, climate impacts and responses.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,7 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
-            <p class="hint">Spread across Greenhouse Basics, Causes, Effects, and Africa's Challenges!</p>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -188,131 +190,40 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const player1Cats = [
-            { name: "Greenhouse Basics", questions: [
-                { points: 10, q: "What is a greenhouse traditionally made of to keep plants warm?", a: "Glass" },
-                { points: 20, q: "What does the glass allow in, but slow the escape of?", a: "Sun's light and heat energy" },
-                { points: 30, q: "True or False: The greenhouse effect is a natural process.", a: "True" },
-                { points: 40, q: "Name one natural greenhouse gas mentioned in the document.", a: "Water vapour (or Carbon dioxide)" },
-                { points: 50, q: "Why is the natural greenhouse effect important for Earth?", a: "It keeps Earth warm enough to support life" }
-            ]},
-            { name: "Warming Causes", questions: [
-                { points: 10, q: "What is the main cause of global warming according to the text?", a: "Increase in greenhouse gases caused by human activities" },
-                { points: 20, q: "Methane is a greenhouse gas released from which farmed animals?", a: "Cows (or herbivores)" },
-                { points: 30, q: "Burning what for industrial activities increases carbon dioxide?", a: "Fossil fuels" },
-                { points: 40, q: "What is the term for cutting down forests?", a: "Deforestation" },
-                { points: 50, q: "How does deforestation specifically lead to more CO2?", a: "It results in more carbon dioxide remaining in the atmosphere" }
-            ]},
-            { name: "African Impact", questions: [
-                { points: 10, q: "Which specific region in Africa is mentioned as a victim of desertification?", a: "The Sahel" },
-                { points: 20, q: "What is expected to happen to food for grazing livestock in Africa?", a: "There will be less food" },
-                { points: 30, q: "Which two South African cities are at risk from rising sea levels?", a: "Durban and Cape Town" },
-                { points: 40, q: "What is it called when saltwater leaks into fresh drinking water?", a: "Salination" },
-                { points: 50, q: "Name the dam mentioned that might see reduced hydropower due to droughts.", a: "Kariba Dam" }
-            ]},
-            { name: "Global Strategies", questions: [
-                { points: 10, q: "What is the term for planting trees to fight global warming?", a: "Afforestation" },
-                { points: 20, q: "Name the international protocol mentioned for limiting carbon emissions.", a: "Kyoto Protocol" },
-                { points: 30, q: "Countries meet to discuss laws that limit the ______ of carbon emissions.", a: "Amount" },
-                { points: 40, q: "What type of power sources should be used instead of fossil fuels?", a: "Environmentally friendly sources (Renewables)" },
-                { points: 50, q: "How often do countries meet to discuss climate change strategies?", a: "Regularly" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="atmospheric-heating-2-data.js"></script>
+<script>
+        const questionBank = window.MayGrade10Term1Content.jeopardy;
 
-        const player2Cats = [
-            { name: "The Heat Trap", questions: [
-                { points: 10, q: "What do atmospheric gases like CO2 do to heat?", a: "Trap it" },
-                { points: 20, q: "Greenhouse gases are similar to a greenhouse because they absorb heat given off by what?", a: "The Earth's surface" },
-                { points: 30, q: "What leads to higher temperatures in the atmosphere?", a: "Increased concentration of greenhouse gases" },
-                { points: 40, q: "True or False: Global warming refers to the continued rise of average temperatures.", a: "True" },
-                { points: 50, q: "Human activity has increased the ______ of greenhouse gases.", a: "Concentration" }
-            ]},
-            { name: "Human Activity", questions: [
-                { points: 10, q: "Increased transportation releases which specific gas?", a: "Carbon dioxide" },
-                { points: 20, q: "Fossil fuels are burnt due to increased transport and ______ activities.", a: "Industrial" },
-                { points: 30, q: "Farmed herbivores like cows release which gas?", a: "Methane" },
-                { points: 40, q: "Name three causes of global warming listed in the text.", a: "Fossil fuels, Deforestation, Transport, or Farming" },
-                { points: 50, q: "Which cause is specifically linked to vehicle use?", a: "Transportation" }
-            ]},
-            { name: "Weather Changes", questions: [
-                { points: 10, q: "High rates of evaporation from water bodies result in what?", a: "Droughts" },
-                { points: 20, q: "What is the process of fertile land turning into desert called?", a: "Desertification" },
-                { points: 30, q: "Areas with high rates of rainfall may experience what disaster?", a: "Flooding" },
-                { points: 40, q: "Tropical cyclones are expected to increase in which two regions?", a: "Mozambique and KZN" },
-                { points: 50, q: "What happens to biodiversity when droughts and floods occur?", a: "Biodiversity loss (loss of organisms' life)" }
-            ]},
-            { name: "Coastal & Water", questions: [
-                { points: 10, q: "What specifically threatens places along the coast?", a: "Rising sea-levels" },
-                { points: 20, q: "Rising sea levels lead to coastal ______ which destroys homes.", a: "Erosion" },
-                { points: 30, q: "Which waterborne disease outbreak is mentioned as a health risk?", a: "Cholera" },
-                { points: 40, q: "Why will people migrate from certain areas?", a: "Because they are water scarce" },
-                { points: 50, q: "What is a major social cost of farmers losing their livelihoods?", a: "Rural-urban migration" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const player3Cats = [
-            { name: "Natural vs Enhanced", questions: [
-                { points: 10, q: "Is the natural greenhouse effect good or bad for life?", a: "Good (it keeps Earth warm enough)" },
-                { points: 20, q: "Global warming results in corresponding changes in ______.", a: "Climate" },
-                { points: 30, q: "Does human activity make the greenhouse effect stronger or weaker?", a: "Stronger (traps more heat)" },
-                { points: 40, q: "What is the primary heat source being trapped?", a: "Sun's light and heat energy" },
-                { points: 50, q: "What happens to the Earth's average temperature due to the greenhouse effect?", a: "It rises" }
-            ]},
-            { name: "Methane & Transport", questions: [
-                { points: 10, q: "Which gas is associated with livestock farming?", a: "Methane" },
-                { points: 20, q: "Which sector involves using different types of vehicles?", a: "Transportation" },
-                { points: 30, q: "What is the gaseous byproduct of vehicle combustion?", a: "Carbon dioxide" },
-                { points: 40, q: "True or False: Farming only releases oxygen into the atmosphere.", a: "False (releases methane)" },
-                { points: 50, q: "Transportation uses what to fuel vehicles, leading to warming?", a: "Fossil fuels" }
-            ]},
-            { name: "Land & Biodiversity", questions: [
-                { points: 10, q: "What is lost when the processed of life are disrupted by extreme weather?", a: "Biodiversity" },
-                { points: 20, q: "Desertification results in even lesser land for ______.", a: "Farming" },
-                { points: 30, q: "What happens to arable land during desertification?", a: "It is lost" },
-                { points: 40, q: "Rural-urban migration happens as farmers lose their ______.", a: "Livelihoods" },
-                { points: 50, q: "Competition for remaining grazing land can lead to ______.", a: "Conflict" }
-            ]},
-            { name: "Action & Law", questions: [
-                { points: 10, q: "What do countries come together to discuss regarding carbon?", a: "Laws and emissions" },
-                { points: 20, q: "The Kyoto Protocol is an example of what?", a: "A strategy/law regarding carbon emissions" },
-                { points: 30, q: "What is the benefit of planting trees?", a: "They absorb carbon dioxide (Afforestation)" },
-                { points: 40, q: "What is one way to cope with climate change mentioned in the document?", a: "Meeting regularly to discuss strategies" },
-                { points: 50, q: "Limiting carbon emissions is a law produced by ______ coming together.", a: "Countries" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const player4Cats = [
-            { name: "Greenhouse Gases", questions: [
-                { points: 10, q: "Name the gas starting with 'W' that traps heat.", a: "Water vapour" },
-                { points: 20, q: "Name the gas starting with 'C' that is a main greenhouse gas.", a: "Carbon dioxide" },
-                { points: 30, q: "These gases absorb heat from which part of the planet?", a: "The Earth's surface" },
-                { points: 40, q: "Are greenhouse gases similar to glass or wood in a greenhouse?", a: "Glass" },
-                { points: 50, q: "Higher concentrations of these gases lead to higher ______.", a: "Temperatures" }
-            ]},
-            { name: "Fossil Fuels & Trees", questions: [
-                { points: 10, q: "Burning fossil fuels is linked to which two sectors?", a: "Industry and Transport" },
-                { points: 20, q: "Cutting down trees is called ______.", a: "Deforestation" },
-                { points: 30, q: "How do trees help reduce global warming?", a: "They absorb carbon dioxide" },
-                { points: 40, q: "True or False: Deforestation decreases the amount of CO2.", a: "False (it increases it)" },
-                { points: 50, q: "What is the opposite strategy of deforestation?", a: "Afforestation" }
-            ]},
-            { name: "Social Costs", questions: [
-                { points: 10, q: "What movement of people happens due to water scarcity?", a: "Migration" },
-                { points: 20, q: "There will be a shortage of water for domestic use and ______.", a: "Farming" },
-                { points: 30, q: "Floods may destroy property and leave people without ______.", a: "Homes" },
-                { points: 40, q: "What can be contaminated, leading to increased diseases?", a: "Water bodies" },
-                { points: 50, q: "Diseases like Cholera are related to which kind of water?", a: "Contaminated water" }
-            ]},
-            { name: "Extreme Weather", questions: [
-                { points: 10, q: "Tropical cyclones like those in KZN are an example of what kind of weather?", a: "Extreme weather" },
-                { points: 20, q: "Droughts are caused by high rates of ______.", a: "Evaporation" },
-                { points: 30, q: "Floods can destroy roads, bridges, and ______.", a: "Schools" },
-                { points: 40, q: "Mass death of livestock is an impact of what?", a: "Droughts (Water scarcity)" },
-                { points: 50, q: "Failure of ______ is a major agricultural impact of droughts.", a: "Crops" }
-            ]}
-        ];
-
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
         const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
@@ -320,6 +231,11 @@
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -400,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -417,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -429,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Atmospheric Heating 2 Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {

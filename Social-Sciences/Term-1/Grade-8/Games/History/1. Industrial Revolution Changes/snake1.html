@@ -13,17 +13,17 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Smart Snake - Industrial Revolution</title>
+    <title>May Learning Hub | Grade 8 Social Sciences History Smart Snake - Industrial Revolution Changes</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; touch-action: manipulation; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Game Header */
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
@@ -37,7 +37,7 @@
 
         /* --- Game Area --- */
         #gameArea { display: none; flex-direction: column; align-items: center; width: 100%; padding: 0 10px; }
-        
+
         .score-board { display: flex; justify-content: space-between; width: 100%; max-width: 600px; background: #002b5e; color: #fff; padding: 0.8rem 1.5rem; border-radius: 8px 8px 0 0; font-size: 1.2rem; font-weight: bold; }
         .score-board span { color: #ffc107; }
 
@@ -50,7 +50,7 @@
         .controls-container { display: grid; grid-template-columns: repeat(3, 60px); grid-template-rows: repeat(2, 60px); gap: 10px; margin-top: 2rem; justify-content: center; }
         .control-btn { background: #3385ff; color: #fff; border: none; border-radius: 12px; font-size: 1.5rem; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; user-select: none; }
         .control-btn:active { background: #004080; transform: translateY(2px); box-shadow: 0 2px 3px rgba(0,0,0,0.2); }
-        
+
         #btnUp { grid-column: 2; grid-row: 1; }
         #btnLeft { grid-column: 1; grid-row: 2; }
         #btnDown { grid-column: 2; grid-row: 2; }
@@ -58,11 +58,11 @@
 
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,26,51,0.9); align-items: center; justify-content: center; z-index: 100; padding: 1rem; }
         .modal-content { background: #fff; padding: 2rem; border-radius: 12px; text-align: center; max-width: 500px; width: 100%; border-top: 6px solid #ffc107; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
-        
+
         .modal-points { color: #d32f2f; font-weight: bold; font-size: 1.2rem; margin-bottom: 0.5rem; }
         .golden-text { color: #d39e00; }
         .modal-question { font-size: 1.4rem; color: #002b5e; font-weight: bold; margin-bottom: 1.5rem; }
-        
+
         .mc-options { display: flex; flex-direction: column; gap: 0.8rem; }
         .option-btn { background: #f0f7ff; border: 2px solid #b3d4ff; padding: 1rem; font-size: 1.1rem; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-align: left; font-weight: bold; color: #004080; }
         .option-btn:hover:not(:disabled) { background: #3385ff; color: #fff; border-color: #002b5e; }
@@ -74,11 +74,12 @@
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endTitle { font-size: 2.5rem; margin-bottom: 1rem; }
         #endMessage { font-size: 1.2rem; color: #555; }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 8" data-certificate-subject="Social Sciences History" data-certificate-term="Term 1" data-certificate-topic="Industrial Revolution Changes" data-certificate-game="Industrial Revolution Changes Snake Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -89,33 +90,34 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Smart Snake: Industrial Revolution</h1>
-        <p class="game-subtitle">Grade 8 History - CAPS Edition. Eat 10 apples to master the revolution!</p>
+        <h1 class="game-title">Grade 8 Social Sciences History Smart Snake: Industrial Revolution Changes</h1>
+        <p class="game-subtitle">Explore industrialisation, factory work, urbanisation and the changing lives of workers.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 8 Social Sciences History Term 1 revision</p>
     </header>
 
     <div class="category-selection" id="categorySelection">
         <div class="cat-buttons">
-            <button class="cat-btn" onclick="startGame('game1')">Agriculture & Urbanisation</button>
-            <button class="cat-btn" onclick="startGame('game2')">The Cottage Industry</button>
-            <button class="cat-btn" onclick="startGame('game3')">Factory & Mine Life</button>
-            <button class="cat-btn" onclick="startGame('game4')">Trade & Resistance</button>
-        </div>
+                <button class="cat-btn" onclick="startGame('game1', this)">Agriculture &amp; Urbanisation</button>
+                <button class="cat-btn" onclick="startGame('game2', this)">The Cottage Industry</button>
+                <button class="cat-btn" onclick="startGame('game3', this)">Factory &amp; Mine Life</button>
+                <button class="cat-btn" onclick="startGame('game4', this)">Trade &amp; Resistance</button>
+            </div>
     </div>
 
     <main id="gameArea">
         <div class="score-board">
-            <div>Apples: <span id="appleCount">0</span> / 10</div>
+            <div>Questions: <span id="appleCount">0</span> / <span id="questionGoal">0</span></div>
             <div>Score: <span id="scoreText">0</span></div>
         </div>
-        
+
         <div class="canvas-container">
             <canvas id="gameCanvas" width="600" height="400"></canvas>
-            
+
             <div id="pauseOverlay">
                 Tap any direction below to resume slithering! 🐍
             </div>
         </div>
-        
+
         <div class="controls-container">
             <button class="control-btn" id="btnUp" onclick="handleInput('UP')">▲</button>
             <button class="control-btn" id="btnLeft" onclick="handleInput('LEFT')">◀</button>
@@ -135,7 +137,7 @@
 
     <div id="endScreen">
         <h2 id="endTitle" style="color: #28a745;">Level Complete!</h2>
-        <p id="endMessage">You successfully ate 10 apples.</p>
+        <p id="endMessage">You completed this learning challenge.</p>
         <p style="font-size: 1.5rem; margin: 1rem 0; font-weight: bold;">Final Score: <span id="finalScoreText" style="color:#004080;">0</span> Points</p>
         <button class="cat-btn" onclick="location.reload()" style="background:#3385ff; color:#fff;">Play Again</button>
     </div>
@@ -144,45 +146,13 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questionDB = {
-            'game1': [
-                { q: "DEFINITION: What is the process of using machines to make goods in factories called?", options: ["Industrialisation", "Urbanisation", "Agriculture", "Enclosure"], a: 0 },
-                { q: "TRUE OR FALSE: Before the Industrial Revolution (1750), most people in Britain lived in rural areas.", options: ["True", "False"], a: 0 },
-                { q: "MCQ: Why did wealthy landowners begin enclosing land in the 16th century?", options: ["To build roads", "To create large sheep farms for the wool trade", "To build schools", "To plant sugar cane"], a: 1 },
-                { q: "TRUE OR FALSE: The Enclosure Acts made it easier for poor people to own land.", options: ["True", "False"], a: 1 },
-                { q: "DEFINITION: What word describes the movement of people from rural areas to cities?", options: ["Immigration", "Urbanisation", "Colonisation", "Industrialisation"], a: 1 },
-                { q: "MCQ: Which country was the first industrialised nation in the world?", options: ["Germany", "France", "USA", "Britain"], a: 3 },
-                { q: "TRUE OR FALSE: By 1850, more people lived in towns and cities than in the countryside in Britain.", options: ["True", "False"], a: 0 }
-            ],
-            'game2': [
-                { q: "DEFINITION: What was the 'Cottage Industry'?", options: ["A system of manufacturing goods at home", "Building small houses for miners", "Farming in small plots", "Buying goods from other countries"], a: 0 },
-                { q: "MCQ: In the cottage industry, what was the specific job of 'Spinsters'?", options: ["Weaving the cloth", "Spinning wool into thread", "Selling the wool", "Cleaning the floor"], a: 1 },
-                { q: "DEFINITION: Who were the 'Fullers' in the textile industry?", options: ["People who spun thread", "People who trampled cloth in clay to soften it", "People who owned the factories", "People who drove the delivery wagons"], a: 1 },
-                { q: "TRUE OR FALSE: James Watt is credited with improving the steam engine technology around 1770.", options: ["True", "False"], a: 0 },
-                { q: "MCQ: Which two natural resources were essential for the development of the steam engine?", options: ["Gold and Silver", "Wood and Water", "Coal and Iron ore", "Diamond and Copper"], a: 2 },
-                { q: "TRUE OR FALSE: Iron was used for the new machines because it could withstand the heat of the steam.", options: ["True", "False"], a: 0 },
-                { q: "MCQ: What tool was used for weaving cloth before the invention of automated machines?", options: ["Steam pump", "Hand loom", "Spinning Jenny", "Threshing machine"], a: 1 }
-            ],
-            'game3': [
-                { q: "MCQ: Why were children as young as five employed in factories?", options: ["They were cheaper to pay", "They could reach under machines and crawl into tight spaces", "They were stronger than adults", "They were more educated"], a: 1 },
-                { q: "TRUE OR FALSE: During the Industrial Revolution, workers had very short shifts and many holidays.", options: ["True", "False"], a: 1 },
-                { q: "MCQ: Which of the following describes the housing for workers in industrial towns?", options: ["Spacious and clean", "Back-to-back, cramped, and close to factories", "Located in the countryside", "Owned by the government"], a: 1 },
-                { q: "DEFINITION: What was the main cause of diseases like cholera spreading in industrial towns?", options: ["Lack of medicine", "Cold weather", "Open sewers and shared water pumps", "Eating too many vegetables"], a: 2 },
-                { q: "MCQ: What was the role of steam pumps in the mining industry?", options: ["To light the mines", "To pump water out so miners could dig deeper", "To provide air to the workers", "To carry coal to the surface"], a: 1 },
-                { q: "TRUE OR FALSE: Men, women, and children all worked long hours in factories to earn enough for food.", options: ["True", "False"], a: 0 },
-                { q: "MCQ: In the mines, what was the primary source of power before steam engines?", options: ["Electricity", "Solar", "Horses and humans", "Wind"], a: 2 }
-            ],
-            'game4': [
-                { q: "MCQ: In the 'Triangular Trade', what was shipped from Africa to the Americas?", options: ["Raw Cotton", "Manufactured goods", "Enslaved Africans", "Sugar and Rice"], a: 2 },
-                { q: "TRUE OR FALSE: The 'Swing Riots' were protests by farm workers against threshing machines taking their jobs.", options: ["True", "False"], a: 0 },
-                { q: "DEFINITION: What was the Grand National Consolidated Trades Union?", options: ["A group of factory owners", "An early mass labour movement for workers", "A political party", "A school for child workers"], a: 1 },
-                { q: "MCQ: The 'Crystal Palace' was built for which event in 1851?", options: ["The King's Wedding", "The Great Exhibition of Industry", "The end of the Slave Trade", "The Olympics"], a: 1 },
-                { q: "TRUE OR FALSE: The British government supported early trade unions and helped them grow.", options: ["True", "False"], a: 1 },
-                { q: "MCQ: Which town in South Africa became a major diamond mining centre from 1867 onward?", options: ["Cape Town", "Johannesburg", "Kimberley", "Durban"], a: 2 },
-                { q: "MCQ: What did the 'Crystal Palace' represent for Britain?", options: ["Military weakness", "Agricultural traditionalism", "Technological superiority and wealth", "The end of the monarchy"], a: 2 }
-            ]
-        };
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="industrial-revolution-data.js"></script>
+<script>
+        const questionDB = window.MayGrade8Term1Content.snake;
 
         const canvas = document.getElementById("gameCanvas");
         const ctx = canvas.getContext("2d");
@@ -200,13 +170,22 @@
         let gameLoop;
         let currentTopic = [];
         let isGoldenAppleActive = false;
-        let activeQuestionValue = 1; 
+        let activeQuestionValue = 1;
         let isPausedPendingInput = true;
+        let currentCategoryKey = null;
+        let correctAnswers = 0;
+        let totalQuestionsForGame = 10;
+        let certificateShown = false;
+        const snakeCategoryTitles = window.MayGrade8Term1Content.snakeTitles;
 
         function startGame(categoryKey) {
             document.getElementById('categorySelection').style.display = 'none';
             document.getElementById('gameArea').style.display = 'flex';
+            currentCategoryKey = categoryKey;
             currentTopic = [...questionDB[categoryKey]];
+            correctAnswers = 0;
+            totalQuestionsForGame = currentTopic.length;
+            certificateShown = false;
             snake = [{x: 15, y: 10}, {x: 15, y: 11}, {x: 15, y: 12}];
             dx = 0; dy = -1; score = 0; applesEaten = 0;
             updateScoreboard();
@@ -226,11 +205,7 @@
 
         function drawGame() {
             moveSnake();
-            if (applesEaten >= 10) {
-                clearInterval(gameLoop);
-                endGame(true);
-                return;
-            }
+            if (certificateShown) return;
             clearCanvas();
             drawFood();
             if (isGoldenAppleActive) drawBonusFood();
@@ -244,26 +219,26 @@
 
         function drawSnake() {
             snake.forEach((part, index) => {
-                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff"; 
+                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff";
                 ctx.fillRect(part.x * gridSize, part.y * gridSize, gridSize - 2, gridSize - 2);
             });
         }
 
         function drawFood() {
-            ctx.fillStyle = "#d32f2f"; 
+            ctx.fillStyle = "#d32f2f";
             ctx.beginPath();
             ctx.arc(foodX * gridSize + gridSize/2, foodY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
         }
 
         function drawBonusFood() {
-            ctx.fillStyle = "#ffc107"; 
+            ctx.fillStyle = "#ffc107";
             ctx.shadowBlur = 10;
             ctx.shadowColor = "#ffc107";
             ctx.beginPath();
             ctx.arc(bonusX * gridSize + gridSize/2, bonusY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
-            ctx.shadowBlur = 0; 
+            ctx.shadowBlur = 0;
         }
 
         function moveSnake() {
@@ -275,6 +250,7 @@
             for (let i = 0; i < snake.length; i++) {
                 if (head.x === snake[i].x && head.y === snake[i].y) {
                     clearInterval(gameLoop);
+                    MayHubSounds.stopSnakeMovement();
                     endGame(false);
                     return;
                 }
@@ -282,14 +258,18 @@
             snake.unshift(head);
             if (head.x === foodX && head.y === foodY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 1;
                 applesEaten++;
                 spawnFood();
                 triggerQuestion(1);
             } else if (isGoldenAppleActive && head.x === bonusX && head.y === bonusY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 3;
-                isGoldenAppleActive = false; 
+                isGoldenAppleActive = false;
                 triggerQuestion(3);
             } else {
                 snake.pop();
@@ -325,6 +305,7 @@
                 isPausedPendingInput = false;
                 document.getElementById('pauseOverlay').style.display = 'none';
                 gameLoop = setInterval(drawGame, 150);
+                MayHubSounds.startSnakeMovement();
             }
             if (dir === 'LEFT' && dx !== 1) { dx = -1; dy = 0; }
             if (dir === 'UP' && dy !== 1) { dx = 0; dy = -1; }
@@ -335,12 +316,11 @@
         let currentQuestionObj;
         function triggerQuestion(pointsValue) {
             if (currentTopic.length === 0) {
-                // Refresh pool if empty
                 endGame(true);
                 return;
             }
             const qIndex = Math.floor(Math.random() * currentTopic.length);
-            currentQuestionObj = currentTopic.splice(qIndex, 1)[0]; 
+            currentQuestionObj = currentTopic.splice(qIndex, 1)[0];
             document.getElementById('modalPoints').innerText = pointsValue === 3 ? "⭐ BONUS: 3 Points" : "🍎 Regular: 1 Point";
             document.getElementById('modalPoints').className = pointsValue === 3 ? "modal-points golden-text" : "modal-points";
             document.getElementById('modalQuestion').innerText = currentQuestionObj.q;
@@ -359,13 +339,16 @@
 
         function answerQuestion(clickedBtn, selectedIndex) {
             const allBtns = document.querySelectorAll('.option-btn');
-            allBtns.forEach(btn => btn.disabled = true); 
+            allBtns.forEach(btn => btn.disabled = true);
             if (selectedIndex === currentQuestionObj.a) {
+                MayHubSounds.playCorrect();
                 clickedBtn.classList.add('correct');
+                correctAnswers++;
                 score += activeQuestionValue;
                 updateScoreboard();
-                snake.push({ ...snake[snake.length - 1] }); 
+                snake.push({ ...snake[snake.length - 1] });
             } else {
+                MayHubSounds.playWrong();
                 clickedBtn.classList.add('incorrect');
                 allBtns[currentQuestionObj.a].classList.add('correct');
             }
@@ -376,7 +359,7 @@
             document.getElementById('questionModal').style.display = 'none';
             updateScoreboard();
             drawStaticBoard();
-            if (applesEaten < 10) {
+            if (currentTopic.length > 0) {
                 isPausedPendingInput = true;
                 document.getElementById('pauseOverlay').style.display = 'flex';
             } else {
@@ -385,11 +368,13 @@
         }
 
         function updateScoreboard() {
-            document.getElementById('appleCount').innerText = applesEaten;
+            document.getElementById('appleCount').innerText = totalQuestionsForGame - currentTopic.length;
+            document.getElementById('questionGoal').innerText = totalQuestionsForGame;
             document.getElementById('scoreText').innerText = score;
         }
 
         function endGame(didWin) {
+            MayHubSounds.stopSnakeMovement();
             document.getElementById('gameArea').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             document.getElementById('finalScoreText').innerText = score;
@@ -398,11 +383,23 @@
             if (didWin) {
                 title.innerText = "Level Complete!";
                 title.style.color = "#28a745";
-                msg.innerText = "Excellent! You've mastered the Industrial Revolution!";
+                msg.innerText = "Excellent! You've mastered Industrial Revolution Changes!";
             } else {
                 title.innerText = "Game Over!";
                 title.style.color = "#dc3545";
-                msg.innerText = "Industrial life was tough—try again to survive!";
+                msg.innerText = "Learning takes practice. Try again and strengthen your understanding of this topic!";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'Industrial Revolution Changes Snake Challenge',
+                        category: snakeCategoryTitles[currentCategoryKey] || 'Content Game',
+                        correct: correctAnswers,
+                        total: totalQuestionsForGame,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
     </script>

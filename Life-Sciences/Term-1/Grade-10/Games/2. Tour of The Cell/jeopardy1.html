@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 10" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Tour of the Cell" data-certificate-game="Tour of the Cell Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 10 Life Sciences Jeopardy</h1>
-        <p class="game-subtitle">Topic: Cell Structure (Chapter 2)</p>
+        <p class="game-subtitle">Explore cell structures, organelle functions and movement across membranes.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Life Sciences Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -163,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" style="font-weight:bold; color:#856404; margin-bottom:10px;">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -172,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "Cell Theory", questions: [
-                { points: 10, q: "Name the basic unit of structure and function in all living organisms.", a: "The Cell" },
-                { points: 20, q: "True or False: All living organisms are made of one or more cells.", a: "True" },
-                { points: 30, q: "Where do all cells come from according to Cell Theory?", a: "Pre-existing cells" },
-                { points: 40, q: "Are cells considered microscopic or macroscopic structures?", a: "Microscopic" },
-                { points: 50, q: "Cells are mainly composed of water, proteins, carbohydrates, nucleic acids, and which other group?", a: "Lipids" }
-            ]},
-            { name: "Organelles I", questions: [
-                { points: 10, q: "Which organelle controls all the activities of the cell?", a: "The Nucleus" },
-                { points: 20, q: "Name the watery fluid in which organelles are suspended and metabolic reactions occur.", a: "Cytoplasm" },
-                { points: 30, q: "This organelle is the site of cellular respiration and ATP production.", a: "Mitochondria" },
-                { points: 40, q: "Which membrane surrounds the nucleus and has pores?", a: "Nuclear membrane (Envelope)" },
-                { points: 50, q: "Name the structure inside the nucleus responsible for making ribosomes.", a: "Nucleolus" }
-            ]},
-            { name: "Boundaries", questions: [
-                { points: 10, q: "The selectively permeable boundary that surrounds the cytoplasm.", a: "Cell (Plasma) membrane" },
-                { points: 20, q: "Which non-living layer provides support and protection to plant cells?", a: "Cell Wall" },
-                { points: 30, q: "What is the primary substance that makes up the plant cell wall?", a: "Cellulose" },
-                { points: 40, q: "The cell membrane is made of a double layer of these molecules.", a: "Phospholipids" },
-                { points: 50, q: "What do we call the membrane property that only allows certain substances through?", a: "Selective permeability" }
-            ]},
-            { name: "Genetic Material", questions: [
-                { points: 10, q: "Long, thread-like structures found in the nucleus that contain DNA.", a: "Chromatin / Chromosomes" },
-                { points: 20, q: "What do we call the two identical 'arms' of a replicated chromosome?", a: "Sister Chromatids" },
-                { points: 30, q: "The point where two sister chromatids are joined together.", a: "Centromere" },
-                { points: 40, q: "Short segments of DNA that determine particular traits.", a: "Genes" },
-                { points: 50, q: "During which process does the nucleus play an important role in division?", a: "Mitosis (and Meiosis)" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="cell-tour-data.js"></script>
+<script>
+        const questionBank = window.MayGrade10LifeSciencesTerm1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const p2Cats = [
-            { name: "Cell Basics", questions: [
-                { points: 10, q: "Are cells considered living or non-living units?", a: "Living" },
-                { points: 20, q: "The 'liquid' part of the cell surrounded by the membrane.", a: "Cytoplasm" },
-                { points: 30, q: "What percentage of a cell is typically composed of water?", a: "Varies, but it is the main component" },
-                { points: 40, q: "The term for minute structures found within the cytoplasm.", a: "Organelles" },
-                { points: 50, q: "What controls which substances move into and out of the cell?", a: "Cell membrane" }
-            ]},
-            { name: "Organelles II", questions: [
-                { points: 10, q: "The 'powerhouse' of the cell.", a: "Mitochondrion" },
-                { points: 20, q: "Tiny organelles responsible for protein synthesis.", a: "Ribosomes" },
-                { points: 30, q: "A system of membranes that transports substances within the cell.", a: "Endoplasmic Reticulum (ER)" },
-                { points: 40, q: "This organelle modifies, sorts, and packages proteins.", a: "Golgi Apparatus (Body)" },
-                { points: 50, q: "Organelles containing digestive enzymes, mostly found in animal cells.", a: "Lysosomes" }
-            ]},
-            { name: "Plant Features", questions: [
-                { points: 10, q: "Organelle where photosynthesis takes place.", a: "Chloroplast" },
-                { points: 20, q: "The green pigment found inside chloroplasts.", a: "Chlorophyll" },
-                { points: 30, q: "Name for the group of organelles that includes chloroplasts and chromoplasts.", a: "Plastids" },
-                { points: 40, q: "Plant cells have a large, central one of these for storage.", a: "Vacuole" },
-                { points: 50, q: "Which plant organelle stores starch?", a: "Leucoplast" }
-            ]},
-            { name: "Animal vs Plant", questions: [
-                { points: 10, q: "Which cell type (Plant or Animal) lacks a cell wall?", a: "Animal Cell" },
-                { points: 20, q: "Which cell type usually has a large, permanent central vacuole?", a: "Plant Cell" },
-                { points: 30, q: "Which structure, used in cell division, is present in animal cells but not plant cells?", a: "Centrosome / Centrioles" },
-                { points: 40, q: "Animal cells may have small, temporary versions of these.", a: "Vacuoles" },
-                { points: 50, q: "Which cell type typically has a fixed, regular shape?", a: "Plant Cell" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const p3Cats = [
-            { name: "Micro-Management", questions: [
-                { points: 10, q: "What molecule stores the genetic information in the nucleus?", a: "DNA" },
-                { points: 20, q: "Name for the small holes in the nuclear membrane.", a: "Nuclear Pores" },
-                { points: 30, q: "Where are ribosomes found if they are not free in the cytoplasm?", a: "Rough ER" },
-                { points: 40, q: "The fluid inside the nucleus is called...", a: "Nucleoplasm" },
-                { points: 50, q: "What does ER stand for in cell biology?", a: "Endoplasmic Reticulum" }
-            ]},
-            { name: "Energy & Energy", questions: [
-                { points: 10, q: "The chemical energy molecule produced by mitochondria.", a: "ATP" },
-                { points: 20, q: "The inner folds of a mitochondrion are called...", a: "Cristae" },
-                { points: 30, q: "The fluid-filled space inside a mitochondrion.", a: "Matrix" },
-                { points: 40, q: "Photosynthesis converts solar energy into what kind of energy?", a: "Chemical energy" },
-                { points: 50, q: "Which plastid is responsible for yellow, orange, and red colours in fruits?", a: "Chromoplast" }
-            ]},
-            { name: "Cell Structure", questions: [
-                { points: 10, q: "Small folds in the cell membrane that increase surface area.", a: "Microvilli" },
-                { points: 20, q: "What is the function of microvilli?", a: "Increase surface area for absorption" },
-                { points: 30, q: "Which membrane surrounds the vacuole in a plant cell?", a: "Tonoplast" },
-                { points: 40, q: "The cell sap in a vacuole consists mainly of water and dissolved...", a: "Sugars and salts" },
-                { points: 50, q: "Which structure is the site of enzyme production?", a: "Ribosomes" }
-            ]},
-            { name: "Division Prep", questions: [
-                { points: 10, q: "When does chromatin condense into chromosomes?", a: "During cell division (Mitosis)" },
-                { points: 20, q: "How many sister chromatids make up a replicated chromosome?", a: "Two" },
-                { points: 30, q: "Where do spindle fibers attach on a chromosome?", a: "Centromere" },
-                { points: 40, q: "Do plant cells have centrosomes?", a: "No" },
-                { points: 50, q: "The two centrioles make up the...", a: "Centrosome" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const p4Cats = [
-            { name: "Cell Organelles", questions: [
-                { points: 10, q: "The site of protein synthesis.", a: "Ribosomes" },
-                { points: 20, q: "Organelle involved in the production of lipids.", a: "Smooth ER" },
-                { points: 30, q: "Organelle that pinches off vesicles to transport materials.", a: "Golgi Apparatus" },
-                { points: 40, q: "Are ribosomes found in plant cells, animal cells, or both?", a: "Both" },
-                { points: 50, q: "Organelle that destroys damaged cell parts or foreign particles.", a: "Lysosomes" }
-            ]},
-            { name: "Plastid Power", questions: [
-                { points: 10, q: "Which plastid is colorless?", a: "Leucoplast" },
-                { points: 20, q: "The internal membrane system of a chloroplast consists of...", a: "Grana and Stroma" },
-                { points: 30, q: "Where specifically is chlorophyll found in the chloroplast?", a: "In the Grana (Thylakoids)" },
-                { points: 40, q: "Can leucoplasts turn into chloroplasts?", a: "Yes (if exposed to light)" },
-                { points: 50, q: "Function of the chromoplast.", a: "Give color to flowers and fruits to attract pollinators" }
-            ]},
-            { name: "Plant Dynamics", questions: [
-                { points: 10, q: "What provides turgidity (firmness) to a plant cell?", a: "The large central vacuole (Turgor pressure)" },
-                { points: 20, q: "Is the cell wall permeable or impermeable to water?", a: "Permeable" },
-                { points: 30, q: "Small channels through the cell wall for communication.", a: "Plasmodesmata" },
-                { points: 40, q: "The main function of the cell wall.", a: "Support and protection" },
-                { points: 50, q: "The fluid inside the vacuole is called...", a: "Cell sap" }
-            ]},
-            { name: "Comparison Lab", questions: [
-                { points: 10, q: "Which cell type has lysosomes as a common feature?", a: "Animal Cell" },
-                { points: 20, q: "Which cell type may have an irregular shape?", a: "Animal Cell" },
-                { points: 30, q: "Which organelles are common to BOTH plant and animal cells? (Name 2)", a: "Nucleus, Mitochondria, ER, Golgi, Ribosomes" },
-                { points: 40, q: "Difference in vacuole size between plant and animal cells.", a: "Plant: large/permanent; Animal: small/temporary" },
-                { points: 50, q: "Which structure is only found in animal cells for division?", a: "Centrosome (Centrioles)" }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -324,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -333,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -355,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Tour of the Cell Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

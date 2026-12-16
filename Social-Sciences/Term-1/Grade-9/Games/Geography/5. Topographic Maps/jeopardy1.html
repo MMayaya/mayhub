@@ -13,7 +13,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 9 Geography Jeopardy</title>
+    <title>May Learning Hub | Grade 9 Social Sciences Geography Jeopardy</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
@@ -72,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -102,8 +102,9 @@
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 9" data-certificate-subject="Social Sciences Geography" data-certificate-term="Term 1" data-certificate-topic="Topographic Maps" data-certificate-game="Topographic Maps Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../../index.html" class="logo">May Learning Hub</a>
@@ -114,8 +115,9 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Grade 9 Geography Jeopardy</h1>
-        <p class="game-subtitle">Topic: Topographical Maps (Unique Boards)</p>
+        <h1 class="game-title">Grade 9 Social Sciences Geography Jeopardy</h1>
+        <p class="game-subtitle">Practise topographic map symbols, distance, scale, grid references and coordinates.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 9 Social Sciences Geography Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
@@ -132,6 +134,7 @@
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -145,19 +148,19 @@
     <div class="carousel-container">
         <div class="carousel-track" id="carouselTrack">
             <div class="player-slide">
-                <div class="score-board"><span id="label-0">Player 1</span> Score: <span id="score-0">0</span></div>
+                <div class="score-board"><span id="label-0">Player 1</span>: <span id="score-0">0</span></div>
                 <div class="jeopardy-board" id="board-0"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-1">Player 2</span> Score: <span id="score-1">0</span></div>
+                <div class="score-board"><span id="label-1">Player 2</span>: <span id="score-1">0</span></div>
                 <div class="jeopardy-board" id="board-1"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-2">Player 3</span> Score: <span id="score-2">0</span></div>
+                <div class="score-board"><span id="label-2">Player 3</span>: <span id="score-2">0</span></div>
                 <div class="jeopardy-board" id="board-2"></div>
             </div>
             <div class="player-slide">
-                <div class="score-board"><span id="label-3">Player 4</span> Score: <span id="score-3">0</span></div>
+                <div class="score-board"><span id="label-3">Player 4</span>: <span id="score-3">0</span></div>
                 <div class="jeopardy-board" id="board-3"></div>
             </div>
         </div>
@@ -187,138 +190,52 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        const p1Cats = [
-            { name: "Topographic Basics", questions: [
-                { points: 10, q: "What does a topographic map show regarding the shape of the land?", a: "Relief" },
-                { points: 20, q: "What is the standard ratio scale for a topographic map in South Africa?", a: "1:50 000" },
-                { points: 30, q: "Besides relief, what else does a topographic map show about land height?", a: "Height above sea level" },
-                { points: 40, q: "According to the map scale, 1 cm on the map equals how many cm on the ground?", a: "50 000 cm" },
-                { points: 50, q: "What do geographers use to accurately locate features like schools and roads on a map?", a: "Coordinates (Latitude and Longitude)" }
-            ]},
-            { name: "Landforms: Valleys", questions: [
-                { points: 10, q: "What specific letter shape do contour patterns for river valleys form?", a: "V-shape" },
-                { points: 20, q: "In a river valley pattern, which direction does the V shape point?", a: "Upstream" },
-                { points: 30, q: "Upstream is described as pointing towards which type of land?", a: "Higher land" },
-                { points: 40, q: "What can we identify about a river by looking at the direction of the V shapes?", a: "The river's flow direction" },
-                { points: 50, q: "True or False: The V-shape in a valley points toward the lowest elevation.", a: "False (it points toward higher land/upstream)" }
-            ]},
-            { name: "Measuring Distance", questions: [
-                { points: 10, q: "What tool should you use first to measure the distance between two points on a map?", a: "A ruler" },
-                { points: 20, q: "In the calculation formula, map measurement is multiplied by what?", a: "Scale Factor" },
-                { points: 30, q: "If the map measurement is 4 cm, what is the real distance in meters?", a: "2000 meters" },
-                { points: 40, q: "To convert 4 cm map distance to kilometers, what is the map measurement multiplied by?", a: "0.5" },
-                { points: 50, q: "What is the real-world distance in km for 4 cm on a 1:50 000 map?", a: "2 km" }
-            ]},
-            { name: "Location Tools", questions: [
-                { points: 10, q: "Which lines run West to East on a map?", a: "Lines of Latitude" },
-                { points: 20, q: "Latitude is measured North or South of which major imaginary line?", a: "The Equator" },
-                { points: 30, q: "How many minutes are in one degree of latitude?", a: "60 minutes" },
-                { points: 40, q: "Between which two latitudes is South Africa roughly located?", a: "22° S and 35° S" },
-                { points: 50, q: "Coordinates help geographers find specific features like mountains, roads, and ____.", a: "Rivers (or Schools)" }
-            ]}
-        ];
+        <script src="../../../../../../game-audio.js"></script>
+        <script src="../../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../../assessment-certificate.js"></script>
+<script src="topographic-maps-data.js"></script>
+<script>
+        const questionBank = window.MayGrade9Term1Content.jeopardy;
 
-        const p2Cats = [
-            { name: "Understanding 1:50k", questions: [
-                { points: 10, q: "What is 1 cm on the map equal to in meters on the ground?", a: "500 meters" },
-                { points: 20, q: "What is the purpose of the 1:50 000 scale?", a: "To show the relationship between map distance and ground distance" },
-                { points: 30, q: "In a ratio scale like 1:50 000, what does the number '1' represent?", a: "1 unit on the map" },
-                { points: 40, q: "Name a natural feature that a topographic map can show.", a: "Rivers (or Mountains)" },
-                { points: 50, q: "Name a human feature shown on a topographic map.", a: "Roads (or Buildings)" }
-            ]},
-            { name: "Landforms: Hills", questions: [
-                { points: 10, q: "How do hills and mountains appear as contour lines?", a: "Circular or oval lines" },
-                { points: 20, q: "In a hill pattern, where is the highest contour line located?", a: "In the centre" },
-                { points: 30, q: "As you move toward the centre of a hill pattern, what happens to the heights?", a: "They increase" },
-                { points: 40, q: "Which landform is described as circular or oval with heights increasing inward?", a: "Hill or Mountain" },
-                { points: 50, q: "If heights decrease toward the centre of a circle, is it a hill?", a: "No (it would be a depression)" }
-            ]},
-            { name: "Scale Types", questions: [
-                { points: 10, q: "What do we call a visual scale bar on a map?", a: "A line scale" },
-                { points: 20, q: "What kind of scale expresses distance as a mathematical ratio like 1:50 000?", a: "Ratio scale" },
-                { points: 30, q: "Which scale allows users to measure distance directly with a ruler or string?", a: "Line scale" },
-                { points: 40, q: "In a ratio scale, what does the second number (e.g., 50 000) represent?", a: "Units on the ground" },
-                { points: 50, q: "What is the ratio scale used for an Orthophoto map series in South Africa?", a: "1:10 000" }
-            ]},
-            { name: "Longitude Basics", questions: [
-                { points: 10, q: "Which lines run North to South on a map?", a: "Lines of Longitude" },
-                { points: 20, q: "Longitude is measured East or West of which line?", a: "Greenwich Meridian" },
-                { points: 30, q: "What do coordinates on a map help locate besides natural features?", a: "Human features (e.g., buildings, roads)" },
-                { points: 40, q: "A grid reference is another name for what location tool?", a: "Coordinates" },
-                { points: 50, q: "How many minutes are in half a degree?", a: "30 minutes" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        const p3Cats = [
-            { name: "Map Features", questions: [
-                { points: 10, q: "What is the shape of the land on a topographic map called?", a: "Relief" },
-                { points: 20, q: "What do we call map images taken by artificial satellites?", a: "Satellite images" },
-                { points: 30, q: "Topographical maps use coordinates to locate features ____.", a: "Accurately" },
-                { points: 40, q: "If 1 cm = 500 m, how many meters are 2 cm?", a: "1000 meters" },
-                { points: 50, q: "Topographic maps help us understand how the land ____ and falls.", a: "Rises" }
-            ]},
-            { name: "Landforms: Ridges", questions: [
-                { points: 10, q: "What is a long, narrow area of high land called?", a: "A ridge" },
-                { points: 20, q: "What kind of shapes do contour lines form for a ridge?", a: "Elongated shapes" },
-                { points: 30, q: "Ridges often separate two of which other landform?", a: "Valleys" },
-                { points: 40, q: "What do we call the line representing the highest part of a ridge?", a: "Ridge line" },
-                { points: 50, q: "What landform separates two valleys and has elongated contours?", a: "A ridge" }
-            ]},
-            { name: "Direct Measurements", questions: [
-                { points: 10, q: "A line scale allows you to convert map distance to real distance ____.", a: "Easily" },
-                { points: 20, q: "What unit is usually used for the results of a line scale calculation?", a: "Kilometres (or Metres)" },
-                { points: 30, q: "If a line scale has markings at 0, 200, 400, what is the unit of measurement?", a: "Kilometres" },
-                { points: 40, q: "Step 2 of measuring distance is to ____ the measurement using the map scale.", a: "Convert" },
-                { points: 50, q: "What is the real distance of 1 cm on an Orthophoto map with a 1:10 000 scale?", a: "100 meters" }
-            ]},
-            { name: "Degree Science", questions: [
-                { points: 10, q: "Each degree on a map is divided into how many equal parts?", a: "60 minutes" },
-                { points: 20, q: "Is Latitude or Longitude measured North or South?", a: "Latitude" },
-                { points: 30, q: "Is Latitude or Longitude measured East or West?", a: "Longitude" },
-                { points: 40, q: "What specific coordinate lines help form a grid on the map?", a: "Latitude and Longitude" },
-                { points: 50, q: "True or False: South Africa is located entirely in the Southern Hemisphere.", a: "True" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const p4Cats = [
-            { name: "The Scale Rule", questions: [
-                { points: 10, q: "What shows the relationship between map distance and ground distance?", a: "Map scale" },
-                { points: 20, q: "In a 1:50 000 scale, what does '50 000' represent?", a: "Distance on the ground" },
-                { points: 30, q: "How many meters are 100 000 cm?", a: "1000 meters" },
-                { points: 40, q: "On a 1:50 000 map, 1 cm equals half of which distance unit?", a: "A kilometer (0.5 km)" },
-                { points: 50, q: "Which scale is a mathematical ratio: Line scale or Ratio scale?", a: "Ratio scale" }
-            ]},
-            { name: "Landforms: Spurs", questions: [
-                { points: 10, q: "What is a smaller ridge extending from a hill or mountain called?", a: "A spur" },
-                { points: 20, q: "Contour lines for spurs form U or V shapes pointing in which direction?", a: "Downhill" },
-                { points: 30, q: "If the V-shape points downhill, it represents a ____.", a: "Spur" },
-                { points: 40, q: "If the V-shape points uphill, it represents a ____.", a: "River valley" },
-                { points: 50, q: "What is the term for the area between two spurs where a valley might form?", a: "Re-entrant" }
-            ]},
-            { name: "Math of Maps", questions: [
-                { points: 10, q: "If distance is 2 cm on a 1:50 000 map, how many kilometers is it?", a: "1 km" },
-                { points: 20, q: "If distance is 2 cm on a 1:50 000 map, how many meters is it?", a: "1000 meters" },
-                { points: 30, q: "What is the 'Scale Factor' for a 1:50 000 map to get meters?", a: "500" },
-                { points: 40, q: "What is the 'Scale Factor' for a 1:50 000 map to get kilometers?", a: "0.5" },
-                { points: 50, q: "Real distance = Map Measurement X ____.", a: "Scale Factor" }
-            ]},
-            { name: "SA Location", questions: [
-                { points: 10, q: "What is the northerly latitude boundary for South Africa mentioned in the doc?", a: "22° S" },
-                { points: 20, q: "What is the southerly latitude boundary for South Africa mentioned in the doc?", a: "35° S" },
-                { points: 30, q: "Is the Greenwich Meridian at 0 degrees latitude or longitude?", a: "0 degrees longitude" },
-                { points: 40, q: "Is the Equator at 0 degrees latitude or longitude?", a: "0 degrees latitude" },
-                { points: 50, q: "What do we call the visual aid that shows 0, 200, 400 km in a bar form?", a: "Line scale" }
-            ]}
-        ];
-
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
@@ -399,10 +316,12 @@
 
         function judgeActivePlayer(correct) {
             if (correct) {
+                MayHubSounds.playCorrect();
                 scores[currentPlayerIndex] += activePointValue;
                 updateScore(currentPlayerIndex);
                 closeModal();
             } else {
+                MayHubSounds.playWrong();
                 judgementArea.style.display = 'none';
                 showSteal();
             }
@@ -416,7 +335,7 @@
                     let b = document.createElement('button');
                     b.className = 'btn-steal';
                     b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
                     stealButtonsContainer.appendChild(b);
                 }
             }
@@ -428,8 +347,28 @@
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { activeTileButton.innerText = ""; activeTileButton.disabled = true; modal.style.display = 'none'; }
-        
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Topographic Maps Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
+        }
+
         buildBoards();
 
         function resetPlayerNames() {
