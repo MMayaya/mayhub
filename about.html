@@ -12,16 +12,16 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn more about MJ Mayaya, the creator of May Learning Hub, an educator building CAPS-aligned notes, games, and activities for learners and teachers.">
+    <meta name="description" content="Discover May Learning Hub's presentations, lesson plans, learning guides, games and examination resources, and meet its founder, educator MJ Mayaya.">
     <meta name="theme-color" content="#002b5e">
-    <meta property="og:title" content="Learning Hub | About MJ Mayaya">
-    <meta property="og:description" content="Meet the creator of May Learning Hub and learn about the vision behind the platform.">
+    <meta property="og:title" content="About May Learning Hub | Meet the Founder">
+    <meta property="og:description" content="Learning resources for learners and teachers, built from classroom experience. Explore the platform and meet its founder, MJ Mayaya.">
     <meta property="og:type" content="website">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
-    <title>Learning Hub | About MJ Mayaya</title>
+    <title>About May Learning Hub | Meet the Founder</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         html { scroll-behavior: smooth; }
@@ -169,13 +169,89 @@
             border-radius: 12px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.06);
             padding: 1.4rem;
-            margin-bottom: 2rem;
+            margin-bottom: 1.5rem;
             opacity: 0;
             animation: fadeInUp 0.8s ease-out 0.35s forwards;
         }
 
         .intro-strip p {
             color: #4b5b6b;
+            max-width: 980px;
+        }
+
+        .resources-section {
+            margin-bottom: 2rem;
+        }
+
+        .section-heading {
+            color: #004080;
+            font-size: 1.65rem;
+            margin-bottom: 1rem;
+        }
+
+        .audience-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .audience-card {
+            background: #fff;
+            border: 1px solid #d9e9ff;
+            border-radius: 14px;
+            padding: 1.5rem;
+        }
+
+        .audience-card h3 {
+            color: #004080;
+            font-size: 1.2rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .audience-card ul {
+            padding-left: 1.15rem;
+            color: #4b5b6b;
+        }
+
+        .audience-card li + li {
+            margin-top: 0.55rem;
+        }
+
+        .audience-card li::marker {
+            color: #0059b3;
+        }
+
+        .collaboration-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.2rem;
+            margin-top: 1rem;
+            padding: 1.2rem 1.5rem;
+            border: 1px solid #bdd6f3;
+            border-radius: 14px;
+            background: linear-gradient(120deg, #e7f1ff, #f5faff);
+            color: #004080;
+            text-decoration: none;
+        }
+
+        .collaboration-link:hover {
+            border-color: #0059b3;
+        }
+
+        .collaboration-link h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .collaboration-link p {
+            color: #4b5b6b;
+            font-size: 0.97rem;
+        }
+
+        .collaboration-link .link-arrow {
+            flex-shrink: 0;
+            font-size: 1.6rem;
         }
 
         .about-container {
@@ -183,20 +259,21 @@
             border-radius: 12px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.06);
             border-top: 5px solid #3385ff;
-            display: flex;
-            flex-wrap: wrap;
-            padding: 2.2rem;
-            gap: 2.2rem;
-            align-items: flex-start;
+            display: grid;
+            grid-template-columns: minmax(230px, 0.85fr) minmax(0, 1.65fr);
+            grid-template-areas: "portrait biography" "contact biography";
+            grid-template-rows: auto 1fr;
+            padding: 2rem;
+            column-gap: 2rem;
+            row-gap: 1rem;
+            align-items: start;
             margin-bottom: 2rem;
         }
 
         /* Profile Section */
         .profile-section {
-            flex: 1 1 300px;
-            display: flex;
-            flex-direction: column;
-            gap: 1.2rem;
+            grid-area: portrait;
+            min-width: 0;
             opacity: 0;
             animation: slideInLeft 0.8s ease-out 0.45s forwards;
         }
@@ -244,7 +321,7 @@
             box-shadow: 0 4px 10px rgba(0,0,0,0.1);
         }
 
-        .profile-card h2 {
+        .profile-card h3 {
             color: #004080;
             font-size: 1.35rem;
             margin-bottom: 0.3rem;
@@ -255,35 +332,32 @@
             font-size: 0.97rem;
         }
 
-        .contact-box,
-        .skills-box,
-        .mission-box {
+        .contact-box {
+            grid-area: contact;
+            min-width: 0;
             background-color: #f7fbff;
             padding: 1.2rem;
             border-radius: 12px;
             border: 1px solid #d7e8ff;
         }
 
-        .contact-box h3,
-        .skills-box h3,
-        .mission-box h3 {
+        .contact-box h3 {
             color: #004080;
             margin-bottom: 0.8rem;
             font-size: 1.1rem;
         }
 
-        .contact-box p,
-        .skills-box p,
-        .mission-box p {
+        .contact-box p {
             font-size: 0.96rem;
             margin-bottom: 0.55rem;
             color: #444;
         }
 
         .contact-box a {
-            color: #3385ff;
+            color: #00509e;
             text-decoration: none;
             font-weight: bold;
+            overflow-wrap: anywhere;
         }
 
         .contact-box a:hover {
@@ -291,24 +365,10 @@
             color: #002b5e;
         }
 
-        .skills-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .skill-tag {
-            background: #eaf3ff;
-            color: #1f4f99;
-            padding: 0.35rem 0.7rem;
-            border-radius: 999px;
-            font-size: 0.88rem;
-            font-weight: 600;
-        }
-
         /* Bio Section */
         .bio-content {
-            flex: 2 1 520px;
+            grid-area: biography;
+            min-width: 0;
             opacity: 0;
             animation: slideInRight 0.8s ease-out 0.55s forwards;
         }
@@ -316,16 +376,15 @@
         .bio-content h2 {
             color: #004080;
             margin-bottom: 1rem;
-            font-size: 2.2rem;
+            font-size: 1.8rem;
         }
 
         .bio-content h3 {
             color: #00509e;
-            margin-top: 1.5rem;
-            margin-bottom: 0.8rem;
-            font-size: 1.3rem;
+            font-size: 1.25rem;
+            margin: 1.5rem 0 0.8rem;
+            padding-bottom: 0.35rem;
             border-bottom: 2px solid #e6f0fa;
-            padding-bottom: 0.3rem;
         }
 
         .bio-content p {
@@ -334,42 +393,7 @@
             color: #444;
         }
 
-        .highlight-panel {
-            background: linear-gradient(135deg, #f4f9ff, #edf5ff);
-            border: 1px solid #d8e8fb;
-            border-left: 5px solid #3385ff;
-            border-radius: 12px;
-            padding: 1.2rem;
-            margin: 1.2rem 0;
-        }
-
-        .highlight-panel strong {
-            color: #003f82;
-        }
-
-        .values-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 1rem;
-            margin-top: 1.4rem;
-        }
-
-        .value-card {
-            background: #f8fbff;
-            border: 1px solid #d9e9ff;
-            border-radius: 12px;
-            padding: 1rem;
-        }
-
-        .value-card h4 {
-            color: #004080;
-            margin-bottom: 0.4rem;
-            font-size: 1rem;
-        }
-
-        .value-card p {
-            font-size: 0.95rem;
-            color: #5d6c7c;
+        .bio-content p:last-child {
             margin-bottom: 0;
         }
 
@@ -494,12 +518,34 @@
             }
 
             .about-container {
+                grid-template-columns: minmax(0, 1fr);
+                grid-template-areas: "biography" "portrait" "contact";
+                grid-template-rows: auto;
                 padding: 1.3rem;
                 gap: 1.4rem;
             }
 
+            .audience-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .audience-card,
+            .collaboration-link {
+                padding: 1.2rem;
+            }
+
+            .profile-card {
+                max-width: 360px;
+                margin: 0 auto;
+            }
+
+            .profile-image,
+            .image-fallback {
+                max-width: 200px;
+            }
+
             .bio-content h2 {
-                font-size: 1.8rem;
+                font-size: 1.6rem;
             }
 
             .cta-panel {
@@ -528,16 +574,16 @@
 
         <div class="nav-links" id="navLinks">
             <a href="index.html">Home</a>
-            <a href="about.html" class="active">About</a>
+            <a href="about.html" class="active" aria-current="page">About</a>
             <a href="suppdown.html">Support &amp; Downloads</a>
         </div>
     </nav>
 
     <header>
         <div class="header-inner">
-            <h1>Meet the Creator</h1>
+            <h1>About May Learning Hub</h1>
             <p>
-                Learn more about the educator, vision, and purpose behind May Learning Hub.
+                Resources for the classroom. Support beyond the bell.
             </p>
         </div>
     </header>
@@ -545,107 +591,85 @@
     <main class="container">
         <section class="intro-strip" aria-label="Introduction">
             <p>
-                This platform was created to make classroom learning more connected, engaging, and easier to access for both teachers and learners.
+                May Learning Hub is a South African learning platform with resources organised by subject, grade and term. It supports classroom teaching and independent study, with CAPS-aligned material for Social Sciences, Geography, Life Sciences and Mathematics.
             </p>
         </section>
 
-        <section class="about-container">
-            <div class="profile-section">
-
-                <div class="profile-card">
-                    <img src="MJ Mayaya.jpg" alt="MJ Mayaya" class="profile-image" id="profileImage">
-                    <div class="image-fallback" id="imageFallback" aria-hidden="true">MJ<br>Mayaya</div>
-                    <h2>MJ Mayaya</h2>
-                    <p>Educator • Tech Enthusiast • Lifelong Learner</p>
-                </div>
-
-                <div class="contact-box">
-                    <h3>Get in Touch</h3>
-                    <p>📧 Email: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=MJMayaya@gmail.com" target="_blank">MJMayaya@gmail.com</a></p>
-                    <p>📍 Location: KwaZulu-Natal, SA</p>
-                    <p>📱 WhatsApp: <a href="https://api.whatsapp.com/send/?phone=%2B27684480856&text&type=phone_number&app_absent=0" target="_blank">+27 68 448 0856</a></p>
-                </div>
-
-                <div class="skills-box">
-                    <h3>Focus Areas</h3>
-                    <div class="skills-list">
-                        <span class="skill-tag">Social Sciences</span>
-                        <span class="skill-tag">Geography</span>
-                        <span class="skill-tag">Life Sciences</span>
-                        <span class="skill-tag">Mathematics</span>
-                        <span class="skill-tag">Interactive Presentations</span>
-                        <span class="skill-tag">Educational Games</span>
-                    </div>
-                </div>
-
-                <div class="mission-box">
-                    <h3>Mission</h3>
-                    <p>
-                        To make learning material more accessible, visual, and engaging through a blend of education and technology.
-                    </p>
-                </div>
+        <section class="resources-section" aria-labelledby="resources-title">
+            <h2 class="section-heading" id="resources-title">Built for learners and teachers</h2>
+            <div class="audience-grid">
+                <article class="audience-card">
+                    <h3>For learners</h3>
+                    <ul>
+                        <li>Revisit topics through interactive presentations, notes and learning guides.</li>
+                        <li>Practise with activities and games, and earn certificates in selected games. Sign in to view your certificate history.</li>
+                        <li>Prepare for assessments with examination papers and revision resources.</li>
+                    </ul>
+                </article>
+                <article class="audience-card">
+                    <h3>For teachers</h3>
+                    <ul>
+                        <li>Prepare lessons with lesson plans and learning guides where available.</li>
+                        <li>Use visual presentations and activities to support classroom teaching.</li>
+                        <li>Find revision material to share with your class before assessments.</li>
+                    </ul>
+                </article>
             </div>
-
-            <div class="bio-content">
-                <h2>Hi, I'm MJ Mayaya.</h2>
-
-                <p>
-                    Welcome to May Learning Hub. I’m an educator dedicated to transforming how we teach and learn. I have been in the classroom since 2018, having graduated from the Edgewood campus, and my primary focus is bringing Social Sciences, Geography, and Life Sciences to life for high school learners.
-                </p>
-
-                <div class="highlight-panel">
-                    <p>
-                        <strong>May Learning Hub</strong> was built from a simple idea: learning should not end when the bell rings. Learners should be able to revisit content, activities, and revision tools wherever they are.
-                    </p>
+            <a class="collaboration-link" href="Collab-Hub.html">
+                <div>
+                    <h3>Mathematics Hub</h3>
+                    <p>The collaboration wing of May Learning Hub, with Mathematics presentations, revision questions and games.</p>
                 </div>
+                <span class="link-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+        </section>
 
+        <section class="about-container" aria-labelledby="founder-title">
+            <div class="bio-content">
+                <h2 id="founder-title">Meet the Founder</h2>
+                <p>
+                    I’m <strong>MJ Mayaya</strong>, the founder of May Learning Hub and an educator who has been teaching since 2018. I hold a <strong>Bachelor of Education</strong> from the <strong>University of KwaZulu-Natal, Edgewood campus</strong>. My teaching focuses on Social Sciences, Geography and Life Sciences.
+                </p>
                 <h3>Education in Your Pocket</h3>
                 <p>
-                    We live in a digital world, and I believe the best way to teach is to meet students where they already are—on their phones, tablets, and computers. I have a deep passion for technology, and I built this platform to blend that passion with education.
+                    Technology is part of learners’ everyday lives. My passion for education and technology led me to create May Learning Hub as a way to bring classroom resources to the phones, tablets and computers learners already use.
                 </p>
                 <p>
-                    Think of this site as “notes in your pocket.” By making learning mobile, beautifully designed, and interactive, students can access their materials, activities, and custom-built learning games anywhere and at any time.
+                    Think of it as <em>“notes in your pocket”</em>: a place to revisit explanations, practise through activities and learning games, and study at a pace that suits you.
                 </p>
 
-                <h3>Synchronizing the Classroom</h3>
+                <h3>Synchronising the Classroom</h3>
                 <p>
-                    This platform is not only for learners; it is also designed to make teaching easier for fellow educators. The site features tailor-made, CAPS-aligned resources that can support classroom teaching in a practical and structured way.
+                    For teachers, the aim is to make lesson preparation and delivery more manageable through CAPS-aligned resources that can be adapted to classroom needs.
                 </p>
                 <p>
-                    To make complex topics easier to understand, the resources are supported by clear visuals, diagrams, guided content, and interactive learning tools. When teachers present from this hub and learners follow along on their own devices, it creates a more synchronized educational journey.
+                    When teachers use a presentation in class, learners can follow the same resource on their own devices and return to it for revision. Visual explanations, diagrams and structured activities help connect classroom teaching with independent study.
                 </p>
 
                 <h3>Why This Matters</h3>
                 <p>
-                    Good teaching is not only about explaining content. It is also about presentation, clarity, accessibility, and engagement. My goal is to build resources that help teachers teach better and help learners understand more confidently.
+                    Clear explanations and thoughtful design can make challenging topics easier to approach. My goal is to help learners build understanding and confidence while giving teachers practical support for their work.
                 </p>
                 <p>
-                    I want this platform to reduce the distance between the classroom and the learner’s everyday world by making quality educational material easier to reach, easier to use, and easier to enjoy.
+                    By connecting classroom learning with resources learners can revisit, I hope to make quality educational support a part of everyday study.
                 </p>
+            </div>
 
-                <div class="values-grid">
-                    <div class="value-card">
-                        <h4>Accessible Learning</h4>
-                        <p>Resources designed to be easy to access and revisit beyond the classroom.</p>
-                    </div>
-                    <div class="value-card">
-                        <h4>Visual Teaching</h4>
-                        <p>Diagrams, structure, and presentation style that make ideas clearer.</p>
-                    </div>
-                    <div class="value-card">
-                        <h4>Interactive Support</h4>
-                        <p>Games and activities that turn revision into active engagement.</p>
-                    </div>
-                    <div class="value-card">
-                        <h4>Teacher-Friendly Design</h4>
-                        <p>Built with real teaching needs in mind, not just as a digital showcase.</p>
-                    </div>
+            <div class="profile-section">
+                <div class="profile-card">
+                    <img src="MJ Mayaya.jpg" alt="MJ Mayaya, founder of May Learning Hub" class="profile-image" id="profileImage">
+                    <div class="image-fallback" id="imageFallback" aria-hidden="true">MJ<br>Mayaya</div>
+                    <h3>MJ Mayaya</h3>
+                    <p>Founder &amp; Educator</p>
                 </div>
+            </div>
 
-                <h3>Moving Forward</h3>
-                <p>
-                    Feel free to explore the site, make use of the resources, and become part of a learning experience that aims to be both practical and exciting. The vision is to keep growing this platform into a stronger support system for classrooms, learners, and teachers.
-                </p>
+            <div class="contact-box">
+                <h3>Get in touch</h3>
+                <p>Email: <a href="mailto:MJMayaya@gmail.com">MJMayaya@gmail.com</a></p>
+                <p>WhatsApp: <a href="https://api.whatsapp.com/send/?phone=%2B27684480856&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">+27 68 448 0856</a></p>
+                <p>Based in KwaZulu-Natal, South Africa.</p>
+                <p>Want to share a resource? Teachers of all subjects are welcome. <a href="index.html#feedback">Contact the Founder</a>.</p>
             </div>
         </section>
 
@@ -653,10 +677,10 @@
             <div>
                 <h2>Ready to explore the hub?</h2>
                 <p>
-                    Visit the homepage to browse subjects and grades, or head to the support section for downloads and additional help.
+                    Browse by subject, grade and term to find your next lesson or revision activity.
                 </p>
             </div>
-            <a href="index.html" class="btn btn-primary">Go to Home</a>
+            <a href="index.html#subjects" class="btn btn-primary">Explore Learning Resources</a>
         </section>
     </main>
 
@@ -665,7 +689,7 @@
             <div>
                 <h3>May Learning Hub</h3>
                 <p>
-                    A growing learning platform built to support structured, engaging, and accessible education.
+                    Classroom resources and independent study tools for South African learners and teachers.
                 </p>
             </div>
 
@@ -677,10 +701,11 @@
             </div>
 
             <div>
-                <h4>Creator Note</h4>
-                <p>
-                    Built by an educator with a passion for blending technology and classroom learning.
-                </p>
+                <h4>Explore more</h4>
+                <div class="footer-links">
+                    <a href="Collab-Hub.html">Mathematics Hub</a>
+                    <a href="exam-hub.html">Exam Hub</a>
+                </div>
             </div>
         </div>
 

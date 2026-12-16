@@ -2742,9 +2742,16 @@ padding-left: 0.95rem;
 
 }
 
-.lesson-plans-details { background: #f4f9ff; border-color: #c8dff2; }
-.lesson-plans-details[open] { background: #edf6ff; }
-.lesson-plans-details > summary { color: #fff; background: linear-gradient(115deg, #002b5e, #00529c 60%, #006bb3); box-shadow: 0 3px 9px rgba(0, 43, 94, 0.16); }
+.lesson-plans-details { background: #f6fbff; border-color: #c3def5; }
+.lesson-plans-details[open] { background: #f0f8ff; }
+.lesson-plans-details > summary {
+    color: #073f73;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 60%), linear-gradient(180deg, #e5f5ff, #a9d8ff 55%, #cce9ff);
+    border: 1px solid #93c5ed;
+    box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(255, 255, 255, 0.65), 0 3px 8px rgba(41, 111, 166, 0.12);
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+.lesson-plans-details > summary::before { color: #073f73; }
 .lesson-plans-details .learning-guides-list a { color: #064679; border-color: #c8def2; border-left-color: #0a6aa8; background: linear-gradient(135deg, #fff, #eef7ff); }
 .lesson-plans-details .learning-guides-list a:hover { background: #e1f0ff; border-left-color: #004c89; }
 .lesson-plans-details a.icon-pdf::before { content: "📘 "; }
