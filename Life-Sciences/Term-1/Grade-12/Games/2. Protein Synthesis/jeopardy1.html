@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -47,6 +54,12 @@
         .btn-edit { background: #004080; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; display: none; }
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
+        .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -59,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -76,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Protein Synthesis" data-certificate-game="Protein Synthesis Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -99,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 12 Life Sciences Jeopardy</h1>
-        <p class="game-subtitle">Topic: Protein Synthesis</p>
+        <p class="game-subtitle">Explore transcription, translation and the role of RNA in making proteins.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Life Sciences Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -162,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" style="font-weight:bold; color:#856404; margin-bottom:10px;">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -171,85 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- DATA ---
-        const p1Cats = [
-            { name: "RNA Structure", questions: [
-                { points: 10, q: "What does RNA stand for?", a: "Ribonucleic Acid" },
-                { points: 20, q: "Is RNA single or double stranded?", a: "Single stranded" },
-                { points: 30, q: "Name the sugar found in RNA nucleotides.", a: "Ribose sugar" },
-                { points: 40, q: "Which nitrogenous base is unique to RNA (replaces Thymine)?", a: "Uracil" },
-                { points: 50, q: "Name the three types of RNA.", a: "mRNA, tRNA, and rRNA" }
-            ]},
-            { name: "DNA vs RNA", questions: [
-                { points: 10, q: "Which nucleic acid is double stranded and helical?", a: "DNA" },
-                { points: 20, q: "Name the sugar found in DNA nucleotides.", a: "Deoxyribose sugar" },
-                { points: 30, q: "True or False: Both DNA and RNA contain Guanine.", a: "True" },
-                { points: 40, q: "Which nucleic acid is generally longer?", a: "DNA" },
-                { points: 50, q: "Where is tRNA exclusively found in the cell?", a: "Cytosol (Cytoplasm)" }
-            ]},
-            { name: "Transcription", questions: [
-                { points: 10, q: "Where in the cell does transcription take place?", a: "In the nucleus" },
-                { points: 20, q: "During transcription, DNA is used as a template to form what?", a: "mRNA" },
-                { points: 30, q: "What molecule 'unzips' the DNA to start transcription?", a: "RNA Polymerase (Enzymes)" },
-                { points: 40, q: "If a DNA triplet is TAC, what will be the mRNA codon?", a: "AUG" },
-                { points: 50, q: "Transcription ends when mRNA leaves the nucleus through these.", a: "Nuclear Pores" }
-            ]},
-            { name: "Translation", questions: [
-                { points: 10, q: "Where in the cell does translation take place?", a: "At the ribosome" },
-                { points: 20, q: "Which molecule carries amino acids to the ribosome?", a: "tRNA" },
-                { points: 30, q: "A triplet of bases on mRNA is called a codon; what is the matching triplet on tRNA called?", a: "Anti-codon" },
-                { points: 40, q: "What type of bond links amino acids together?", a: "Peptide bond" },
-                { points: 50, q: "What is the result of many amino acids joining together?", a: "A polypeptide chain (Protein)" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="protein-synthesis-data.js"></script>
+<script>
+        const questionBank = window.MayGrade12LifeSciencesTerm1Content.jeopardy;
 
-        const p2Cats = [
-            { name: "The Building Blocks", questions: [
-                { points: 10, q: "What are the building blocks of proteins?", a: "Amino acids" },
-                { points: 20, q: "How many different types of amino acids are there in the genetic code?", a: "20" },
-                { points: 30, q: "What determines the type of protein formed?", a: "The sequence of nitrogenous bases in DNA" },
-                { points: 40, q: "What is the monomer of RNA called?", a: "Nucleotide" },
-                { points: 50, q: "Name the three components of an RNA nucleotide.", a: "Phosphate, Ribose sugar, Nitrogenous base" }
-            ]},
-            { name: "Genetic Code", questions: [
-                { points: 10, q: "How many bases make up a codon?", a: "Three" },
-                { points: 20, q: "How many total triplets/codons exist in the genetic code?", a: "64" },
-                { points: 30, q: "If the mRNA codon is GCA, what amino acid is coded for? (Check your table)", a: "Alanine (Ala)" },
-                { points: 40, q: "A 'Stop' codon signals the end of which process?", a: "Translation" },
-                { points: 50, q: "What determines the order in which tRNA attaches to mRNA?", a: "The sequence of mRNA codons" }
-            ]},
-            { name: "RNA Roles", questions: [
-                { points: 10, q: "Which RNA combines with proteins to form ribosomes?", a: "rRNA" },
-                { points: 20, q: "Which RNA carries the 'message' from DNA to the ribosome?", a: "mRNA" },
-                { points: 30, q: "Which RNA has an anti-codon?", a: "tRNA" },
-                { points: 40, q: "Where is rRNA found?", a: "In the ribosomes" },
-                { points: 50, q: "Where is tRNA produced?", a: "In the nucleus" }
-            ]},
-            { name: "The Big Picture", questions: [
-                { points: 10, q: "Define Protein Synthesis.", a: "The process whereby proteins are manufactured in living cells" },
-                { points: 20, q: "What is the first step of protein synthesis?", a: "Transcription" },
-                { points: 30, q: "What is the second step of protein synthesis?", a: "Translation" },
-                { points: 40, q: "True or False: Translation happens in the nucleus.", a: "False" },
-                { points: 50, q: "The sequence of amino acids is determined by the sequence of ___.", a: "Nitrogenous bases (Codons)" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // Variation for P3 and P4 using similar content but rephrased
-        const p3Cats = JSON.parse(JSON.stringify(p1Cats)).map(c => { c.name += " II"; return c; });
-        const p4Cats = JSON.parse(JSON.stringify(p2Cats)).map(c => { c.name += " II"; return c; });
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
+
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -262,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -271,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -293,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Protein Synthesis Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

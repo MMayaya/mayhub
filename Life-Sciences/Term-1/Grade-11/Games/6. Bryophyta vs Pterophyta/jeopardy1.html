@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Bryophyta and Pteridophyta" data-certificate-game="Bryophyta and Pteridophyta Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 11 Life Sciences Jeopardy</h1>
-        <p class="game-subtitle">Topic: Biodiversity of Plants (Bryophyta & Pterophyta)</p>
+        <p class="game-subtitle">Explore mosses and ferns, their structures, life cycles and adaptations.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Life Sciences Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -163,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" style="font-weight:bold; color:#856404; margin-bottom:10px;">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -172,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "Land Adaptations", questions: [
-                { points: 10, q: "Waxy layer on leaves that reduces water loss.", a: "Cuticle" },
-                { points: 20, q: "Pores on leaves that enable gas exchange.", a: "Stomata" },
-                { points: 30, q: "Specialized tissue used for support and transport of water.", a: "Vascular tissue (Xylem/Phloem)" },
-                { points: 40, q: "True or False: All land plants have true roots, stems, and leaves.", a: "False (Bryophytes do not)" },
-                { points: 50, q: "Benefit of fruit production in Angiosperms.", a: "Dispersal of seeds and protection of embryo" }
-            ]},
-            { name: "Bryophyta (Mosses)", questions: [
-                { points: 10, q: "Do Bryophytes contain vascular tissue (xylem and phloem)?", a: "No" },
-                { points: 20, q: "Structure used by mosses for anchorage instead of true roots.", a: "Rhizoids" },
-                { points: 30, q: "The leaf-like structures of a moss plant.", a: "Phyllids" },
-                { points: 40, q: "The stem-like structure of a moss plant.", a: "Caulid" },
-                { points: 50, q: "Why must mosses live in moist habitats?", a: "Lack of vascular tissue for water transport and dependence on water for sperm to swim" }
-            ]},
-            { name: "Pterophyta (Ferns)", questions: [
-                { points: 10, q: "Term for a fern leaf.", a: "Frond" },
-                { points: 20, q: "The underground stem of a fern.", a: "Rhizome" },
-                { points: 30, q: "Type of roots found in ferns that arise from the rhizome.", a: "Adventitious roots" },
-                { points: 40, q: "Small structures on the underside of mature pinnae that contain sporangia.", a: "Sori" },
-                { points: 50, q: "The heart-shaped structure that a fern spore grows into.", a: "Prothallus" }
-            ]},
-            { name: "Reproduction", questions: [
-                { points: 10, q: "Method of reproduction used by both mosses and ferns.", a: "Spores" },
-                { points: 20, q: "In mosses, what does the zygote grow into?", a: "Sporophyte" },
-                { points: 30, q: "Which group is more dependent on water for reproduction?", a: "Bryophyta" },
-                { points: 40, q: "What is produced inside the sporangium of a fern?", a: "Spores" },
-                { points: 50, q: "Where do male and female reproductive organs develop in a fern's life cycle?", a: "Underside of the prothallus" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="bryophyta-pteridophyta-data.js"></script>
+<script>
+        const questionBank = window.MayGrade11LifeSciencesTerm1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const p2Cats = [
-            { name: "Plant Groups", questions: [
-                { points: 10, q: "Which group has 'naked' seeds?", a: "Gymnosperms" },
-                { points: 20, q: "Flowering plants that produce seeds inside fruit.", a: "Angiosperms" },
-                { points: 30, q: "Are mosses classified as vascular or non-vascular?", a: "Non-vascular" },
-                { points: 40, q: "Are ferns classified as vascular or non-vascular?", a: "Vascular" },
-                { points: 50, q: "Trait that allows Angiosperms to be highly successful on land.", a: "Vascular tissue, flowers, and fruit" }
-            ]},
-            { name: "Moss Structures", questions: [
-                { points: 10, q: "Does the caulid of a moss contain xylem?", a: "No" },
-                { points: 20, q: "Does a moss plant have a waxy cuticle?", a: "Yes (on the phyllids)" },
-                { points: 30, q: "Part of the moss sporophyte that contains spores.", a: "Capsule (Sporangium)" },
-                { points: 40, q: "The stalk that supports the moss capsule.", a: "Seta" },
-                { points: 50, q: "The leaf-like structures are only ___ cell layer thick.", a: "One" }
-            ]},
-            { name: "Fern Life Cycle", questions: [
-                { points: 10, q: "Is the mature fern plant a sporophyte or gametophyte?", a: "Sporophyte" },
-                { points: 20, q: "What is required for a fern sperm to reach an ovum?", a: "A film of water" },
-                { points: 30, q: "The process by which fern sporangia release spores.", a: "They snap open and fling them out" },
-                { points: 40, q: "Is the prothallus vascular or non-vascular?", a: "Non-vascular" },
-                { points: 50, q: "Role of the rhizome in a fern plant.", a: "Support, transport, and storage" }
-            ]},
-            { name: "Comparison", questions: [
-                { points: 10, q: "Which group has true roots: Mosses or Ferns?", a: "Ferns" },
-                { points: 20, q: "Which group is typically smaller in size?", a: "Bryophyta (Mosses)" },
-                { points: 30, q: "Which group uses seeds for dispersal?", a: "Neither (both use spores)" },
-                { points: 40, q: "Do both mosses and ferns have stomata?", a: "Yes" },
-                { points: 50, q: "Which group has a more reduced dependence on water for survival?", a: "Pterophyta (Ferns)" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const p3Cats = [
-            { name: "Evolution", questions: [
-                { points: 10, q: "Primitive plants that lack vascular tissue.", a: "Bryophytes" },
-                { points: 20, q: "First group of plants to develop vascular tissue.", a: "Pterophytes (Ferns)" },
-                { points: 30, q: "Adaptation that allows plants to stand upright.", a: "Vascular tissue (Xylem)" },
-                { points: 40, q: "Why is seed production an advantage over spores?", a: "Protection and nutrition for the embryo" },
-                { points: 50, q: "Land plants need a way to absorb water from the ___.", a: "Soil/Substrate" }
-            ]},
-            { name: "Moss Biology", questions: [
-                { points: 10, q: "Function of rhizoids.", a: "Anchorage (and minor absorption)" },
-                { points: 20, q: "Main site of photosynthesis in a moss.", a: "Phyllids" },
-                { points: 30, q: "Is the moss gametophyte dependent on the sporophyte?", a: "No (it is the dominant phase)" },
-                { points: 40, q: "Is the moss sporophyte dependent on the gametophyte?", a: "Yes (for nutrition)" },
-                { points: 50, q: "What happens when a moss spore germinates?", a: "It grows into a new gametophyte" }
-            ]},
-            { name: "Fern Anatomy", questions: [
-                { points: 10, q: "The 'leaflets' of a fern frond.", a: "Pinnae" },
-                { points: 20, q: "Appearance of a young fern leaf.", a: "Tightly coiled and hairy" },
-                { points: 30, q: "What makes a fern frond a 'compound' leaf?", a: "It is divided into many pinnae" },
-                { points: 40, q: "Does a fern rhizome contain xylem?", a: "Yes" },
-                { points: 50, q: "Protective role of the coiling in young leaves.", a: "Protects the growing point" }
-            ]},
-            { name: "Habitats", questions: [
-                { points: 10, q: "Typical habitat for mosses.", a: "Shady, moist areas" },
-                { points: 20, q: "Typical habitat for ferns.", a: "Damp, shady areas (often forest floors)" },
-                { points: 30, q: "Why can't mosses grow in very dry deserts?", a: "Lack of vascular tissue/cuticle protection/water for reproduction" },
-                { points: 40, q: "Can ferns grow larger than mosses? Why?", a: "Yes, because they have vascular tissue for support and transport" },
-                { points: 50, q: "A plant body not differentiated into roots, stems, or leaves.", a: "Thallus" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const p4Cats = [
-            { name: "Vascular Systems", questions: [
-                { points: 10, q: "Tissue that transports water.", a: "Xylem" },
-                { points: 20, q: "Tissue that transports manufactured food.", a: "Phloem" },
-                { points: 30, q: "Do Bryophytes have a 'true' stem? Why?", a: "No, because it lacks vascular tissue" },
-                { points: 40, q: "Do Pterophytes have a 'true' stem? Why?", a: "Yes, because it contains vascular tissue" },
-                { points: 50, q: "Role of lignin in vascular plants (inference).", a: "Strength and support (allowing height)" }
-            ]},
-            { name: "Gametophytes", questions: [
-                { points: 10, q: "Dominant phase in a moss life cycle.", a: "Gametophyte" },
-                { points: 20, q: "Reduced, heart-shaped phase in a fern life cycle.", a: "Gametophyte (Prothallus)" },
-                { points: 30, q: "Does a moss gametophyte produce spores or gametes?", a: "Gametes" },
-                { points: 40, q: "Is the fern prothallus autotrophic?", a: "Yes (it is green and photosynthetic)" },
-                { points: 50, q: "Where is the zygote formed in both groups?", a: "In the female reproductive organ" }
-            ]},
-            { name: "Spore Science", questions: [
-                { points: 10, q: "Are spores used for sexual or asexual reproduction in these plants?", a: "Asexual (they are part of the life cycle alternation)" },
-                { points: 20, q: "Agent of dispersal for moss and fern spores.", a: "Wind" },
-                { points: 30, q: "Requirement for a spore to germinate.", a: "Moist habitat" },
-                { points: 40, q: "Difference between a spore and a seed (inference).", a: "Spore is unicellular; seed is multicellular with an embryo" },
-                { points: 50, q: "Structure that produces spores in a fern.", a: "Sporangium" }
-            ]},
-            { name: "Final Review", questions: [
-                { points: 10, q: "Group name for mosses.", a: "Bryophyta" },
-                { points: 20, q: "Group name for ferns.", a: "Pterophyta" },
-                { points: 30, q: "Is the moss setae part of the sporophyte or gametophyte?", a: "Sporophyte" },
-                { points: 40, q: "Is the fern rhizome part of the sporophyte or gametophyte?", a: "Sporophyte" },
-                { points: 50, q: "One shared trait between mosses and ferns.", a: "Dependence on water for reproduction / Use of spores" }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -324,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -333,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -355,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Bryophyta and Pteridophyta Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

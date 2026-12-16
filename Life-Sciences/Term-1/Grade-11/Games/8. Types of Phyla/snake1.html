@@ -13,17 +13,17 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Smart Snake - Animal Biodiversity</title>
+    <title>May Learning Hub | Grade 11 Life Sciences Smart Snake - Animal Phyla</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; touch-action: manipulation; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Game Header */
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
@@ -37,7 +37,7 @@
 
         /* --- Game Area --- */
         #gameArea { display: none; flex-direction: column; align-items: center; width: 100%; padding: 0 10px; }
-        
+
         .score-board { display: flex; justify-content: space-between; width: 100%; max-width: 600px; background: #002b5e; color: #fff; padding: 0.8rem 1.5rem; border-radius: 8px 8px 0 0; font-size: 1.2rem; font-weight: bold; }
         .score-board span { color: #ffc107; }
 
@@ -50,7 +50,7 @@
         .controls-container { display: grid; grid-template-columns: repeat(3, 60px); grid-template-rows: repeat(2, 60px); gap: 10px; margin-top: 2rem; justify-content: center; }
         .control-btn { background: #3385ff; color: #fff; border: none; border-radius: 12px; font-size: 1.5rem; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; user-select: none; }
         .control-btn:active { background: #004080; transform: translateY(2px); box-shadow: 0 2px 3px rgba(0,0,0,0.2); }
-        
+
         #btnUp { grid-column: 2; grid-row: 1; }
         #btnLeft { grid-column: 1; grid-row: 2; }
         #btnDown { grid-column: 2; grid-row: 2; }
@@ -58,11 +58,11 @@
 
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,26,51,0.9); align-items: center; justify-content: center; z-index: 100; padding: 1rem; }
         .modal-content { background: #fff; padding: 2rem; border-radius: 12px; text-align: center; max-width: 500px; width: 100%; border-top: 6px solid #ffc107; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
-        
+
         .modal-points { color: #d32f2f; font-weight: bold; font-size: 1.2rem; margin-bottom: 0.5rem; }
         .golden-text { color: #d39e00; }
         .modal-question { font-size: 1.4rem; color: #002b5e; font-weight: bold; margin-bottom: 1.5rem; }
-        
+
         .mc-options { display: flex; flex-direction: column; gap: 0.8rem; }
         .option-btn { background: #f0f7ff; border: 2px solid #b3d4ff; padding: 1rem; font-size: 1.1rem; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-align: left; font-weight: bold; color: #004080; }
         .option-btn:hover:not(:disabled) { background: #3385ff; color: #fff; border-color: #002b5e; }
@@ -74,11 +74,12 @@
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endTitle { font-size: 2.5rem; margin-bottom: 1rem; }
         #endMessage { font-size: 1.2rem; color: #555; }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Animal Phyla" data-certificate-game="Animal Phyla Snake Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -89,33 +90,34 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Smart Snake: Animal Phyla</h1>
-        <p class="game-subtitle">Grade 11 Life Sciences - CAPS Edition. Slither through the animal kingdom!</p>
+        <h1 class="game-title">Grade 11 Life Sciences Smart Snake: Animal Phyla</h1>
+        <p class="game-subtitle">Explore animal body plans, symmetry, tissue layers and major phyla.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Life Sciences Term 1 revision</p>
     </header>
 
     <div class="category-selection" id="categorySelection">
         <div class="cat-buttons">
-            <button class="cat-btn" onclick="startGame('game1')">Body Plan Basics</button>
-            <button class="cat-btn" onclick="startGame('game2')">Lower Invertebrates</button>
-            <button class="cat-btn" onclick="startGame('game3')">Higher Invertebrates</button>
-            <button class="cat-btn" onclick="startGame('game4')">Phylum Chordata</button>
-        </div>
+                <button class="cat-btn" onclick="startGame('game1', this)">Body Plan Basics</button>
+                <button class="cat-btn" onclick="startGame('game2', this)">Lower Invertebrates</button>
+                <button class="cat-btn" onclick="startGame('game3', this)">Higher Invertebrates</button>
+                <button class="cat-btn" onclick="startGame('game4', this)">Phylum Chordata</button>
+            </div>
     </div>
 
     <main id="gameArea">
         <div class="score-board">
-            <div>Apples: <span id="appleCount">0</span> / 10</div>
+            <div>Questions: <span id="appleCount">0</span> / <span id="questionGoal">0</span></div>
             <div>Score: <span id="scoreText">0</span></div>
         </div>
-        
+
         <div class="canvas-container">
             <canvas id="gameCanvas" width="600" height="400"></canvas>
-            
+
             <div id="pauseOverlay">
                 Tap any direction below to resume slithering! 🐍
             </div>
         </div>
-        
+
         <div class="controls-container">
             <button class="control-btn" id="btnUp" onclick="handleInput('UP')">▲</button>
             <button class="control-btn" id="btnLeft" onclick="handleInput('LEFT')">◀</button>
@@ -134,8 +136,8 @@
     </div>
 
     <div id="endScreen">
-        <h2 id="endTitle" style="color: #28a745;">Zoologist Master!</h2>
-        <p id="endMessage">You successfully ate 10 apples.</p>
+        <h2 id="endTitle" style="color: #28a745;">Level Complete!</h2>
+        <p id="endMessage">You completed this learning challenge.</p>
         <p style="font-size: 1.5rem; margin: 1rem 0; font-weight: bold;">Final Score: <span id="finalScoreText" style="color:#004080;">0</span> Points</p>
         <button class="cat-btn" onclick="location.reload()" style="background:#3385ff; color:#fff;">Play Again</button>
     </div>
@@ -144,45 +146,13 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questionDB = {
-            'game1': [
-                { q: "What is cephalisation?", options: ["The presence of a body cavity", "Development of a distinct head", "Dividing into three layers", "Living in water"], a: 1 },
-                { q: "An animal with three tissue layers (endoderm, mesoderm, ectoderm) is called...", options: ["Diploblastic", "Triploblastic", "Monoblastic", "Acoelomate"], a: 1 },
-                { q: "Radial symmetry means an animal can be cut in half...", options: ["Only one way", "Through many planes through the center", "No way (asymmetrical)", "Only horizontally"], a: 1 },
-                { q: "A 'through gut' has how many openings?", options: ["None", "One (blind-ending)", "Two (mouth and anus)", "Dozens"], a: 2 },
-                { q: "What is a coelom?", options: ["A type of symmetry", "A fluid-filled body cavity", "The nervous system", "The outer skin layer"], a: 1 },
-                { q: "Bilateral symmetry is usually associated with which feature?", options: ["Cephalisation", "Sessile living", "Radial symmetry", "No tissue layers"], a: 0 },
-                { q: "True or False: Diploblastic animals only have two embryonic tissue layers.", options: ["True", "False"], a: 0 }
-            ],
-            'game2': [
-                { q: "Which phylum is characterized by being asymmetrical and sessile (non-moving)?", options: ["Cnidaria", "Porifera", "Annelida", "Chordata"], a: 1 },
-                { q: "Phylum Cnidaria (e.g., Jellyfish) displays which type of symmetry?", options: ["Bilateral", "Asymmetrical", "Radial", "Spherical"], a: 2 },
-                { q: "Flatworms belong to which phylum?", options: ["Annelida", "Platyhelminthes", "Arthropoda", "Cnidaria"], a: 1 },
-                { q: "Porifera (Sponges) have what type of gut?", options: ["Through gut", "Blind-ending gut", "No gut (intracellular digestion)", "Segmented gut"], a: 2 },
-                { q: "Cnidaria and Platyhelminthes both have which gut type?", options: ["Through gut", "Blind-ending gut", "No gut", "Stomach only"], a: 1 },
-                { q: "True or False: Platyhelminthes are the first triploblastic group studied.", options: ["True", "False"], a: 0 },
-                { q: "Which of these is 'Acoelomate' (has no body cavity)?", options: ["Earthworm", "Flatworm", "Insect", "Human"], a: 1 }
-            ],
-            'game3': [
-                { q: "Segmented worms like the earthworm belong to Phylum...", options: ["Platyhelminthes", "Arthropoda", "Annelida", "Chordata"], a: 2 },
-                { q: "Which phylum has an exoskeleton made of chitin and jointed appendages?", options: ["Annelida", "Arthropoda", "Porifera", "Cnidaria"], a: 1 },
-                { q: "A 'through gut' first appears in which group?", options: ["Cnidaria", "Annelida", "Porifera", "Flatworms"], a: 1 },
-                { q: "What is the primary advantage of a coelom?", options: ["Allows organs to grow and function independently", "Makes the animal heavier", "Helps with photosynthesis", "Eliminates the need for a heart"], a: 0 },
-                { q: "Arthropods show high levels of cephalisation. What does this mean?", options: ["They have no brain", "They have a well-developed head with sense organs", "They are radially symmetrical", "They have no gut"], a: 1 },
-                { q: "True or False: Annelids have a closed blood system.", options: ["True", "False"], a: 0 },
-                { q: "Which of these is a characteristic of Arthropoda?", options: ["Soft bodies only", "Segmented bodies", "Blind-ending gut", "Asymmetry"], a: 1 }
-            ],
-            'game4': [
-                { q: "Which structure defines Phylum Chordata at some stage of development?", options: ["Exoskeleton", "Notochord", "Radial symmetry", "Lack of tissue"], a: 1 },
-                { q: "Most chordates have an internal skeleton called an...", options: ["Exoskeleton", "Endoskeleton", "Hydroskeleton", "Chitin shell"], a: 1 },
-                { q: "Chordates display which type of symmetry?", options: ["Radial", "Bilateral", "Asymmetrical", "None"], a: 1 },
-                { q: "True or False: All chordates are triploblastic coelomates.", options: ["True", "False"], a: 0 },
-                { q: "Where is the nerve cord located in a chordate?", options: ["Ventral (bottom)", "Dorsal (top/back)", "Lateral (sides)", "Inside the gut"], a: 1 },
-                { q: "Phylum Chordata includes which group of animals?", options: ["Insects", "Vertebrates", "Sponges", "Jellyfish"], a: 1 },
-                { q: "A 'through gut' in chordates ends with which opening?", options: ["Mouth", "Anus", "Osculum", "Pore"], a: 1 }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="animal-phyla-data.js"></script>
+<script>
+        const questionDB = window.MayGrade11LifeSciencesTerm1Content.snake;
 
         const canvas = document.getElementById("gameCanvas");
         const ctx = canvas.getContext("2d");
@@ -200,13 +170,22 @@
         let gameLoop;
         let currentTopic = [];
         let isGoldenAppleActive = false;
-        let activeQuestionValue = 1; 
+        let activeQuestionValue = 1;
         let isPausedPendingInput = true;
+        let currentCategoryKey = null;
+        let correctAnswers = 0;
+        let totalQuestionsForGame = 10;
+        let certificateShown = false;
+        const snakeCategoryTitles = window.MayGrade11LifeSciencesTerm1Content.snakeTitles;
 
         function startGame(categoryKey) {
             document.getElementById('categorySelection').style.display = 'none';
             document.getElementById('gameArea').style.display = 'flex';
+            currentCategoryKey = categoryKey;
             currentTopic = [...questionDB[categoryKey]];
+            correctAnswers = 0;
+            totalQuestionsForGame = currentTopic.length;
+            certificateShown = false;
             snake = [{x: 15, y: 10}, {x: 15, y: 11}, {x: 15, y: 12}];
             dx = 0; dy = -1; score = 0; applesEaten = 0;
             updateScoreboard();
@@ -226,11 +205,7 @@
 
         function drawGame() {
             moveSnake();
-            if (applesEaten >= 10) {
-                clearInterval(gameLoop);
-                endGame(true);
-                return;
-            }
+            if (certificateShown) return;
             clearCanvas();
             drawFood();
             if (isGoldenAppleActive) drawBonusFood();
@@ -244,26 +219,26 @@
 
         function drawSnake() {
             snake.forEach((part, index) => {
-                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff"; 
+                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff";
                 ctx.fillRect(part.x * gridSize, part.y * gridSize, gridSize - 2, gridSize - 2);
             });
         }
 
         function drawFood() {
-            ctx.fillStyle = "#d32f2f"; 
+            ctx.fillStyle = "#d32f2f";
             ctx.beginPath();
             ctx.arc(foodX * gridSize + gridSize/2, foodY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
         }
 
         function drawBonusFood() {
-            ctx.fillStyle = "#ffc107"; 
+            ctx.fillStyle = "#ffc107";
             ctx.shadowBlur = 10;
             ctx.shadowColor = "#ffc107";
             ctx.beginPath();
             ctx.arc(bonusX * gridSize + gridSize/2, bonusY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
-            ctx.shadowBlur = 0; 
+            ctx.shadowBlur = 0;
         }
 
         function moveSnake() {
@@ -275,6 +250,7 @@
             for (let i = 0; i < snake.length; i++) {
                 if (head.x === snake[i].x && head.y === snake[i].y) {
                     clearInterval(gameLoop);
+                    MayHubSounds.stopSnakeMovement();
                     endGame(false);
                     return;
                 }
@@ -282,14 +258,18 @@
             snake.unshift(head);
             if (head.x === foodX && head.y === foodY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 1;
                 applesEaten++;
                 spawnFood();
                 triggerQuestion(1);
             } else if (isGoldenAppleActive && head.x === bonusX && head.y === bonusY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 3;
-                isGoldenAppleActive = false; 
+                isGoldenAppleActive = false;
                 triggerQuestion(3);
             } else {
                 snake.pop();
@@ -325,6 +305,7 @@
                 isPausedPendingInput = false;
                 document.getElementById('pauseOverlay').style.display = 'none';
                 gameLoop = setInterval(drawGame, 150);
+                MayHubSounds.startSnakeMovement();
             }
             if (dir === 'LEFT' && dx !== 1) { dx = -1; dy = 0; }
             if (dir === 'UP' && dy !== 1) { dx = 0; dy = -1; }
@@ -339,7 +320,7 @@
                 return;
             }
             const qIndex = Math.floor(Math.random() * currentTopic.length);
-            currentQuestionObj = currentTopic.splice(qIndex, 1)[0]; 
+            currentQuestionObj = currentTopic.splice(qIndex, 1)[0];
             document.getElementById('modalPoints').innerText = pointsValue === 3 ? "⭐ BONUS: 3 Points" : "🍎 Regular: 1 Point";
             document.getElementById('modalPoints').className = pointsValue === 3 ? "modal-points golden-text" : "modal-points";
             document.getElementById('modalQuestion').innerText = currentQuestionObj.q;
@@ -358,13 +339,16 @@
 
         function answerQuestion(clickedBtn, selectedIndex) {
             const allBtns = document.querySelectorAll('.option-btn');
-            allBtns.forEach(btn => btn.disabled = true); 
+            allBtns.forEach(btn => btn.disabled = true);
             if (selectedIndex === currentQuestionObj.a) {
+                MayHubSounds.playCorrect();
                 clickedBtn.classList.add('correct');
+                correctAnswers++;
                 score += activeQuestionValue;
                 updateScoreboard();
-                snake.push({ ...snake[snake.length - 1] }); 
+                snake.push({ ...snake[snake.length - 1] });
             } else {
+                MayHubSounds.playWrong();
                 clickedBtn.classList.add('incorrect');
                 allBtns[currentQuestionObj.a].classList.add('correct');
             }
@@ -375,7 +359,7 @@
             document.getElementById('questionModal').style.display = 'none';
             updateScoreboard();
             drawStaticBoard();
-            if (applesEaten < 10) {
+            if (currentTopic.length > 0) {
                 isPausedPendingInput = true;
                 document.getElementById('pauseOverlay').style.display = 'flex';
             } else {
@@ -384,24 +368,38 @@
         }
 
         function updateScoreboard() {
-            document.getElementById('appleCount').innerText = applesEaten;
+            document.getElementById('appleCount').innerText = totalQuestionsForGame - currentTopic.length;
+            document.getElementById('questionGoal').innerText = totalQuestionsForGame;
             document.getElementById('scoreText').innerText = score;
         }
 
         function endGame(didWin) {
+            MayHubSounds.stopSnakeMovement();
             document.getElementById('gameArea').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             document.getElementById('finalScoreText').innerText = score;
             const title = document.getElementById('endTitle');
             const msg = document.getElementById('endMessage');
             if (didWin) {
-                title.innerText = "Zoologist Master!";
+                title.innerText = "Level Complete!";
                 title.style.color = "#28a745";
-                msg.innerText = "Excellent! You've mastered the biodiversity of animal phyla!";
+                msg.innerText = "Excellent! You've mastered Animal Phyla!";
             } else {
                 title.innerText = "Game Over!";
                 title.style.color = "#dc3545";
-                msg.innerText = "The animal kingdom is diverse—try again to master the body plans!";
+                msg.innerText = "Learning takes practice. Try again and strengthen your understanding of this topic!";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'Animal Phyla Snake Challenge',
+                        category: snakeCategoryTitles[currentCategoryKey] || 'Content Game',
+                        correct: correctAnswers,
+                        total: totalQuestionsForGame,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
     </script>

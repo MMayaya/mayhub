@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Animal Phyla" data-certificate-game="Animal Phyla Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 11 Life Sciences Jeopardy</h1>
-        <p class="game-subtitle">Topic: Animal Diversity (Chapter 8)</p>
+        <p class="game-subtitle">Explore animal body plans, symmetry, tissue layers and major phyla.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Life Sciences Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -163,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title" style="font-weight:bold; color:#856404; margin-bottom:10px;">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -172,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "Phylum Porifera", questions: [
-                { points: 10, q: "Symmetry of a sponge.", a: "Asymmetrical" },
-                { points: 20, q: "Are sponges diploblastic or triploblastic?", a: "Diploblastic" },
-                { points: 30, q: "Since sponges stay in one place, they are described as ___.", a: "Sessile" },
-                { points: 40, q: "Type of digestion found in Porifera.", a: "Intracellular" },
-                { points: 50, q: "Common name for members of Phylum Porifera.", a: "Sponges" }
-            ]},
-            { name: "Symmetry Basics", questions: [
-                { points: 10, q: "Symmetry where the body can be divided into equal halves in any plane through the center.", a: "Radial symmetry" },
-                { points: 20, q: "Symmetry with a distinct left and right side.", a: "Bilateral symmetry" },
-                { points: 30, q: "Phylum that displays radial symmetry.", a: "Cnidaria (Jellyfish/Anemones)" },
-                { points: 40, q: "Term for having no specific body pattern.", a: "Asymmetrical" },
-                { points: 50, q: "Phylum that is asymmetrical.", a: "Porifera" }
-            ]},
-            { name: "Tissue Layers", questions: [
-                { points: 10, q: "Organism developing from two tissue layers.", a: "Diploblastic" },
-                { points: 20, q: "Organism developing from three tissue layers.", a: "Triploblastic" },
-                { points: 30, q: "The middle tissue layer in triploblastic animals.", a: "Mesoderm" },
-                { points: 40, q: "Name of the inner tissue layer.", a: "Endoderm" },
-                { points: 50, q: "Name of the outer tissue layer.", a: "Ectoderm" }
-            ]},
-            { name: "Digestive Systems", questions: [
-                { points: 10, q: "Gut with only one opening.", a: "Blind-ending gut" },
-                { points: 20, q: "Gut with two openings (mouth and anus).", a: "Through gut" },
-                { points: 30, q: "Phylum with a blind-ending gut (name one).", a: "Cnidaria or Platyhelminthes" },
-                { points: 40, q: "Phylum with a through gut (name one).", a: "Annelida, Arthropoda, or Chordata" },
-                { points: 50, q: "Is a through gut more or less efficient than a blind-ending gut?", a: "More efficient (allows continuous feeding)" }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="animal-phyla-data.js"></script>
+<script>
+        const questionBank = window.MayGrade11LifeSciencesTerm1Content.jeopardy;
 
-        // --- PLAYER 2 DATA ---
-        const p2Cats = [
-            { name: "Phylum Cnidaria", questions: [
-                { points: 10, q: "Symmetry of a jellyfish.", a: "Radial" },
-                { points: 20, q: "Number of tissue layers in Cnidaria.", a: "Two (Diploblastic)" },
-                { points: 30, q: "Does Cnidaria have cephalisation?", a: "No" },
-                { points: 40, q: "Type of gut in Cnidaria.", a: "Blind-ending gut" },
-                { points: 50, q: "Mode of living for most Cnidarians.", a: "Aquatic (Mobile or Sessile)" }
-            ]},
-            { name: "Body Cavities", questions: [
-                { points: 10, q: "A fluid-filled body cavity surrounded by mesoderm.", a: "Coelom" },
-                { points: 20, q: "Organism with no body cavity.", a: "Acoelomate" },
-                { points: 30, q: "Organism with a true body cavity.", a: "Coelomate" },
-                { points: 40, q: "Phylum that is acoelomate but triploblastic.", a: "Platyhelminthes (Flatworms)" },
-                { points: 50, q: "One advantage of a coelom.", a: "Space for complex organs / Hydrostatic skeleton" }
-            ]},
-            { name: "Phylum Annelida", questions: [
-                { points: 10, q: "Common name for members of Annelida.", a: "Earthworms / Segmented worms" },
-                { points: 20, q: "Symmetry of an annelid.", a: "Bilateral" },
-                { points: 30, q: "Are annelids coelomate or acoelomate?", a: "Coelomate" },
-                { points: 40, q: "Type of blood system in Annelida.", a: "Closed blood system (blood vessels throughout)" },
-                { points: 50, q: "Significant feature of Annelid body structure.", a: "Segmentation" }
-            ]},
-            { name: "The Head", questions: [
-                { points: 10, q: "Concentration of sense organs and nerve cells at the anterior end.", a: "Cephalisation" },
-                { points: 20, q: "Does a sponge show cephalisation?", a: "No" },
-                { points: 30, q: "Phylum where cephalisation first appears clearly.", a: "Platyhelminthes" },
-                { points: 40, q: "Cephalisation is usually associated with which type of symmetry?", a: "Bilateral" },
-                { points: 50, q: "Why is cephalisation an advantage for mobile animals?", a: "Sense organs encounter the environment first" }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA ---
-        const p3Cats = [
-            { name: "Phylum Arthropoda", questions: [
-                { points: 10, q: "Symmetry of an insect.", a: "Bilateral" },
-                { points: 20, q: "The hard outer covering of an arthropod.", a: "Exoskeleton" },
-                { points: 30, q: "Arthropods are ___ because they have three tissue layers.", a: "Triploblastic" },
-                { points: 40, q: "Do arthropods have a through gut?", a: "Yes" },
-                { points: 50, q: "Arthropods are the most ___ group, occupying almost all habitats.", a: "Diverse" }
-            ]},
-            { name: "Flatworms", questions: [
-                { points: 10, q: "Scientific name for the phylum of flatworms.", a: "Platyhelminthes" },
-                { points: 20, q: "Symmetry of a flatworm.", a: "Bilateral" },
-                { points: 30, q: "Do flatworms have a through gut or a blind-ending gut?", a: "Blind-ending gut" },
-                { points: 40, q: "Flatworms are triploblastic but lack a coelom. They are ___.", a: "Acoelomate" },
-                { points: 50, q: "Two modes of living for Platyhelminthes.", a: "Free-living and Parasitic" }
-            ]},
-            { name: "Phylum Chordata", questions: [
-                { points: 10, q: "Symmetry of a human (Chordate).", a: "Bilateral" },
-                { points: 20, q: "Key feature: A dorsal hollow ___ cord.", a: "Nerve" },
-                { points: 30, q: "Are chordates diploblastic or triploblastic?", a: "Triploblastic" },
-                { points: 40, q: "Do chordates have a coelom?", a: "Yes (Coelomate)" },
-                { points: 50, q: "Chordates have a ___ gut with two openings.", a: "Through" }
-            ]},
-            { name: "Blood Systems", questions: [
-                { points: 10, q: "Phylum with no blood system.", a: "Porifera, Cnidaria, or Platyhelminthes" },
-                { points: 20, q: "Phylum with blood vessels throughout the body length.", a: "Annelida" },
-                { points: 30, q: "System where blood is always contained in vessels.", a: "Closed blood system" },
-                { points: 40, q: "System where blood 'bathes' the organs directly (common in Arthropods).", a: "Open blood system" },
-                { points: 50, q: "Blood system function.", a: "Transporting nutrients and oxygen" }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA ---
-        const p4Cats = [
-            { name: "Phylum Review", questions: [
-                { points: 10, q: "Taxonomic rank below Kingdom and above Class.", a: "Phylum" },
-                { points: 20, q: "Organisms in a phylum share a similar body ___.", a: "Plan" },
-                { points: 30, q: "Phylum of sponges.", a: "Porifera" },
-                { points: 40, q: "Phylum of jellyfish and corals.", a: "Cnidaria" },
-                { points: 50, q: "Phylum of vertebrates and related animals.", a: "Chordata" }
-            ]},
-            { name: "Body Plan Mix", questions: [
-                { points: 10, q: "Term for an animal that doesn't move.", a: "Sessile" },
-                { points: 20, q: "Term for an animal that can move around.", a: "Mobile" },
-                { points: 30, q: "Does an Annelid have cephalisation?", a: "Yes" },
-                { points: 40, q: "Is Cnidaria triploblastic?", a: "No (Diploblastic)" },
-                { points: 50, q: "Number of openings in the gut of an Arthropod.", a: "Two" }
-            ]},
-            { name: "Advanced Traits", questions: [
-                { points: 10, q: "Most efficient type of gut.", a: "Through gut" },
-                { points: 20, q: "Acoelomate Phyla (name 3).", a: "Porifera, Cnidaria, Platyhelminthes" },
-                { points: 30, q: "Coelomate Phyla (name 3).", a: "Annelida, Arthropoda, Chordata" },
-                { points: 40, q: "Phylum with a dorsal notochord at some stage.", a: "Chordata" },
-                { points: 50, q: "Why do body plans matter?", a: "Determine how an animal interacts with the environment" }
-            ]},
-            { name: "Final Compare", questions: [
-                { points: 10, q: "Are Annelids radially symmetrical?", a: "No (Bilateral)" },
-                { points: 20, q: "Does Porifera have tissue layers?", a: "Yes (Diploblastic)" },
-                { points: 30, q: "Is a flatworm's gut blind-ending?", a: "Yes" },
-                { points: 40, q: "Do sponges have a coelom?", a: "No (Acoelomate)" },
-                { points: 50, q: "Which phylum contains insects?", a: "Arthropoda" }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -324,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -333,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -355,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Animal Phyla Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

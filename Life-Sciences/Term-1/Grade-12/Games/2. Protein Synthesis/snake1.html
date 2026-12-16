@@ -13,17 +13,17 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Smart Snake - Protein Synthesis</title>
+    <title>May Learning Hub | Grade 12 Life Sciences Smart Snake - Protein Synthesis</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; touch-action: manipulation; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Game Header */
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
@@ -37,7 +37,7 @@
 
         /* --- Game Area --- */
         #gameArea { display: none; flex-direction: column; align-items: center; width: 100%; padding: 0 10px; }
-        
+
         .score-board { display: flex; justify-content: space-between; width: 100%; max-width: 600px; background: #002b5e; color: #fff; padding: 0.8rem 1.5rem; border-radius: 8px 8px 0 0; font-size: 1.2rem; font-weight: bold; }
         .score-board span { color: #ffc107; }
 
@@ -50,7 +50,7 @@
         .controls-container { display: grid; grid-template-columns: repeat(3, 60px); grid-template-rows: repeat(2, 60px); gap: 10px; margin-top: 2rem; justify-content: center; }
         .control-btn { background: #3385ff; color: #fff; border: none; border-radius: 12px; font-size: 1.5rem; font-weight: bold; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; user-select: none; }
         .control-btn:active { background: #004080; transform: translateY(2px); box-shadow: 0 2px 3px rgba(0,0,0,0.2); }
-        
+
         #btnUp { grid-column: 2; grid-row: 1; }
         #btnLeft { grid-column: 1; grid-row: 2; }
         #btnDown { grid-column: 2; grid-row: 2; }
@@ -58,11 +58,11 @@
 
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,26,51,0.9); align-items: center; justify-content: center; z-index: 100; padding: 1rem; }
         .modal-content { background: #fff; padding: 2rem; border-radius: 12px; text-align: center; max-width: 500px; width: 100%; border-top: 6px solid #ffc107; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
-        
+
         .modal-points { color: #d32f2f; font-weight: bold; font-size: 1.2rem; margin-bottom: 0.5rem; }
         .golden-text { color: #d39e00; }
         .modal-question { font-size: 1.4rem; color: #002b5e; font-weight: bold; margin-bottom: 1.5rem; }
-        
+
         .mc-options { display: flex; flex-direction: column; gap: 0.8rem; }
         .option-btn { background: #f0f7ff; border: 2px solid #b3d4ff; padding: 1rem; font-size: 1.1rem; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-align: left; font-weight: bold; color: #004080; }
         .option-btn:hover:not(:disabled) { background: #3385ff; color: #fff; border-color: #002b5e; }
@@ -74,11 +74,12 @@
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endTitle { font-size: 2.5rem; margin-bottom: 1rem; }
         #endMessage { font-size: 1.2rem; color: #555; }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Protein Synthesis" data-certificate-game="Protein Synthesis Snake Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -89,33 +90,34 @@
     </nav>
 
     <header class="game-header">
-        <h1 class="game-title">Smart Snake: Protein Synthesis</h1>
-        <p class="game-subtitle">Grade 12 Life Sciences - CAPS Edition. Master the genetic code!</p>
+        <h1 class="game-title">Grade 12 Life Sciences Smart Snake: Protein Synthesis</h1>
+        <p class="game-subtitle">Explore transcription, translation and the role of RNA in making proteins.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Life Sciences Term 1 revision</p>
     </header>
 
     <div class="category-selection" id="categorySelection">
         <div class="cat-buttons">
-            <button class="cat-btn" onclick="startGame('game1')">RNA Structure & Types</button>
-            <button class="cat-btn" onclick="startGame('game2')">Transcription</button>
-            <button class="cat-btn" onclick="startGame('game3')">Translation</button>
-            <button class="cat-btn" onclick="startGame('game4')">The Genetic Code</button>
-        </div>
+                <button class="cat-btn" onclick="startGame('game1', this)">RNA Structure &amp; Types</button>
+                <button class="cat-btn" onclick="startGame('game2', this)">Transcription</button>
+                <button class="cat-btn" onclick="startGame('game3', this)">Translation</button>
+                <button class="cat-btn" onclick="startGame('game4', this)">The Genetic Code</button>
+            </div>
     </div>
 
     <main id="gameArea">
         <div class="score-board">
-            <div>Apples: <span id="appleCount">0</span> / 10</div>
+            <div>Questions: <span id="appleCount">0</span> / <span id="questionGoal">0</span></div>
             <div>Score: <span id="scoreText">0</span></div>
         </div>
-        
+
         <div class="canvas-container">
             <canvas id="gameCanvas" width="600" height="400"></canvas>
-            
+
             <div id="pauseOverlay">
                 Tap any direction below to resume slithering! 🐍
             </div>
         </div>
-        
+
         <div class="controls-container">
             <button class="control-btn" id="btnUp" onclick="handleInput('UP')">▲</button>
             <button class="control-btn" id="btnLeft" onclick="handleInput('LEFT')">◀</button>
@@ -134,8 +136,8 @@
     </div>
 
     <div id="endScreen">
-        <h2 id="endTitle" style="color: #28a745;">Molecular Master!</h2>
-        <p id="endMessage">You successfully ate 10 apples.</p>
+        <h2 id="endTitle" style="color: #28a745;">Level Complete!</h2>
+        <p id="endMessage">You completed this learning challenge.</p>
         <p style="font-size: 1.5rem; margin: 1rem 0; font-weight: bold;">Final Score: <span id="finalScoreText" style="color:#004080;">0</span> Points</p>
         <button class="cat-btn" onclick="location.reload()" style="background:#3385ff; color:#fff;">Play Again</button>
     </div>
@@ -144,45 +146,13 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questionDB = {
-            'game1': [
-                { q: "Which sugar is found in RNA?", options: ["Deoxyribose", "Ribose", "Glucose", "Maltose"], a: 1 },
-                { q: "Which nitrogenous base is found in RNA but NOT in DNA?", options: ["Thymine", "Adenine", "Uracil", "Guanine"], a: 2 },
-                { q: "Which type of RNA carries the genetic code from the nucleus to the ribosome?", options: ["tRNA", "mRNA", "rRNA", "DNA"], a: 1 },
-                { q: "What is the primary shape of an RNA molecule?", options: ["Double Helix", "Triple Strand", "Single Stranded", "Circular"], a: 2 },
-                { q: "Which RNA type combines with proteins to form ribosomes?", options: ["mRNA", "tRNA", "rRNA", "mtDNA"], a: 2 },
-                { q: "Where is tRNA primarily found in the cell?", options: ["Nucleus", "Mitochondria", "Cytosol/Cytoplasm", "Cell Wall"], a: 2 },
-                { q: "True or False: RNA is generally longer than DNA.", options: ["True", "False"], a: 1 }
-            ],
-            'game2': [
-                { q: "Where in the cell does transcription take place?", options: ["Ribosome", "Nucleus", "Cytoplasm", "Golgi Body"], a: 1 },
-                { q: "In transcription, what molecule acts as the template?", options: ["RNA", "DNA", "Protein", "Amino Acid"], a: 1 },
-                { q: "A sequence of three bases on mRNA is called a...", options: ["Triplet", "Codon", "Anticodon", "Gene"], a: 1 },
-                { q: "What happens to the DNA strands during transcription?", options: ["They break permanently", "They unzip to expose bases", "They replicate", "They leave the nucleus"], a: 1 },
-                { q: "If a DNA triplet is TAC, what will the mRNA codon be?", options: ["ATG", "AUG", "UAC", "GUA"], a: 1 },
-                { q: "Transcription ends when mRNA moves through the ____ into the cytoplasm.", options: ["Cell Membrane", "Nuclear Pore", "Mitochondrion", "Vacuole"], a: 1 },
-                { q: "Which enzyme is primarily involved in building the mRNA strand?", options: ["DNA Polymerase", "RNA Polymerase", "Protease", "Amylase"], a: 1 }
-            ],
-            'game3': [
-                { q: "Where in the cell does translation occur?", options: ["Nucleus", "At the ribosomes", "Inside the nucleus", "In the blood"], a: 1 },
-                { q: "What is the role of tRNA during translation?", options: ["Carry the code", "Bring specific amino acids to the ribosome", "Form the ribosome", "Unzip DNA"], a: 1 },
-                { q: "A sequence of three bases on a tRNA molecule is called a...", options: ["Codon", "Anticodon", "Triplet", "Peptide"], a: 1 },
-                { q: "What kind of bond joins amino acids together?", options: ["Hydrogen bond", "Peptide bond", "Ionic bond", "Metallic bond"], a: 1 },
-                { q: "The whole chain of amino acids formed is called a...", options: ["Nucleotide", "Polypeptide chain", "Sugar chain", "Fatty acid"], a: 1 },
-                { q: "Translation starts when a tRNA anticodon attaches to a matching ____ on mRNA.", options: ["Triplet", "Codon", "Gene", "Nucleotide"], a: 1 },
-                { q: "True or False: Multiple ribosomes can translate one mRNA strand at the same time.", options: ["True", "False"], a: 0 }
-            ],
-            'game4': [
-                { q: "How many nitrogenous bases make up a single codon?", options: ["1", "2", "3", "4"], a: 2 },
-                { q: "The total number of possible triplets (codons) in the genetic code is...", options: ["20", "46", "64", "100"], a: 2 },
-                { q: "How many different types of amino acids are used to build proteins in humans?", options: ["4", "20", "64", "Infinite"], a: 1 },
-                { q: "What determines the specific protein that is formed?", options: ["The size of the cell", "The sequence of nitrogenous bases", "The amount of water", "The temperature"], a: 1 },
-                { q: "The 'start codon' typically codes for which amino acid?", options: ["Valine", "Lysine", "Methionine", "Alanine"], a: 2 },
-                { q: "What happens when a ribosome reaches a 'Stop' codon?", options: ["It replicates DNA", "Translation ends and the protein is released", "It starts transcription", "The cell dies"], a: 1 },
-                { q: "True or False: Different codons can sometimes code for the same amino acid.", options: ["True", "False"], a: 0 }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="protein-synthesis-data.js"></script>
+<script>
+        const questionDB = window.MayGrade12LifeSciencesTerm1Content.snake;
 
         const canvas = document.getElementById("gameCanvas");
         const ctx = canvas.getContext("2d");
@@ -200,13 +170,22 @@
         let gameLoop;
         let currentTopic = [];
         let isGoldenAppleActive = false;
-        let activeQuestionValue = 1; 
+        let activeQuestionValue = 1;
         let isPausedPendingInput = true;
+        let currentCategoryKey = null;
+        let correctAnswers = 0;
+        let totalQuestionsForGame = 10;
+        let certificateShown = false;
+        const snakeCategoryTitles = window.MayGrade12LifeSciencesTerm1Content.snakeTitles;
 
         function startGame(categoryKey) {
             document.getElementById('categorySelection').style.display = 'none';
             document.getElementById('gameArea').style.display = 'flex';
+            currentCategoryKey = categoryKey;
             currentTopic = [...questionDB[categoryKey]];
+            correctAnswers = 0;
+            totalQuestionsForGame = currentTopic.length;
+            certificateShown = false;
             snake = [{x: 15, y: 10}, {x: 15, y: 11}, {x: 15, y: 12}];
             dx = 0; dy = -1; score = 0; applesEaten = 0;
             updateScoreboard();
@@ -226,11 +205,7 @@
 
         function drawGame() {
             moveSnake();
-            if (applesEaten >= 10) {
-                clearInterval(gameLoop);
-                endGame(true);
-                return;
-            }
+            if (certificateShown) return;
             clearCanvas();
             drawFood();
             if (isGoldenAppleActive) drawBonusFood();
@@ -244,26 +219,26 @@
 
         function drawSnake() {
             snake.forEach((part, index) => {
-                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff"; 
+                ctx.fillStyle = index === 0 ? "#002b5e" : "#3385ff";
                 ctx.fillRect(part.x * gridSize, part.y * gridSize, gridSize - 2, gridSize - 2);
             });
         }
 
         function drawFood() {
-            ctx.fillStyle = "#d32f2f"; 
+            ctx.fillStyle = "#d32f2f";
             ctx.beginPath();
             ctx.arc(foodX * gridSize + gridSize/2, foodY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
         }
 
         function drawBonusFood() {
-            ctx.fillStyle = "#ffc107"; 
+            ctx.fillStyle = "#ffc107";
             ctx.shadowBlur = 10;
             ctx.shadowColor = "#ffc107";
             ctx.beginPath();
             ctx.arc(bonusX * gridSize + gridSize/2, bonusY * gridSize + gridSize/2, gridSize/2 - 2, 0, 2 * Math.PI);
             ctx.fill();
-            ctx.shadowBlur = 0; 
+            ctx.shadowBlur = 0;
         }
 
         function moveSnake() {
@@ -275,6 +250,7 @@
             for (let i = 0; i < snake.length; i++) {
                 if (head.x === snake[i].x && head.y === snake[i].y) {
                     clearInterval(gameLoop);
+                    MayHubSounds.stopSnakeMovement();
                     endGame(false);
                     return;
                 }
@@ -282,14 +258,18 @@
             snake.unshift(head);
             if (head.x === foodX && head.y === foodY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 1;
                 applesEaten++;
                 spawnFood();
                 triggerQuestion(1);
             } else if (isGoldenAppleActive && head.x === bonusX && head.y === bonusY) {
                 clearInterval(gameLoop);
+                MayHubSounds.stopSnakeMovement();
+                MayHubSounds.playSnakeBite();
                 activeQuestionValue = 3;
-                isGoldenAppleActive = false; 
+                isGoldenAppleActive = false;
                 triggerQuestion(3);
             } else {
                 snake.pop();
@@ -325,6 +305,7 @@
                 isPausedPendingInput = false;
                 document.getElementById('pauseOverlay').style.display = 'none';
                 gameLoop = setInterval(drawGame, 150);
+                MayHubSounds.startSnakeMovement();
             }
             if (dir === 'LEFT' && dx !== 1) { dx = -1; dy = 0; }
             if (dir === 'UP' && dy !== 1) { dx = 0; dy = -1; }
@@ -339,7 +320,7 @@
                 return;
             }
             const qIndex = Math.floor(Math.random() * currentTopic.length);
-            currentQuestionObj = currentTopic.splice(qIndex, 1)[0]; 
+            currentQuestionObj = currentTopic.splice(qIndex, 1)[0];
             document.getElementById('modalPoints').innerText = pointsValue === 3 ? "⭐ BONUS: 3 Points" : "🍎 Regular: 1 Point";
             document.getElementById('modalPoints').className = pointsValue === 3 ? "modal-points golden-text" : "modal-points";
             document.getElementById('modalQuestion').innerText = currentQuestionObj.q;
@@ -358,13 +339,16 @@
 
         function answerQuestion(clickedBtn, selectedIndex) {
             const allBtns = document.querySelectorAll('.option-btn');
-            allBtns.forEach(btn => btn.disabled = true); 
+            allBtns.forEach(btn => btn.disabled = true);
             if (selectedIndex === currentQuestionObj.a) {
+                MayHubSounds.playCorrect();
                 clickedBtn.classList.add('correct');
+                correctAnswers++;
                 score += activeQuestionValue;
                 updateScoreboard();
-                snake.push({ ...snake[snake.length - 1] }); 
+                snake.push({ ...snake[snake.length - 1] });
             } else {
+                MayHubSounds.playWrong();
                 clickedBtn.classList.add('incorrect');
                 allBtns[currentQuestionObj.a].classList.add('correct');
             }
@@ -375,7 +359,7 @@
             document.getElementById('questionModal').style.display = 'none';
             updateScoreboard();
             drawStaticBoard();
-            if (applesEaten < 10) {
+            if (currentTopic.length > 0) {
                 isPausedPendingInput = true;
                 document.getElementById('pauseOverlay').style.display = 'flex';
             } else {
@@ -384,24 +368,38 @@
         }
 
         function updateScoreboard() {
-            document.getElementById('appleCount').innerText = applesEaten;
+            document.getElementById('appleCount').innerText = totalQuestionsForGame - currentTopic.length;
+            document.getElementById('questionGoal').innerText = totalQuestionsForGame;
             document.getElementById('scoreText').innerText = score;
         }
 
         function endGame(didWin) {
+            MayHubSounds.stopSnakeMovement();
             document.getElementById('gameArea').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             document.getElementById('finalScoreText').innerText = score;
             const title = document.getElementById('endTitle');
             const msg = document.getElementById('endMessage');
             if (didWin) {
-                title.innerText = "Molecular Master!";
+                title.innerText = "Level Complete!";
                 title.style.color = "#28a745";
-                msg.innerText = "Excellent! You've mastered the geography of protein synthesis!";
+                msg.innerText = "Excellent! You've mastered Protein Synthesis!";
             } else {
                 title.innerText = "Game Over!";
                 title.style.color = "#dc3545";
-                msg.innerText = "The genetic code is precise—try again to master the sequence!";
+                msg.innerText = "Learning takes practice. Try again and strengthen your understanding of this topic!";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'Protein Synthesis Snake Challenge',
+                        category: snakeCategoryTitles[currentCategoryKey] || 'Content Game',
+                        correct: correctAnswers,
+                        total: totalQuestionsForGame,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
     </script>

@@ -13,36 +13,36 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 11 Life Sciences: Protista & Fungi Quiz</title>
+    <title>May Learning Hub | Grade 11 Life Sciences: Protista and Fungi Quiz</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        
+
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 1.5rem; font-size: 1.1rem; }
 
         .game-wrapper { display: flex; max-width: 1100px; margin: 0 auto 3rem; gap: 2rem; padding: 0 20px; width: 100%; align-items: flex-start; }
-        
+
         .game-board { flex: 1; background: #fff; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.1); border-top: 6px solid #3385ff; padding: 2rem; display: flex; flex-direction: column; }
-        
+
         .lifelines { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
         .lifeline-btn { background: #002b5e; color: #fff; border: 2px solid #b3d4ff; padding: 0.8rem 1.5rem; border-radius: 30px; font-weight: bold; cursor: pointer; transition: all 0.3s; font-size: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
         .lifeline-btn:hover:not(:disabled) { background: #3385ff; transform: translateY(-2px); }
         .lifeline-btn:disabled { background: #ccc; border-color: #aaa; color: #666; cursor: not-allowed; transform: none; box-shadow: none; text-decoration: line-through; }
 
         .question-box { background: #004080; color: #fff; padding: 2rem; border-radius: 8px; font-size: 1.2rem; font-weight: bold; text-align: center; margin-bottom: 2rem; box-shadow: inset 0 0 10px rgba(0,0,0,0.3); min-height: 120px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-        
+
         .answers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
         .answer-btn { background: #f0f7ff; border: 2px solid #3385ff; color: #002b5e; padding: 1.2rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.2s; text-align: left; position: relative; overflow: hidden; }
         .answer-btn::before { content: attr(data-letter) ": "; color: #3385ff; margin-right: 0.5rem; }
         .answer-btn:hover:not(:disabled) { background: #e6f0fa; border-color: #004080; transform: scale(1.02); }
-        
+
         .answer-btn.selected { background: #ffc107; border-color: #d39e00; color: #000; }
         .answer-btn.correct { background: #28a745 !important; border-color: #1e7e34 !important; color: #fff !important; }
         .answer-btn.incorrect { background: #dc3545 !important; border-color: #bd2130 !important; color: #fff !important; }
@@ -52,7 +52,7 @@
         .ladder-step { display: flex; justify-content: space-between; padding: 0.2rem 0.6rem; color: #66a3ff; font-weight: bold; border-radius: 4px; transition: all 0.3s; font-size: 0.85rem; }
         .ladder-step.active { background: #ffc107; color: #000; transform: scale(1.05); }
         .ladder-step.passed { color: #28a745; }
-        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); } 
+        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); }
 
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endMessage { font-size: 1.8rem; color: #004080; margin-bottom: 1rem; }
@@ -60,14 +60,15 @@
 
         @media (max-width: 850px) {
             .game-wrapper { flex-direction: column; }
-            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; } 
+            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; }
             .answers-grid { grid-template-columns: 1fr; }
         }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Protista and Fungi" data-certificate-game="Protista and Fungi Millionaire Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -79,7 +80,8 @@
 
     <header class="game-header">
         <h1 class="game-title">R1,000,000 Life Sciences Challenge</h1>
-        <p class="game-subtitle">Protista and Fungi (Grade 11 CAPS)</p>
+        <p class="game-subtitle">Explore protists, fungal structures, nutrition, reproduction and their roles in ecosystems.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Life Sciences Term 1 revision</p>
     </header>
 
     <main class="game-wrapper">
@@ -115,54 +117,23 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questions = [
-            { q: "Which kingdom includes diverse organisms like slime moulds, protozoans, and algae?", options: ["Monera", "Protista", "Fungi", "Animalia"], a: 1, hint: "It is a 'catch-all' kingdom for eukaryotes that aren't plants, animals, or fungi." },
-            { q: "Protozoa are best described as...", options: ["Multicellular autotrophs", "Unicellular heterotrophs", "Non-living particles", "Eukaryotic decomposers"], a: 1, hint: "They are animal-like protists, such as Amoeba." },
-            { q: "What are Algae in the kingdom Protista?", options: ["Animal-like protists", "Fungus-like protists", "Plant-like autotrophic protists", "Prokaryotic bacteria"], a: 2, hint: "They contain chlorophyll and perform photosynthesis." },
-            { q: "Which sub-group of Protista consists of heterotrophic decomposers?", options: ["Algae", "Protozoa", "Slime moulds", "Bacteria"], a: 2, hint: "They behave like fungi but belong to Kingdom Protista." },
-            { q: "The 'Amoeba' moves using finger-like projections called...", options: ["Flagella", "Cilia", "Pseudopodia", "Hyphae"], a: 2, hint: "The word means 'false feet'." },
-            { q: "Which structure in the Amoeba controls water balance (osmoregulation)?", options: ["Nucleus", "Food vacuole", "Contractile vacuole", "Plasma membrane"], a: 2, hint: "It 'contracts' to pump out excess water." },
-            { q: "Where is food digested in an Amoeba?", options: ["In the nucleus", "In the food vacuole", "Outside the cell", "In the contractile vacuole"], a: 1, hint: "It forms when the Amoeba engulfs its prey." },
-            { q: "The inner, more liquid part of the Amoeba's cytoplasm is the...", options: ["Ectoplasm", "Endoplasm", "Nucleoplasm", "Sap"], a: 1, hint: "Think of 'endo' meaning 'inside'." },
-            { q: "Which of the following describes the shape of an Amoeba?", options: ["Regular and square", "Asymmetrical and variable", "Fixed and circular", "Bilateral"], a: 1, hint: "It changes shape as it moves and feeds." },
-            { q: "Fungi are classified as eukaryotic because they...", options: ["Lack a nucleus", "Have a true nucleus and membrane-bound organelles", "Are only unicellular", "Perform photosynthesis"], a: 1, hint: "This is a characteristic of all kingdoms except Monera." },
-            { q: "The thread-like filaments that make up the body of a fungus are called...", options: ["Stolons", "Rhizoids", "Hyphae", "Mycelium"], a: 2, hint: "Individual strands of the fungal body." },
-            { q: "What is the collective term for the entire network of hyphae?", options: ["Capsid", "Mycelium", "Thallus", "Sporangiophore"], a: 1, hint: "It forms the 'body' of the fungus." },
-            { q: "Rhizopus (Bread Mould) is a 'thallus' structure. This means it lacks...", options: ["DNA", "A cell wall", "True roots, stems, and leaves", "Nuclei"], a: 2, hint: "It doesn't have the complex organs found in higher plants." },
-            { q: "Which structure in Bread Mould anchors the fungus to the substrate?", options: ["Stolon", "Rhizoid", "Sporangium", "Columella"], a: 1, hint: "They are 'root-like' structures." },
-            { q: "What is the function of the 'Sporangium' in Rhizopus?", options: ["Absorbing nutrients", "Horizontal growth", "Producing and storing spores", "Digestion"], a: 2, hint: "It is the site of asexual reproduction." },
-            { q: "Fungi are 'heterotrophic'. Most are 'saprophytes', meaning they...", options: ["Eat living animals", "Feed on dead organic matter", "Make their own food", "Live inside host cells"], a: 1, hint: "They play a vital role in recycling nutrients." },
-            { q: "The horizontal hyphae that grow across the surface of the bread are called...", options: ["Rhizoids", "Stolons", "Sporangiophores", "Mycelia"], a: 1, hint: "Think of them as 'runners' on the surface." },
-            { q: "Which part of the fungus secretes digestive enzymes into the substrate?", options: ["Sporangium", "Stolon", "Rhizoids", "Spores"], a: 2, hint: "Extracellular digestion happens through these structures." },
-            { q: "What is the cross wall that separates the sporangium from the sporangiophore?", options: ["Cell wall", "Columella", "Mycelium", "Thallus"], a: 1, hint: "It is located at the top of the stalk." },
-            { q: "How are fungal spores usually dispersed?", options: ["By water only", "By animals", "By wind", "They don't move"], a: 2, hint: "The sporangiophore holds the sporangium up to catch air currents." },
-            { q: "Which fungus is unicellular?", options: ["Bread mould", "Yeast", "Mushrooms", "Penicillium"], a: 1, hint: "Used in baking and brewing." },
-            { q: "Fungi cell walls are primarily made of...", options: ["Cellulose", "Chitin", "Protein", "Starch"], a: 1, hint: "This is the same tough material found in insect shells." },
-            { q: "Which protist is plant-like and performs photosynthesis?", options: ["Amoeba", "Slime mould", "Green algae", "Protozoa"], a: 2, hint: "These are the autotrophs of the kingdom." },
-            { q: "Rhizopus reproduces asexually by forming...", options: ["Seeds", "Spores", "Gametes", "Flowers"], a: 1, hint: "These are released when the sporangium ripens." },
-            { q: "What term describes fungi that live on or in another living organism and cause harm?", options: ["Saprophytes", "Mutualists", "Parasites", "Autotrophs"], a: 2, hint: "Example: Potato blight or Athletes foot." },
-            { q: "Which structure in Amoeba allows for gaseous exchange and diffusion?", options: ["Contractile vacuole", "Plasma membrane", "Nucleus", "Ectoplasm"], a: 1, hint: "The outer boundary of the cell." },
-            { q: "A 'multinucleate' hypha means it contains...", options: ["No nuclei", "One nucleus", "Many nuclei", "Only RNA"], a: 2, hint: "Common in many fungal species where walls don't separate cells." },
-            { q: "Protists are generally found in which environment?", options: ["Dry deserts", "Aquatic or moist environments", "The upper atmosphere", "In outer space"], a: 1, hint: "Ponds, streams, and damp soil are their homes." },
-            { q: "The entire body of a fungus (the mycelium) is adapted for...", options: ["Photosynthesis", "Maximum absorption of nutrients", "Swift movement", "Attracting insects"], a: 1, hint: "The high surface-area-to-volume ratio of hyphae helps with feeding." },
-            { q: "Which of the following is NOT a fungus?", options: ["Rusts", "Penicillium", "Slime moulds", "Bread mould"], a: 2, hint: "This organism belongs to Kingdom Protista." }
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="protista-fungi-data.js"></script>
+<script>
+        const questions = window.MayGrade11LifeSciencesTerm1Content.millionaire;
 
-        const prizes = [
-            "R100", "R200", "R300", "R500", "R1,000",
-            "R2,000", "R3,000", "R4,000", "R5,000", "R10,000",
-            "R15,000", "R20,000", "R25,000", "R30,000", "R40,000",
-            "R50,000", "R60,000", "R70,000", "R80,000", "R100,000",
-            "R150,000", "R200,000", "R250,000", "R300,000", "R400,000",
-            "R500,000", "R600,000", "R750,000", "R850,000", "R1,000,000"
-        ];
+        const prizes = ["R100","R200","R300","R400","R500","R750","R1,000","R1,500","R2,000","R3,000","R4,000","R5,000","R7,500","R10,000","R15,000","R20,000","R30,000","R40,000","R50,000","R75,000","R100,000","R125,000","R150,000","R200,000","R250,000","R350,000","R500,000","R650,000","R800,000","R1,000,000"];
 
         let currentLevel = 0;
         let isWaiting = false;
+        let fiftyFiftyUsed = false;
+        let certificateShown = false;
 
         const ladderContainer = document.getElementById('prizeLadder');
-        for (let i = 0; i < 30; i++) {
+        for (let i = 0; i < questions.length; i++) {
             let step = document.createElement('div');
             step.className = 'ladder-step';
             step.id = `ladder-${i}`;
@@ -180,17 +151,19 @@
             document.getElementById(`ladder-${currentLevel}`).classList.add('active');
 
             const qData = questions[currentLevel];
-            document.getElementById('questionText').innerText = `Q${currentLevel + 1}: ${qData.q}`;
+            document.getElementById('questionText').innerText = qData.q;
 
             let options = [...qData.options];
             let correctText = options[qData.a];
             options.sort(() => Math.random() - 0.5);
             let correctIdx = options.indexOf(correctText);
+            document.getElementById('btn5050').disabled = fiftyFiftyUsed || options.length < 4;
 
             for (let i = 0; i < 4; i++) {
                 let btn = document.getElementById(`btn${i}`);
-                btn.innerText = options[i];
-                btn.className = 'answer-btn'; 
+                btn.innerText = options[i] || '';
+                btn.style.display = i < options.length ? '' : 'none';
+                btn.className = 'answer-btn';
                 btn.disabled = false;
                 btn.classList.remove('hidden', 'selected', 'correct', 'incorrect');
                 btn.setAttribute('data-correct', i === correctIdx);
@@ -203,7 +176,9 @@
 
             const selectedBtn = document.getElementById(`btn${selectedIndex}`);
             const isCorrect = selectedBtn.getAttribute('data-correct') === 'true';
-            
+            if (isCorrect) MayHubSounds.playCorrect();
+            else MayHubSounds.playWrong();
+
             for (let i = 0; i < 4; i++) {
                 document.getElementById(`btn${i}`).disabled = true;
             }
@@ -217,9 +192,9 @@
                     selectedBtn.classList.add('correct');
                     setTimeout(() => {
                         currentLevel++;
-                        if (currentLevel >= 30) endGame(true);
+                        if (currentLevel >= questions.length) endGame(true);
                         else loadQuestion();
-                    }, 1000); 
+                    }, 1000);
                 } else {
                     selectedBtn.classList.add('incorrect');
                     for (let i = 0; i < 4; i++) {
@@ -233,7 +208,8 @@
         }
 
         function use5050() {
-            if (isWaiting) return;
+            if (isWaiting || questions[currentLevel].options.length < 4) return;
+            fiftyFiftyUsed = true;
             document.getElementById('btn5050').disabled = true;
             let hiddenCount = 0;
             for(let i=0; i<4; i++){
@@ -248,18 +224,30 @@
         function useHint() {
             if (isWaiting) return;
             document.getElementById('btnHint').disabled = true;
-            alert("Life Sciences Teacher Hint: " + questions[currentLevel].hint);
+            alert("Hint: " + questions[currentLevel].hint);
         }
 
         function endGame(won) {
             document.getElementById('gameBoard').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             if (won) {
-                document.getElementById('endMessage').innerText = "Science Legend!";
+                document.getElementById('endMessage').innerText = "Challenge Complete!";
                 document.getElementById('endPrize').innerText = "R1,000,000";
             } else {
                 document.getElementById('endMessage').innerText = "Final Winnings:";
                 document.getElementById('endPrize').innerText = currentLevel > 0 ? prizes[currentLevel - 1] : "R0";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'Protista and Fungi Millionaire Challenge',
+                        category: 'Millionaire Quiz',
+                        correct: currentLevel,
+                        total: questions.length,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
         loadQuestion();

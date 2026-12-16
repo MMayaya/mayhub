@@ -17,50 +17,56 @@
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Header */
         .game-header { text-align: center; padding: 3rem 1rem 1rem; max-width: 900px; margin: 0 auto; }
         .game-title { color: #004080; font-size: 2.5rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 2rem; font-size: 1.1rem; }
-        
+
         /* Categories */
         .category-selection { margin-bottom: 2.5rem; }
         .cat-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
         .cat-btn { background-color: #f0f4f8; border: 2px solid #004080; color: #004080; padding: 0.8rem 1.5rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s ease; }
         .cat-btn:hover, .cat-btn.active { background-color: #004080; color: #fff; transform: translateY(-3px); box-shadow: 0 4px 10px rgba(0,64,128,0.2); }
 
-        .controls { display: none; justify-content: center; align-items: center; gap: 2rem; margin-bottom: 2rem; }
-        .move-counter { font-size: 1.2rem; font-weight: bold; color: #004080; background: #fff; padding: 0.6rem 1.8rem; border-radius: 50px; border: 2px solid #3385ff; }
+        .controls { display: none; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+        .stat-pill { min-width: 126px; font-size: 1rem; font-weight: bold; color: #004080; background: #fff; padding: 0.55rem 1rem; border-radius: 50px; border: 2px solid #3385ff; }
         .restart-btn { background-color: #3385ff; color: #fff; border: none; padding: 0.7rem 1.8rem; font-size: 1rem; font-weight: bold; border-radius: 50px; cursor: pointer; border-bottom: 3px solid #004080; }
+        .mastery-status { display: none; max-width: 760px; margin: 0 auto 1.4rem; padding: 0.75rem 1rem; border-radius: 12px; background: #fff; border: 1px solid #b8d4f2; color: #173b63; font-weight: 650; }
 
         /* Memory Grid */
         .memory-game { display: none; width: 100%; max-width: 1200px; margin: 0 auto 4rem; grid-template-columns: repeat(5, 1fr); gap: 15px; padding: 0 20px; perspective: 1000px; }
-        
+
         @media (max-width: 950px) { .memory-game { grid-template-columns: repeat(4, 1fr); } }
-        @media (max-width: 650px) { .memory-game { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 650px) {
+            .memory-game { grid-template-columns: repeat(2, 1fr); }
+            .controls { gap: 0.5rem; }
+            .stat-pill { min-width: 102px; padding: 0.45rem 0.7rem; font-size: 0.9rem; }
+            .restart-btn { padding: 0.58rem 1rem; font-size: 0.9rem; }
+        }
 
         .memory-card { position: relative; width: 100%; aspect-ratio: 1 / 1.2; transform-style: preserve-3d; transition: transform 0.5s; cursor: pointer; }
         .memory-card.flip { transform: rotateY(180deg); }
-        
-        .front-face, .back-face { 
-            position: absolute; 
-            width: 100%; 
-            height: 100%; 
-            backface-visibility: hidden; 
-            border-radius: 12px; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            padding: 15px; 
-            text-align: center; 
-            font-size: 0.95rem; 
-            line-height: 1.4; 
+
+        .front-face, .back-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.4;
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
 
@@ -70,24 +76,26 @@
 
         footer { text-align: center; padding: 1.5rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Protein Synthesis" data-certificate-game="Protein Synthesis Memory Game" data-certificate-layout="compact-subject" data-certificate-preview-preset="memory-mastery" data-certificate-metric-style="split-duration">
 
     <nav>
-        <a href="#" class="logo">May Learning Hub</a>
+        <a href="../../../../../index.html" class="logo">May Learning Hub</a>
         <div class="nav-links">
-            <a href="#">Home</a>
-            <a href="#">About</a>
+            <a href="../../../../../index.html">Home</a>
+            <a href="../../../../../about.html">About</a>
         </div>
     </nav>
 
     <header class="game-header">
         <h1 class="game-title">Grade 12 Life Sciences: Protein Synthesis</h1>
-        <p class="game-subtitle">Match the processes, molecules, and codes that build life!</p>
-        
+        <p class="game-subtitle">Explore transcription, translation and the role of RNA in making proteins.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Life Sciences Term 1 revision</p>
+
         <div class="category-selection">
             <div class="cat-buttons">
-                <button class="cat-btn" onclick="selectCategory('topic1', this)">RNA Structure & Types</button>
+                <button class="cat-btn" onclick="selectCategory('topic1', this)">RNA Structure &amp; Types</button>
                 <button class="cat-btn" onclick="selectCategory('topic2', this)">Transcription</button>
                 <button class="cat-btn" onclick="selectCategory('topic3', this)">Translation</button>
                 <button class="cat-btn" onclick="selectCategory('topic4', this)">The Genetic Code</button>
@@ -95,9 +103,12 @@
         </div>
 
         <div class="controls" id="gameControls">
-            <div class="move-counter">Moves: <span id="moves">0</span></div>
+            <div class="stat-pill">Time: <span id="elapsedTime">00:00</span></div>
+            <div class="stat-pill">Moves: <span id="moves">0</span></div>
+            <div class="stat-pill">Best: <span id="bestTime">--</span></div>
             <button class="restart-btn" onclick="initGame()">Restart Level</button>
         </div>
+        <div class="mastery-status" id="masteryStatus" role="status" aria-live="polite"></div>
     </header>
 
     <main class="memory-game" id="gameBoard"></main>
@@ -106,68 +117,192 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const gameData = {
-            'topic1': [
-                { id: 1, text: "The sugar found in RNA nucleotides." }, { id: 1, text: "Ribose" },
-                { id: 2, text: "The nitrogenous base found in RNA but not in DNA." }, { id: 2, text: "Uracil" },
-                { id: 3, text: "RNA that carries the genetic code from the nucleus to the ribosome." }, { id: 3, text: "mRNA" },
-                { id: 4, text: "RNA that carries specific amino acids to the ribosome." }, { id: 4, text: "tRNA" },
-                { id: 5, text: "RNA that combines with proteins to form ribosomes." }, { id: 5, text: "rRNA" },
-                { id: 6, text: "Unlike DNA, the RNA molecule is generally..." }, { id: 6, text: "Single-stranded" },
-                { id: 7, text: "The length of an RNA molecule compared to DNA." }, { id: 7, text: "Shorter" },
-                { id: 8, text: "The 'shape' of an RNA molecule (it does not have this)." }, { id: 8, text: "Double Helix" },
-                { id: 9, text: "Uracil in RNA always pairs with this base from DNA during transcription." }, { id: 9, text: "Adenine" },
-                { id: 10, text: "Cytosine in RNA always pairs with this base." }, { id: 10, text: "Guanine" }
-            ],
-            'topic2': [
-                { id: 1, text: "The process of making mRNA from a DNA template." }, { id: 1, text: "Transcription" },
-                { id: 2, text: "Location in the eukaryotic cell where transcription occurs." }, { id: 2, text: "Nucleus" },
-                { id: 3, text: "The DNA strand that provides the code for mRNA." }, { id: 3, text: "Template Strand" },
-                { id: 4, text: "Enzyme that controls the synthesis of mRNA (not named in text, but process is)." }, { id: 4, text: "RNA Polymerase" },
-                { id: 5, text: "mRNA leaves the nucleus through these structures." }, { id: 5, text: "Nuclear Pores" },
-                { id: 6, text: "Transcription begins when a portion of the DNA molecule..." }, { id: 6, text: "Unzips" },
-                { id: 7, text: "Individual units used to build the mRNA strand." }, { id: 7, text: "RNA Nucleotides" },
-                { id: 8, text: "Transcription ensures the genetic message reaches the..." }, { id: 8, text: "Cytoplasm/Ribosome" },
-                { id: 9, text: "The mRNA molecule is __________ to the DNA template." }, { id: 9, text: "Complementary" },
-                { id: 10, text: "Once mRNA is formed, the DNA strands __________." }, { id: 10, text: "Re-zip/Close" }
-            ],
-            'topic3': [
-                { id: 1, text: "The process of building a protein from an mRNA code." }, { id: 1, text: "Translation" },
-                { id: 2, text: "Organelle where translation takes place." }, { id: 2, text: "Ribosome" },
-                { id: 3, text: "The building blocks of proteins." }, { id: 3, text: "Amino Acids" },
-                { id: 4, text: "Bonds that join amino acids together." }, { id: 4, text: "Peptide Bonds" },
-                { id: 5, text: "A chain of many amino acids." }, { id: 5, text: "Polypeptide" },
-                { id: 6, text: "Three-base sequence on a tRNA molecule." }, { id: 6, text: "Anticodon" },
-                { id: 7, text: "Translation starts when mRNA attaches to a..." }, { id: 7, text: "Ribosome" },
-                { id: 8, text: "Translation ends when the ribosome reaches a..." }, { id: 8, text: "Stop Codon" },
-                { id: 9, text: "The tRNA anticodon is complementary to the mRNA..." }, { id: 9, text: "Codon" },
-                { id: 10, text: "tRNA drops off this molecule before leaving the ribosome." }, { id: 10, text: "Amino Acid" }
-            ],
-            'topic4': [
-                { id: 1, text: "A sequence of three nitrogenous bases on mRNA." }, { id: 1, text: "Codon" },
-                { id: 2, text: "Total number of possible codons in the genetic code." }, { id: 2, text: "64" },
-                { id: 3, text: "Number of different amino acids used to build proteins." }, { id: 3, text: "20" },
-                { id: 4, text: "The sequence of nitrogenous bases determines the type of..." }, { id: 4, text: "Protein" },
-                { id: 5, text: "The mRNA codon 'AUG' also serves as the __________ codon." }, { id: 5, text: "Start" },
-                { id: 6, text: "Codons that do not code for any amino acid." }, { id: 6, text: "Stop Codons" },
-                { id: 7, text: "The 'language' of the nitrogenous bases is called the..." }, { id: 7, text: "Genetic Code" },
-                { id: 8, text: "Each codon codes for only one specific..." }, { id: 8, text: "Amino Acid" },
-                { id: 9, text: "If the DNA triplet is GAC, the mRNA codon is..." }, { id: 9, text: "CUG" },
-                { id: 10, text: "The order of codons determines the order of __________ in the protein." }, { id: 10, text: "Amino Acids" }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="protein-synthesis-data.js"></script>
+<script>
+        const gameData = window.MayGrade12LifeSciencesTerm1Content.memory;
 
         const gameBoard = document.getElementById('gameBoard');
         const movesDisplay = document.getElementById('moves');
+        const elapsedTimeDisplay = document.getElementById('elapsedTime');
+        const bestTimeDisplay = document.getElementById('bestTime');
+        const masteryStatus = document.getElementById('masteryStatus');
         const gameControls = document.getElementById('gameControls');
-        
+
         let currentCategory = null;
         let hasFlippedCard = false;
         let lockBoard = false;
         let firstCard, secondCard;
         let moves = 0;
         let matchedPairs = 0;
+        let timerStarted = false;
+        let gameCompleted = false;
+        let activeStartedAt = null;
+        let accumulatedTime = 0;
+        let timerInterval = null;
+
+        const masteryAwards = [
+            {
+                maxTime: 90000,
+                maxMoves: 18,
+                className: 'tier-platinum',
+                label: 'Platinum Rapid Recall Award',
+                shortLabel: 'Platinum – Rapid Recall',
+                message: 'RAPID RECALL — Exceptional focus, memory and matching efficiency.'
+            },
+            {
+                maxTime: 150000,
+                maxMoves: 24,
+                className: 'tier-gold',
+                label: 'Gold Excellent Recall Award',
+                shortLabel: 'Gold – Excellent Recall',
+                message: 'EXCELLENT RECALL — Impressive concentration and memory performance.'
+            },
+            {
+                maxTime: 240000,
+                maxMoves: 34,
+                className: 'tier-silver',
+                label: 'Silver Strong Recall Award',
+                shortLabel: 'Silver – Strong Recall',
+                message: 'STRONG RECALL — A focused and thoughtful memory performance.'
+            },
+            {
+                maxTime: Infinity,
+                maxMoves: Infinity,
+                className: 'tier-bronze',
+                label: 'Bronze Determined Recall Award',
+                shortLabel: 'Bronze – Determined Recall',
+                message: 'DETERMINED RECALL — Persistence and concentration completed the challenge.'
+            }
+        ];
+
+        function getLearnerId() {
+            for (const storage of [window.localStorage, window.sessionStorage]) {
+                try {
+                    const saved = JSON.parse(storage.getItem('mayhubActivityAccess') || 'null');
+                    const identity = saved?.uid || saved?.email;
+                    if (identity) return String(identity);
+                } catch {}
+            }
+            return 'guest';
+        }
+
+        function storageKeyPart(value) {
+            return encodeURIComponent(String(value || 'unknown').trim().toLowerCase().replace(/\s+/g, '-'));
+        }
+
+        function bestTimeStorageKey() {
+            const metadata = document.body.dataset;
+            const gameKey = [currentCategory,
+                metadata.certificateGrade,
+                metadata.certificateSubject,
+                metadata.certificateTerm,
+                metadata.certificateTopic,
+                metadata.certificateGame
+            ].map(storageKeyPart).join(':');
+            return 'mayhubMemoryMasteryBest:v1:' + gameKey + ':' + encodeURIComponent(getLearnerId());
+        }
+
+        function memoryChallengeTitle() {
+            const topic = document.body.dataset.certificateTopic || 'Assessment';
+            return topic + ' Memory Match Challenge';
+        }
+
+        function readBestTime() {
+            try {
+                const saved = JSON.parse(window.localStorage.getItem(bestTimeStorageKey()) || 'null');
+                return saved && Number.isFinite(saved.elapsedMs) ? saved : null;
+            } catch {
+                return null;
+            }
+        }
+
+        function saveBestTime(elapsedMs, completedMoves) {
+            const previous = readBestTime();
+            const isNewBest = !previous || elapsedMs < previous.elapsedMs;
+            if (isNewBest) {
+                try {
+                    window.localStorage.setItem(bestTimeStorageKey(), JSON.stringify({
+                        elapsedMs,
+                        moves: completedMoves,
+                        achievedAt: new Date().toISOString()
+                    }));
+                } catch {}
+            }
+            return isNewBest;
+        }
+
+        function formatClock(milliseconds) {
+            const totalSeconds = Math.max(0, Math.floor(milliseconds / 1000));
+            const minutes = Math.floor(totalSeconds / 60);
+            const seconds = totalSeconds % 60;
+            return String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+        }
+
+        function formatDuration(milliseconds) {
+            const totalSeconds = Math.max(1, Math.round(milliseconds / 1000));
+            const minutes = Math.floor(totalSeconds / 60);
+            const seconds = totalSeconds % 60;
+            const parts = [];
+            if (minutes) parts.push(minutes + ' minute' + (minutes === 1 ? '' : 's'));
+            if (seconds || !minutes) parts.push(seconds + ' second' + (seconds === 1 ? '' : 's'));
+            return parts.join(' ');
+        }
+
+        function currentElapsedTime() {
+            return accumulatedTime + (activeStartedAt === null ? 0 : performance.now() - activeStartedAt);
+        }
+
+        function updateTimerDisplay() {
+            elapsedTimeDisplay.innerText = formatClock(currentElapsedTime());
+        }
+
+        function resumeTimer() {
+            if (!timerStarted || gameCompleted || document.hidden || activeStartedAt !== null) return;
+            activeStartedAt = performance.now();
+        }
+
+        function pauseTimer() {
+            if (activeStartedAt === null) return;
+            accumulatedTime += performance.now() - activeStartedAt;
+            activeStartedAt = null;
+            updateTimerDisplay();
+        }
+
+        function startTimer() {
+            if (timerStarted) return;
+            timerStarted = true;
+            resumeTimer();
+            timerInterval = window.setInterval(updateTimerDisplay, 250);
+        }
+
+        function stopTimer() {
+            pauseTimer();
+            if (timerInterval) window.clearInterval(timerInterval);
+            timerInterval = null;
+            return accumulatedTime;
+        }
+
+        function calculateMasteryAward(elapsedMs, completedMoves) {
+            const scale = gameData[currentCategory].length / 20;
+            return masteryAwards.find(award => elapsedMs <= award.maxTime * scale && completedMoves <= Math.ceil(award.maxMoves * scale))
+                || masteryAwards[masteryAwards.length - 1];
+        }
+
+        function nextAwardMessage(award) {
+            if (award.className === 'tier-platinum') return 'Top level achieved — replay to improve your personal best.';
+            if (award.className === 'tier-gold') return 'Next target: Platinum within 01:30 and 18 moves.';
+            if (award.className === 'tier-silver') return 'Next target: Gold within 02:30 and 24 moves.';
+            return 'Next target: Silver within 04:00 and 34 moves.';
+        }
+
+        function renderBestTime() {
+            const best = readBestTime();
+            bestTimeDisplay.innerText = best ? formatClock(best.elapsedMs) : '--';
+        }
 
         function selectCategory(categoryKey, btnElement) {
             currentCategory = categoryKey;
@@ -179,10 +314,20 @@
         }
 
         function initGame() {
+            if (timerInterval) window.clearInterval(timerInterval);
             gameBoard.innerHTML = '';
             moves = 0;
             matchedPairs = 0;
+            timerStarted = false;
+            gameCompleted = false;
+            activeStartedAt = null;
+            accumulatedTime = 0;
+            timerInterval = null;
             movesDisplay.innerText = moves;
+            elapsedTimeDisplay.innerText = '00:00';
+            masteryStatus.style.display = 'none';
+            masteryStatus.textContent = '';
+            renderBestTime();
             hasFlippedCard = false;
             lockBoard = false;
 
@@ -193,12 +338,12 @@
                 const cardElement = document.createElement('div');
                 cardElement.classList.add('memory-card');
                 cardElement.dataset.pairId = card.id;
-                
+
                 cardElement.innerHTML = `
                     <div class="front-face">?</div>
                     <div class="back-face">${card.text}</div>
                 `;
-                
+
                 cardElement.addEventListener('click', flipCard);
                 gameBoard.appendChild(cardElement);
             });
@@ -207,6 +352,8 @@
         function flipCard() {
             if (lockBoard) return;
             if (this === firstCard) return;
+
+            startTimer();
 
             this.classList.add('flip');
 
@@ -222,9 +369,25 @@
             checkForMatch();
         }
 
+        function cardsMatch(first, second) {
+            if (first.dataset.pairId === second.dataset.pairId) return true;
+            const normalise = value => value.trim().replace(/\s+/g, ' ').toLowerCase();
+            const firstText = normalise(first.querySelector('.back-face').textContent);
+            const secondText = normalise(second.querySelector('.back-face').textContent);
+            const cards = gameData[currentCategory];
+            return cards.some(card => normalise(card.text) === firstText && cards.some(mate =>
+                mate !== card && mate.id === card.id && normalise(mate.text) === secondText));
+        }
+
         function checkForMatch() {
-            let isMatch = firstCard.dataset.pairId === secondCard.dataset.pairId;
-            isMatch ? disableCards() : unflipCards();
+            let isMatch = cardsMatch(firstCard, secondCard);
+            if (isMatch) {
+                MayHubSounds.playCorrect();
+                disableCards();
+            } else {
+                MayHubSounds.playWrong();
+                unflipCards();
+            }
         }
 
         function disableCards() {
@@ -234,7 +397,29 @@
             secondCard.removeEventListener('click', flipCard);
             matchedPairs++;
             if (matchedPairs === (gameData[currentCategory].length / 2)) {
-                setTimeout(() => alert(`Great job! Grade 12 Life Sciences Protein Synthesis Revision Complete in ${moves} moves.`), 500);
+                gameCompleted = true;
+                const elapsedMs = stopTimer();
+                const award = calculateMasteryAward(elapsedMs, moves);
+                const isNewBest = saveBestTime(elapsedMs, moves);
+                const duration = formatDuration(elapsedMs);
+                renderBestTime();
+                masteryStatus.style.display = 'block';
+                masteryStatus.textContent = award.shortLabel + ' • ' + duration + ' • ' + moves + ' moves. '
+                    + (isNewBest ? 'New personal best! ' : '') + nextAwardMessage(award);
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: memoryChallengeTitle(),
+                        category: window.MayGrade12LifeSciencesTerm1Content.memoryTitles[currentCategory].replace(/^The /, '') + ' · ' + (gameData[currentCategory].length / 2) + ' Pairs',
+                        certificateTitle: 'Certificate of Memory Mastery',
+                        awardLabel: award.label,
+                        tierClass: award.className,
+                        metricLabel: 'Completed in',
+                        metricValue: formatClock(elapsedMs),
+                        metricStyle: document.body.dataset.certificateMetricStyle || '',
+                        message: award.message,
+                        onReplay: initGame
+                    });
+                }, 500);
             }
             resetBoard();
         }
@@ -252,6 +437,11 @@
             [hasFlippedCard, lockBoard] = [false, false];
             [firstCard, secondCard] = [null, null];
         }
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) pauseTimer();
+            else resumeTimer();
+        });
     </script>
 </body>
 </html>

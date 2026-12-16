@@ -7004,9 +7004,9 @@ history.replaceState(null, '', `#${targetId}`);
 
 });
 
-// If the page is opened directly with a Learning Guide anchor, open the matching sections too.
+// Open linked resource sections after they have been built, including when auth loads slowly.
 
-window.addEventListener('load', () => {
+function openLinkedResourceSection() {
 
 const hashId = decodeURIComponent(window.location.hash || '').replace('#', '');
 
@@ -7030,7 +7030,10 @@ target.open = true;
 
 target.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
-});
+}
+
+openLinkedResourceSection();
+window.addEventListener('hashchange', openLinkedResourceSection);
 
 
 

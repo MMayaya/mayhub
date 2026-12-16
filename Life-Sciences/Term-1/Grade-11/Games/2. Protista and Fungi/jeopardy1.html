@@ -38,7 +38,14 @@
         }
         .name-box h2 { color: #002b5e; font-size: 1.2rem; }
         .name-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
-        .name-input { width: 100%; padding: 0.7rem 0.8rem; border-radius: 10px; border: 2px solid #cce0ff; font-size: 1rem; outline: none; }
+        .name-input {
+            width: 100%;
+            padding: 0.7rem 0.8rem;
+            border-radius: 10px;
+            border: 2px solid #cce0ff;
+            font-size: 1rem;
+            outline: none;
+        }
         .name-input:focus { border-color: #3385ff; }
         .name-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 
@@ -48,6 +55,11 @@
         .btn-edit:hover { background: #3385ff; }
         .btn-reset { background: #dc3545; color: #fff; border: none; padding: 0.75rem 1rem; border-radius: 10px; cursor: pointer; font-weight: bold; transition: 0.2s; }
         .btn-reset:hover { background: #bd2130; }
+
+        .hint { color: #555; font-size: 0.95rem; }
+        .hidden { display: none !important; }
+
+        @media (max-width: 800px) { .name-grid { grid-template-columns: repeat(2, 1fr); } }
 
         .player-tabs { display: flex; justify-content: center; gap: 0.5rem; max-width: 1000px; margin: 0 auto 1.5rem; padding: 0 10px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 100px; background: #e6f0fa; color: #004080; border: 2px solid #b3d4ff; padding: 0.8rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
@@ -60,7 +72,7 @@
         .score-board { background: #002b5e; color: #fff; display: inline-block; padding: 0.8rem 2.5rem; border-radius: 30px; font-size: 1.6rem; font-weight: bold; border: 4px solid #3385ff; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 2rem; transition: all 0.3s; }
         .score-board span { color: #ffc107; }
 
-        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .jeopardy-board { width: 100%; max-width: 1000px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; background: #001a33; padding: 8px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
         .category-header { background: #004080; color: #fff; text-align: center; font-weight: bold; padding: 1rem 0.5rem; font-size: 1.1rem; border-radius: 6px; border-bottom: 4px solid #3385ff; display: flex; align-items: center; justify-content: center; min-height: 80px; text-transform: uppercase; }
         .point-btn { background: #3385ff; color: #fff; font-size: 1.6rem; font-weight: bold; border: none; padding: 1.5rem 0; border-radius: 6px; cursor: pointer; transition: all 0.2s; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); box-shadow: inset 0 0 10px rgba(0,0,0,0.2); }
         .point-btn:hover:not(:disabled) { background: #1a75ff; transform: scale(0.96); }
@@ -77,18 +89,22 @@
         .judgement-area { display: flex; flex-direction: column; gap: 1rem; }
         .judgement-buttons { display: flex; gap: 1rem; }
         .btn-correct { flex: 1; background: #28a745; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-correct:hover { background: #1e7e34; }
         .btn-incorrect { flex: 1; background: #dc3545; color: #fff; border: none; padding: 1rem; font-size: 1.1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .btn-incorrect:hover { background: #bd2130; }
 
-        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; }
+        .steal-area { display: none; background: #fff3cd; border: 2px solid #ffeeba; padding: 1.5rem; border-radius: 8px; margin-top: 1rem; animation: fadeIn 0.4s; }
+        .steal-title { color: #856404; font-weight: bold; font-size: 1.2rem; margin-bottom: 1rem; }
         .steal-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
-        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .btn-steal { flex: 1; min-width: 100px; background: #ffc107; color: #000; border: none; padding: 0.8rem; font-weight: bold; border-radius: 6px; cursor: pointer; transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .btn-steal:hover { background: #e0a800; transform: translateY(-2px); }
 
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
-        .hidden { display: none !important; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 11" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Protista and Fungi" data-certificate-game="Protista and Fungi Jeopardy Game" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -100,23 +116,25 @@
 
     <header class="game-header">
         <h1 class="game-title">Grade 11 Life Sciences Jeopardy</h1>
-        <p class="game-subtitle">Topic: Biodiversity of Micro-Organisms (Protista & Fungi)</p>
+        <p class="game-subtitle">Explore protists, fungal structures, nutrition, reproduction and their roles in ecosystems.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 11 Life Sciences Term 1 revision</p>
     </header>
 
     <section class="name-setup" id="nameSetupSection">
         <div class="name-box">
             <h2>Enter Player Names</h2>
             <div class="name-grid">
-                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1" />
-                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2" />
-                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3" />
-                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4" />
+                <input class="name-input" id="nameInput-0" type="text" maxlength="20" placeholder="Player 1 name" />
+                <input class="name-input" id="nameInput-1" type="text" maxlength="20" placeholder="Player 2 name" />
+                <input class="name-input" id="nameInput-2" type="text" maxlength="20" placeholder="Player 3 name" />
+                <input class="name-input" id="nameInput-3" type="text" maxlength="20" placeholder="Player 4 name" />
             </div>
             <div class="name-actions">
                 <button class="btn-save" id="btnSaveNames" onclick="savePlayerNames()">Save Names</button>
                 <button class="btn-edit" id="btnEditNames" onclick="showNameEditor()">Edit Names</button>
                 <button class="btn-reset" onclick="resetPlayerNames()">Reset</button>
             </div>
+            <p class="hint">40 paper-bound questions are shuffled each session. Every player receives 10 different questions.</p>
         </div>
     </section>
 
@@ -163,7 +181,7 @@
                     </div>
                 </div>
                 <div class="steal-area" id="stealArea">
-                    <div class="steal-title">STEAL OPPORTUNITY!</div>
+                    <div class="steal-title" id="stealTitle">STEAL OPPORTUNITY!</div>
                     <div class="steal-buttons" id="stealButtons"></div>
                 </div>
             </div>
@@ -172,146 +190,64 @@
 
     <footer><p>&copy; 2026 May Learning Hub. All rights reserved.</p></footer>
 
-    <script>
-        // --- PLAYER 1 DATA ---
-        const p1Cats = [
-            { name: "Protista Groups", questions: [
-                { points: 10, q: "Unicellular heterotrophic, animal-like organisms such as Amoeba.", a: "Protozoa " },
-                { points: 20, q: "Plant-like protists that are autotrophic, like green algae.", a: "Algae " },
-                { points: 30, q: "Fungus-like protists that are heterotrophic decomposers.", a: "Slime moulds " },
-                { points: 40, q: "True or False: All protists are unicellular.", a: "False (some are multicellular) " },
-                { points: 50, q: "Is the Kingdom Protista considered a diverse or uniform group?", a: "Diverse group " }
-            ]},
-            { name: "Amoeba Structure", questions: [
-                { points: 10, q: "This structure controls all cell activities in an Amoeba.", a: "The Nucleus " },
-                { points: 20, q: "Temporary projections used by Amoeba for locomotion and feeding.", a: "Pseudopodia " },
-                { points: 30, q: "Structure responsible for osmo-regulation in Amoeba.", a: "Contractile vacuole " },
-                { points: 40, q: "Outer, semi-solid part of the Amoeba's cytoplasm.", a: "Ectoplasm " },
-                { points: 50, q: "Inner, more liquid part of the Amoeba's cytoplasm.", a: "Endoplasm " }
-            ]},
-            { name: "Fungi Basics", questions: [
-                { points: 10, q: "Are fungi prokaryotic or eukaryotic organisms?", a: "Eukaryotic " },
-                { points: 20, q: "A network of thread-like filaments that make up a fungus body.", a: "Hyphae " },
-                { points: 30, q: "The collective term for all the hyphae of a fungus.", a: "Mycelium " },
-                { points: 40, q: "Organisms that secrete enzymes into organic matter to digest it externally.", a: "Saprophytes " },
-                { points: 50, q: "Give an example of a unicellular fungus.", a: "Yeast " }
-            ]},
-            { name: "Bread Mould", questions: [
-                { points: 10, q: "This structure anchors the bread mould and absorbs nutrients.", a: "Rhizoid " },
-                { points: 20, q: "The upright hypha that supports the sporangium.", a: "Sporangiophore " },
-                { points: 30, q: "The horizontal hypha that covers the substrate.", a: "Stolon " },
-                { points: 40, q: "Structure where mature spores are produced.", a: "Sporangium " },
-                { points: 50, q: "Term for a body structure like bread mould that lacks true roots, stems, or leaves.", a: "Thallus " }
-            ]}
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="protista-fungi-data.js"></script>
+<script>
+        const questionBank = window.MayGrade11LifeSciencesTerm1Content.jeopardy;
 
-        // --- PLAYER 2 DATA (Varied phrasing) ---
-        const p2Cats = [
-            { name: "Micro-Classification", questions: [
-                { points: 10, q: "A kingdom containing diverse organisms like diatoms and slime moulds.", a: "Kingdom Protista " },
-                { points: 20, q: "What sub-group of protists contains green algae?", a: "Algae " },
-                { points: 30, q: "Name a unicellular, animal-like protist mentioned in the text.", a: "Amoeba " },
-                { points: 40, q: "Type of nutrition in Algae.", a: "Autotrophic " },
-                { points: 50, q: "General role of slime moulds in an ecosystem.", a: "Decomposers " }
-            ]},
-            { name: "Amoeba Functions", questions: [
-                { points: 10, q: "Part of the Amoeba that encloses and protects the organism.", a: "Plasma membrane " },
-                { points: 20, q: "Where is engulfed food digested in an Amoeba?", a: "Food vacuole " },
-                { points: 30, q: "Process for which Amoeba uses its pseudopodia.", a: "Locomotion/Engulfing prey " },
-                { points: 40, q: "Mechanism used by Amoeba for gaseous exchange.", a: "Diffusion across plasma membrane " },
-                { points: 50, q: "Specific term for water balance control in Amoeba.", a: "Osmo-regulation " }
-            ]},
-            { name: "Fungal Traits", questions: [
-                { points: 10, q: "Do fungi contain chloroplasts?", a: "No " },
-                { points: 20, q: "Mode of nutrition where an organism cannot make its own food.", a: "Heterotrophic " },
-                { points: 30, q: "Thread-like filaments that are often multinucleate in fungi.", a: "Hyphae " },
-                { points: 40, q: "Fungi have true nuclei and membrane-bound organelles. They are...", a: "Eukaryotic " },
-                { points: 50, q: "What do saprophytic fungi secrete to break down matter?", a: "Digestive enzymes " }
-            ]},
-            { name: "Rhizopus Detail", questions: [
-                { points: 10, q: "The cross wall separating the sporangium from its support.", a: "Columella " },
-                { points: 20, q: "What happens to spores once they are released from the sporangium?", a: "They germinate into new mycelia " },
-                { points: 30, q: "Which part of Rhizopus secretes enzymes into the bread?", a: "Rhizoid " },
-                { points: 40, q: "General term for the entire 'body' of bread mould.", a: "Mycelium " },
-                { points: 50, q: "Why does the sporangiophore grow upright?", a: "To hold sporangium in a favorable position for dispersal " }
-            ]}
-        ];
+        function shuffleJeopardyQuestions(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
 
-        // --- PLAYER 3 DATA (Focus on Relationships) ---
-        const p3Cats = [
-            { name: "Protist Overview", questions: [
-                { points: 10, q: "Sub-group of Protista that are decomposers.", a: "Slime moulds " },
-                { points: 20, q: "Group of protists that includes Amoeba.", a: "Protozoa " },
-                { points: 30, q: "Are Protozoa autotrophic or heterotrophic?", a: "Heterotrophic " },
-                { points: 40, q: "Name a multicellular member of Kingdom Protista.", a: "Certain Algae " },
-                { points: 50, q: "Habitat where Amoeba is typically found.", a: "Streams and ponds " }
-            ]},
-            { name: "Amoeba Biology", questions: [
-                { points: 10, q: "Is the Amoeba symmetrical or asymmetrical?", a: "Asymmetrical " },
-                { points: 20, q: "The part of the cytoplasm that is liquid.", a: "Endoplasm " },
-                { points: 30, q: "The part of the cytoplasm that is semi-solid.", a: "Ectoplasm " },
-                { points: 40, q: "This structure performs osmo-regulation.", a: "Contractile vacuole " },
-                { points: 50, q: "Method by which Amoeba 'eats'.", a: "Engulfing prey with pseudopodia " }
-            ]},
-            { name: "Fungal Life", questions: [
-                { points: 10, q: "A collective mass of hyphae.", a: "Mycelium " },
-                { points: 20, q: "Are most fungi unicellular or multicellular?", a: "Multicellular " },
-                { points: 30, q: "One specific example of a multicellular fungus.", a: "Bread mould (Rhizopus) " },
-                { points: 40, q: "Fungi lack this organelle, making them non-photosynthetic.", a: "Chloroplast " },
-                { points: 50, q: "Organism that feeds on dead organic matter.", a: "Saprophyte " }
-            ]},
-            { name: "Reproductive Structures", questions: [
-                { points: 10, q: "These are produced inside a sporangium.", a: "Spores " },
-                { points: 20, q: "Hypha responsible for spore dispersal height.", a: "Sporangiophore " },
-                { points: 30, q: "A body plan without true organs or tissues.", a: "Thallus " },
-                { points: 40, q: "Separates the sporangium from the sporangiophore.", a: "Columella " },
-                { points: 50, q: "How a new fungus begins to grow from a spore.", a: "Germination " }
-            ]}
-        ];
+        function dealJeopardyPlayerQuestions(items, playerIndex) {
+            const playerQuestions = items.slice(playerIndex * 10, playerIndex * 10 + 10);
+            return Array.from({ length: 2 }, (_, categoryIndex) => ({
+                name: ["Round One", "Round Two"][categoryIndex],
+                questions: playerQuestions.slice(categoryIndex * 5, categoryIndex * 5 + 5).map((item, questionIndex) => ({
+                    points: (questionIndex + 1) * 10,
+                    q: item.q,
+                    a: item.a
+                }))
+            }));
+        }
 
-        // --- PLAYER 4 DATA (Process focused) ---
-        const p4Cats = [
-            { name: "Kingdom Protista", questions: [
-                { points: 10, q: "The group considered 'plant-like' protists.", a: "Algae " },
-                { points: 20, q: "The group considered 'animal-like' protists.", a: "Protozoa " },
-                { points: 30, q: "Common animal-like protist found in ponds.", a: "Amoeba " },
-                { points: 40, q: "Diversity: Protists can be unicellular or ___.", a: "Multicellular " },
-                { points: 50, q: "Type of decomposer found in Protista.", a: "Slime mould " }
-            ]},
-            { name: "Amoeba Internals", questions: [
-                { points: 10, q: "What controls the water balance in Amoeba?", a: "Contractile vacuole " },
-                { points: 20, q: "Term for Amoeba's 'false feet'.", a: "Pseudopodia " },
-                { points: 30, q: "Part of cytoplasm closest to the membrane.", a: "Ectoplasm " },
-                { points: 40, q: "Part of cytoplasm surrounding the nucleus.", a: "Endoplasm " },
-                { points: 50, q: "Function of the nucleus.", a: "Controls cell activities " }
-            ]},
-            { name: "Fungal Structure", questions: [
-                { points: 10, q: "Building unit of a fungus.", a: "Hypha " },
-                { points: 20, q: "Collective body of a fungus.", a: "Mycelium " },
-                { points: 30, q: "Nuclei status of many fungal hyphae.", a: "Multinucleate " },
-                { points: 40, q: "Category for eukaryotic, heterotrophic organisms with hyphae.", a: "Fungi " },
-                { points: 50, q: "Saprophytic fungi perform ___ digestion.", a: "External " }
-            ]},
-            { name: "Rhizopus Growth", questions: [
-                { points: 10, q: "Function of the stolon.", a: "Horizontal coverage of substrate " },
-                { points: 20, q: "Function of the rhizoids.", a: "Anchoring and absorption " },
-                { points: 30, q: "Supports the mature sporangium.", a: "Sporangiophore " },
-                { points: 40, q: "What is stored in the sporangium?", a: "Spores " },
-                { points: 50, q: "Rhizopus is a parasite, saprophyte, or both?", a: "Most are saprophytes " }
-            ]}
-        ];
+        const shuffledQuestionBank = shuffleJeopardyQuestions(questionBank);
+        const player1Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 0);
+        const player2Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 1);
+        const player3Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 2);
+        const player4Cats = dealJeopardyPlayerQuestions(shuffledQuestionBank, 3);
+        const gameData = [player1Cats, player2Cats, player3Cats, player4Cats];
 
-        const gameData = [p1Cats, p2Cats, p3Cats, p4Cats];
         let currentPlayerIndex = 0;
         let scores = [0, 0, 0, 0];
         let activePointValue = 0;
         let activeTileButton = null;
         let playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+        let answeredTiles = 0;
+        let participationShown = false;
+        const totalJeopardyTiles = gameData.reduce((playerTotal, playerCategories) => {
+            return playerTotal + playerCategories.reduce((categoryTotal, category) => categoryTotal + category.questions.length, 0);
+        }, 0);
 
         const carouselTrack = document.getElementById('carouselTrack');
         const modal = document.getElementById('questionModal');
+        const modalCategory = document.getElementById('modalCategory');
+        const modalQuestion = document.getElementById('modalQuestion');
+        const modalAnswer = document.getElementById('modalAnswer');
         const answerArea = document.getElementById('answerArea');
         const btnReveal = document.getElementById('btnReveal');
+        const judgementArea = document.getElementById('judgementArea');
+        const activePlayerNameLabel = document.getElementById('activePlayerName');
+        const stealArea = document.getElementById('stealArea');
+        const stealButtonsContainer = document.getElementById('stealButtons');
 
         function savePlayerNames() {
             for (let i = 0; i < 4; i++) {
@@ -324,7 +260,9 @@
             document.getElementById('btnEditNames').style.display = 'inline-block';
         }
 
-        function showNameEditor() { document.getElementById('nameSetupSection').classList.remove('hidden'); }
+        function showNameEditor() {
+            document.getElementById('nameSetupSection').classList.remove('hidden');
+        }
 
         function buildBoards() {
             for (let p = 0; p < 4; p++) {
@@ -333,12 +271,15 @@
                 const cats = gameData[p];
                 cats.forEach(c => {
                     let h = document.createElement('div');
-                    h.className = 'category-header'; h.innerText = c.name; board.appendChild(h);
+                    h.className = 'category-header';
+                    h.innerText = c.name;
+                    board.appendChild(h);
                 });
                 for (let r = 0; r < 5; r++) {
                     cats.forEach(c => {
                         let btn = document.createElement('button');
-                        btn.className = 'point-btn'; btn.innerText = c.questions[r].points;
+                        btn.className = 'point-btn';
+                        btn.innerText = c.questions[r].points;
                         btn.onclick = () => openQuestion(c.name, c.questions[r], btn, p);
                         board.appendChild(btn);
                     });
@@ -355,41 +296,90 @@
 
         function openQuestion(catName, qData, btn, pIdx) {
             if (pIdx !== currentPlayerIndex) return;
-            activePointValue = qData.points; activeTileButton = btn;
-            document.getElementById('modalCategory').innerText = `${playerNames[pIdx]} | ${catName}`;
-            document.getElementById('modalQuestion').innerText = qData.q;
-            document.getElementById('modalAnswer').innerText = qData.a;
-            document.getElementById('activePlayerName').innerText = playerNames[pIdx];
-            btnReveal.style.display = 'block'; answerArea.style.display = 'none'; modal.style.display = 'flex';
+            activePointValue = qData.points;
+            activeTileButton = btn;
+            modalCategory.innerText = `${playerNames[pIdx]} | ${catName}`;
+            modalQuestion.innerText = qData.q;
+            modalAnswer.innerText = qData.a;
+            activePlayerNameLabel.innerText = playerNames[pIdx];
+            btnReveal.style.display = 'block';
+            answerArea.style.display = 'none';
+            stealArea.style.display = 'none';
+            modal.style.display = 'flex';
         }
 
-        function revealAnswer() { btnReveal.style.display = 'none'; answerArea.style.display = 'block'; }
+        function revealAnswer() {
+            btnReveal.style.display = 'none';
+            answerArea.style.display = 'block';
+            judgementArea.style.display = 'flex';
+        }
 
         function judgeActivePlayer(correct) {
-            if (correct) { scores[currentPlayerIndex] += activePointValue; updateScore(currentPlayerIndex); closeModal(); } 
-            else { showSteal(); }
+            if (correct) {
+                MayHubSounds.playCorrect();
+                scores[currentPlayerIndex] += activePointValue;
+                updateScore(currentPlayerIndex);
+                closeModal();
+            } else {
+                MayHubSounds.playWrong();
+                judgementArea.style.display = 'none';
+                showSteal();
+            }
         }
 
         function showSteal() {
-            const stealArea = document.querySelector('.steal-area'); stealArea.style.display = 'block';
-            const container = document.getElementById('stealButtons'); container.innerHTML = '';
+            stealArea.style.display = 'block';
+            stealButtonsContainer.innerHTML = '';
             for (let i = 0; i < 4; i++) {
                 if (i !== currentPlayerIndex) {
-                    let b = document.createElement('button'); b.className = 'btn-steal'; b.innerText = playerNames[i];
-                    b.onclick = () => { scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
-                    container.appendChild(b);
+                    let b = document.createElement('button');
+                    b.className = 'btn-steal';
+                    b.innerText = playerNames[i];
+                    b.onclick = () => { MayHubSounds.playCorrect(); scores[i] += Math.floor(activePointValue/2); updateScore(i); closeModal(); };
+                    stealButtonsContainer.appendChild(b);
                 }
             }
-            let none = document.createElement('button'); none.className = 'btn-incorrect'; none.innerText = "No one"; none.onclick = closeModal; container.appendChild(none);
+            let none = document.createElement('button');
+            none.className = 'btn-incorrect';
+            none.innerText = "No one";
+            none.onclick = closeModal;
+            stealButtonsContainer.appendChild(none);
         }
 
         function updateScore(i) { document.getElementById(`score-${i}`).innerText = scores[i]; }
-        function closeModal() { 
-            activeTileButton.innerText = ""; activeTileButton.disabled = true; 
-            modal.style.display = 'none'; document.querySelector('.steal-area').style.display = 'none';
+        function closeModal() {
+            if (!activeTileButton) {
+                modal.style.display = 'none';
+                return;
+            }
+            activeTileButton.innerText = "";
+            activeTileButton.disabled = true;
+            activeTileButton = null;
+            modal.style.display = 'none';
+            answeredTiles++;
+            if (answeredTiles === totalJeopardyTiles && !participationShown) {
+                participationShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: 'Protista and Fungi Jeopardy Game',
+                        category: 'Round One and Round Two',
+                        onReplay: () => window.location.reload()
+                    });
+                }, 650);
+            }
         }
-        function resetPlayerNames() { location.reload(); }
+
         buildBoards();
+
+        function resetPlayerNames() {
+            playerNames = ["Player 1", "Player 2", "Player 3", "Player 4"];
+            for (let i = 0; i < 4; i++) {
+                document.getElementById(`nameInput-${i}`).value = "";
+                document.getElementById(`tab-${i}`).innerText = playerNames[i];
+                document.getElementById(`label-${i}`).innerText = playerNames[i];
+            }
+            showNameEditor();
+        }
     </script>
 </body>
 </html>

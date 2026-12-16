@@ -13,36 +13,36 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>May Learning Hub | Grade 12 Life Sciences: DNA Quiz</title>
+    <title>May Learning Hub | Grade 12 Life Sciences: DNA: The Code of Life Quiz</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        
+
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         .game-header { text-align: center; padding: 2rem 1rem 1rem; }
         .game-title { color: #004080; font-size: 2.2rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 1.5rem; font-size: 1.1rem; }
 
         .game-wrapper { display: flex; max-width: 1100px; margin: 0 auto 3rem; gap: 2rem; padding: 0 20px; width: 100%; align-items: flex-start; }
-        
+
         .game-board { flex: 1; background: #fff; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.1); border-top: 6px solid #3385ff; padding: 2rem; display: flex; flex-direction: column; }
-        
+
         .lifelines { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
         .lifeline-btn { background: #002b5e; color: #fff; border: 2px solid #b3d4ff; padding: 0.8rem 1.5rem; border-radius: 30px; font-weight: bold; cursor: pointer; transition: all 0.3s; font-size: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
         .lifeline-btn:hover:not(:disabled) { background: #3385ff; transform: translateY(-2px); }
         .lifeline-btn:disabled { background: #ccc; border-color: #aaa; color: #666; cursor: not-allowed; transform: none; box-shadow: none; text-decoration: line-through; }
 
         .question-box { background: #004080; color: #fff; padding: 2rem; border-radius: 8px; font-size: 1.2rem; font-weight: bold; text-align: center; margin-bottom: 2rem; box-shadow: inset 0 0 10px rgba(0,0,0,0.3); min-height: 120px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-        
+
         .answers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
         .answer-btn { background: #f0f7ff; border: 2px solid #3385ff; color: #002b5e; padding: 1.2rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.2s; text-align: left; position: relative; overflow: hidden; }
         .answer-btn::before { content: attr(data-letter) ": "; color: #3385ff; margin-right: 0.5rem; }
         .answer-btn:hover:not(:disabled) { background: #e6f0fa; border-color: #004080; transform: scale(1.02); }
-        
+
         .answer-btn.selected { background: #ffc107; border-color: #d39e00; color: #000; }
         .answer-btn.correct { background: #28a745 !important; border-color: #1e7e34 !important; color: #fff !important; }
         .answer-btn.incorrect { background: #dc3545 !important; border-color: #bd2130 !important; color: #fff !important; }
@@ -52,7 +52,7 @@
         .ladder-step { display: flex; justify-content: space-between; padding: 0.2rem 0.6rem; color: #66a3ff; font-weight: bold; border-radius: 4px; transition: all 0.3s; font-size: 0.85rem; }
         .ladder-step.active { background: #ffc107; color: #000; transform: scale(1.05); }
         .ladder-step.passed { color: #28a745; }
-        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); } 
+        .ladder-step.milestone { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.2); }
 
         #endScreen { display: none; text-align: center; padding: 3rem 1rem; }
         #endMessage { font-size: 1.8rem; color: #004080; margin-bottom: 1rem; }
@@ -60,14 +60,15 @@
 
         @media (max-width: 850px) {
             .game-wrapper { flex-direction: column; }
-            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; } 
+            .prize-ladder { width: 100%; flex-direction: row; flex-wrap: wrap; height: auto; }
             .answers-grid { grid-template-columns: 1fr; }
         }
-        
+
         footer { text-align: center; padding: 1rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="DNA: The Code of Life" data-certificate-game="DNA: The Code of Life Millionaire Challenge" data-certificate-layout="compact-subject">
 
     <nav>
         <a href="../../../../../index.html" class="logo">May Learning Hub</a>
@@ -79,7 +80,8 @@
 
     <header class="game-header">
         <h1 class="game-title">R1,000,000 Life Sciences Challenge</h1>
-        <p class="game-subtitle">DNA: The Code of Life (Grade 12 CAPS)</p>
+        <p class="game-subtitle">Explore DNA structure, nucleotides, replication and genetic information.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Life Sciences Term 1 revision</p>
     </header>
 
     <main class="game-wrapper">
@@ -115,54 +117,23 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const questions = [
-            { q: "Where is Nuclear DNA found in a eukaryotic cell?", options: ["Cytoplasm", "Nucleus", "Ribosomes", "Mitochondria"], a: 1, hint: "It contains the main genetic blueprint of the organism." },
-            { q: "Mitochondrial DNA (mtDNA) and Chloroplastic DNA are collectively called...", options: ["Nuclear DNA", "Extra-nuclear DNA", "Ribosomal DNA", "Proteins"], a: 1, hint: "They are found outside the nucleus." },
-            { q: "The mass of thread-like structures found in the nucleoplasm is called the...", options: ["Centrioles", "Chromatin network", "Nucleolus", "Golgi Body"], a: 1, hint: "It condenses into chromosomes during cell division." },
-            { q: "DNA is wrapped around specific proteins called...", options: ["Enzymes", "Histones", "Antibodies", "Insulin"], a: 1, hint: "These help in packaging the long DNA strands." },
-            { q: "What are the building blocks (monomers) of DNA called?", options: ["Amino acids", "Glucose", "Nucleotides", "Fatty acids"], a: 2, hint: "Each one has a sugar, phosphate, and a nitrogenous base." },
-            { q: "Which sugar is found in a DNA nucleotide?", options: ["Ribose", "Deoxyribose", "Glucose", "Fructose"], a: 1, hint: "The name DNA is derived from this sugar." },
-            { q: "Which nitrogenous base always pairs with Cytosine in a DNA molecule?", options: ["Adenine", "Thymine", "Guanine", "Uracil"], a: 2, hint: "They are linked by three hydrogen bonds." },
-            { q: "According to base-pairing rules, Adenine always bonds with...", options: ["Guanine", "Cytosine", "Thymine", "Uracil"], a: 2, hint: "In DNA, this pair forms two hydrogen bonds." },
-            { q: "Who were the two scientists who built the first 3D model of DNA in 1953?", options: ["Darwin and Wallace", "Watson and Crick", "Mendel and Morgan", "Franklin and Wilkins"], a: 1, hint: "They won the Nobel Prize for this discovery." },
-            { q: "Whose X-ray diffraction images were crucial in determining the double-helix shape of DNA?", options: ["Marie Curie", "Rosalind Franklin", "Gregor Mendel", "Charles Darwin"], a: 1, hint: "She produced 'Photo 51'." },
-            { q: "What is the natural shape of a DNA molecule?", options: ["Single strand", "Circular", "Double helix", "Triple coil"], a: 2, hint: "It looks like a twisted ladder." },
-            { q: "What is the process called where DNA makes an exact copy of itself?", options: ["Transcription", "Translation", "Replication", "Mutation"], a: 2, hint: "This happens during Interphase." },
-            { q: "During replication, which bonds break to 'unzip' the DNA strands?", options: ["Covalent bonds", "Hydrogen bonds", "Ionic bonds", "Peptide bonds"], a: 1, hint: "These are weak bonds between nitrogenous bases." },
-            { q: "What is the primary function of DNA replication?", options: ["To make energy", "To ensure daughter cells have identical genetic info", "To produce proteins", "To destroy viruses"], a: 1, hint: "It prepares the cell for mitosis." },
-            { q: "DNA serves as a 'blueprint' because it carries instructions for...", options: ["Making water", "Protein synthesis", "Generating heat", "Digesting fat"], a: 1, hint: "The sequence of bases determines the sequence of amino acids." },
-            { q: "Short segments of DNA that determine particular traits are called...", options: ["Genes", "Chromatids", "Centromeres", "Nucleosomes"], a: 0, hint: "They are the units of heredity." },
-            { q: "What does 'non-coding DNA' mean?", options: ["DNA that is dead", "DNA that does not carry instructions for proteins", "DNA found only in plants", "DNA that cannot replicate"], a: 1, hint: "Most of the human genome consists of this type." },
-            { q: "The unique pattern obtained by identifying certain sequences in a person's DNA is a...", options: ["Blood type", "DNA Profile/Fingerprint", "Karyotype", "Pedigree"], a: 1, hint: "It is unique to every individual except identical twins." },
-            { q: "Which of the following is an advantage of DNA profiling?", options: ["It is cheap", "Identifying human remains in wars", "It is never wrong", "It changes every year"], a: 1, hint: "Used for making positive identifications of unrecognizable bodies." },
-            { q: "Paternity tests use DNA profiling to determine...", options: ["The child's age", "The biological father", "The child's future height", "The mother's blood type"], a: 1, hint: "Half the child's bands come from each parent." },
-            { q: "DNA profiling is also used to diagnose...", options: ["Broken bones", "Inherited genetic disorders", "Bacterial infections", "Vitamin deficiency"], a: 1, hint: "It can detect issues in unborn or new-born babies." },
-            { q: "A possible disadvantage of DNA profiling in court is...", options: ["It is too fast", "It can be 'planted' to frame innocent people", "It is free for everyone", "It is always accepted"], a: 1, hint: "Evidence can be tampered with or contaminated." },
-            { q: "Mitochondrial DNA (mtDNA) is inherited only from the...", options: ["Father", "Mother", "Both parents equally", "Grandparents only"], a: 1, hint: "It is used to trace maternal lineages." },
-            { q: "What is a major difference between DNA and RNA?", options: ["DNA has Uracil", "RNA has Thymine", "DNA is double-stranded and RNA is single-stranded", "RNA is longer"], a: 2, hint: "Think of the number of strands." },
-            { q: "The nitrogenous bases of DNA are held together by...", options: ["Phosphate bonds", "Sugar bonds", "Weak hydrogen bonds", "Carbon chains"], a: 2, hint: "They are easily broken for replication." },
-            { q: "When does DNA replication occur?", options: ["During Mitosis", "During Interphase", "During Cytokinesis", "Only after death"], a: 1, hint: "The cell prepares its DNA before it divides." },
-            { q: "Which part of a nucleotide forms the 'uprights' (sides) of the DNA ladder?", options: ["Nitrogenous bases", "Alternating sugar and phosphate groups", "Hydrogen bonds", "Amino acids"], a: 1, hint: "It is the backbone of the molecule." },
-            { q: "Identify the correct base-pair in DNA:", options: ["A-G", "C-T", "A-T", "G-U"], a: 2, hint: "The 'Apple' is in the 'Tree'." },
-            { q: "Identical twins have...", options: ["Different DNA profiles", "Identical DNA profiles", "No DNA", "DNA from only one parent"], a: 1, hint: "They come from the same zygote." },
-            { q: "What determines the genetic code in a DNA molecule?", options: ["The sugar type", "The sequence of nitrogenous bases", "The number of phosphates", "The width of the helix"], a: 1, hint: "The order of A, T, C, and G is the actual code." }
-        ];
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="dna-code-data.js"></script>
+<script>
+        const questions = window.MayGrade12LifeSciencesTerm1Content.millionaire;
 
-        const prizes = [
-            "R100", "R200", "R300", "R500", "R1,000",
-            "R2,000", "R3,000", "R4,000", "R5,000", "R10,000",
-            "R15,000", "R20,000", "R25,000", "R30,000", "R40,000",
-            "R50,000", "R60,000", "R70,000", "R80,000", "R100,000",
-            "R150,000", "R200,000", "R250,000", "R300,000", "R400,000",
-            "R500,000", "R600,000", "R750,000", "R850,000", "R1,000,000"
-        ];
+        const prizes = ["R100","R200","R300","R400","R500","R750","R1,000","R1,500","R2,000","R3,000","R4,000","R5,000","R7,500","R10,000","R15,000","R20,000","R30,000","R40,000","R50,000","R75,000","R100,000","R125,000","R150,000","R200,000","R250,000","R350,000","R500,000","R650,000","R800,000","R1,000,000"];
 
         let currentLevel = 0;
         let isWaiting = false;
+        let fiftyFiftyUsed = false;
+        let certificateShown = false;
 
         const ladderContainer = document.getElementById('prizeLadder');
-        for (let i = 0; i < 30; i++) {
+        for (let i = 0; i < questions.length; i++) {
             let step = document.createElement('div');
             step.className = 'ladder-step';
             step.id = `ladder-${i}`;
@@ -180,17 +151,19 @@
             document.getElementById(`ladder-${currentLevel}`).classList.add('active');
 
             const qData = questions[currentLevel];
-            document.getElementById('questionText').innerText = `Q${currentLevel + 1}: ${qData.q}`;
+            document.getElementById('questionText').innerText = qData.q;
 
             let options = [...qData.options];
             let correctText = options[qData.a];
             options.sort(() => Math.random() - 0.5);
             let correctIdx = options.indexOf(correctText);
+            document.getElementById('btn5050').disabled = fiftyFiftyUsed || options.length < 4;
 
             for (let i = 0; i < 4; i++) {
                 let btn = document.getElementById(`btn${i}`);
-                btn.innerText = options[i];
-                btn.className = 'answer-btn'; 
+                btn.innerText = options[i] || '';
+                btn.style.display = i < options.length ? '' : 'none';
+                btn.className = 'answer-btn';
                 btn.disabled = false;
                 btn.classList.remove('hidden', 'selected', 'correct', 'incorrect');
                 btn.setAttribute('data-correct', i === correctIdx);
@@ -203,7 +176,9 @@
 
             const selectedBtn = document.getElementById(`btn${selectedIndex}`);
             const isCorrect = selectedBtn.getAttribute('data-correct') === 'true';
-            
+            if (isCorrect) MayHubSounds.playCorrect();
+            else MayHubSounds.playWrong();
+
             for (let i = 0; i < 4; i++) {
                 document.getElementById(`btn${i}`).disabled = true;
             }
@@ -217,9 +192,9 @@
                     selectedBtn.classList.add('correct');
                     setTimeout(() => {
                         currentLevel++;
-                        if (currentLevel >= 30) endGame(true);
+                        if (currentLevel >= questions.length) endGame(true);
                         else loadQuestion();
-                    }, 1000); 
+                    }, 1000);
                 } else {
                     selectedBtn.classList.add('incorrect');
                     for (let i = 0; i < 4; i++) {
@@ -233,7 +208,8 @@
         }
 
         function use5050() {
-            if (isWaiting) return;
+            if (isWaiting || questions[currentLevel].options.length < 4) return;
+            fiftyFiftyUsed = true;
             document.getElementById('btn5050').disabled = true;
             let hiddenCount = 0;
             for(let i=0; i<4; i++){
@@ -248,18 +224,30 @@
         function useHint() {
             if (isWaiting) return;
             document.getElementById('btnHint').disabled = true;
-            alert("Life Sciences Teacher Hint: " + questions[currentLevel].hint);
+            alert("Hint: " + questions[currentLevel].hint);
         }
 
         function endGame(won) {
             document.getElementById('gameBoard').style.display = 'none';
             document.getElementById('endScreen').style.display = 'block';
             if (won) {
-                document.getElementById('endMessage').innerText = "Science Legend!";
+                document.getElementById('endMessage').innerText = "Challenge Complete!";
                 document.getElementById('endPrize').innerText = "R1,000,000";
             } else {
                 document.getElementById('endMessage').innerText = "Final Winnings:";
                 document.getElementById('endPrize').innerText = currentLevel > 0 ? prizes[currentLevel - 1] : "R0";
+            }
+            if (!certificateShown) {
+                certificateShown = true;
+                setTimeout(() => {
+                    MayHubCertificates.showScored({
+                        gameTitle: 'DNA: The Code of Life Millionaire Challenge',
+                        category: 'Millionaire Quiz',
+                        correct: currentLevel,
+                        total: questions.length,
+                        onReplay: () => window.location.reload()
+                    });
+                }, 600);
             }
         }
         loadQuestion();

@@ -17,50 +17,56 @@
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f8; color: #333; line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
-        
+
         /* Navigation */
         nav { background-color: #002b5e; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
         .logo { color: #fff; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
         .nav-links a { color: #cce0ff; text-decoration: none; margin-left: 1.5rem; font-weight: 500; transition: color 0.3s; }
         .nav-links a:hover, .nav-links a.active { color: #fff; text-decoration: underline; }
-        
+
         /* Header */
         .game-header { text-align: center; padding: 3rem 1rem 1rem; max-width: 900px; margin: 0 auto; }
         .game-title { color: #004080; font-size: 2.5rem; margin-bottom: 0.5rem; }
         .game-subtitle { color: #555; margin-bottom: 2rem; font-size: 1.1rem; }
-        
+
         /* Categories */
         .category-selection { margin-bottom: 2.5rem; }
         .cat-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
         .cat-btn { background-color: #f0f4f8; border: 2px solid #004080; color: #004080; padding: 0.8rem 1.5rem; font-size: 1rem; font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s ease; }
         .cat-btn:hover, .cat-btn.active { background-color: #004080; color: #fff; transform: translateY(-3px); box-shadow: 0 4px 10px rgba(0,64,128,0.2); }
 
-        .controls { display: none; justify-content: center; align-items: center; gap: 2rem; margin-bottom: 2rem; }
-        .move-counter { font-size: 1.2rem; font-weight: bold; color: #004080; background: #fff; padding: 0.6rem 1.8rem; border-radius: 50px; border: 2px solid #3385ff; }
+        .controls { display: none; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+        .stat-pill { min-width: 126px; font-size: 1rem; font-weight: bold; color: #004080; background: #fff; padding: 0.55rem 1rem; border-radius: 50px; border: 2px solid #3385ff; }
         .restart-btn { background-color: #3385ff; color: #fff; border: none; padding: 0.7rem 1.8rem; font-size: 1rem; font-weight: bold; border-radius: 50px; cursor: pointer; border-bottom: 3px solid #004080; }
+        .mastery-status { display: none; max-width: 760px; margin: 0 auto 1.4rem; padding: 0.75rem 1rem; border-radius: 12px; background: #fff; border: 1px solid #b8d4f2; color: #173b63; font-weight: 650; }
 
         /* Memory Grid */
         .memory-game { display: none; width: 100%; max-width: 1200px; margin: 0 auto 4rem; grid-template-columns: repeat(5, 1fr); gap: 15px; padding: 0 20px; perspective: 1000px; }
-        
+
         @media (max-width: 950px) { .memory-game { grid-template-columns: repeat(4, 1fr); } }
-        @media (max-width: 650px) { .memory-game { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 650px) {
+            .memory-game { grid-template-columns: repeat(2, 1fr); }
+            .controls { gap: 0.5rem; }
+            .stat-pill { min-width: 102px; padding: 0.45rem 0.7rem; font-size: 0.9rem; }
+            .restart-btn { padding: 0.58rem 1rem; font-size: 0.9rem; }
+        }
 
         .memory-card { position: relative; width: 100%; aspect-ratio: 1 / 1.2; transform-style: preserve-3d; transition: transform 0.5s; cursor: pointer; }
         .memory-card.flip { transform: rotateY(180deg); }
-        
-        .front-face, .back-face { 
-            position: absolute; 
-            width: 100%; 
-            height: 100%; 
-            backface-visibility: hidden; 
-            border-radius: 12px; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            padding: 15px; 
-            text-align: center; 
-            font-size: 0.9rem; 
-            line-height: 1.4; 
+
+        .front-face, .back-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            text-align: center;
+            font-size: 1rem;
+            line-height: 1.4;
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
 
@@ -70,21 +76,23 @@
 
         footer { text-align: center; padding: 1.5rem; background-color: #002b5e; color: #fff; margin-top: auto; }
     </style>
+<link rel="stylesheet" href="../content-games.css">
 </head>
-<body>
+<body data-certificate-grade="Grade 12" data-certificate-subject="Life Sciences" data-certificate-term="Term 1" data-certificate-topic="Reproductive Strategies" data-certificate-game="Reproductive Strategies Memory Game" data-certificate-layout="compact-subject" data-certificate-preview-preset="memory-mastery" data-certificate-metric-style="split-duration">
 
     <nav>
-        <a href="#" class="logo">May Learning Hub</a>
+        <a href="../../../../../index.html" class="logo">May Learning Hub</a>
         <div class="nav-links">
-            <a href="#">Home</a>
-            <a href="#">About</a>
+            <a href="../../../../../index.html">Home</a>
+            <a href="../../../../../about.html">About</a>
         </div>
     </nav>
 
     <header class="game-header">
         <h1 class="game-title">Grade 12 Life Sciences: Reproductive Strategies</h1>
-        <p class="game-subtitle">Match the fertilisation methods, development types, and parental care strategies!</p>
-        
+        <p class="game-subtitle">Explore fertilisation, embryo development, parental care and reproductive adaptations.</p>
+        <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 12 Life Sciences Term 1 revision</p>
+
         <div class="category-selection">
             <div class="cat-buttons">
                 <button class="cat-btn" onclick="selectCategory('topic1', this)">Fertilisation</button>
@@ -95,9 +103,12 @@
         </div>
 
         <div class="controls" id="gameControls">
-            <div class="move-counter">Moves: <span id="moves">0</span></div>
+            <div class="stat-pill">Time: <span id="elapsedTime">00:00</span></div>
+            <div class="stat-pill">Moves: <span id="moves">0</span></div>
+            <div class="stat-pill">Best: <span id="bestTime">--</span></div>
             <button class="restart-btn" onclick="initGame()">Restart Level</button>
         </div>
+        <div class="mastery-status" id="masteryStatus" role="status" aria-live="polite"></div>
     </header>
 
     <main class="memory-game" id="gameBoard"></main>
@@ -106,68 +117,192 @@
         <p>&copy; 2026 May Learning Hub. All rights reserved.</p>
     </footer>
 
-    <script>
-        const gameData = {
-            'topic1': [
-                { id: 1, text: "Sperm fuses with an egg outside the female's body, usually in water." }, { id: 1, text: "External Fertilisation" },
-                { id: 2, text: "Sperm are released into the female's body where they swim toward the egg." }, { id: 2, text: "Internal Fertilisation" },
-                { id: 3, text: "Strategy used by aquatic animals producing large numbers of gametes." }, { id: 3, text: "External Fertilisation" },
-                { id: 4, text: "Method required for terrestrial animals to prevent gametes from drying out." }, { id: 4, text: "Internal Fertilisation" },
-                { id: 5, text: "Common in most invertebrates, fish, and amphibians." }, { id: 5, text: "External Fertilisation" },
-                { id: 6, text: "Found in all birds, mammals, and reptiles." }, { id: 6, text: "Internal Fertilisation" },
-                { id: 7, text: "Cell formed when a sperm fuses with an egg." }, { id: 7, text: "Zygote" },
-                { id: 8, text: "A disadvantage is that many eggs are eaten by predators." }, { id: 8, text: "External Fertilisation" },
-                { id: 9, text: "A benefit is a higher chance of successful fertilisation." }, { id: 9, text: "Internal Fertilisation" },
-                { id: 10, text: "Male and female gametes are released into water simultaneously." }, { id: 10, text: "External Fertilisation" }
-            ],
-            'topic2': [
-                { id: 1, text: "Eggs are laid and develop outside the mother's body." }, { id: 1, text: "Ovipary" },
-                { id: 2, text: "Young develop inside eggs that are kept in the mother's body until hatching." }, { id: 2, text: "Ovovivipary" },
-                { id: 3, text: "Young develop inside the mother's uterus and are nourished via a placenta." }, { id: 3, text: "Vivipary" },
-                { id: 4, text: "Examples: Birds, most reptiles, and many fish." }, { id: 4, text: "Ovipary" },
-                { id: 5, text: "Examples: Some sharks and certain snakes/geckos." }, { id: 5, text: "Ovovivipary" },
-                { id: 6, text: "Examples: Most mammals (including humans)." }, { id: 6, text: "Vivipary" },
-                { id: 7, text: "Development where the embryo depends entirely on the yolk." }, { id: 7, text: "Ovipary & Ovovivipary" },
-                { id: 8, text: "Highest protection for the developing embryo." }, { id: 8, text: "Vivipary" },
-                { id: 9, text: "Embryo gets nutrients and oxygen directly from the mother's blood." }, { id: 9, text: "Vivipary" },
-                { id: 10, text: "Internal fertilisation is required for these two types." }, { id: 10, text: "Ovovivipary & Vivipary" }
-            ],
-            'topic3': [
-                { id: 1, text: "The outer membrane that allows for gas exchange." }, { id: 1, text: "Chorion" },
-                { id: 2, text: "Fluid-filled sac that protects the embryo from shock and dehydration." }, { id: 2, text: "Amnion" },
-                { id: 3, text: "Stores the embryo's waste products." }, { id: 3, text: "Allantois" },
-                { id: 4, text: "Provides the main source of food for the developing embryo." }, { id: 4, text: "Yolk Sac" },
-                { id: 5, text: "Permeable structure that prevents the embryo from drying out." }, { id: 5, text: "Shell" },
-                { id: 6, text: "The egg type that allowed vertebrates to move onto land." }, { id: 6, text: "Amniotic Egg" },
-                { id: 7, text: "The amniotic fluid acts as a __________." }, { id: 7, text: "Shock Absorber" },
-                { id: 8, text: "Membrane that also assists in gas exchange alongside the chorion." }, { id: 8, text: "Allantois" },
-                { id: 9, text: "The clear liquid part of the egg providing extra protein." }, { id: 9, text: "Albumin" },
-                { id: 10, text: "Embryo is kept moist inside this specific sac." }, { id: 10, text: "Amniotic Sac" }
-            ],
-            'topic4': [
-                { id: 1, text: "Offspring are well-developed, mobile, and can feed themselves at birth." }, { id: 1, text: "Precocial" },
-                { id: 2, text: "Offspring are helpless, blind, and totally dependent on parents." }, { id: 2, text: "Altricial" },
-                { id: 3, text: "Examples: Chickens, ducks, and ostriches." }, { id: 3, text: "Precocial" },
-                { id: 4, text: "Examples: Eagles, swallows, and humans." }, { id: 4, text: "Altricial" },
-                { id: 5, text: "Highest degree of parental care found in this group." }, { id: 5, text: "Mammals" },
-                { id: 6, text: "Little or no parental care usually means producing __________ offspring." }, { id: 6, text: "Many" },
-                { id: 7, text: "High parental care usually means producing __________ offspring." }, { id: 7, text: "Few" },
-                { id: 8, text: "Crocodiles show this by carrying young to water in their __________." }, { id: 8, text: "Mouths" },
-                { id: 9, text: "Mammals nourish young using milk from __________ glands." }, { id: 9, text: "Mammary" },
-                { id: 10, text: "Strategy: Nest building, incubation, and feeding the young." }, { id: 10, text: "Parental Care" }
-            ]
-        };
+        <script src="../../../../../game-audio.js"></script>
+        <script src="../../../../../may-certificate-renderer.js"></script>
+        <script src="../../../../../may-certificate-actions.js"></script>
+        <script src="../../../../../assessment-certificate.js"></script>
+<script src="reproductive-strategies-data.js"></script>
+<script>
+        const gameData = window.MayGrade12LifeSciencesTerm1Content.memory;
 
         const gameBoard = document.getElementById('gameBoard');
         const movesDisplay = document.getElementById('moves');
+        const elapsedTimeDisplay = document.getElementById('elapsedTime');
+        const bestTimeDisplay = document.getElementById('bestTime');
+        const masteryStatus = document.getElementById('masteryStatus');
         const gameControls = document.getElementById('gameControls');
-        
+
         let currentCategory = null;
         let hasFlippedCard = false;
         let lockBoard = false;
         let firstCard, secondCard;
         let moves = 0;
         let matchedPairs = 0;
+        let timerStarted = false;
+        let gameCompleted = false;
+        let activeStartedAt = null;
+        let accumulatedTime = 0;
+        let timerInterval = null;
+
+        const masteryAwards = [
+            {
+                maxTime: 90000,
+                maxMoves: 18,
+                className: 'tier-platinum',
+                label: 'Platinum Rapid Recall Award',
+                shortLabel: 'Platinum – Rapid Recall',
+                message: 'RAPID RECALL — Exceptional focus, memory and matching efficiency.'
+            },
+            {
+                maxTime: 150000,
+                maxMoves: 24,
+                className: 'tier-gold',
+                label: 'Gold Excellent Recall Award',
+                shortLabel: 'Gold – Excellent Recall',
+                message: 'EXCELLENT RECALL — Impressive concentration and memory performance.'
+            },
+            {
+                maxTime: 240000,
+                maxMoves: 34,
+                className: 'tier-silver',
+                label: 'Silver Strong Recall Award',
+                shortLabel: 'Silver – Strong Recall',
+                message: 'STRONG RECALL — A focused and thoughtful memory performance.'
+            },
+            {
+                maxTime: Infinity,
+                maxMoves: Infinity,
+                className: 'tier-bronze',
+                label: 'Bronze Determined Recall Award',
+                shortLabel: 'Bronze – Determined Recall',
+                message: 'DETERMINED RECALL — Persistence and concentration completed the challenge.'
+            }
+        ];
+
+        function getLearnerId() {
+            for (const storage of [window.localStorage, window.sessionStorage]) {
+                try {
+                    const saved = JSON.parse(storage.getItem('mayhubActivityAccess') || 'null');
+                    const identity = saved?.uid || saved?.email;
+                    if (identity) return String(identity);
+                } catch {}
+            }
+            return 'guest';
+        }
+
+        function storageKeyPart(value) {
+            return encodeURIComponent(String(value || 'unknown').trim().toLowerCase().replace(/\s+/g, '-'));
+        }
+
+        function bestTimeStorageKey() {
+            const metadata = document.body.dataset;
+            const gameKey = [currentCategory,
+                metadata.certificateGrade,
+                metadata.certificateSubject,
+                metadata.certificateTerm,
+                metadata.certificateTopic,
+                metadata.certificateGame
+            ].map(storageKeyPart).join(':');
+            return 'mayhubMemoryMasteryBest:v1:' + gameKey + ':' + encodeURIComponent(getLearnerId());
+        }
+
+        function memoryChallengeTitle() {
+            const topic = document.body.dataset.certificateTopic || 'Assessment';
+            return topic + ' Memory Match Challenge';
+        }
+
+        function readBestTime() {
+            try {
+                const saved = JSON.parse(window.localStorage.getItem(bestTimeStorageKey()) || 'null');
+                return saved && Number.isFinite(saved.elapsedMs) ? saved : null;
+            } catch {
+                return null;
+            }
+        }
+
+        function saveBestTime(elapsedMs, completedMoves) {
+            const previous = readBestTime();
+            const isNewBest = !previous || elapsedMs < previous.elapsedMs;
+            if (isNewBest) {
+                try {
+                    window.localStorage.setItem(bestTimeStorageKey(), JSON.stringify({
+                        elapsedMs,
+                        moves: completedMoves,
+                        achievedAt: new Date().toISOString()
+                    }));
+                } catch {}
+            }
+            return isNewBest;
+        }
+
+        function formatClock(milliseconds) {
+            const totalSeconds = Math.max(0, Math.floor(milliseconds / 1000));
+            const minutes = Math.floor(totalSeconds / 60);
+            const seconds = totalSeconds % 60;
+            return String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+        }
+
+        function formatDuration(milliseconds) {
+            const totalSeconds = Math.max(1, Math.round(milliseconds / 1000));
+            const minutes = Math.floor(totalSeconds / 60);
+            const seconds = totalSeconds % 60;
+            const parts = [];
+            if (minutes) parts.push(minutes + ' minute' + (minutes === 1 ? '' : 's'));
+            if (seconds || !minutes) parts.push(seconds + ' second' + (seconds === 1 ? '' : 's'));
+            return parts.join(' ');
+        }
+
+        function currentElapsedTime() {
+            return accumulatedTime + (activeStartedAt === null ? 0 : performance.now() - activeStartedAt);
+        }
+
+        function updateTimerDisplay() {
+            elapsedTimeDisplay.innerText = formatClock(currentElapsedTime());
+        }
+
+        function resumeTimer() {
+            if (!timerStarted || gameCompleted || document.hidden || activeStartedAt !== null) return;
+            activeStartedAt = performance.now();
+        }
+
+        function pauseTimer() {
+            if (activeStartedAt === null) return;
+            accumulatedTime += performance.now() - activeStartedAt;
+            activeStartedAt = null;
+            updateTimerDisplay();
+        }
+
+        function startTimer() {
+            if (timerStarted) return;
+            timerStarted = true;
+            resumeTimer();
+            timerInterval = window.setInterval(updateTimerDisplay, 250);
+        }
+
+        function stopTimer() {
+            pauseTimer();
+            if (timerInterval) window.clearInterval(timerInterval);
+            timerInterval = null;
+            return accumulatedTime;
+        }
+
+        function calculateMasteryAward(elapsedMs, completedMoves) {
+            const scale = gameData[currentCategory].length / 20;
+            return masteryAwards.find(award => elapsedMs <= award.maxTime * scale && completedMoves <= Math.ceil(award.maxMoves * scale))
+                || masteryAwards[masteryAwards.length - 1];
+        }
+
+        function nextAwardMessage(award) {
+            if (award.className === 'tier-platinum') return 'Top level achieved — replay to improve your personal best.';
+            if (award.className === 'tier-gold') return 'Next target: Platinum within 01:30 and 18 moves.';
+            if (award.className === 'tier-silver') return 'Next target: Gold within 02:30 and 24 moves.';
+            return 'Next target: Silver within 04:00 and 34 moves.';
+        }
+
+        function renderBestTime() {
+            const best = readBestTime();
+            bestTimeDisplay.innerText = best ? formatClock(best.elapsedMs) : '--';
+        }
 
         function selectCategory(categoryKey, btnElement) {
             currentCategory = categoryKey;
@@ -179,10 +314,20 @@
         }
 
         function initGame() {
+            if (timerInterval) window.clearInterval(timerInterval);
             gameBoard.innerHTML = '';
             moves = 0;
             matchedPairs = 0;
+            timerStarted = false;
+            gameCompleted = false;
+            activeStartedAt = null;
+            accumulatedTime = 0;
+            timerInterval = null;
             movesDisplay.innerText = moves;
+            elapsedTimeDisplay.innerText = '00:00';
+            masteryStatus.style.display = 'none';
+            masteryStatus.textContent = '';
+            renderBestTime();
             hasFlippedCard = false;
             lockBoard = false;
 
@@ -193,12 +338,12 @@
                 const cardElement = document.createElement('div');
                 cardElement.classList.add('memory-card');
                 cardElement.dataset.pairId = card.id;
-                
+
                 cardElement.innerHTML = `
                     <div class="front-face">?</div>
                     <div class="back-face">${card.text}</div>
                 `;
-                
+
                 cardElement.addEventListener('click', flipCard);
                 gameBoard.appendChild(cardElement);
             });
@@ -207,6 +352,8 @@
         function flipCard() {
             if (lockBoard) return;
             if (this === firstCard) return;
+
+            startTimer();
 
             this.classList.add('flip');
 
@@ -222,9 +369,25 @@
             checkForMatch();
         }
 
+        function cardsMatch(first, second) {
+            if (first.dataset.pairId === second.dataset.pairId) return true;
+            const normalise = value => value.trim().replace(/\s+/g, ' ').toLowerCase();
+            const firstText = normalise(first.querySelector('.back-face').textContent);
+            const secondText = normalise(second.querySelector('.back-face').textContent);
+            const cards = gameData[currentCategory];
+            return cards.some(card => normalise(card.text) === firstText && cards.some(mate =>
+                mate !== card && mate.id === card.id && normalise(mate.text) === secondText));
+        }
+
         function checkForMatch() {
-            let isMatch = firstCard.dataset.pairId === secondCard.dataset.pairId;
-            isMatch ? disableCards() : unflipCards();
+            let isMatch = cardsMatch(firstCard, secondCard);
+            if (isMatch) {
+                MayHubSounds.playCorrect();
+                disableCards();
+            } else {
+                MayHubSounds.playWrong();
+                unflipCards();
+            }
         }
 
         function disableCards() {
@@ -234,7 +397,29 @@
             secondCard.removeEventListener('click', flipCard);
             matchedPairs++;
             if (matchedPairs === (gameData[currentCategory].length / 2)) {
-                setTimeout(() => alert(`Great job! Grade 12 Life Sciences Reproductive Strategies Revision Complete in ${moves} moves.`), 500);
+                gameCompleted = true;
+                const elapsedMs = stopTimer();
+                const award = calculateMasteryAward(elapsedMs, moves);
+                const isNewBest = saveBestTime(elapsedMs, moves);
+                const duration = formatDuration(elapsedMs);
+                renderBestTime();
+                masteryStatus.style.display = 'block';
+                masteryStatus.textContent = award.shortLabel + ' • ' + duration + ' • ' + moves + ' moves. '
+                    + (isNewBest ? 'New personal best! ' : '') + nextAwardMessage(award);
+                setTimeout(() => {
+                    MayHubCertificates.showParticipation({
+                        gameTitle: memoryChallengeTitle(),
+                        category: window.MayGrade12LifeSciencesTerm1Content.memoryTitles[currentCategory].replace(/^The /, '') + ' · ' + (gameData[currentCategory].length / 2) + ' Pairs',
+                        certificateTitle: 'Certificate of Memory Mastery',
+                        awardLabel: award.label,
+                        tierClass: award.className,
+                        metricLabel: 'Completed in',
+                        metricValue: formatClock(elapsedMs),
+                        metricStyle: document.body.dataset.certificateMetricStyle || '',
+                        message: award.message,
+                        onReplay: initGame
+                    });
+                }, 500);
             }
             resetBoard();
         }
@@ -252,6 +437,11 @@
             [hasFlippedCard, lockBoard] = [false, false];
             [firstCard, secondCard] = [null, null];
         }
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) pauseTimer();
+            else resumeTimer();
+        });
     </script>
 </body>
 </html>
