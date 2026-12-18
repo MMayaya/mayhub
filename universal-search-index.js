@@ -3012,9 +3012,9 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "term": 2,
     "category": "Games",
     "type": "Games Page",
-    "topic": "",
-    "description": "Geography · Grade 12 · Term 2 · Games Page",
-    "keywords": "Geography Grade 12 Term 2 Games Page Geography · Grade 12 · Term 2 · Games Page Geography Games Page Games grade 12 term 2 Content in Progress Geography Term 2 Grade 12 Games games"
+    "topic": "Rivers and Settlements",
+    "description": "Grade 12 Geography Term 2 games on rivers, catchment management, rural settlements, urban hierarchies, urban structure, city models and urban settlement issues.",
+    "keywords": "Geography Grade 12 Term 2 Content Games River Rejuvenation River Capture Superimposed Antecedent Drainage Catchment and River Management Water Cycle River Ecosystems Overgrazing Study of Settlements Site and Situation Settlement Hierarchy Dispersed Nucleated Rural Urban Rural Settlements Farming Land Use Settlement Shapes Arable Pastoral Monoculture Urban Settlements and Hierarchies Urbanisation Central Place Threshold Population Range Sphere of Influence High Order Low Order Urban Structure and Patterns CBD Land Use Zones Urban Profile Morphology Gridiron Radial Street Plans Models of Urban Structure Concentric Zone Sector Multiple Nuclei South African City Urban Decay Renewal Gentrification Edge Cities Gated Communities Urban Settlement Issues Circular International Migration Urban Sprawl Informal Housing Overcrowding Traffic Congestion Service Provision Revision"
   },
   {
     "id": 233,
@@ -8550,9 +8550,9 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "term": 2,
     "category": "Games",
     "type": "Games Page",
-    "topic": "",
-    "description": "Life Sciences · Grade 11 · Term 2 · Games Page",
-    "keywords": "Life Sciences Grade 11 Term 2 Games Page Life Sciences · Grade 11 · Term 2 · Games Page Life Sciences Games Page Games grade 11 term 2 Content in Progress Life Sciences Term 2 Grade 11 Games games"
+    "topic": "Photosynthesis, Cellular Respiration and Nutrition",
+    "description": "Grade 11 Life Sciences Term 2 games on photosynthesis, cellular respiration, dentition, digestion, nutrient absorption and blood glucose control.",
+    "keywords": "Grade 11 Life Sciences Term 2 Games Content Games The Process of Photosynthesis Chloroplast Chlorophyll Grana Thylakoids Stroma Light Dependent Light Independent Photolysis Glucose Food Chains Energy Pyramid Factors Affecting the Rate of Photosynthesis Photosynthesis Rate Carbon Dioxide Light Intensity Temperature Limiting Factors Greenhouse ATP Revision Process of Respiration (Aerobic) Aerobic Respiration Glycolysis Krebs Cycle Oxidative Phosphorylation Mitochondrion Cristae ATP ADP Anaerobic Respiration vs Aerobic Alcoholic Fermentation Lactic Acid Fermentation Bread Making Brewing Yeast Ethanol Muscle Recovery Catabolic Reaction Dentition Differences and Human Nutrition Balanced Diet Human Dental Formula Herbivore Carnivore Omnivore Alimentary Canal Digestive System Teeth Digestion Peristalsis Absorption Villus Villi Microvilli Nutrition Processes From Ingestion to Egestion Roughage Chyme Digestive Juices Hepatic Portal Vein Glycogen Insulin Glucagon Homeostasis Negative Feedback Gastrin Secretin Malnutrition"
   },
   {
     "id": 659,
@@ -8589,9 +8589,9 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "term": 2,
     "category": "Games",
     "type": "Games Page",
-    "topic": "",
-    "description": "Life Sciences · Grade 12 · Term 2 · Games Page",
-    "keywords": "Life Sciences Grade 12 Term 2 Games Page Life Sciences · Grade 12 · Term 2 · Games Page Life Sciences Games Page Games grade 12 term 2 Content in Progress Life Sciences Term 2 Grade 12 Games games"
+    "topic": "Genetics and the Human Nervous System",
+    "description": "Grade 12 Life Sciences Term 2 games on inheritance, genetic crosses, pedigrees, DNA evidence and the human nervous system.",
+    "keywords": "Life Sciences Grade 12 Term 2 Games Content Games The Concept of Inheritance Genetics Mendel Heredity Chromosomes Alleles Genotype Phenotype Punnett Square Monohybrid Cross Complete Dominance Incomplete Dominance Co-dominance Codominance Test Cross Back Cross Segregation Independent Assortment Dihybrid Crosses F1 F2 9 3 3 1 Sex Determination Autosomes Gonosomes Sex Linked Inheritance X Linked Colour Blindness Color Blindness Haemophilia Hemophilia ABO Blood Groups Multiple Alleles Paternity Testing DNA Analysis Genetic Lineages Pedigree Diagrams Polydactyly Albinism Melanin Chromosome Mutations Deletion Duplication Inversion Translocation Aneuploidy Polyploidy Stem Cells Cloning Selective Breeding Biotechnology Bioremediation Phytoremediation Mitochondrial DNA mtDNA Maternal Ancestry DNA Fingerprinting Electrophoresis The Human Nervous System CNS PNS Neuron Axon Dendrites Myelin Synapse Neurotransmitter Spinal Cord Brain Cerebrum Cerebellum Medulla Hypothalamus Autonomic Sympathetic Parasympathetic Reflex Arc Reflex Action Multiple Sclerosis"
   },
   {
     "id": 662,

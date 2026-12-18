@@ -1,0 +1,58 @@
+/* Responsive layout for Grade 12 Geography content games. */
+@media (max-width: 640px) {
+    nav {
+        padding: 0.8rem 1rem;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+    }
+
+    .logo {
+        font-size: 1.18rem;
+        letter-spacing: 0;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem;
+    }
+
+    .nav-links a {
+        margin-left: 0;
+        font-size: 0.92rem;
+    }
+
+    .game-title,
+    .page-title {
+        font-size: clamp(1.6rem, 7.5vw, 2.3rem);
+    }
+
+    .games-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.25rem;
+    }
+
+    .page-header {
+        padding: 2rem 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .game-header {
+        padding: 1.5rem 1rem;
+    }
+
+    .game-column:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .game-column {
+        opacity: 1;
+        animation: none !important;
+    }
+
+    .game-icon {
+        animation: none !important;
+    }
+}
