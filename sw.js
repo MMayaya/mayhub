@@ -2,9 +2,23 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '187-grade12-life-sciences-term2-thermoregulation-games';
+const SERVICE_WORKER_VERSION = '188-term2-presentation-ribbons';
 
 const CORE_ASSETS = [
+  '/Geography/Term-2/Grade-10/Notes/notes.html',
+  '/Geography/Term-2/Grade-10/Notes/presentation-player.html',
+  '/Geography/Term-2/Grade-11/Notes/notes.html',
+  '/Geography/Term-2/Grade-11/Notes/presentation-player.html',
+  '/Geography/Term-2/Grade-12/Notes/notes.html',
+  '/Geography/Term-2/Grade-12/Notes/presentation-player.html',
+  '/Life-Sciences/Term-2/Grade-11/Notes/notes.html',
+  '/Life-Sciences/Term-2/Grade-11/Notes/presentation-player.html',
+  '/Life-Sciences/Term-2/Grade-12/Notes/notes.html',
+  '/Life-Sciences/Term-2/Grade-12/Notes/presentation-player.html',
+  '/Social-Sciences/Term-2/Grade-8/Notes/notes.html',
+  '/Social-Sciences/Term-2/Grade-8/Notes/presentation-player.html',
+  '/Social-Sciences/Term-2/Grade-9/Notes/notes.html',
+  '/Social-Sciences/Term-2/Grade-9/Notes/presentation-player.html',
   '/Life-Sciences/Term-2/Grade-12/Games/9.%20Thermoregulation/spin1.html',
   '/Life-Sciences/Term-2/Grade-12/Games/9.%20Thermoregulation/jeopardy1.html',
   '/Life-Sciences/Term-2/Grade-12/Games/9.%20Thermoregulation/match1.html',
@@ -602,6 +616,20 @@ const CORE_ASSETS = [
 ];
 
 const CORE_NETWORK_FIRST_PATHS = new Set([
+  '/Geography/Term-2/Grade-10/Notes/notes.html',
+  '/Geography/Term-2/Grade-10/Notes/presentation-player.html',
+  '/Geography/Term-2/Grade-11/Notes/notes.html',
+  '/Geography/Term-2/Grade-11/Notes/presentation-player.html',
+  '/Geography/Term-2/Grade-12/Notes/notes.html',
+  '/Geography/Term-2/Grade-12/Notes/presentation-player.html',
+  '/Life-Sciences/Term-2/Grade-11/Notes/notes.html',
+  '/Life-Sciences/Term-2/Grade-11/Notes/presentation-player.html',
+  '/Life-Sciences/Term-2/Grade-12/Notes/notes.html',
+  '/Life-Sciences/Term-2/Grade-12/Notes/presentation-player.html',
+  '/Social-Sciences/Term-2/Grade-8/Notes/notes.html',
+  '/Social-Sciences/Term-2/Grade-8/Notes/presentation-player.html',
+  '/Social-Sciences/Term-2/Grade-9/Notes/notes.html',
+  '/Social-Sciences/Term-2/Grade-9/Notes/presentation-player.html',
   '/Life-Sciences/Term-2/Grade-12/Games/9.%20Thermoregulation/spin1.html',
   '/Life-Sciences/Term-2/Grade-12/Games/9.%20Thermoregulation/jeopardy1.html',
   '/Life-Sciences/Term-2/Grade-12/Games/9.%20Thermoregulation/match1.html',
