@@ -2,7 +2,7 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '188-term2-presentation-ribbons';
+const SERVICE_WORKER_VERSION = '189-topic-search-and-slide-links';
 
 const CORE_ASSETS = [
   '/Geography/Term-2/Grade-10/Notes/notes.html',
@@ -419,6 +419,7 @@ const CORE_ASSETS = [
   '/Social-Sciences/Term-2/Grade-8/Games/History/1.%20Increasing%20Labour%20Control/increasing-labour-control-data.js',
   '/presentation-ribbon.css',
   '/presentation-ribbon.js',
+  '/presentation-launcher.html',
   '/Geography/Term-1/Grade-10/Notes/notes.html',
   '/Geography/Term-1/Grade-10/Notes/presentation-player.html',
   '/Geography/Term-1/Grade-11/Notes/notes.html',
@@ -1030,6 +1031,7 @@ const CORE_NETWORK_FIRST_PATHS = new Set([
   '/Social-Sciences/Term-2/Grade-8/Games/History/1.%20Increasing%20Labour%20Control/increasing-labour-control-data.js',
   '/presentation-ribbon.css',
   '/presentation-ribbon.js',
+  '/presentation-launcher.html',
   '/Geography/Term-1/Grade-10/Notes/notes.html',
   '/Geography/Term-1/Grade-10/Notes/presentation-player.html',
   '/Geography/Term-1/Grade-11/Notes/notes.html',

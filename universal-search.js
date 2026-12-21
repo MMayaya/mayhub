@@ -145,6 +145,7 @@
     else if (entry._normalTitle.includes(phrase)) score += 115;
     if (entry._normalTopic === phrase) score += 160;
     else if (entry._normalTopic.includes(phrase)) score += 90;
+    if (entry.type === 'Topic Games' && entry._normalTopic && ` ${phrase} `.includes(` ${entry._normalTopic} `)) score += 220;
     if (entry._normalMeta.includes(phrase)) score += 55;
 
     for (const token of queryTokens) {
@@ -162,7 +163,7 @@
       }
     }
 
-    if (/^(?:assessment game|games page|activities page|presentation|learning guide|exam paper|memorandum)$/i.test(entry.type)) {
+    if (/^(?:assessment game|topic games|games page|activities page|presentation|learning guide|exam paper|memorandum)$/i.test(entry.type)) {
       score += 28;
     }
     if (/game zone|learning hub|assessment games/i.test(entry.title)) score += 14;
@@ -206,10 +207,9 @@
 
   function resultMeta(entry) {
     return [
-      entry.subject && entry.subject !== 'May Learning Hub' ? entry.subject : '',
-      entry.grade ? `Grade ${entry.grade}` : '',
+      [entry.grade ? `Grade ${entry.grade}` : '', entry.subject !== 'May Learning Hub' ? entry.subject : ''].filter(Boolean).join(' '),
       entry.term ? `Term ${entry.term}` : '',
-      entry.type
+      entry.type === 'Topic Games' ? 'Games' : entry.type
     ].filter(Boolean).join(' • ');
   }
 
@@ -263,7 +263,7 @@
           <a href="${escapeHtml(entry.href)}" class="universal-search-result">
             <span class="search-result-topline">
               <span class="search-result-category search-result-category-${escapeHtml(entry.category.toLowerCase())}">${escapeHtml(entry.category)}</span>
-              ${entry.topic ? `<span class="search-result-topic">${escapeHtml(entry.topic)}</span>` : ''}
+              ${entry.topic && entry.topic !== entry.title ? `<span class="search-result-topic">${escapeHtml(entry.topic)}</span>` : ''}
             </span>
             <strong class="search-result-title">${escapeHtml(entry.title)}</strong>
             <span class="result-meta">${escapeHtml(resultMeta(entry))}</span>

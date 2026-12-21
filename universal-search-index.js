@@ -860,16 +860,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 67,
-    "title": "1. Atmospheric Structure Game Zone",
+    "title": "1. Composition and Structure of the Atmosphere",
     "href": "Geography/Term-1/Grade-10/Games/1.%20Composition%20and%20Structure/AtmosphericStructure.html",
     "subject": "Geography",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Composition and Structure",
-    "description": "Geography · Grade 10 · Term 1 · Composition and Structure · Learning Game",
-    "keywords": "1. Atmospheric Structure Game Zone Geography · Grade 10 · Term 1 · Composition and Structure · Learning Game Geography Composition and Structure Learning Game Games grade 10 term 1 1. Atmospheric Structure Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Composition and Structure Atmospheric Structure"
+    "type": "Topic Games",
+    "topic": "1. Composition and Structure of the Atmosphere",
+    "description": "",
+    "keywords": "1. Atmospheric Structure Game Zone Geography · Grade 10 · Term 1 · Composition and Structure · Learning Game Geography Composition and Structure Learning Game Games grade 10 term 1 1. Atmospheric Structure Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Composition and Structure Atmospheric Structure 1. Composition and Structure of the Atmosphere Geography Games Grade 10 Term 1"
   },
   {
     "id": 68,
@@ -951,16 +951,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 74,
-    "title": "2. Atmospheric Heating 1 Game Zone",
+    "title": "2. Atmospheric Heating 1",
     "href": "Geography/Term-1/Grade-10/Games/2.%20Atmospheric%20Heating%201/AtmosphericHeating1.html",
     "subject": "Geography",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Atmospheric Heating 1",
-    "description": "Geography · Grade 10 · Term 1 · Atmospheric Heating 1 · Learning Game",
-    "keywords": "2. Atmospheric Heating 1 Game Zone Geography · Grade 10 · Term 1 · Atmospheric Heating 1 · Learning Game Geography Atmospheric Heating 1 Learning Game Games grade 10 term 1 2. Atmospheric Heating 1 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Atmospheric Heating 1 Atmospheric Heating1"
+    "type": "Topic Games",
+    "topic": "2. Atmospheric Heating 1",
+    "description": "",
+    "keywords": "2. Atmospheric Heating 1 Game Zone Geography · Grade 10 · Term 1 · Atmospheric Heating 1 · Learning Game Geography Atmospheric Heating 1 Learning Game Games grade 10 term 1 2. Atmospheric Heating 1 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Atmospheric Heating 1 Atmospheric Heating1 2. Atmospheric Heating 1 Geography Games Grade 10 Term 1"
   },
   {
     "id": 75,
@@ -1042,16 +1042,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 81,
-    "title": "2. Atmospheric Heating 2 Game Zone",
+    "title": "3. Atmospheric Heating 2",
     "href": "Geography/Term-1/Grade-10/Games/3.%20Atmospheric%20Heating%202/AtmosphericHeating2.html",
     "subject": "Geography",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Atmospheric Heating 2",
-    "description": "Geography · Grade 10 · Term 1 · Atmospheric Heating 2 · Learning Game",
-    "keywords": "2. Atmospheric Heating 2 Game Zone Geography · Grade 10 · Term 1 · Atmospheric Heating 2 · Learning Game Geography Atmospheric Heating 2 Learning Game Games grade 10 term 1 2. Atmospheric Heating 2 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Atmospheric Heating 2 Atmospheric Heating2"
+    "type": "Topic Games",
+    "topic": "3. Atmospheric Heating 2",
+    "description": "",
+    "keywords": "2. Atmospheric Heating 2 Game Zone Geography · Grade 10 · Term 1 · Atmospheric Heating 2 · Learning Game Geography Atmospheric Heating 2 Learning Game Games grade 10 term 1 2. Atmospheric Heating 2 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Atmospheric Heating 2 Atmospheric Heating2 3. Atmospheric Heating 2 Geography Games Grade 10 Term 1"
   },
   {
     "id": 82,
@@ -1133,16 +1133,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 88,
-    "title": "4. Atmospheric Moisture 1 Game Zone",
+    "title": "4. Atmospheric Moisture 1",
     "href": "Geography/Term-1/Grade-10/Games/4.%20Atmospheric%20Moisture%201/AtmosphericMoisture1.html",
     "subject": "Geography",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Atmospheric Moisture 1",
-    "description": "Geography · Grade 10 · Term 1 · Atmospheric Moisture 1 · Learning Game",
-    "keywords": "4. Atmospheric Moisture 1 Game Zone Geography · Grade 10 · Term 1 · Atmospheric Moisture 1 · Learning Game Geography Atmospheric Moisture 1 Learning Game Games grade 10 term 1 4. Atmospheric Moisture 1 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Atmospheric Moisture 1 Atmospheric Moisture1"
+    "type": "Topic Games",
+    "topic": "4. Atmospheric Moisture 1",
+    "description": "",
+    "keywords": "4. Atmospheric Moisture 1 Game Zone Geography · Grade 10 · Term 1 · Atmospheric Moisture 1 · Learning Game Geography Atmospheric Moisture 1 Learning Game Games grade 10 term 1 4. Atmospheric Moisture 1 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Atmospheric Moisture 1 Atmospheric Moisture1 4. Atmospheric Moisture 1 Geography Games Grade 10 Term 1"
   },
   {
     "id": 89,
@@ -1224,16 +1224,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 95,
-    "title": "4. Atmospheric Moisture 2 Game Zone",
+    "title": "5. Atmospheric Moisture 2",
     "href": "Geography/Term-1/Grade-10/Games/5.%20Atmospheric%20Moisture%202/AtmosphericMoisture2.html",
     "subject": "Geography",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Atmospheric Moisture 2",
-    "description": "Geography · Grade 10 · Term 1 · Atmospheric Moisture 2 · Learning Game",
-    "keywords": "4. Atmospheric Moisture 2 Game Zone Geography · Grade 10 · Term 1 · Atmospheric Moisture 2 · Learning Game Geography Atmospheric Moisture 2 Learning Game Games grade 10 term 1 4. Atmospheric Moisture 2 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Atmospheric Moisture 2 Atmospheric Moisture2"
+    "type": "Topic Games",
+    "topic": "5. Atmospheric Moisture 2",
+    "description": "",
+    "keywords": "4. Atmospheric Moisture 2 Game Zone Geography · Grade 10 · Term 1 · Atmospheric Moisture 2 · Learning Game Geography Atmospheric Moisture 2 Learning Game Games grade 10 term 1 4. Atmospheric Moisture 2 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Atmospheric Moisture 2 Atmospheric Moisture2 5. Atmospheric Moisture 2 Geography Games Grade 10 Term 1"
   },
   {
     "id": 96,
@@ -1393,16 +1393,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 108,
-    "title": "4. Synoptic Weather Maps Game Zone",
+    "title": "6. Synoptic Weather Maps",
     "href": "Geography/Term-1/Grade-10/Games/6.%20Synoptic%20Weather%20Maps/SynopticWeatherMaps.html",
     "subject": "Geography",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Synoptic Weather Maps",
-    "description": "Geography · Grade 10 · Term 1 · Synoptic Weather Maps · Learning Game",
-    "keywords": "4. Synoptic Weather Maps Game Zone Geography · Grade 10 · Term 1 · Synoptic Weather Maps · Learning Game Geography Synoptic Weather Maps Learning Game Games grade 10 term 1 4. Synoptic Weather Maps Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Synoptic Weather Maps Synoptic Weather Maps"
+    "type": "Topic Games",
+    "topic": "6. Synoptic Weather Maps",
+    "description": "",
+    "keywords": "4. Synoptic Weather Maps Game Zone Geography · Grade 10 · Term 1 · Synoptic Weather Maps · Learning Game Geography Synoptic Weather Maps Learning Game Games grade 10 term 1 4. Synoptic Weather Maps Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 10 Games Synoptic Weather Maps Synoptic Weather Maps 6. Synoptic Weather Maps Geography Games Grade 10 Term 1"
   },
   {
     "id": 109,
@@ -1575,16 +1575,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 122,
-    "title": "1. Earth's Energy Balance Game Zone",
+    "title": "1. Earth's Energy Balance",
     "href": "Geography/Term-1/Grade-11/Games/1.%20Earths%20Energy%20Balance/EnergyBalance.html",
     "subject": "Geography",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Earths Energy Balance",
-    "description": "Geography · Grade 11 · Term 1 · Earths Energy Balance · Learning Game",
-    "keywords": "1. Earth's Energy Balance Game Zone Geography · Grade 11 · Term 1 · Earths Energy Balance · Learning Game Geography Earths Energy Balance Learning Game Games grade 11 term 1 1. Earth's Energy Balance Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 11 Games Earths Energy Balance Energy Balance"
+    "type": "Topic Games",
+    "topic": "1. Earth's Energy Balance",
+    "description": "",
+    "keywords": "1. Earth's Energy Balance Game Zone Geography · Grade 11 · Term 1 · Earths Energy Balance · Learning Game Geography Earths Energy Balance Learning Game Games grade 11 term 1 1. Earth's Energy Balance Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 11 Games Earths Energy Balance Energy Balance 1. Earth's Energy Balance Geography Games Grade 11 Term 1"
   },
   {
     "id": 123,
@@ -1666,16 +1666,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 129,
-    "title": "1. Global Air Circulation Game Zone",
+    "title": "2. Global Air Circulation",
     "href": "Geography/Term-1/Grade-11/Games/2.%20Global%20Air%20Circulation/GlobalAir.html",
     "subject": "Geography",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Global Air Circulation",
-    "description": "Geography · Grade 11 · Term 1 · Global Air Circulation · Learning Game",
-    "keywords": "1. Global Air Circulation Game Zone Geography · Grade 11 · Term 1 · Global Air Circulation · Learning Game Geography Global Air Circulation Learning Game Games grade 11 term 1 1. Global Air Circulation Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 11 Games Global Air Circulation Global Air"
+    "type": "Topic Games",
+    "topic": "2. Global Air Circulation",
+    "description": "",
+    "keywords": "1. Global Air Circulation Game Zone Geography · Grade 11 · Term 1 · Global Air Circulation · Learning Game Geography Global Air Circulation Learning Game Games grade 11 term 1 1. Global Air Circulation Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 11 Games Global Air Circulation Global Air 2. Global Air Circulation Geography Games Grade 11 Term 1"
   },
   {
     "id": 130,
@@ -1744,16 +1744,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 135,
-    "title": "3. Africa's Weather and Climate Game Zone",
+    "title": "3. Africa's Weather & Climate",
     "href": "Geography/Term-1/Grade-11/Games/3.%20Africas%20Weather%20and%20Climate/AfricaClimate.html",
     "subject": "Geography",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Africas Weather and Climate",
-    "description": "Geography · Grade 11 · Term 1 · Africas Weather and Climate · Learning Game",
-    "keywords": "3. Africa's Weather and Climate Game Zone Geography · Grade 11 · Term 1 · Africas Weather and Climate · Learning Game Geography Africas Weather and Climate Learning Game Games grade 11 term 1 3. Africa's Weather and Climate Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 11 Games Africas Weather and Climate Africa Climate"
+    "type": "Topic Games",
+    "topic": "3. Africa's Weather & Climate",
+    "description": "",
+    "keywords": "3. Africa's Weather and Climate Game Zone Geography · Grade 11 · Term 1 · Africas Weather and Climate · Learning Game Geography Africas Weather and Climate Learning Game Games grade 11 term 1 3. Africa's Weather and Climate Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 11 Games Africas Weather and Climate Africa Climate 3. Africa's Weather & Climate Geography Games Grade 11 Term 1"
   },
   {
     "id": 136,
@@ -1848,16 +1848,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 143,
-    "title": "4. Drought and Desertification Game Zone",
+    "title": "4. Drought and Desertification",
     "href": "Geography/Term-1/Grade-11/Games/4.%20Drought%20and%20Desertification/DroughtDesert.html",
     "subject": "Geography",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Drought and Desertification",
-    "description": "Geography · Grade 11 · Term 1 · Drought and Desertification · Learning Game",
-    "keywords": "4. Drought and Desertification Game Zone Geography · Grade 11 · Term 1 · Drought and Desertification · Learning Game Geography Drought and Desertification Learning Game Games grade 11 term 1 4. Drought and Desertification Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 11 Games Drought and Desertification Drought Desert"
+    "type": "Topic Games",
+    "topic": "4. Drought and Desertification",
+    "description": "",
+    "keywords": "4. Drought and Desertification Game Zone Geography · Grade 11 · Term 1 · Drought and Desertification · Learning Game Geography Drought and Desertification Learning Game Games grade 11 term 1 4. Drought and Desertification Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Geography Term 1 Grade 11 Games Drought and Desertification Drought Desert 4. Drought and Desertification Geography Games Grade 11 Term 1"
   },
   {
     "id": 144,
@@ -2147,16 +2147,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 166,
-    "title": "1. Mid Latitude Cyclone Game Zone",
+    "title": "1. Mid-Latitude Cyclones",
     "href": "Geography/Term-1/Grade-12/Games/1.%20Mid%20Latitude%20Cyclones/MidLatitude.html",
     "subject": "Geography",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Mid Latitude Cyclones",
-    "description": "Geography · Grade 12 · Term 1 · Mid Latitude Cyclones · Learning Game",
-    "keywords": "1. Mid Latitude Cyclone Game Zone Geography · Grade 12 · Term 1 · Mid Latitude Cyclones · Learning Game Geography Mid Latitude Cyclones Learning Game Games grade 12 term 1 1. Mid Latitude Cyclone Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Mid Latitude Cyclones Mid Latitude"
+    "type": "Topic Games",
+    "topic": "1. Mid-Latitude Cyclones",
+    "description": "",
+    "keywords": "1. Mid Latitude Cyclone Game Zone Geography · Grade 12 · Term 1 · Mid Latitude Cyclones · Learning Game Geography Mid Latitude Cyclones Learning Game Games grade 12 term 1 1. Mid Latitude Cyclone Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Mid Latitude Cyclones Mid Latitude 1. Mid-Latitude Cyclones Geography Games Grade 12 Term 1"
   },
   {
     "id": 167,
@@ -2277,16 +2277,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 176,
-    "title": "2. Tropical Cyclones Game Zone",
+    "title": "2. Tropical Cyclones",
     "href": "Geography/Term-1/Grade-12/Games/2.%20Tropical%20Cyclones/TropicalCyclones.html",
     "subject": "Geography",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Tropical Cyclones",
-    "description": "Geography · Grade 12 · Term 1 · Tropical Cyclones · Learning Game",
-    "keywords": "2. Tropical Cyclones Game Zone Geography · Grade 12 · Term 1 · Tropical Cyclones · Learning Game Geography Tropical Cyclones Learning Game Games grade 12 term 1 2. Tropical Cyclones Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Tropical Cyclones Tropical Cyclones"
+    "type": "Topic Games",
+    "topic": "2. Tropical Cyclones",
+    "description": "",
+    "keywords": "2. Tropical Cyclones Game Zone Geography · Grade 12 · Term 1 · Tropical Cyclones · Learning Game Geography Tropical Cyclones Learning Game Games grade 12 term 1 2. Tropical Cyclones Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Tropical Cyclones Tropical Cyclones 2. Tropical Cyclones Geography Games Grade 12 Term 1"
   },
   {
     "id": 177,
@@ -2368,16 +2368,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 183,
-    "title": "3. Sub Tropical Anticyclones Game Zone",
+    "title": "3. Sub-Tropical Anticyclones",
     "href": "Geography/Term-1/Grade-12/Games/3.%20Sub%20Tropical%20Anticyclones/SubTropical.html",
     "subject": "Geography",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Sub Tropical Anticyclones",
-    "description": "Geography · Grade 12 · Term 1 · Sub Tropical Anticyclones · Learning Game",
-    "keywords": "3. Sub Tropical Anticyclones Game Zone Geography · Grade 12 · Term 1 · Sub Tropical Anticyclones · Learning Game Geography Sub Tropical Anticyclones Learning Game Games grade 12 term 1 3. Sub Tropical Anticyclones Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Sub Tropical Anticyclones Sub Tropical"
+    "type": "Topic Games",
+    "topic": "3. Sub-Tropical Anticyclones",
+    "description": "",
+    "keywords": "3. Sub Tropical Anticyclones Game Zone Geography · Grade 12 · Term 1 · Sub Tropical Anticyclones · Learning Game Geography Sub Tropical Anticyclones Learning Game Games grade 12 term 1 3. Sub Tropical Anticyclones Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Sub Tropical Anticyclones Sub Tropical 3. Sub-Tropical Anticyclones Geography Games Grade 12 Term 1"
   },
   {
     "id": 184,
@@ -2459,16 +2459,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 190,
-    "title": "4. Valley Climates Game Zone",
+    "title": "4. Valley Climates",
     "href": "Geography/Term-1/Grade-12/Games/4.%20Valley%20Climates/ValleyClimates.html",
     "subject": "Geography",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Valley Climates",
-    "description": "Geography · Grade 12 · Term 1 · Valley Climates · Learning Game",
-    "keywords": "4. Valley Climates Game Zone Geography · Grade 12 · Term 1 · Valley Climates · Learning Game Geography Valley Climates Learning Game Games grade 12 term 1 4. Valley Climates Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Valley Climates Valley Climates"
+    "type": "Topic Games",
+    "topic": "4. Valley Climates",
+    "description": "",
+    "keywords": "4. Valley Climates Game Zone Geography · Grade 12 · Term 1 · Valley Climates · Learning Game Geography Valley Climates Learning Game Games grade 12 term 1 4. Valley Climates Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Valley Climates Valley Climates 4. Valley Climates Geography Games Grade 12 Term 1"
   },
   {
     "id": 191,
@@ -2550,29 +2550,29 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 197,
-    "title": "5. Urban Climates Game Zone",
+    "title": "5. Urban Climates",
     "href": "Geography/Term-1/Grade-12/Games/5.%20Urban%20Climates/UrbanClimates.html",
     "subject": "Geography",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Urban Climates",
-    "description": "Geography · Grade 12 · Term 1 · Urban Climates · Learning Game",
-    "keywords": "5. Urban Climates Game Zone Geography · Grade 12 · Term 1 · Urban Climates · Learning Game Geography Urban Climates Learning Game Games grade 12 term 1 5. Urban Climates Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Urban Climates Urban Climates"
+    "type": "Topic Games",
+    "topic": "5. Urban Climates",
+    "description": "",
+    "keywords": "5. Urban Climates Game Zone Geography · Grade 12 · Term 1 · Urban Climates · Learning Game Geography Urban Climates Learning Game Games grade 12 term 1 5. Urban Climates Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Urban Climates Urban Climates 5. Urban Climates Geography Games Grade 12 Term 1"
   },
   {
     "id": 198,
-    "title": "6. Drainage SYstems in South Africa Game Zone",
+    "title": "6. Drainage Systems in SA",
     "href": "Geography/Term-1/Grade-12/Games/6.%20Drainage%20Systems%20in%20SA/DrainageSA.html",
     "subject": "Geography",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Drainage Systems in SA",
-    "description": "Geography · Grade 12 · Term 1 · Drainage Systems in SA · Learning Game",
-    "keywords": "6. Drainage SYstems in South Africa Game Zone Geography · Grade 12 · Term 1 · Drainage Systems in SA · Learning Game Geography Drainage Systems in SA Learning Game Games grade 12 term 1 6. Drainage SYstems in South Africa Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Drainage Systems in SA Drainage SA"
+    "type": "Topic Games",
+    "topic": "6. Drainage Systems in SA",
+    "description": "",
+    "keywords": "6. Drainage SYstems in South Africa Game Zone Geography · Grade 12 · Term 1 · Drainage Systems in SA · Learning Game Geography Drainage Systems in SA Learning Game Games grade 12 term 1 6. Drainage SYstems in South Africa Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Drainage Systems in SA Drainage SA 6. Drainage Systems in SA Geography Games Grade 12 Term 1"
   },
   {
     "id": 199,
@@ -2654,16 +2654,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 205,
-    "title": "7. Fluvial Processses Game Zone",
+    "title": "7. Fluvial Processes",
     "href": "Geography/Term-1/Grade-12/Games/7.%20Fluvial%20Processes/FluvialProcesses.html",
     "subject": "Geography",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Fluvial Processes",
-    "description": "Geography · Grade 12 · Term 1 · Fluvial Processes · Learning Game",
-    "keywords": "7. Fluvial Processses Game Zone Geography · Grade 12 · Term 1 · Fluvial Processes · Learning Game Geography Fluvial Processes Learning Game Games grade 12 term 1 7. Fluvial Processses Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Fluvial Processes Fluvial Processes"
+    "type": "Topic Games",
+    "topic": "7. Fluvial Processes",
+    "description": "",
+    "keywords": "7. Fluvial Processses Game Zone Geography · Grade 12 · Term 1 · Fluvial Processes · Learning Game Geography Fluvial Processes Learning Game Games grade 12 term 1 7. Fluvial Processses Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Geography Term 1 Grade 12 Games Fluvial Processes Fluvial Processes 7. Fluvial Processes Geography Games Grade 12 Term 1"
   },
   {
     "id": 206,
@@ -3044,16 +3044,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 235,
-    "title": "Grade 10 Term Assessment Games",
+    "title": "Term Assessment Games",
     "href": "Geography/Term-3/Grade-10/Games/Assessment%20Games/assessment-games.html",
     "subject": "Geography",
     "grade": 10,
     "term": 3,
     "category": "Games",
-    "type": "Assessment Games",
-    "topic": "",
+    "type": "Topic Games",
+    "topic": "Term Assessment Games",
     "description": "May Learning Hub Grade 10 Geography Term 3 content and assessment games for population, migration, population change, and settlement patterns.",
-    "keywords": "Grade 10 Term Assessment Games May Learning Hub Grade 10 Geography Term 3 content and assessment games for population, migration, population change, and settlement patterns. Geography Assessment Games Games grade 10 term 3 Grade 10 Term Assessment Games Choose an Assessment Experience Migration Concepts Population Measures Population Structure Population Change and Distribution Rural-Urban Migration GeoQuest: The Population Expedition May Learning Hub Geography Term 3 Grade 10 Games Assessment Games assessment games"
+    "keywords": "Grade 10 Term Assessment Games May Learning Hub Grade 10 Geography Term 3 content and assessment games for population, migration, population change, and settlement patterns. Geography Assessment Games Games grade 10 term 3 Grade 10 Term Assessment Games Choose an Assessment Experience Migration Concepts Population Measures Population Structure Population Change and Distribution Rural-Urban Migration GeoQuest: The Population Expedition May Learning Hub Geography Term 3 Grade 10 Games Assessment Games assessment games Term Assessment Games May Learning Hub Grade 10 Geography Term 3 content and assessment games for population, migration, population change, and settlement patterns. Geography Games Grade 10 Term 3"
   },
   {
     "id": 236,
@@ -3564,16 +3564,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 275,
-    "title": "Causes and Patterns of Migration Game Zone",
+    "title": "Causes and Patterns of Migration",
     "href": "Geography/Term-3/Grade-10/Games/Causes%20and%20Patterns%20of%20Migration/MigrationCausesPatterns.html",
     "subject": "Geography",
     "grade": 10,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
+    "type": "Topic Games",
     "topic": "Causes and Patterns of Migration",
-    "description": "Geography · Grade 10 · Term 3 · Causes and Patterns of Migration · Learning Game",
-    "keywords": "Causes and Patterns of Migration Game Zone Geography · Grade 10 · Term 3 · Causes and Patterns of Migration · Learning Game Geography Causes and Patterns of Migration Learning Game Games grade 10 term 3 Causes and Patterns of Migration Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Causes and Patterns of Migration Migration Causes Patterns"
+    "description": "",
+    "keywords": "Causes and Patterns of Migration Game Zone Geography · Grade 10 · Term 3 · Causes and Patterns of Migration · Learning Game Geography Causes and Patterns of Migration Learning Game Games grade 10 term 3 Causes and Patterns of Migration Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Causes and Patterns of Migration Migration Causes Patterns Causes and Patterns of Migration Geography Games Grade 10 Term 3"
   },
   {
     "id": 276,
@@ -3694,16 +3694,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 285,
-    "title": "Overpopulation Game Zone",
+    "title": "Overpopulation",
     "href": "Geography/Term-3/Grade-10/Games/Overpopulation/Overpopulation.html",
     "subject": "Geography",
     "grade": 10,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
+    "type": "Topic Games",
     "topic": "Overpopulation",
-    "description": "Geography · Grade 10 · Term 3 · Overpopulation · Learning Game",
-    "keywords": "Overpopulation Game Zone Geography · Grade 10 · Term 3 · Overpopulation · Learning Game Geography Overpopulation Learning Game Games grade 10 term 3 Overpopulation Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Overpopulation Overpopulation"
+    "description": "",
+    "keywords": "Overpopulation Game Zone Geography · Grade 10 · Term 3 · Overpopulation · Learning Game Geography Overpopulation Learning Game Games grade 10 term 3 Overpopulation Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Overpopulation Overpopulation Overpopulation Geography Games Grade 10 Term 3"
   },
   {
     "id": 286,
@@ -3785,16 +3785,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 292,
-    "title": "Population Distribution and Density Game Zone",
+    "title": "Population Distribution and Density",
     "href": "Geography/Term-3/Grade-10/Games/Population%20Distribution%20and%20Density/PopulationDistributionDensity.html",
     "subject": "Geography",
     "grade": 10,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
+    "type": "Topic Games",
     "topic": "Population Distribution and Density",
-    "description": "Geography · Grade 10 · Term 3 · Population Distribution and Density · Learning Game",
-    "keywords": "Population Distribution and Density Game Zone Geography · Grade 10 · Term 3 · Population Distribution and Density · Learning Game Geography Population Distribution and Density Learning Game Games grade 10 term 3 Population Distribution and Density Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Population Distribution and Density Population Distribution Density"
+    "description": "",
+    "keywords": "Population Distribution and Density Game Zone Geography · Grade 10 · Term 3 · Population Distribution and Density · Learning Game Geography Population Distribution and Density Learning Game Games grade 10 term 3 Population Distribution and Density Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Population Distribution and Density Population Distribution Density Population Distribution and Density Geography Games Grade 10 Term 3"
   },
   {
     "id": 293,
@@ -3876,16 +3876,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 299,
-    "title": "Population Indicators Game Zone",
+    "title": "Population Indicators",
     "href": "Geography/Term-3/Grade-10/Games/Population%20Indicators/PopulationIndicators.html",
     "subject": "Geography",
     "grade": 10,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
+    "type": "Topic Games",
     "topic": "Population Indicators",
-    "description": "Geography · Grade 10 · Term 3 · Population Indicators · Learning Game",
-    "keywords": "Population Indicators Game Zone Geography · Grade 10 · Term 3 · Population Indicators · Learning Game Geography Population Indicators Learning Game Games grade 10 term 3 Population Indicators Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Population Indicators Population Indicators"
+    "description": "",
+    "keywords": "Population Indicators Game Zone Geography · Grade 10 · Term 3 · Population Indicators · Learning Game Geography Population Indicators Learning Game Games grade 10 term 3 Population Indicators Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Population Indicators Population Indicators Population Indicators Geography Games Grade 10 Term 3"
   },
   {
     "id": 300,
@@ -3967,16 +3967,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 306,
-    "title": "Population Movements Game Zone",
+    "title": "Population Movements",
     "href": "Geography/Term-3/Grade-10/Games/Population%20Movements/PopulationMovements.html",
     "subject": "Geography",
     "grade": 10,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
+    "type": "Topic Games",
     "topic": "Population Movements",
-    "description": "Geography · Grade 10 · Term 3 · Population Movements · Learning Game",
-    "keywords": "Population Movements Game Zone Geography · Grade 10 · Term 3 · Population Movements · Learning Game Geography Population Movements Learning Game Games grade 10 term 3 Population Movements Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Population Movements Population Movements"
+    "description": "",
+    "keywords": "Population Movements Game Zone Geography · Grade 10 · Term 3 · Population Movements · Learning Game Geography Population Movements Learning Game Games grade 10 term 3 Population Movements Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Population Movements Population Movements Population Movements Geography Games Grade 10 Term 3"
   },
   {
     "id": 307,
@@ -4058,16 +4058,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 313,
-    "title": "Population Structure and Growth Game Zone",
+    "title": "Population Structure and Growth",
     "href": "Geography/Term-3/Grade-10/Games/Population%20Structure%20and%20Growth/PopulationStructureGrowth.html",
     "subject": "Geography",
     "grade": 10,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
+    "type": "Topic Games",
     "topic": "Population Structure and Growth",
-    "description": "Geography · Grade 10 · Term 3 · Population Structure and Growth · Learning Game",
-    "keywords": "Population Structure and Growth Game Zone Geography · Grade 10 · Term 3 · Population Structure and Growth · Learning Game Geography Population Structure and Growth Learning Game Games grade 10 term 3 Population Structure and Growth Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Population Structure and Growth Population Structure Growth"
+    "description": "",
+    "keywords": "Population Structure and Growth Game Zone Geography · Grade 10 · Term 3 · Population Structure and Growth · Learning Game Geography Population Structure and Growth Learning Game Games grade 10 term 3 Population Structure and Growth Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 10 Games Population Structure and Growth Population Structure Growth Population Structure and Growth Geography Games Grade 10 Term 3"
   },
   {
     "id": 314,
@@ -4123,16 +4123,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 318,
-    "title": "1. The Concept of Development Game Zone",
+    "title": "1. The Concept of Development",
     "href": "Geography/Term-3/Grade-11/Games/1.%20The%20Concept%20of%20Development/DevelopmentConcept.html",
     "subject": "Geography",
     "grade": 11,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "The Concept of Development",
-    "description": "Geography · Grade 11 · Term 3 · The Concept of Development · Learning Game",
-    "keywords": "1. The Concept of Development Game Zone Geography · Grade 11 · Term 3 · The Concept of Development · Learning Game Geography The Concept of Development Learning Game Games grade 11 term 3 1. The Concept of Development Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games The Concept of Development Development Concept"
+    "type": "Topic Games",
+    "topic": "1. The Concept of Development",
+    "description": "",
+    "keywords": "1. The Concept of Development Game Zone Geography · Grade 11 · Term 3 · The Concept of Development · Learning Game Geography The Concept of Development Learning Game Games grade 11 term 3 1. The Concept of Development Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games The Concept of Development Development Concept 1. The Concept of Development Geography Games Grade 11 Term 3"
   },
   {
     "id": 319,
@@ -4227,16 +4227,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 326,
-    "title": "2. Factors Affecting Development Game Zone",
+    "title": "2. Factors Affecting Development",
     "href": "Geography/Term-3/Grade-11/Games/2.%20Factors%20Affecting%20Development/FactorsAffectingDevelopment.html",
     "subject": "Geography",
     "grade": 11,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Factors Affecting Development",
-    "description": "Geography · Grade 11 · Term 3 · Factors Affecting Development · Learning Game",
-    "keywords": "2. Factors Affecting Development Game Zone Geography · Grade 11 · Term 3 · Factors Affecting Development · Learning Game Geography Factors Affecting Development Learning Game Games grade 11 term 3 2. Factors Affecting Development Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Factors Affecting Development Factors Affecting Development"
+    "type": "Topic Games",
+    "topic": "2. Factors Affecting Development",
+    "description": "",
+    "keywords": "2. Factors Affecting Development Game Zone Geography · Grade 11 · Term 3 · Factors Affecting Development · Learning Game Geography Factors Affecting Development Learning Game Games grade 11 term 3 2. Factors Affecting Development Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Factors Affecting Development Factors Affecting Development 2. Factors Affecting Development Geography Games Grade 11 Term 3"
   },
   {
     "id": 327,
@@ -4383,16 +4383,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 338,
-    "title": "3. Trade and Development Game Zone",
+    "title": "3. Trade and Development",
     "href": "Geography/Term-3/Grade-11/Games/3.%20Trade%20and%20Development/TradeDevelopment.html",
     "subject": "Geography",
     "grade": 11,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Trade and Development",
-    "description": "Geography · Grade 11 · Term 3 · Trade and Development · Learning Game",
-    "keywords": "3. Trade and Development Game Zone Geography · Grade 11 · Term 3 · Trade and Development · Learning Game Geography Trade and Development Learning Game Games grade 11 term 3 3. Trade and Development Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Trade and Development Trade Development"
+    "type": "Topic Games",
+    "topic": "3. Trade and Development",
+    "description": "",
+    "keywords": "3. Trade and Development Game Zone Geography · Grade 11 · Term 3 · Trade and Development · Learning Game Geography Trade and Development Learning Game Games grade 11 term 3 3. Trade and Development Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Trade and Development Trade Development 3. Trade and Development Geography Games Grade 11 Term 3"
   },
   {
     "id": 339,
@@ -4409,16 +4409,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 340,
-    "title": "4. Globalisation Game Zone",
+    "title": "4. Globalisation",
     "href": "Geography/Term-3/Grade-11/Games/4.%20Globalisation/Globalisation.html",
     "subject": "Geography",
     "grade": 11,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Globalisation",
-    "description": "Geography · Grade 11 · Term 3 · Globalisation · Learning Game",
-    "keywords": "4. Globalisation Game Zone Geography · Grade 11 · Term 3 · Globalisation · Learning Game Geography Globalisation Learning Game Games grade 11 term 3 4. Globalisation Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Globalisation Globalisation"
+    "type": "Topic Games",
+    "topic": "4. Globalisation",
+    "description": "",
+    "keywords": "4. Globalisation Game Zone Geography · Grade 11 · Term 3 · Globalisation · Learning Game Geography Globalisation Learning Game Games grade 11 term 3 4. Globalisation Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Globalisation Globalisation 4. Globalisation Geography Games Grade 11 Term 3"
   },
   {
     "id": 341,
@@ -4487,16 +4487,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 346,
-    "title": "5. Development Impacts on the Environment Game Zone",
+    "title": "5. Development Impacts on the Environment",
     "href": "Geography/Term-3/Grade-11/Games/5.%20Development%20Impacts%20on%20the%20Environment/DevelopmentEnvironment.html",
     "subject": "Geography",
     "grade": 11,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Development Impacts on the Environment",
-    "description": "Geography · Grade 11 · Term 3 · Development Impacts on the Environment · Learning Game",
-    "keywords": "5. Development Impacts on the Environment Game Zone Geography · Grade 11 · Term 3 · Development Impacts on the Environment · Learning Game Geography Development Impacts on the Environment Learning Game Games grade 11 term 3 5. Development Impacts on the Environment Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Development Impacts on the Environment Development Environment"
+    "type": "Topic Games",
+    "topic": "5. Development Impacts on the Environment",
+    "description": "",
+    "keywords": "5. Development Impacts on the Environment Game Zone Geography · Grade 11 · Term 3 · Development Impacts on the Environment · Learning Game Geography Development Impacts on the Environment Learning Game Games grade 11 term 3 5. Development Impacts on the Environment Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Development Impacts on the Environment Development Environment 5. Development Impacts on the Environment Geography Games Grade 11 Term 3"
   },
   {
     "id": 347,
@@ -4578,16 +4578,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 353,
-    "title": "6. Role of Development Aid Game Zone",
+    "title": "6. Role of Development Aid",
     "href": "Geography/Term-3/Grade-11/Games/6.%20Role%20of%20Development%20Aid/DevelopmentAid.html",
     "subject": "Geography",
     "grade": 11,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Role of Development Aid",
-    "description": "Geography · Grade 11 · Term 3 · Role of Development Aid · Learning Game",
-    "keywords": "6. Role of Development Aid Game Zone Geography · Grade 11 · Term 3 · Role of Development Aid · Learning Game Geography Role of Development Aid Learning Game Games grade 11 term 3 6. Role of Development Aid Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Role of Development Aid Development Aid"
+    "type": "Topic Games",
+    "topic": "6. Role of Development Aid",
+    "description": "",
+    "keywords": "6. Role of Development Aid Game Zone Geography · Grade 11 · Term 3 · Role of Development Aid · Learning Game Geography Role of Development Aid Learning Game Games grade 11 term 3 6. Role of Development Aid Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 11 Games Role of Development Aid Development Aid 6. Role of Development Aid Geography Games Grade 11 Term 3"
   },
   {
     "id": 354,
@@ -4760,16 +4760,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 367,
-    "title": "Grade 11 Term Assessment Games",
+    "title": "Term Assessment Games",
     "href": "Geography/Term-3/Grade-11/Games/Assessment%20Games/assessment-games.html",
     "subject": "Geography",
     "grade": 11,
     "term": 3,
     "category": "Games",
-    "type": "Assessment Games",
-    "topic": "",
+    "type": "Topic Games",
+    "topic": "Term Assessment Games",
     "description": "May Learning Hub Grade 11 Geography Term 3 content and assessment games for development, trade, globalisation, sustainability, and aid.",
-    "keywords": "Grade 11 Term Assessment Games May Learning Hub Grade 11 Geography Term 3 content and assessment games for development, trade, globalisation, sustainability, and aid. Geography Assessment Games Games grade 11 term 3 Grade 11 Term Assessment Games Choose an Assessment Experience Trade Patterns Development Measures Growth and Wellbeing Fair and Free Trade Aid and Humanitarian Action GeoQuest: The Development Expedition May Learning Hub Geography Term 3 Grade 11 Games Assessment Games assessment games"
+    "keywords": "Grade 11 Term Assessment Games May Learning Hub Grade 11 Geography Term 3 content and assessment games for development, trade, globalisation, sustainability, and aid. Geography Assessment Games Games grade 11 term 3 Grade 11 Term Assessment Games Choose an Assessment Experience Trade Patterns Development Measures Growth and Wellbeing Fair and Free Trade Aid and Humanitarian Action GeoQuest: The Development Expedition May Learning Hub Geography Term 3 Grade 11 Games Assessment Games assessment games Term Assessment Games May Learning Hub Grade 11 Geography Term 3 content and assessment games for development, trade, globalisation, sustainability, and aid. Geography Games Grade 11 Term 3"
   },
   {
     "id": 368,
@@ -5358,29 +5358,29 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 413,
-    "title": "1. Structure of the Economy Game Zone",
+    "title": "1. Structure of the Economy",
     "href": "Geography/Term-3/Grade-12/Games/1.%20Structure%20of%20the%20Economy/StructureEconomy.html",
     "subject": "Geography",
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Structure of the Economy",
-    "description": "Geography · Grade 12 · Term 3 · Structure of the Economy · Learning Game",
-    "keywords": "1. Structure of the Economy Game Zone Geography · Grade 12 · Term 3 · Structure of the Economy · Learning Game Geography Structure of the Economy Learning Game Games grade 12 term 3 1. Structure of the Economy Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Structure of the Economy Structure Economy"
+    "type": "Topic Games",
+    "topic": "1. Structure of the Economy",
+    "description": "",
+    "keywords": "1. Structure of the Economy Game Zone Geography · Grade 12 · Term 3 · Structure of the Economy · Learning Game Geography Structure of the Economy Learning Game Games grade 12 term 3 1. Structure of the Economy Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Structure of the Economy Structure Economy 1. Structure of the Economy Geography Games Grade 12 Term 3"
   },
   {
     "id": 414,
-    "title": "2. Agriculture Game Zone",
+    "title": "2. Agriculture",
     "href": "Geography/Term-3/Grade-12/Games/2.%20Agriculture/Agriculture.html",
     "subject": "Geography",
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Agriculture",
-    "description": "Geography · Grade 12 · Term 3 · Agriculture · Learning Game",
-    "keywords": "2. Agriculture Game Zone Geography · Grade 12 · Term 3 · Agriculture · Learning Game Geography Agriculture Learning Game Games grade 12 term 3 2. Agriculture Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Agriculture Agriculture"
+    "type": "Topic Games",
+    "topic": "2. Agriculture",
+    "description": "",
+    "keywords": "2. Agriculture Game Zone Geography · Grade 12 · Term 3 · Agriculture · Learning Game Geography Agriculture Learning Game Games grade 12 term 3 2. Agriculture Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Agriculture Agriculture 2. Agriculture Geography Games Grade 12 Term 3"
   },
   {
     "id": 415,
@@ -5475,16 +5475,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 422,
-    "title": "3. Food Security Game Zone",
+    "title": "3. Food Security in South Africa",
     "href": "Geography/Term-3/Grade-12/Games/3.%20Food%20Security/FoodSecurity.html",
     "subject": "Geography",
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Food Security",
-    "description": "Geography · Grade 12 · Term 3 · Food Security · Learning Game",
-    "keywords": "3. Food Security Game Zone Geography · Grade 12 · Term 3 · Food Security · Learning Game Geography Food Security Learning Game Games grade 12 term 3 3. Food Security Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Food Security Food Security"
+    "type": "Topic Games",
+    "topic": "3. Food Security in South Africa",
+    "description": "",
+    "keywords": "3. Food Security Game Zone Geography · Grade 12 · Term 3 · Food Security · Learning Game Geography Food Security Learning Game Games grade 12 term 3 3. Food Security Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Food Security Food Security 3. Food Security in South Africa Geography Games Grade 12 Term 3"
   },
   {
     "id": 423,
@@ -5605,16 +5605,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 432,
-    "title": "4. Mining Game Zone",
+    "title": "4. Mining",
     "href": "Geography/Term-3/Grade-12/Games/4.%20Mining/Mining.html",
     "subject": "Geography",
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Mining",
-    "description": "Geography · Grade 12 · Term 3 · Mining · Learning Game",
-    "keywords": "4. Mining Game Zone Geography · Grade 12 · Term 3 · Mining · Learning Game Geography Mining Learning Game Games grade 12 term 3 4. Mining Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Mining Mining"
+    "type": "Topic Games",
+    "topic": "4. Mining",
+    "description": "",
+    "keywords": "4. Mining Game Zone Geography · Grade 12 · Term 3 · Mining · Learning Game Geography Mining Learning Game Games grade 12 term 3 4. Mining Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Mining Mining 4. Mining Geography Games Grade 12 Term 3"
   },
   {
     "id": 433,
@@ -5696,16 +5696,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 439,
-    "title": "5. Secondary and Tertiary Sectors Game Zone",
+    "title": "5. Secondary and Tertiary Sectors",
     "href": "Geography/Term-3/Grade-12/Games/5.%20Secondary%20and%20Tertiary%20Sectors/SecondaryTertiary.html",
     "subject": "Geography",
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Secondary and Tertiary Sectors",
-    "description": "Geography · Grade 12 · Term 3 · Secondary and Tertiary Sectors · Learning Game",
-    "keywords": "5. Secondary and Tertiary Sectors Game Zone Geography · Grade 12 · Term 3 · Secondary and Tertiary Sectors · Learning Game Geography Secondary and Tertiary Sectors Learning Game Games grade 12 term 3 5. Secondary and Tertiary Sectors Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Secondary and Tertiary Sectors Secondary Tertiary"
+    "type": "Topic Games",
+    "topic": "5. Secondary and Tertiary Sectors",
+    "description": "",
+    "keywords": "5. Secondary and Tertiary Sectors Game Zone Geography · Grade 12 · Term 3 · Secondary and Tertiary Sectors · Learning Game Geography Secondary and Tertiary Sectors Learning Game Games grade 12 term 3 5. Secondary and Tertiary Sectors Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games Secondary and Tertiary Sectors Secondary Tertiary 5. Secondary and Tertiary Sectors Geography Games Grade 12 Term 3"
   },
   {
     "id": 440,
@@ -5748,16 +5748,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 443,
-    "title": "6. South Africa's Major Industrial Regions Game Zone",
+    "title": "6. South Africa's Major Industrial Regions",
     "href": "Geography/Term-3/Grade-12/Games/6.%20South%20Africa%20Major%20Industrial%20Regions/IndustrialRegions.html",
     "subject": "Geography",
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "South Africa Major Industrial Regions",
-    "description": "Geography · Grade 12 · Term 3 · South Africa Major Industrial Regions · Learning Game",
-    "keywords": "6. South Africa's Major Industrial Regions Game Zone Geography · Grade 12 · Term 3 · South Africa Major Industrial Regions · Learning Game Geography South Africa Major Industrial Regions Learning Game Games grade 12 term 3 6. South Africa's Major Industrial Regions Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games South Africa Major Industrial Regions Industrial Regions"
+    "type": "Topic Games",
+    "topic": "6. South Africa's Major Industrial Regions",
+    "description": "",
+    "keywords": "6. South Africa's Major Industrial Regions Game Zone Geography · Grade 12 · Term 3 · South Africa Major Industrial Regions · Learning Game Geography South Africa Major Industrial Regions Learning Game Games grade 12 term 3 6. South Africa's Major Industrial Regions Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Geography Term 3 Grade 12 Games South Africa Major Industrial Regions Industrial Regions 6. South Africa's Major Industrial Regions Geography Games Grade 12 Term 3"
   },
   {
     "id": 444,
@@ -6749,16 +6749,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 520,
-    "title": "1. The Chemistry of Life Game Zone",
+    "title": "1. The Chemistry of Life",
     "href": "Life-Sciences/Term-1/Grade-10/Games/1.%20Chemistry%20of%20Life/ChemistryLife.html",
     "subject": "Life Sciences",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Chemistry of Life",
-    "description": "Life Sciences · Grade 10 · Term 1 · Chemistry of Life · Learning Game",
-    "keywords": "1. The Chemistry of Life Game Zone Life Sciences · Grade 10 · Term 1 · Chemistry of Life · Learning Game Life Sciences Chemistry of Life Learning Game Games grade 10 term 1 1. The Chemistry of Life Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 10 Games Chemistry of Life Chemistry Life"
+    "type": "Topic Games",
+    "topic": "1. The Chemistry of Life",
+    "description": "",
+    "keywords": "1. The Chemistry of Life Game Zone Life Sciences · Grade 10 · Term 1 · Chemistry of Life · Learning Game Life Sciences Chemistry of Life Learning Game Games grade 10 term 1 1. The Chemistry of Life Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 10 Games Chemistry of Life Chemistry Life 1. The Chemistry of Life Life Sciences Games Grade 10 Term 1"
   },
   {
     "id": 521,
@@ -6840,16 +6840,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 527,
-    "title": "2. The Tour of The Cell Game Zone",
+    "title": "2. Tour of The Cell",
     "href": "Life-Sciences/Term-1/Grade-10/Games/2.%20Tour%20of%20The%20Cell/CellTour.html",
     "subject": "Life Sciences",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Tour of The Cell",
-    "description": "Life Sciences · Grade 10 · Term 1 · Tour of The Cell · Learning Game",
-    "keywords": "2. The Tour of The Cell Game Zone Life Sciences · Grade 10 · Term 1 · Tour of The Cell · Learning Game Life Sciences Tour of The Cell Learning Game Games grade 10 term 1 2. The Tour of The Cell Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 10 Games Tour of The Cell Cell Tour"
+    "type": "Topic Games",
+    "topic": "2. Tour of The Cell",
+    "description": "",
+    "keywords": "2. The Tour of The Cell Game Zone Life Sciences · Grade 10 · Term 1 · Tour of The Cell · Learning Game Life Sciences Tour of The Cell Learning Game Games grade 10 term 1 2. The Tour of The Cell Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 10 Games Tour of The Cell Cell Tour 2. Tour of The Cell Life Sciences Games Grade 10 Term 1"
   },
   {
     "id": 528,
@@ -6983,16 +6983,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 538,
-    "title": "3. The Cell Cycle Game Zone",
+    "title": "3. The Cell Cycle (Mitosis)",
     "href": "Life-Sciences/Term-1/Grade-10/Games/3.%20The%20Cell%20Cycle/Mitosis.html",
     "subject": "Life Sciences",
     "grade": 10,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "The Cell Cycle",
-    "description": "Life Sciences · Grade 10 · Term 1 · The Cell Cycle · Learning Game",
-    "keywords": "3. The Cell Cycle Game Zone Life Sciences · Grade 10 · Term 1 · The Cell Cycle · Learning Game Life Sciences The Cell Cycle Learning Game Games grade 10 term 1 3. The Cell Cycle Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 10 Games The Cell Cycle Mitosis"
+    "type": "Topic Games",
+    "topic": "3. The Cell Cycle (Mitosis)",
+    "description": "",
+    "keywords": "3. The Cell Cycle Game Zone Life Sciences · Grade 10 · Term 1 · The Cell Cycle · Learning Game Life Sciences The Cell Cycle Learning Game Games grade 10 term 1 3. The Cell Cycle Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 10 Games The Cell Cycle Mitosis 3. The Cell Cycle (Mitosis) Life Sciences Games Grade 10 Term 1"
   },
   {
     "id": 539,
@@ -7061,16 +7061,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 544,
-    "title": "1. Bacteria and Viruses Game Zone",
+    "title": "1. Bacteria and Viruses",
     "href": "Life-Sciences/Term-1/Grade-11/Games/1.%20Bacteria%20and%20Viruses/BacteriaViruses.html",
     "subject": "Life Sciences",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Bacteria and Viruses",
-    "description": "Life Sciences · Grade 11 · Term 1 · Bacteria and Viruses · Learning Game",
-    "keywords": "1. Bacteria and Viruses Game Zone Life Sciences · Grade 11 · Term 1 · Bacteria and Viruses · Learning Game Life Sciences Bacteria and Viruses Learning Game Games grade 11 term 1 1. Bacteria and Viruses Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Bacteria and Viruses Bacteria Viruses"
+    "type": "Topic Games",
+    "topic": "1. Bacteria and Viruses",
+    "description": "",
+    "keywords": "1. Bacteria and Viruses Game Zone Life Sciences · Grade 11 · Term 1 · Bacteria and Viruses · Learning Game Life Sciences Bacteria and Viruses Learning Game Games grade 11 term 1 1. Bacteria and Viruses Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Bacteria and Viruses Bacteria Viruses 1. Bacteria and Viruses Life Sciences Games Grade 11 Term 1"
   },
   {
     "id": 545,
@@ -7204,16 +7204,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 555,
-    "title": "2. Protista and Fungi Game Zone",
+    "title": "2. Protista and Fungi",
     "href": "Life-Sciences/Term-1/Grade-11/Games/2.%20Protista%20and%20Fungi/ProtistaFungi.html",
     "subject": "Life Sciences",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Protista and Fungi",
-    "description": "Life Sciences · Grade 11 · Term 1 · Protista and Fungi · Learning Game",
-    "keywords": "2. Protista and Fungi Game Zone Life Sciences · Grade 11 · Term 1 · Protista and Fungi · Learning Game Life Sciences Protista and Fungi Learning Game Games grade 11 term 1 2. Protista and Fungi Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Protista and Fungi Protista Fungi"
+    "type": "Topic Games",
+    "topic": "2. Protista and Fungi",
+    "description": "",
+    "keywords": "2. Protista and Fungi Game Zone Life Sciences · Grade 11 · Term 1 · Protista and Fungi · Learning Game Life Sciences Protista and Fungi Learning Game Games grade 11 term 1 2. Protista and Fungi Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Protista and Fungi Protista Fungi 2. Protista and Fungi Life Sciences Games Grade 11 Term 1"
   },
   {
     "id": 556,
@@ -7282,16 +7282,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 561,
-    "title": "3. Roles of Micro Organisms Game Zone",
+    "title": "3. Roles of Micro-organisms",
     "href": "Life-Sciences/Term-1/Grade-11/Games/3.%20Roles%20of%20Micro%20Organisms/MicroRoles.html",
     "subject": "Life Sciences",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Roles of Micro Organisms",
-    "description": "Life Sciences · Grade 11 · Term 1 · Roles of Micro Organisms · Learning Game",
-    "keywords": "3. Roles of Micro Organisms Game Zone Life Sciences · Grade 11 · Term 1 · Roles of Micro Organisms · Learning Game Life Sciences Roles of Micro Organisms Learning Game Games grade 11 term 1 3. Roles of Micro Organisms Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Roles of Micro Organisms Micro Roles"
+    "type": "Topic Games",
+    "topic": "3. Roles of Micro-organisms",
+    "description": "",
+    "keywords": "3. Roles of Micro Organisms Game Zone Life Sciences · Grade 11 · Term 1 · Roles of Micro Organisms · Learning Game Life Sciences Roles of Micro Organisms Learning Game Games grade 11 term 1 3. Roles of Micro Organisms Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Roles of Micro Organisms Micro Roles 3. Roles of Micro-organisms Life Sciences Games Grade 11 Term 1"
   },
   {
     "id": 562,
@@ -7373,16 +7373,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 568,
-    "title": "4. Micro Organism Diseases Game Zone",
+    "title": "4. Micro-organism Diseases",
     "href": "Life-Sciences/Term-1/Grade-11/Games/4.%20Micro%20Organism%20Diseases/MicroDiseases.html",
     "subject": "Life Sciences",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Micro Organism Diseases",
-    "description": "Life Sciences · Grade 11 · Term 1 · Micro Organism Diseases · Learning Game",
-    "keywords": "4. Micro Organism Diseases Game Zone Life Sciences · Grade 11 · Term 1 · Micro Organism Diseases · Learning Game Life Sciences Micro Organism Diseases Learning Game Games grade 11 term 1 4. Micro Organism Diseases Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Micro Organism Diseases Micro Diseases"
+    "type": "Topic Games",
+    "topic": "4. Micro-organism Diseases",
+    "description": "",
+    "keywords": "4. Micro Organism Diseases Game Zone Life Sciences · Grade 11 · Term 1 · Micro Organism Diseases · Learning Game Life Sciences Micro Organism Diseases Learning Game Games grade 11 term 1 4. Micro Organism Diseases Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Micro Organism Diseases Micro Diseases 4. Micro-organism Diseases Life Sciences Games Grade 11 Term 1"
   },
   {
     "id": 569,
@@ -7438,16 +7438,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 573,
-    "title": "5. Immunity Game Zone",
+    "title": "5. Immunity",
     "href": "Life-Sciences/Term-1/Grade-11/Games/5.%20Immunity/Immunity.html",
     "subject": "Life Sciences",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Immunity",
-    "description": "Life Sciences · Grade 11 · Term 1 · Immunity · Learning Game",
-    "keywords": "5. Immunity Game Zone Life Sciences · Grade 11 · Term 1 · Immunity · Learning Game Life Sciences Immunity Learning Game Games grade 11 term 1 5. Immunity Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Immunity Immunity"
+    "type": "Topic Games",
+    "topic": "5. Immunity",
+    "description": "",
+    "keywords": "5. Immunity Game Zone Life Sciences · Grade 11 · Term 1 · Immunity · Learning Game Life Sciences Immunity Learning Game Games grade 11 term 1 5. Immunity Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Immunity Immunity 5. Immunity Life Sciences Games Grade 11 Term 1"
   },
   {
     "id": 574,
@@ -7516,16 +7516,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 579,
-    "title": "6. Bryophyta vs Pterphyta Game Zone",
+    "title": "6. Bryophyta vs Pterophyta",
     "href": "Life-Sciences/Term-1/Grade-11/Games/6.%20Bryophyta%20vs%20Pterophyta/BryoPtero.html",
     "subject": "Life Sciences",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Bryophyta vs Pterophyta",
-    "description": "Life Sciences · Grade 11 · Term 1 · Bryophyta vs Pterophyta · Learning Game",
-    "keywords": "6. Bryophyta vs Pterphyta Game Zone Life Sciences · Grade 11 · Term 1 · Bryophyta vs Pterophyta · Learning Game Life Sciences Bryophyta vs Pterophyta Learning Game Games grade 11 term 1 6. Bryophyta vs Pterphyta Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Bryophyta vs Pterophyta Bryo Ptero"
+    "type": "Topic Games",
+    "topic": "6. Bryophyta vs Pterophyta",
+    "description": "",
+    "keywords": "6. Bryophyta vs Pterphyta Game Zone Life Sciences · Grade 11 · Term 1 · Bryophyta vs Pterophyta · Learning Game Life Sciences Bryophyta vs Pterophyta Learning Game Games grade 11 term 1 6. Bryophyta vs Pterphyta Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Bryophyta vs Pterophyta Bryo Ptero 6. Bryophyta vs Pterophyta Life Sciences Games Grade 11 Term 1"
   },
   {
     "id": 580,
@@ -7607,16 +7607,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 586,
-    "title": "7. Gymnosperms vs Angiospersms Game Zone",
+    "title": "7. Gymnosperms vs Angiosperms",
     "href": "Life-Sciences/Term-1/Grade-11/Games/7.%20Gymnosperms%20vs%20Angiospersms/GymnoAngio.html",
     "subject": "Life Sciences",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Gymnosperms vs Angiospersms",
-    "description": "Life Sciences · Grade 11 · Term 1 · Gymnosperms vs Angiospersms · Learning Game",
-    "keywords": "7. Gymnosperms vs Angiospersms Game Zone Life Sciences · Grade 11 · Term 1 · Gymnosperms vs Angiospersms · Learning Game Life Sciences Gymnosperms vs Angiospersms Learning Game Games grade 11 term 1 7. Gymnosperms vs Angiospersms Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Gymnosperms vs Angiospersms Gymno Angio"
+    "type": "Topic Games",
+    "topic": "7. Gymnosperms vs Angiosperms",
+    "description": "",
+    "keywords": "7. Gymnosperms vs Angiospersms Game Zone Life Sciences · Grade 11 · Term 1 · Gymnosperms vs Angiospersms · Learning Game Life Sciences Gymnosperms vs Angiospersms Learning Game Games grade 11 term 1 7. Gymnosperms vs Angiospersms Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Gymnosperms vs Angiospersms Gymno Angio 7. Gymnosperms vs Angiosperms Life Sciences Games Grade 11 Term 1"
   },
   {
     "id": 587,
@@ -7698,16 +7698,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 593,
-    "title": "8. Types of Phyla Game Zone",
+    "title": "8. Types of Phyla",
     "href": "Life-Sciences/Term-1/Grade-11/Games/8.%20Types%20of%20Phyla/AnimalPhyla.html",
     "subject": "Life Sciences",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Types of Phyla",
-    "description": "Life Sciences · Grade 11 · Term 1 · Types of Phyla · Learning Game",
-    "keywords": "8. Types of Phyla Game Zone Life Sciences · Grade 11 · Term 1 · Types of Phyla · Learning Game Life Sciences Types of Phyla Learning Game Games grade 11 term 1 8. Types of Phyla Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Types of Phyla Animal Phyla"
+    "type": "Topic Games",
+    "topic": "8. Types of Phyla",
+    "description": "",
+    "keywords": "8. Types of Phyla Game Zone Life Sciences · Grade 11 · Term 1 · Types of Phyla · Learning Game Life Sciences Types of Phyla Learning Game Games grade 11 term 1 8. Types of Phyla Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 11 Games Types of Phyla Animal Phyla 8. Types of Phyla Life Sciences Games Grade 11 Term 1"
   },
   {
     "id": 594,
@@ -7828,16 +7828,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 603,
-    "title": "1. DNA Code of Life Game Zone",
+    "title": "1. DNA: The Code of Life",
     "href": "Life-Sciences/Term-1/Grade-12/Games/1.%20DNA%20Code%20of%20Life/DNACode.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "DNA Code of Life",
-    "description": "Life Sciences · Grade 12 · Term 1 · DNA Code of Life · Learning Game",
-    "keywords": "1. DNA Code of Life Game Zone Life Sciences · Grade 12 · Term 1 · DNA Code of Life · Learning Game Life Sciences DNA Code of Life Learning Game Games grade 12 term 1 1. DNA Code of Life Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games DNA Code of Life DNACode"
+    "type": "Topic Games",
+    "topic": "1. DNA: The Code of Life",
+    "description": "",
+    "keywords": "1. DNA Code of Life Game Zone Life Sciences · Grade 12 · Term 1 · DNA Code of Life · Learning Game Life Sciences DNA Code of Life Learning Game Games grade 12 term 1 1. DNA Code of Life Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games DNA Code of Life DNACode 1. DNA: The Code of Life Life Sciences Games Grade 12 Term 1"
   },
   {
     "id": 604,
@@ -7971,16 +7971,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 614,
-    "title": "2. Protein Synthesis Game Zone",
+    "title": "2. Protein Synthesis",
     "href": "Life-Sciences/Term-1/Grade-12/Games/2.%20Protein%20Synthesis/ProteinSynthesis.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Protein Synthesis",
-    "description": "Life Sciences · Grade 12 · Term 1 · Protein Synthesis · Learning Game",
-    "keywords": "2. Protein Synthesis Game Zone Life Sciences · Grade 12 · Term 1 · Protein Synthesis · Learning Game Life Sciences Protein Synthesis Learning Game Games grade 12 term 1 2. Protein Synthesis Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Protein Synthesis Protein Synthesis"
+    "type": "Topic Games",
+    "topic": "2. Protein Synthesis",
+    "description": "",
+    "keywords": "2. Protein Synthesis Game Zone Life Sciences · Grade 12 · Term 1 · Protein Synthesis · Learning Game Life Sciences Protein Synthesis Learning Game Games grade 12 term 1 2. Protein Synthesis Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Protein Synthesis Protein Synthesis 2. Protein Synthesis Life Sciences Games Grade 12 Term 1"
   },
   {
     "id": 615,
@@ -8049,16 +8049,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 620,
-    "title": "3. Meiosis Game Zone",
+    "title": "3. Meiosis",
     "href": "Life-Sciences/Term-1/Grade-12/Games/3.%20Meiosis/Meiosis.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Meiosis",
-    "description": "Life Sciences · Grade 12 · Term 1 · Meiosis · Learning Game",
-    "keywords": "3. Meiosis Game Zone Life Sciences · Grade 12 · Term 1 · Meiosis · Learning Game Life Sciences Meiosis Learning Game Games grade 12 term 1 3. Meiosis Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Meiosis Meiosis"
+    "type": "Topic Games",
+    "topic": "3. Meiosis",
+    "description": "",
+    "keywords": "3. Meiosis Game Zone Life Sciences · Grade 12 · Term 1 · Meiosis · Learning Game Life Sciences Meiosis Learning Game Games grade 12 term 1 3. Meiosis Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Meiosis Meiosis 3. Meiosis Life Sciences Games Grade 12 Term 1"
   },
   {
     "id": 621,
@@ -8101,16 +8101,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 624,
-    "title": "4. Abnormal Meiosis Game Zone",
+    "title": "4. Abnormal Meiosis",
     "href": "Life-Sciences/Term-1/Grade-12/Games/4.%20Abnormal%20Meiosis/AbnormalMeiosis.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Abnormal Meiosis",
-    "description": "Life Sciences · Grade 12 · Term 1 · Abnormal Meiosis · Learning Game",
-    "keywords": "4. Abnormal Meiosis Game Zone Life Sciences · Grade 12 · Term 1 · Abnormal Meiosis · Learning Game Life Sciences Abnormal Meiosis Learning Game Games grade 12 term 1 4. Abnormal Meiosis Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Abnormal Meiosis Abnormal Meiosis"
+    "type": "Topic Games",
+    "topic": "4. Abnormal Meiosis",
+    "description": "",
+    "keywords": "4. Abnormal Meiosis Game Zone Life Sciences · Grade 12 · Term 1 · Abnormal Meiosis · Learning Game Life Sciences Abnormal Meiosis Learning Game Games grade 12 term 1 4. Abnormal Meiosis Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Abnormal Meiosis Abnormal Meiosis 4. Abnormal Meiosis Life Sciences Games Grade 12 Term 1"
   },
   {
     "id": 625,
@@ -8244,16 +8244,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 635,
-    "title": "5. Reproductive Strategies Game Zone",
+    "title": "5. Reproductive Strategies",
     "href": "Life-Sciences/Term-1/Grade-12/Games/5.%20Reproductive%20Strategies/ReproStrategies.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Reproductive Strategies",
-    "description": "Life Sciences · Grade 12 · Term 1 · Reproductive Strategies · Learning Game",
-    "keywords": "5. Reproductive Strategies Game Zone Life Sciences · Grade 12 · Term 1 · Reproductive Strategies · Learning Game Life Sciences Reproductive Strategies Learning Game Games grade 12 term 1 5. Reproductive Strategies Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Reproductive Strategies Repro Strategies"
+    "type": "Topic Games",
+    "topic": "5. Reproductive Strategies",
+    "description": "",
+    "keywords": "5. Reproductive Strategies Game Zone Life Sciences · Grade 12 · Term 1 · Reproductive Strategies · Learning Game Life Sciences Reproductive Strategies Learning Game Games grade 12 term 1 5. Reproductive Strategies Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Reproductive Strategies Repro Strategies 5. Reproductive Strategies Life Sciences Games Grade 12 Term 1"
   },
   {
     "id": 636,
@@ -8296,16 +8296,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 639,
-    "title": "6. Human Reproduction Game Zone",
+    "title": "6. Human Reproduction",
     "href": "Life-Sciences/Term-1/Grade-12/Games/6.%20Human%20Reproduction/HumanReproduction.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Human Reproduction",
-    "description": "Life Sciences · Grade 12 · Term 1 · Human Reproduction · Learning Game",
-    "keywords": "6. Human Reproduction Game Zone Life Sciences · Grade 12 · Term 1 · Human Reproduction · Learning Game Life Sciences Human Reproduction Learning Game Games grade 12 term 1 6. Human Reproduction Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Human Reproduction Human Reproduction"
+    "type": "Topic Games",
+    "topic": "6. Human Reproduction",
+    "description": "",
+    "keywords": "6. Human Reproduction Game Zone Life Sciences · Grade 12 · Term 1 · Human Reproduction · Learning Game Life Sciences Human Reproduction Learning Game Games grade 12 term 1 6. Human Reproduction Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Human Reproduction Human Reproduction 6. Human Reproduction Life Sciences Games Grade 12 Term 1"
   },
   {
     "id": 640,
@@ -8413,16 +8413,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 648,
-    "title": "7. Menstrual Cycle Game Zone",
+    "title": "7. Menstrual Cycle",
     "href": "Life-Sciences/Term-1/Grade-12/Games/7.%20Menstrual%20Cycle/MenstrualCycle.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Menstrual Cycle",
-    "description": "Life Sciences · Grade 12 · Term 1 · Menstrual Cycle · Learning Game",
-    "keywords": "7. Menstrual Cycle Game Zone Life Sciences · Grade 12 · Term 1 · Menstrual Cycle · Learning Game Life Sciences Menstrual Cycle Learning Game Games grade 12 term 1 7. Menstrual Cycle Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Menstrual Cycle Menstrual Cycle"
+    "type": "Topic Games",
+    "topic": "7. Menstrual Cycle",
+    "description": "",
+    "keywords": "7. Menstrual Cycle Game Zone Life Sciences · Grade 12 · Term 1 · Menstrual Cycle · Learning Game Life Sciences Menstrual Cycle Learning Game Games grade 12 term 1 7. Menstrual Cycle Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Hangman Life Sciences Term 1 Grade 12 Games Menstrual Cycle Menstrual Cycle 7. Menstrual Cycle Life Sciences Games Grade 12 Term 1"
   },
   {
     "id": 649,
@@ -9297,16 +9297,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 716,
-    "title": "1. Plant Responses to the Environment Game Zone",
+    "title": "1. Plant Responses to the Environment",
     "href": "Life-Sciences/Term-3/Grade-12/Games/1.%20Plant%20Responses%20to%20the%20Environment/PlantResponses.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Plant Responses to the Environment",
-    "description": "Life Sciences · Grade 12 · Term 3 · Plant Responses to the Environment · Learning Game",
-    "keywords": "1. Plant Responses to the Environment Game Zone Life Sciences · Grade 12 · Term 3 · Plant Responses to the Environment · Learning Game Life Sciences Plant Responses to the Environment Learning Game Games grade 12 term 3 1. Plant Responses to the Environment Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Plant Responses to the Environment Plant Responses"
+    "type": "Topic Games",
+    "topic": "1. Plant Responses to the Environment",
+    "description": "",
+    "keywords": "1. Plant Responses to the Environment Game Zone Life Sciences · Grade 12 · Term 3 · Plant Responses to the Environment · Learning Game Life Sciences Plant Responses to the Environment Learning Game Games grade 12 term 3 1. Plant Responses to the Environment Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Plant Responses to the Environment Plant Responses 1. Plant Responses to the Environment Life Sciences Games Grade 12 Term 3"
   },
   {
     "id": 717,
@@ -9349,16 +9349,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 720,
-    "title": "2. Evolution Game Zone",
+    "title": "2. Evolution",
     "href": "Life-Sciences/Term-3/Grade-12/Games/2.%20Evolution/Evolution.html",
     "subject": "Life Sciences",
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Evolution",
-    "description": "Life Sciences · Grade 12 · Term 3 · Evolution · Learning Game",
-    "keywords": "2. Evolution Game Zone Life Sciences · Grade 12 · Term 3 · Evolution · Learning Game Life Sciences Evolution Learning Game Games grade 12 term 3 2. Evolution Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Evolution Evolution"
+    "type": "Topic Games",
+    "topic": "2. Evolution",
+    "description": "",
+    "keywords": "2. Evolution Game Zone Life Sciences · Grade 12 · Term 3 · Evolution · Learning Game Life Sciences Evolution Learning Game Games grade 12 term 3 2. Evolution Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Evolution Evolution 2. Evolution Life Sciences Games Grade 12 Term 3"
   },
   {
     "id": 721,
@@ -9459,10 +9459,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Lamarckism, Darwinism and Punctuated Equilibrium",
-    "description": "Life Sciences · Grade 12 · Term 3 · Lamarckism, Darwinism and Punctuated Equilibrium · Learning Game",
-    "keywords": "3. Lamarckism, Darwinism and Punctuated Equilibrium Life Sciences · Grade 12 · Term 3 · Lamarckism, Darwinism and Punctuated Equilibrium · Learning Game Life Sciences Lamarckism, Darwinism and Punctuated Equilibrium Learning Game Games grade 12 term 3 3. Lamarckism, Darwinism and Punctuated Equilibrium Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Lamarckism, Darwinism and Punctuated Equilibrium Lamarckism Darwinism"
+    "type": "Topic Games",
+    "topic": "3. Lamarckism, Darwinism and Punctuated Equilibrium",
+    "description": "",
+    "keywords": "3. Lamarckism, Darwinism and Punctuated Equilibrium Life Sciences · Grade 12 · Term 3 · Lamarckism, Darwinism and Punctuated Equilibrium · Learning Game Life Sciences Lamarckism, Darwinism and Punctuated Equilibrium Learning Game Games grade 12 term 3 3. Lamarckism, Darwinism and Punctuated Equilibrium Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Lamarckism, Darwinism and Punctuated Equilibrium Lamarckism Darwinism 3. Lamarckism, Darwinism and Punctuated Equilibrium Life Sciences Games Grade 12 Term 3"
   },
   {
     "id": 729,
@@ -9576,10 +9576,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Reproductive Isolation Mechanisms",
-    "description": "Life Sciences · Grade 12 · Term 3 · Reproductive Isolation Mechanisms · Learning Game",
-    "keywords": "4. Reproductive Isolation Mechanisms Life Sciences · Grade 12 · Term 3 · Reproductive Isolation Mechanisms · Learning Game Life Sciences Reproductive Isolation Mechanisms Learning Game Games grade 12 term 3 4. Reproductive Isolation Mechanisms Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Reproductive Isolation Mechanisms Reproductive Isolation"
+    "type": "Topic Games",
+    "topic": "4. Reproductive Isolation Mechanisms",
+    "description": "",
+    "keywords": "4. Reproductive Isolation Mechanisms Life Sciences · Grade 12 · Term 3 · Reproductive Isolation Mechanisms · Learning Game Life Sciences Reproductive Isolation Mechanisms Learning Game Games grade 12 term 3 4. Reproductive Isolation Mechanisms Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Reproductive Isolation Mechanisms Reproductive Isolation 4. Reproductive Isolation Mechanisms Life Sciences Games Grade 12 Term 3"
   },
   {
     "id": 738,
@@ -9628,10 +9628,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 12,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Human Evolution",
-    "description": "Life Sciences · Grade 12 · Term 3 · Human Evolution · Learning Game",
-    "keywords": "5. Human Evolution Life Sciences · Grade 12 · Term 3 · Human Evolution · Learning Game Life Sciences Human Evolution Learning Game Games grade 12 term 3 5. Human Evolution Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Human Evolution Human Evolution"
+    "type": "Topic Games",
+    "topic": "5. Human Evolution",
+    "description": "",
+    "keywords": "5. Human Evolution Life Sciences · Grade 12 · Term 3 · Human Evolution · Learning Game Life Sciences Human Evolution Learning Game Games grade 12 term 3 5. Human Evolution Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Life Sciences Term 3 Grade 12 Games Human Evolution Human Evolution 5. Human Evolution Life Sciences Games Grade 12 Term 3"
   },
   {
     "id": 742,
@@ -9947,16 +9947,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 766,
-    "title": "4. Maps and Atlases Game Zone",
+    "title": "4. Maps & Atlases",
     "href": "Social-Sciences/Term-1/Grade-8/Games/Geography/4.%20Maps%20and%20Atlases/MapsAtlases.html",
     "subject": "Social Sciences",
     "grade": 8,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Maps and Atlases",
-    "description": "Social Sciences · Grade 8 · Term 1 · Maps and Atlases · Learning Game",
-    "keywords": "4. Maps and Atlases Game Zone Social Sciences · Grade 8 · Term 1 · Maps and Atlases · Learning Game Social Sciences Maps and Atlases Learning Game Games grade 8 term 1 4. Maps and Atlases Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games Geography Maps and Atlases Maps Atlases"
+    "type": "Topic Games",
+    "topic": "4. Maps & Atlases",
+    "description": "",
+    "keywords": "4. Maps and Atlases Game Zone Social Sciences · Grade 8 · Term 1 · Maps and Atlases · Learning Game Social Sciences Maps and Atlases Learning Game Games grade 8 term 1 4. Maps and Atlases Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games Geography Maps and Atlases Maps Atlases 4. Maps & Atlases Social Sciences Games Grade 8 Term 1"
   },
   {
     "id": 767,
@@ -10025,16 +10025,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 772,
-    "title": "5. The Globe Game Zone",
+    "title": "5. The Globe",
     "href": "Social-Sciences/Term-1/Grade-8/Games/Geography/5.%20The%20Globe/Globe.html",
     "subject": "Social Sciences",
     "grade": 8,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "The Globe",
-    "description": "Social Sciences · Grade 8 · Term 1 · The Globe · Learning Game",
-    "keywords": "5. The Globe Game Zone Social Sciences · Grade 8 · Term 1 · The Globe · Learning Game Social Sciences The Globe Learning Game Games grade 8 term 1 5. The Globe Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games Geography The Globe Globe"
+    "type": "Topic Games",
+    "topic": "5. The Globe",
+    "description": "",
+    "keywords": "5. The Globe Game Zone Social Sciences · Grade 8 · Term 1 · The Globe · Learning Game Social Sciences The Globe Learning Game Games grade 8 term 1 5. The Globe Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games Geography The Globe Globe 5. The Globe Social Sciences Games Grade 8 Term 1"
   },
   {
     "id": 773,
@@ -10155,16 +10155,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 782,
-    "title": "3. Satellite Images Game Zone",
+    "title": "6. Satellite Images",
     "href": "Social-Sciences/Term-1/Grade-8/Games/Geography/6.%20Satellite%20Images/SatelliteImages.html",
     "subject": "Social Sciences",
     "grade": 8,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Satellite Images",
-    "description": "Social Sciences · Grade 8 · Term 1 · Satellite Images · Learning Game",
-    "keywords": "3. Satellite Images Game Zone Social Sciences · Grade 8 · Term 1 · Satellite Images · Learning Game Social Sciences Satellite Images Learning Game Games grade 8 term 1 3. Satellite Images Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games Geography Satellite Images Satellite Images"
+    "type": "Topic Games",
+    "topic": "6. Satellite Images",
+    "description": "",
+    "keywords": "3. Satellite Images Game Zone Social Sciences · Grade 8 · Term 1 · Satellite Images · Learning Game Social Sciences Satellite Images Learning Game Games grade 8 term 1 3. Satellite Images Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games Geography Satellite Images Satellite Images 6. Satellite Images Social Sciences Games Grade 8 Term 1"
   },
   {
     "id": 783,
@@ -10220,16 +10220,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 787,
-    "title": "1. Industrial Revolution Changes Game Zone",
+    "title": "1. Industrial Revolution Changes",
     "href": "Social-Sciences/Term-1/Grade-8/Games/History/1.%20Industrial%20Revolution%20Changes/IndustrialRev.html",
     "subject": "Social Sciences",
     "grade": 8,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Industrial Revolution Changes",
-    "description": "Social Sciences · Grade 8 · Term 1 · Industrial Revolution Changes · Learning Game",
-    "keywords": "1. Industrial Revolution Changes Game Zone Social Sciences · Grade 8 · Term 1 · Industrial Revolution Changes · Learning Game Social Sciences Industrial Revolution Changes Learning Game Games grade 8 term 1 1. Industrial Revolution Changes Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games History Industrial Revolution Changes Industrial Rev"
+    "type": "Topic Games",
+    "topic": "1. Industrial Revolution Changes",
+    "description": "",
+    "keywords": "1. Industrial Revolution Changes Game Zone Social Sciences · Grade 8 · Term 1 · Industrial Revolution Changes · Learning Game Social Sciences Industrial Revolution Changes Learning Game Games grade 8 term 1 1. Industrial Revolution Changes Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games History Industrial Revolution Changes Industrial Rev 1. Industrial Revolution Changes Social Sciences Games Grade 8 Term 1"
   },
   {
     "id": 788,
@@ -10350,16 +10350,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 797,
-    "title": "2. Southern Africa Before 1860 Game Zone",
+    "title": "2. Southern Africa Before 1860",
     "href": "Social-Sciences/Term-1/Grade-8/Games/History/2.%20Southern%20Africa%20Before%201860/SA1860.html",
     "subject": "Social Sciences",
     "grade": 8,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Southern Africa Before 1860",
-    "description": "Social Sciences · Grade 8 · Term 1 · Southern Africa Before 1860 · Learning Game",
-    "keywords": "2. Southern Africa Before 1860 Game Zone Social Sciences · Grade 8 · Term 1 · Southern Africa Before 1860 · Learning Game Social Sciences Southern Africa Before 1860 Learning Game Games grade 8 term 1 2. Southern Africa Before 1860 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games History Southern Africa Before 1860 SA1860"
+    "type": "Topic Games",
+    "topic": "2. Southern Africa Before 1860",
+    "description": "",
+    "keywords": "2. Southern Africa Before 1860 Game Zone Social Sciences · Grade 8 · Term 1 · Southern Africa Before 1860 · Learning Game Social Sciences Southern Africa Before 1860 Learning Game Games grade 8 term 1 2. Southern Africa Before 1860 Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games History Southern Africa Before 1860 SA1860 2. Southern Africa Before 1860 Social Sciences Games Grade 8 Term 1"
   },
   {
     "id": 798,
@@ -10415,16 +10415,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 802,
-    "title": "3. Kimberly Diamond Mining Game Zone",
+    "title": "3. Kimberly Diamond Mining",
     "href": "Social-Sciences/Term-1/Grade-8/Games/History/3.%20Kimberly%20Diamond%20Mining/KimberlyMining.html",
     "subject": "Social Sciences",
     "grade": 8,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Kimberly Diamond Mining",
-    "description": "Social Sciences · Grade 8 · Term 1 · Kimberly Diamond Mining · Learning Game",
-    "keywords": "3. Kimberly Diamond Mining Game Zone Social Sciences · Grade 8 · Term 1 · Kimberly Diamond Mining · Learning Game Social Sciences Kimberly Diamond Mining Learning Game Games grade 8 term 1 3. Kimberly Diamond Mining Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games History Kimberly Diamond Mining Kimberly Mining"
+    "type": "Topic Games",
+    "topic": "3. Kimberly Diamond Mining",
+    "description": "",
+    "keywords": "3. Kimberly Diamond Mining Game Zone Social Sciences · Grade 8 · Term 1 · Kimberly Diamond Mining · Learning Game Social Sciences Kimberly Diamond Mining Learning Game Games grade 8 term 1 3. Kimberly Diamond Mining Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 8 Games History Kimberly Diamond Mining Kimberly Mining 3. Kimberly Diamond Mining Social Sciences Games Grade 8 Term 1"
   },
   {
     "id": 803,
@@ -10649,16 +10649,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 820,
-    "title": "4. Contour Lines Game Zone",
+    "title": "4. Contour Lines",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/ContourLines.html",
     "subject": "Social Sciences",
     "grade": 9,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Contour Lines",
-    "description": "Social Sciences · Grade 9 · Term 1 · Contour Lines · Learning Game",
-    "keywords": "4. Contour Lines Game Zone Social Sciences · Grade 9 · Term 1 · Contour Lines · Learning Game Social Sciences Contour Lines Learning Game Games grade 9 term 1 4. Contour Lines Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Contour Lines Contour Lines"
+    "type": "Topic Games",
+    "topic": "4. Contour Lines",
+    "description": "",
+    "keywords": "4. Contour Lines Game Zone Social Sciences · Grade 9 · Term 1 · Contour Lines · Learning Game Social Sciences Contour Lines Learning Game Games grade 9 term 1 4. Contour Lines Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Contour Lines Contour Lines 4. Contour Lines Social Sciences Games Grade 9 Term 1"
   },
   {
     "id": 821,
@@ -10818,16 +10818,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 833,
-    "title": "5. Topographic Maps Game Zone",
+    "title": "5. Topographic Maps",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/TopographicMaps.html",
     "subject": "Social Sciences",
     "grade": 9,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Topographic Maps",
-    "description": "Social Sciences · Grade 9 · Term 1 · Topographic Maps · Learning Game",
-    "keywords": "5. Topographic Maps Game Zone Social Sciences · Grade 9 · Term 1 · Topographic Maps · Learning Game Social Sciences Topographic Maps Learning Game Games grade 9 term 1 5. Topographic Maps Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Topographic Maps Topographic Maps"
+    "type": "Topic Games",
+    "topic": "5. Topographic Maps",
+    "description": "",
+    "keywords": "5. Topographic Maps Game Zone Social Sciences · Grade 9 · Term 1 · Topographic Maps · Learning Game Social Sciences Topographic Maps Learning Game Games grade 9 term 1 5. Topographic Maps Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Topographic Maps Topographic Maps 5. Topographic Maps Social Sciences Games Grade 9 Term 1"
   },
   {
     "id": 834,
@@ -10883,16 +10883,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 838,
-    "title": "6. Orthophoto Maps Game Zone",
+    "title": "6. Orthophoto Maps",
     "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/OrthophotoMaps.html",
     "subject": "Social Sciences",
     "grade": 9,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Orthophoto Maps",
-    "description": "Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Learning Game",
-    "keywords": "6. Orthophoto Maps Game Zone Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Learning Game Social Sciences Orthophoto Maps Learning Game Games grade 9 term 1 6. Orthophoto Maps Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps Orthophoto Maps"
+    "type": "Topic Games",
+    "topic": "6. Orthophoto Maps",
+    "description": "",
+    "keywords": "6. Orthophoto Maps Game Zone Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Learning Game Social Sciences Orthophoto Maps Learning Game Games grade 9 term 1 6. Orthophoto Maps Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps Orthophoto Maps 6. Orthophoto Maps Social Sciences Games Grade 9 Term 1"
   },
   {
     "id": 839,
@@ -10987,16 +10987,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 846,
-    "title": "1. The Rise of Nazi Germany Game Zone",
+    "title": "1. The Rise of Nazi Germany",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/1.%20The%20Rise%20of%20Nazi%20Germany/NaziGermany.html",
     "subject": "Social Sciences",
     "grade": 9,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "The Rise of Nazi Germany",
-    "description": "Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Learning Game",
-    "keywords": "1. The Rise of Nazi Germany Game Zone Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Learning Game Social Sciences The Rise of Nazi Germany Learning Game Games grade 9 term 1 1. The Rise of Nazi Germany Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany Nazi Germany"
+    "type": "Topic Games",
+    "topic": "1. The Rise of Nazi Germany",
+    "description": "",
+    "keywords": "1. The Rise of Nazi Germany Game Zone Social Sciences · Grade 9 · Term 1 · The Rise of Nazi Germany · Learning Game Social Sciences The Rise of Nazi Germany Learning Game Games grade 9 term 1 1. The Rise of Nazi Germany Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History The Rise of Nazi Germany Nazi Germany 1. The Rise of Nazi Germany Social Sciences Games Grade 9 Term 1"
   },
   {
     "id": 847,
@@ -11104,16 +11104,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 855,
-    "title": "2. World War II in Europe Game Zone",
+    "title": "2. World War II in Europe",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/2.%20World%20War%20II%20in%20Europe/WW2Europe.html",
     "subject": "Social Sciences",
     "grade": 9,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "World War II in Europe",
-    "description": "Social Sciences · Grade 9 · Term 1 · World War II in Europe · Learning Game",
-    "keywords": "2. World War II in Europe Game Zone Social Sciences · Grade 9 · Term 1 · World War II in Europe · Learning Game Social Sciences World War II in Europe Learning Game Games grade 9 term 1 2. World War II in Europe Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History World War II in Europe WW2Europe"
+    "type": "Topic Games",
+    "topic": "2. World War II in Europe",
+    "description": "",
+    "keywords": "2. World War II in Europe Game Zone Social Sciences · Grade 9 · Term 1 · World War II in Europe · Learning Game Social Sciences World War II in Europe Learning Game Games grade 9 term 1 2. World War II in Europe Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History World War II in Europe WW2Europe 2. World War II in Europe Social Sciences Games Grade 9 Term 1"
   },
   {
     "id": 856,
@@ -11195,16 +11195,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 862,
-    "title": "3. World War II In The Pacific Game Zone",
+    "title": "3. World War II In The Pacific",
     "href": "Social-Sciences/Term-1/Grade-9/Games/History/3.%20World%20War%20II%20In%20The%20Pacific/WW2Pacific.html",
     "subject": "Social Sciences",
     "grade": 9,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "World War II In The Pacific",
-    "description": "Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Learning Game",
-    "keywords": "3. World War II In The Pacific Game Zone Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Learning Game Social Sciences World War II In The Pacific Learning Game Games grade 9 term 1 3. World War II In The Pacific Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History World War II In The Pacific WW2Pacific"
+    "type": "Topic Games",
+    "topic": "3. World War II In The Pacific",
+    "description": "",
+    "keywords": "3. World War II In The Pacific Game Zone Social Sciences · Grade 9 · Term 1 · World War II In The Pacific · Learning Game Social Sciences World War II In The Pacific Learning Game Games grade 9 term 1 3. World War II In The Pacific Game Zone Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag & Drop Social Sciences Term 1 Grade 9 Games History World War II In The Pacific WW2Pacific 3. World War II In The Pacific Social Sciences Games Grade 9 Term 1"
   },
   {
     "id": 863,
@@ -11487,10 +11487,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 8,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Rural Settlements",
-    "description": "Social Sciences · Grade 8 · Term 3 · Rural Settlements · Learning Game",
-    "keywords": "4. Rural Settlements Social Sciences · Grade 8 · Term 3 · Rural Settlements · Learning Game Social Sciences Rural Settlements Learning Game Games grade 8 term 3 4. Rural Settlements Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Rural Settlements Rural Settlements"
+    "type": "Topic Games",
+    "topic": "4. Rural Settlements",
+    "description": "",
+    "keywords": "4. Rural Settlements Social Sciences · Grade 8 · Term 3 · Rural Settlements · Learning Game Social Sciences Rural Settlements Learning Game Games grade 8 term 3 4. Rural Settlements Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Rural Settlements Rural Settlements 4. Rural Settlements Social Sciences Games Grade 8 Term 3"
   },
   {
     "id": 885,
@@ -11604,10 +11604,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 8,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Urban Settlements",
-    "description": "Social Sciences · Grade 8 · Term 3 · Urban Settlements · Learning Game",
-    "keywords": "5. Urban Settlements Social Sciences · Grade 8 · Term 3 · Urban Settlements · Learning Game Social Sciences Urban Settlements Learning Game Games grade 8 term 3 5. Urban Settlements Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Urban Settlements Urban Settlements"
+    "type": "Topic Games",
+    "topic": "5. Urban Settlements",
+    "description": "",
+    "keywords": "5. Urban Settlements Social Sciences · Grade 8 · Term 3 · Urban Settlements · Learning Game Social Sciences Urban Settlements Learning Game Games grade 8 term 3 5. Urban Settlements Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Urban Settlements Urban Settlements 5. Urban Settlements Social Sciences Games Grade 8 Term 3"
   },
   {
     "id": 894,
@@ -11617,10 +11617,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 8,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Aerial Photographs",
-    "description": "Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Learning Game",
-    "keywords": "6. Aerial Photographs Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Learning Game Social Sciences Aerial Photographs Learning Game Games grade 8 term 3 6. Aerial Photographs Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs Aerial Photographs"
+    "type": "Topic Games",
+    "topic": "6. Aerial Photographs",
+    "description": "",
+    "keywords": "6. Aerial Photographs Social Sciences · Grade 8 · Term 3 · Aerial Photographs · Learning Game Social Sciences Aerial Photographs Learning Game Games grade 8 term 3 6. Aerial Photographs Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Aerial Photographs Aerial Photographs 6. Aerial Photographs Social Sciences Games Grade 8 Term 3"
   },
   {
     "id": 895,
@@ -11786,10 +11786,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 8,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Urbanisation",
-    "description": "Social Sciences · Grade 8 · Term 3 · Urbanisation · Learning Game",
-    "keywords": "7. Urbanisation Social Sciences · Grade 8 · Term 3 · Urbanisation · Learning Game Social Sciences Urbanisation Learning Game Games grade 8 term 3 7. Urbanisation Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Urbanisation Urbanisation"
+    "type": "Topic Games",
+    "topic": "7. Urbanisation",
+    "description": "",
+    "keywords": "7. Urbanisation Social Sciences · Grade 8 · Term 3 · Urbanisation · Learning Game Social Sciences Urbanisation Learning Game Games grade 8 term 3 7. Urbanisation Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games Geography Urbanisation Urbanisation 7. Urbanisation Social Sciences Games Grade 8 Term 3"
   },
   {
     "id": 908,
@@ -11910,16 +11910,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 917,
-    "title": "Grade 8 Social Sciences History Term Assessment Games",
+    "title": "History Term Assessment Games",
     "href": "Social-Sciences/Term-3/Grade-8/Games/History%20Assessment%20Games/history-assessment-games.html",
     "subject": "Social Sciences",
     "grade": 8,
     "term": 3,
     "category": "Games",
-    "type": "Assessment Games",
-    "topic": "",
+    "type": "Topic Games",
+    "topic": "History Term Assessment Games",
     "description": "May Learning Hub Grade 8 Social Sciences History Term 3 content and assessment games for the Berlin Conference, colonisation, and the Ashanti Kingdom.",
-    "keywords": "Grade 8 Social Sciences History Term Assessment Games May Learning Hub Grade 8 Social Sciences History Term 3 content and assessment games for the Berlin Conference, colonisation, and the Ashanti Kingdom. Social Sciences Assessment Games Games grade 8 term 3 Grade 8 Social Sciences History Term Assessment Games Choose a History Revision Theme The Berlin Conference Causes of Colonisation Patterns and Rapid Conquest Results of Colonisation The Ashanti Kingdom HistoryQuest: The African Expedition May Learning Hub Social Sciences Term 3 Grade 8 Games History Assessment Games history assessment games"
+    "keywords": "Grade 8 Social Sciences History Term Assessment Games May Learning Hub Grade 8 Social Sciences History Term 3 content and assessment games for the Berlin Conference, colonisation, and the Ashanti Kingdom. Social Sciences Assessment Games Games grade 8 term 3 Grade 8 Social Sciences History Term Assessment Games Choose a History Revision Theme The Berlin Conference Causes of Colonisation Patterns and Rapid Conquest Results of Colonisation The Ashanti Kingdom HistoryQuest: The African Expedition May Learning Hub Social Sciences Term 3 Grade 8 Games History Assessment Games history assessment games History Term Assessment Games May Learning Hub Grade 8 Social Sciences History Term 3 content and assessment games for the Berlin Conference, colonisation, and the Ashanti Kingdom. Social Sciences Games Grade 8 Term 3"
   },
   {
     "id": 918,
@@ -12358,10 +12358,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 8,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Scramble for Africa",
-    "description": "Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Learning Game",
-    "keywords": "1. The Scramble for Africa Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Learning Game Social Sciences Scramble for Africa Learning Game Games grade 8 term 3 1. The Scramble for Africa Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Scramble for Africa Scramble Africa"
+    "type": "Topic Games",
+    "topic": "1. The Scramble for Africa",
+    "description": "",
+    "keywords": "1. The Scramble for Africa Social Sciences · Grade 8 · Term 3 · Scramble for Africa · Learning Game Social Sciences Scramble for Africa Learning Game Games grade 8 term 3 1. The Scramble for Africa Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History Scramble for Africa Scramble Africa 1. The Scramble for Africa Social Sciences Games Grade 8 Term 3"
   },
   {
     "id": 952,
@@ -12488,10 +12488,10 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "grade": 8,
     "term": 3,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "The Ashanti Kingdom",
-    "description": "Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Learning Game",
-    "keywords": "3. The Ashanti Kingdom Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Learning Game Social Sciences The Ashanti Kingdom Learning Game Games grade 8 term 3 3. The Ashanti Kingdom Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom Ashanti Kingdom"
+    "type": "Topic Games",
+    "topic": "3. The Ashanti Kingdom",
+    "description": "",
+    "keywords": "3. The Ashanti Kingdom Social Sciences · Grade 8 · Term 3 · The Ashanti Kingdom · Learning Game Social Sciences The Ashanti Kingdom Learning Game Games grade 8 term 3 3. The Ashanti Kingdom Spin the Wheel Jeopardy Memory Match Millionaire Snake Drag or Tap Match Social Sciences Term 3 Grade 8 Games History The Ashanti Kingdom Ashanti Kingdom 3. The Ashanti Kingdom Social Sciences Games Grade 8 Term 3"
   },
   {
     "id": 962,
@@ -13857,5 +13857,967 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "",
     "description": "May Learning Hub · Page",
     "keywords": "Support & Downloads May Learning Hub · Page May Learning Hub Page Pages Support & Downloads Contact May Learning Hub Get the Android App Get the Windows App May EI Manager for Windows Frequently Asked Questions How do I install the app? Is the May Hub App available for iOS/iPhones? When should I message via WhatsApp support? suppdown"
+  },
+  {
+    "id": 1067,
+    "title": "Layers of the Earth",
+    "href": "Geography/Term-2/Grade-10/Games/games.html#topic-1",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Layers of the Earth",
+    "description": "Earth’s structure, the three rock types and the processes that connect them.",
+    "keywords": "Layers of the Earth Earth’s structure, the three rock types and the processes that connect them. Geography Games Grade 10 Term 2"
+  },
+  {
+    "id": 1068,
+    "title": "Plate Tectonics",
+    "href": "Geography/Term-2/Grade-10/Games/games.html#topic-2",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Plate Tectonics",
+    "description": "Continental drift, plate boundaries and the evidence for ocean-floor spreading.",
+    "keywords": "Plate Tectonics Continental drift, plate boundaries and the evidence for ocean-floor spreading. Geography Games Grade 10 Term 2"
+  },
+  {
+    "id": 1069,
+    "title": "Folding and Faulting",
+    "href": "Geography/Term-2/Grade-10/Games/games.html#topic-3",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Folding and Faulting",
+    "description": "Fold shapes, fault movements, block mountains and rift valleys.",
+    "keywords": "Folding and Faulting Fold shapes, fault movements, block mountains and rift valleys. Geography Games Grade 10 Term 2"
+  },
+  {
+    "id": 1070,
+    "title": "Earthquakes",
+    "href": "Geography/Term-2/Grade-10/Games/games.html#topic-4",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Earthquakes",
+    "description": "Seismic waves, earthquake measurement, tsunami impacts and preparedness.",
+    "keywords": "Earthquakes Seismic waves, earthquake measurement, tsunami impacts and preparedness. Geography Games Grade 10 Term 2"
+  },
+  {
+    "id": 1071,
+    "title": "Volcanoes",
+    "href": "Geography/Term-2/Grade-10/Games/games.html#topic-5",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Volcanoes",
+    "description": "Volcano formation, eruption products, climate effects and safety.",
+    "keywords": "Volcanoes Volcano formation, eruption products, climate effects and safety. Geography Games Grade 10 Term 2"
+  },
+  {
+    "id": 1072,
+    "title": "Hilly Landscapes and Basaltic Plateaus",
+    "href": "Geography/Term-2/Grade-11/Games/games.html#topic-1",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Hilly Landscapes and Basaltic Plateaus",
+    "description": "Humid and arid hills, weathering, plateau formation and slope change.",
+    "keywords": "Hilly Landscapes and Basaltic Plateaus Humid and arid hills, weathering, plateau formation and slope change. Geography Games Grade 11 Term 2"
+  },
+  {
+    "id": 1073,
+    "title": "Horizontal Rock Strata",
+    "href": "Geography/Term-2/Grade-11/Games/games.html#topic-2",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Horizontal Rock Strata",
+    "description": "Layered rock, river-cut canyons and the Karoo’s capped hills.",
+    "keywords": "Horizontal Rock Strata Layered rock, river-cut canyons and the Karoo’s capped hills. Geography Games Grade 11 Term 2"
+  },
+  {
+    "id": 1074,
+    "title": "Inclined Rock Strata",
+    "href": "Geography/Term-2/Grade-11/Games/games.html#topic-3",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Inclined Rock Strata",
+    "description": "Tilted rock, ridge types, scarp retreat, cuesta basins and domes.",
+    "keywords": "Inclined Rock Strata Tilted rock, ridge types, scarp retreat, cuesta basins and domes. Geography Games Grade 11 Term 2"
+  },
+  {
+    "id": 1075,
+    "title": "Massive Igneous Intrusions",
+    "href": "Geography/Term-2/Grade-11/Games/games.html#topic-4",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Massive Igneous Intrusions",
+    "description": "Batholiths, laccoliths, lopoliths, sills, dykes, volcanic pipes, granite domes and tors.",
+    "keywords": "Massive Igneous Intrusions Batholiths, laccoliths, lopoliths, sills, dykes, volcanic pipes, granite domes and tors. Geography Games Grade 11 Term 2"
+  },
+  {
+    "id": 1076,
+    "title": "Slopes",
+    "href": "Geography/Term-2/Grade-11/Games/games.html#topic-5",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Slopes",
+    "description": "South African relief, contour patterns, slope elements, parallel retreat and slope decline.",
+    "keywords": "Slopes South African relief, contour patterns, slope elements, parallel retreat and slope decline. Geography Games Grade 11 Term 2"
+  },
+  {
+    "id": 1077,
+    "title": "Factors Influencing Slope Development",
+    "href": "Geography/Term-2/Grade-11/Games/games.html#topic-6",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Factors Influencing Slope Development",
+    "description": "Climate, rock type, soil, vegetation and human impacts on slopes.",
+    "keywords": "Factors Influencing Slope Development Climate, rock type, soil, vegetation and human impacts on slopes. Geography Games Grade 11 Term 2"
+  },
+  {
+    "id": 1078,
+    "title": "Mass Movements",
+    "href": "Geography/Term-2/Grade-11/Games/games.html#topic-7",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Mass Movements",
+    "description": "Slope failure, slow soil movement, flows, slides and rockfalls.",
+    "keywords": "Mass Movements Slope failure, slow soil movement, flows, slides and rockfalls. Geography Games Grade 11 Term 2"
+  },
+  {
+    "id": 1079,
+    "title": "Impacts and Prevention of Mass Movements",
+    "href": "Geography/Term-2/Grade-11/Games/games.html#topic-8",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Impacts and Prevention of Mass Movements",
+    "description": "Impacts on people and the environment, and ways to reduce risk on slopes.",
+    "keywords": "Impacts and Prevention of Mass Movements Impacts on people and the environment, and ways to reduce risk on slopes. Geography Games Grade 11 Term 2"
+  },
+  {
+    "id": 1080,
+    "title": "River Rejuvenation",
+    "href": "Geography/Term-2/Grade-12/Games/games.html#topic-1",
+    "subject": "Geography",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "River Rejuvenation",
+    "description": "Rejuvenated river landforms, river capture and drainage patterns.",
+    "keywords": "River Rejuvenation Rejuvenated river landforms, river capture and drainage patterns. Geography Games Grade 12 Term 2"
+  },
+  {
+    "id": 1081,
+    "title": "Catchment and River Management",
+    "href": "Geography/Term-2/Grade-12/Games/games.html#topic-2",
+    "subject": "Geography",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Catchment and River Management",
+    "description": "The water cycle, river ecosystems, human impacts and catchment management strategies.",
+    "keywords": "Catchment and River Management The water cycle, river ecosystems, human impacts and catchment management strategies. Geography Games Grade 12 Term 2"
+  },
+  {
+    "id": 1082,
+    "title": "Study of Settlements",
+    "href": "Geography/Term-2/Grade-12/Games/games.html#topic-3",
+    "subject": "Geography",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Study of Settlements",
+    "description": "Settlement sites, rural and urban functions, the settlement hierarchy and building patterns.",
+    "keywords": "Study of Settlements Settlement sites, rural and urban functions, the settlement hierarchy and building patterns. Geography Games Grade 12 Term 2"
+  },
+  {
+    "id": 1083,
+    "title": "Rural Settlements",
+    "href": "Geography/Term-2/Grade-12/Games/games.html#topic-4",
+    "subject": "Geography",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Rural Settlements",
+    "description": "Rural site choices, settlement functions and shapes, and types and purposes of farming.",
+    "keywords": "Rural Settlements Rural site choices, settlement functions and shapes, and types and purposes of farming. Geography Games Grade 12 Term 2"
+  },
+  {
+    "id": 1084,
+    "title": "Urban Settlements and Hierarchies",
+    "href": "Geography/Term-2/Grade-12/Games/games.html#topic-5",
+    "subject": "Geography",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Urban Settlements and Hierarchies",
+    "description": "Urban growth, town functions, market areas and high- and low-order services.",
+    "keywords": "Urban Settlements and Hierarchies Urban growth, town functions, market areas and high- and low-order services. Geography Games Grade 12 Term 2"
+  },
+  {
+    "id": 1085,
+    "title": "Urban Structure and Patterns",
+    "href": "Geography/Term-2/Grade-12/Games/games.html#topic-6",
+    "subject": "Geography",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Urban Structure and Patterns",
+    "description": "City land use, urban profiles, boundary shapes and street patterns.",
+    "keywords": "Urban Structure and Patterns City land use, urban profiles, boundary shapes and street patterns. Geography Games Grade 12 Term 2"
+  },
+  {
+    "id": 1086,
+    "title": "Models of Urban Structure",
+    "href": "Geography/Term-2/Grade-12/Games/games.html#topic-7",
+    "subject": "Geography",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Models of Urban Structure",
+    "description": "Classic city models, historical settlement patterns, urban renewal and suburban change.",
+    "keywords": "Models of Urban Structure Classic city models, historical settlement patterns, urban renewal and suburban change. Geography Games Grade 12 Term 2"
+  },
+  {
+    "id": 1087,
+    "title": "Urban Settlement Issues",
+    "href": "Geography/Term-2/Grade-12/Games/games.html#topic-8",
+    "subject": "Geography",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Urban Settlement Issues",
+    "description": "Migration, urban sprawl, housing, overcrowding, congestion and services.",
+    "keywords": "Urban Settlement Issues Migration, urban sprawl, housing, overcrowding, congestion and services. Geography Games Grade 12 Term 2"
+  },
+  {
+    "id": 1088,
+    "title": "Rivers, Lakes and Dams",
+    "href": "Geography/Term-4/Grade-10/Games/games.html#topic-1",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Rivers, Lakes and Dams",
+    "description": "South Africa’s water supply, water quality, land use and the benefits and impacts of dams.",
+    "keywords": "Rivers, Lakes and Dams South Africa’s water supply, water quality, land use and the benefits and impacts of dams. Geography Games Grade 10 Term 4"
+  },
+  {
+    "id": 1089,
+    "title": "Challenges of Providing Free Basic Water",
+    "href": "Geography/Term-4/Grade-10/Games/games.html#topic-2",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Challenges of Providing Free Basic Water",
+    "description": "Water access, government initiatives, transfer schemes, municipal services and sustainable water use.",
+    "keywords": "Challenges of Providing Free Basic Water Water access, government initiatives, transfer schemes, municipal services and sustainable water use. Geography Games Grade 10 Term 4"
+  },
+  {
+    "id": 1090,
+    "title": "Floods",
+    "href": "Geography/Term-4/Grade-10/Games/games.html#topic-3",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Floods",
+    "description": "Physical causes, human influences, runoff, river flow and impacts on communities and livelihoods.",
+    "keywords": "Floods Physical causes, human influences, runoff, river flow and impacts on communities and livelihoods. Geography Games Grade 10 Term 4"
+  },
+  {
+    "id": 1091,
+    "title": "Flood Management",
+    "href": "Geography/Term-4/Grade-10/Games/games.html#topic-4",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Flood Management",
+    "description": "Risk assessment, early-warning systems, urban protection and support for flood-affected communities.",
+    "keywords": "Flood Management Risk assessment, early-warning systems, urban protection and support for flood-affected communities. Geography Games Grade 10 Term 4"
+  },
+  {
+    "id": 1092,
+    "title": "Soil Erosion",
+    "href": "Geography/Term-4/Grade-11/Games/games.html#topic-1",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Soil Erosion",
+    "description": "Soil formation, causes of erosion, impacts on people and the environment, and sustainable land management.",
+    "keywords": "Soil Erosion Soil formation, causes of erosion, impacts on people and the environment, and sustainable land management. Geography Games Grade 11 Term 4"
+  },
+  {
+    "id": 1093,
+    "title": "Conventional Energy Sources",
+    "href": "Geography/Term-4/Grade-11/Games/games.html#topic-2",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Conventional Energy Sources",
+    "description": "Coal-fired generation, mining impacts, waste and emissions, and South Africa’s energy choices.",
+    "keywords": "Conventional Energy Sources Coal-fired generation, mining impacts, waste and emissions, and South Africa’s energy choices. Geography Games Grade 11 Term 4"
+  },
+  {
+    "id": 1094,
+    "title": "Non-Conventional Energy Sources",
+    "href": "Geography/Term-4/Grade-11/Games/games.html#topic-3",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Non-Conventional Energy Sources",
+    "description": "Solar power and storage, wind generation, other renewable resources, and their potential economic and environmental benefits.",
+    "keywords": "Non-Conventional Energy Sources Solar power and storage, wind generation, other renewable resources, and their potential economic and environmental benefits. Geography Games Grade 11 Term 4"
+  },
+  {
+    "id": 1095,
+    "title": "Energy Management in South Africa",
+    "href": "Geography/Term-4/Grade-11/Games/games.html#topic-4",
+    "subject": "Geography",
+    "grade": 11,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Energy Management in South Africa",
+    "description": "Changing energy needs, greener economies, sustainable lifestyles, shared responsibilities and practical energy efficiency.",
+    "keywords": "Energy Management in South Africa Changing energy needs, greener economies, sustainable lifestyles, shared responsibilities and practical energy efficiency. Geography Games Grade 11 Term 4"
+  },
+  {
+    "id": 1096,
+    "title": "The Process of Photosynthesis",
+    "href": "Life-Sciences/Term-2/Grade-11/Games/games.html#topic-1",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Process of Photosynthesis",
+    "description": "The photosynthesis equation, chloroplast structure, light-dependent and light-independent phases, and energy in food chains.",
+    "keywords": "The Process of Photosynthesis The photosynthesis equation, chloroplast structure, light-dependent and light-independent phases, and energy in food chains. Life Sciences Games Grade 11 Term 2"
+  },
+  {
+    "id": 1097,
+    "title": "Factors Affecting the Rate of Photosynthesis",
+    "href": "Life-Sciences/Term-2/Grade-11/Games/games.html#topic-2",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Factors Affecting the Rate of Photosynthesis",
+    "description": "How light, carbon dioxide and temperature affect the rate, plus greenhouse controls and the role of ATP.",
+    "keywords": "Factors Affecting the Rate of Photosynthesis How light, carbon dioxide and temperature affect the rate, plus greenhouse controls and the role of ATP. Life Sciences Games Grade 11 Term 2"
+  },
+  {
+    "id": 1098,
+    "title": "Process of Respiration (Aerobic)",
+    "href": "Life-Sciences/Term-2/Grade-11/Games/games.html#topic-3",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Process of Respiration (Aerobic)",
+    "description": "Mitochondrial structure, the three stages of aerobic respiration and how ATP supplies energy to cells.",
+    "keywords": "Process of Respiration (Aerobic) Mitochondrial structure, the three stages of aerobic respiration and how ATP supplies energy to cells. Life Sciences Games Grade 11 Term 2"
+  },
+  {
+    "id": 1099,
+    "title": "Anaerobic Respiration (vs Aerobic)",
+    "href": "Life-Sciences/Term-2/Grade-11/Games/games.html#topic-4",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Anaerobic Respiration (vs Aerobic)",
+    "description": "Fermentation in yeast and muscles, and how respiration with and without oxygen compares.",
+    "keywords": "Anaerobic Respiration (vs Aerobic) Fermentation in yeast and muscles, and how respiration with and without oxygen compares. Life Sciences Games Grade 11 Term 2"
+  },
+  {
+    "id": 1100,
+    "title": "Dentition Differences and Human Nutrition",
+    "href": "Life-Sciences/Term-2/Grade-11/Games/games.html#topic-5",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Dentition Differences and Human Nutrition",
+    "description": "Feeding adaptations, the human dental formula, balanced diets, digestion and nutrient absorption.",
+    "keywords": "Dentition Differences and Human Nutrition Feeding adaptations, the human dental formula, balanced diets, digestion and nutrient absorption. Life Sciences Games Grade 11 Term 2"
+  },
+  {
+    "id": 1101,
+    "title": "Nutrition Processes: From Ingestion to Egestion",
+    "href": "Life-Sciences/Term-2/Grade-11/Games/games.html#topic-6",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Nutrition Processes: From Ingestion to Egestion",
+    "description": "Food movement, digestive enzymes, nutrient transport, blood glucose control and nutrition-related health.",
+    "keywords": "Nutrition Processes: From Ingestion to Egestion Food movement, digestive enzymes, nutrient transport, blood glucose control and nutrition-related health. Life Sciences Games Grade 11 Term 2"
+  },
+  {
+    "id": 1102,
+    "title": "The Concept of Inheritance",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-1",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Concept of Inheritance",
+    "description": "Genes and alleles, Mendel’s pea crosses, inheritance patterns and test crosses.",
+    "keywords": "The Concept of Inheritance Genes and alleles, Mendel’s pea crosses, inheritance patterns and test crosses. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1103,
+    "title": "Dihybrid Crosses",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-2",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Dihybrid Crosses",
+    "description": "Two-trait crosses, human sex determination, X-linked conditions and ABO blood groups.",
+    "keywords": "Dihybrid Crosses Two-trait crosses, human sex determination, X-linked conditions and ABO blood groups. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1104,
+    "title": "Genetic Lineages",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-3",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Genetic Lineages",
+    "description": "Pedigrees, mutations, albinism, biotechnology, stem cells and DNA evidence.",
+    "keywords": "Genetic Lineages Pedigrees, mutations, albinism, biotechnology, stem cells and DNA evidence. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1105,
+    "title": "The Human Nervous System",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-4",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Human Nervous System",
+    "description": "Neurons and synapses, the brain and spinal cord, autonomic control, reflexes and nervous system health.",
+    "keywords": "The Human Nervous System Neurons and synapses, the brain and spinal cord, autonomic control, reflexes and nervous system health. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1106,
+    "title": "The Human Eye",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-5",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Human Eye",
+    "description": "Eye structures, rods and cones, accommodation, the pupil response and visual defects.",
+    "keywords": "The Human Eye Eye structures, rods and cones, accommodation, the pupil response and visual defects. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1107,
+    "title": "The Human Ear",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-6",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Human Ear",
+    "description": "Ear structures, the hearing pathway, balance, hearing loss and ways to support hearing.",
+    "keywords": "The Human Ear Ear structures, the hearing pathway, balance, hearing loss and ways to support hearing. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1108,
+    "title": "The Human Endocrine System",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-7",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Human Endocrine System",
+    "description": "Endocrine glands, hormones, water and glucose regulation, reproduction and endocrine disorders.",
+    "keywords": "The Human Endocrine System Endocrine glands, hormones, water and glucose regulation, reproduction and endocrine disorders. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1109,
+    "title": "Homeostasis & Negative Feedback",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-8",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Homeostasis & Negative Feedback",
+    "description": "Tissue fluid, feedback pathways and the regulation of thyroxin, blood glucose, water, carbon dioxide and salt.",
+    "keywords": "Homeostasis & Negative Feedback Tissue fluid, feedback pathways and the regulation of thyroxin, blood glucose, water, carbon dioxide and salt. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1110,
+    "title": "Thermoregulation",
+    "href": "Life-Sciences/Term-2/Grade-12/Games/games.html#topic-9",
+    "subject": "Life Sciences",
+    "grade": 12,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Thermoregulation",
+    "description": "Skin structure, temperature control, responses to heat and cold, hypothermia and hyperthermia.",
+    "keywords": "Thermoregulation Skin structure, temperature control, responses to heat and cold, hypothermia and hyperthermia. Life Sciences Games Grade 12 Term 2"
+  },
+  {
+    "id": 1111,
+    "title": "Gaseous Exchange",
+    "href": "Life-Sciences/Term-3/Grade-11/Games/games.html#topic-1",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Gaseous Exchange",
+    "description": "Respiration, breathing and diffusion, efficient exchange surfaces, and adaptations in plants and animals.",
+    "keywords": "Gaseous Exchange Respiration, breathing and diffusion, efficient exchange surfaces, and adaptations in plants and animals. Life Sciences Games Grade 11 Term 3"
+  },
+  {
+    "id": 1112,
+    "title": "Human Gas Exchange",
+    "href": "Life-Sciences/Term-3/Grade-11/Games/games.html#topic-2",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Human Gas Exchange",
+    "description": "The human breathing system, ventilation, gas transport, respiratory health, smoking and high-altitude adaptations.",
+    "keywords": "Human Gas Exchange The human breathing system, ventilation, gas transport, respiratory health, smoking and high-altitude adaptations. Life Sciences Games Grade 11 Term 3"
+  },
+  {
+    "id": 1113,
+    "title": "Excretion",
+    "href": "Life-Sciences/Term-3/Grade-11/Games/games.html#topic-3",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Excretion",
+    "description": "Metabolic waste, why it must be removed, and the roles of the skin, lungs, kidneys and digestive elimination route.",
+    "keywords": "Excretion Metabolic waste, why it must be removed, and the roles of the skin, lungs, kidneys and digestive elimination route. Life Sciences Games Grade 11 Term 3"
+  },
+  {
+    "id": 1114,
+    "title": "Urinary System",
+    "href": "Life-Sciences/Term-3/Grade-11/Games/games.html#topic-4",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Urinary System",
+    "description": "Kidney and nephron structure, urine formation, hormonal control of water and salts, and kidney health.",
+    "keywords": "Urinary System Kidney and nephron structure, urine formation, hormonal control of water and salts, and kidney health. Life Sciences Games Grade 11 Term 3"
+  },
+  {
+    "id": 1115,
+    "title": "Population Size",
+    "href": "Life-Sciences/Term-3/Grade-11/Games/games.html#topic-5",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Population Size",
+    "description": "Births, deaths and movement, carrying capacity, environmental resistance, limiting factors and population-growth curves.",
+    "keywords": "Population Size Births, deaths and movement, carrying capacity, environmental resistance, limiting factors and population-growth curves. Life Sciences Games Grade 11 Term 3"
+  },
+  {
+    "id": 1116,
+    "title": "Interactions in the Environment",
+    "href": "Life-Sciences/Term-3/Grade-11/Games/games.html#topic-6",
+    "subject": "Life Sciences",
+    "grade": 11,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Interactions in the Environment",
+    "description": "Predation, competition, resource partitioning and symbiosis, human populations, climate, water, food security and conservation.",
+    "keywords": "Interactions in the Environment Predation, competition, resource partitioning and symbiosis, human populations, climate, water, food security and conservation. Life Sciences Games Grade 11 Term 3"
+  },
+  {
+    "id": 1117,
+    "title": "Increasing Labour Control",
+    "href": "Social-Sciences/Term-2/Grade-8/Games/History/1.%20Increasing%20Labour%20Control/IncreasingLabourControl.html",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Increasing Labour Control",
+    "description": "",
+    "keywords": "Increasing Labour Control Social Sciences Games Grade 8 Term 2"
+  },
+  {
+    "id": 1118,
+    "title": "Deep Level Mining",
+    "href": "Social-Sciences/Term-2/Grade-8/Games/History/2.%20Deep%20Level%20Mining/DeepLevelMining.html",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Deep Level Mining",
+    "description": "",
+    "keywords": "Deep Level Mining Social Sciences Games Grade 8 Term 2"
+  },
+  {
+    "id": 1119,
+    "title": "A Turning Point in South Africa",
+    "href": "Social-Sciences/Term-2/Grade-8/Games/History/3.%20A%20Turning%20Point%20in%20South%20Africa/TurningPoint.html",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "A Turning Point in South Africa",
+    "description": "",
+    "keywords": "A Turning Point in South Africa Social Sciences Games Grade 8 Term 2"
+  },
+  {
+    "id": 1120,
+    "title": "Factors Affecting Temperature and Rainfall",
+    "href": "Social-Sciences/Term-2/Grade-8/Games/Geography/4.%20Factors%20Affecting%20Temperature%20and%20Rainfall/TemperatureAndRainfall.html",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Factors Affecting Temperature and Rainfall",
+    "description": "",
+    "keywords": "Factors Affecting Temperature and Rainfall Social Sciences Games Grade 8 Term 2"
+  },
+  {
+    "id": 1121,
+    "title": "Elements of Weather",
+    "href": "Social-Sciences/Term-2/Grade-8/Games/Geography/5.%20Elements%20of%20Weather/ElementsOfWeather.html",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Elements of Weather",
+    "description": "",
+    "keywords": "Elements of Weather Social Sciences Games Grade 8 Term 2"
+  },
+  {
+    "id": 1122,
+    "title": "Climate Around the World",
+    "href": "Social-Sciences/Term-2/Grade-8/Games/Geography/6.%20Climate%20Around%20the%20World/ClimateAroundTheWorld.html",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Climate Around the World",
+    "description": "",
+    "keywords": "Climate Around the World Social Sciences Games Grade 8 Term 2"
+  },
+  {
+    "id": 1123,
+    "title": "The Nuclear Age & the Cold War",
+    "href": "Social-Sciences/Term-2/Grade-9/Games/History/1.%20The%20Nuclear%20Age%20and%20the%20Cold%20War/NuclearAgeColdWar.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Nuclear Age & the Cold War",
+    "description": "",
+    "keywords": "The Nuclear Age & the Cold War Social Sciences Games Grade 9 Term 2"
+  },
+  {
+    "id": 1124,
+    "title": "The End of World War II in the Pacific",
+    "href": "Social-Sciences/Term-2/Grade-9/Games/History/2.%20The%20End%20of%20World%20War%20II%20in%20the%20Pacific/EndOfWorldWarIIInThePacific.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The End of World War II in the Pacific",
+    "description": "",
+    "keywords": "The End of World War II in the Pacific Social Sciences Games Grade 9 Term 2"
+  },
+  {
+    "id": 1125,
+    "title": "Superpowers & the Cold War",
+    "href": "Social-Sciences/Term-2/Grade-9/Games/History/3.%20Superpowers%20and%20the%20Cold%20War/SuperpowersColdWar.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Superpowers & the Cold War",
+    "description": "",
+    "keywords": "Superpowers & the Cold War Social Sciences Games Grade 9 Term 2"
+  },
+  {
+    "id": 1126,
+    "title": "Development",
+    "href": "Social-Sciences/Term-2/Grade-9/Games/Geography/4.%20Development/Development.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Development",
+    "description": "",
+    "keywords": "Development Social Sciences Games Grade 9 Term 2"
+  },
+  {
+    "id": 1127,
+    "title": "Factors Affecting Development",
+    "href": "Social-Sciences/Term-2/Grade-9/Games/Geography/5.%20Factors%20Affecting%20Development/FactorsAffectingDevelopment.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Factors Affecting Development",
+    "description": "",
+    "keywords": "Factors Affecting Development Social Sciences Games Grade 9 Term 2"
+  },
+  {
+    "id": 1128,
+    "title": "Opportunities for Development",
+    "href": "Social-Sciences/Term-2/Grade-9/Games/Geography/6.%20Opportunities%20for%20Development/OpportunitiesForDevelopment.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 2,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Opportunities for Development",
+    "description": "",
+    "keywords": "Opportunities for Development Social Sciences Games Grade 9 Term 2"
+  },
+  {
+    "id": 1129,
+    "title": "Reasons Why World War I Broke Out",
+    "href": "Social-Sciences/Term-4/Grade-8/Games/games.html#week-1",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Reasons Why World War I Broke Out",
+    "description": "Nationalism, industrial competition, naval rivalry and empires.",
+    "keywords": "Reasons Why World War I Broke Out Nationalism, industrial competition, naval rivalry and empires. Social Sciences Games Grade 8 Term 4"
+  },
+  {
+    "id": 1130,
+    "title": "Experiences of World War I",
+    "href": "Social-Sciences/Term-4/Grade-8/Games/games.html#week-2",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Experiences of World War I",
+    "description": "Recruitment, trench life, poetry, music and South Africa’s wartime role.",
+    "keywords": "Experiences of World War I Recruitment, trench life, poetry, music and South Africa’s wartime role. Social Sciences Games Grade 8 Term 4"
+  },
+  {
+    "id": 1131,
+    "title": "Women in Britain and the End of World War I",
+    "href": "Social-Sciences/Term-4/Grade-8/Games/games.html#week-3",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Women in Britain and the End of World War I",
+    "description": "Wartime work, suffragettes, voting rights and the Treaty of Versailles.",
+    "keywords": "Women in Britain and the End of World War I Wartime work, suffragettes, voting rights and the Treaty of Versailles. Social Sciences Games Grade 8 Term 4"
+  },
+  {
+    "id": 1132,
+    "title": "Trade and Transport Around the World",
+    "href": "Social-Sciences/Term-4/Grade-8/Games/games.html#week-4",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Trade and Transport Around the World",
+    "description": "Trade, imports and exports, and the sea, air, road, rail and pipeline modes.",
+    "keywords": "Trade and Transport Around the World Trade, imports and exports, and the sea, air, road, rail and pipeline modes. Social Sciences Games Grade 8 Term 4"
+  },
+  {
+    "id": 1133,
+    "title": "Trade and Transport in South Africa",
+    "href": "Social-Sciences/Term-4/Grade-8/Games/games.html#week-5",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Trade and Transport in South Africa",
+    "description": "South Africa’s transport network, Port Elizabeth (Gqeberha) harbour, cargo facilities and inland links.",
+    "keywords": "Trade and Transport in South Africa South Africa’s transport network, Port Elizabeth (Gqeberha) harbour, cargo facilities and inland links. Social Sciences Games Grade 8 Term 4"
+  },
+  {
+    "id": 1134,
+    "title": "People and Transport in Urban Areas",
+    "href": "Social-Sciences/Term-4/Grade-8/Games/games.html#week-6",
+    "subject": "Social Sciences",
+    "grade": 8,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "People and Transport in Urban Areas",
+    "description": "Road and rail, integrated networks, city travel, congestion, costs and cleaner transport solutions.",
+    "keywords": "People and Transport in Urban Areas Road and rail, integrated networks, city travel, congestion, costs and cleaner transport solutions. Social Sciences Games Grade 8 Term 4"
+  },
+  {
+    "id": 1135,
+    "title": "Causes, Leaders and Events of 16 June",
+    "href": "Social-Sciences/Term-4/Grade-9/Games/games.html#week-1",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Causes, Leaders and Events of 16 June",
+    "description": "Student leaders, the Soweto uprising, repression, resistance and later reforms.",
+    "keywords": "Causes, Leaders and Events of 16 June Student leaders, the Soweto uprising, repression, resistance and later reforms. Social Sciences Games Grade 9 Term 4"
+  },
+  {
+    "id": 1136,
+    "title": "Events Leading to the 1994 Election",
+    "href": "Social-Sciences/Term-4/Grade-9/Games/games.html#week-2",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Events Leading to the 1994 Election",
+    "description": "International pressure, boycotts, Cold War changes and the move towards a political solution.",
+    "keywords": "Events Leading to the 1994 Election International pressure, boycotts, Cold War changes and the move towards a political solution. Social Sciences Games Grade 9 Term 4"
+  },
+  {
+    "id": 1137,
+    "title": "Unbanning and the Road to Democracy",
+    "href": "Social-Sciences/Term-4/Grade-9/Games/games.html#week-3",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Unbanning and the Road to Democracy",
+    "description": "Mandela’s release, political negotiations, the challenges of violence and the first democratic election.",
+    "keywords": "Unbanning and the Road to Democracy Mandela’s release, political negotiations, the challenges of violence and the first democratic election. Social Sciences Games Grade 9 Term 4"
+  },
+  {
+    "id": 1138,
+    "title": "Natural Resources and Unwise Use",
+    "href": "Social-Sciences/Term-4/Grade-9/Games/games.html#week-4",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Natural Resources and Unwise Use",
+    "description": "Renewable and non-renewable resources, overfishing, overgrazing and their consequences.",
+    "keywords": "Natural Resources and Unwise Use Renewable and non-renewable resources, overfishing, overgrazing and their consequences. Social Sciences Games Grade 9 Term 4"
+  },
+  {
+    "id": 1139,
+    "title": "Sustainable Use of Resources",
+    "href": "Social-Sciences/Term-4/Grade-9/Games/games.html#week-5",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Sustainable Use of Resources",
+    "description": "Conservation, responsible fishing and grazing, and the roles of individuals, businesses and governments.",
+    "keywords": "Sustainable Use of Resources Conservation, responsible fishing and grazing, and the roles of individuals, businesses and governments. Social Sciences Games Grade 9 Term 4"
+  },
+  {
+    "id": 1140,
+    "title": "Food Resources",
+    "href": "Social-Sciences/Term-4/Grade-9/Games/games.html#week-6",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 4,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Food Resources",
+    "description": "Food security, local-to-global support, farming technology and sustainable food production.",
+    "keywords": "Food Resources Food security, local-to-global support, farming technology and sustainable food production. Social Sciences Games Grade 9 Term 4"
   }
 ]);

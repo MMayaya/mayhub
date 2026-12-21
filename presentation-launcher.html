@@ -47,9 +47,12 @@
           throw new Error("No presentation path was supplied.");
         }
 
-        presentationUrl = new URL(requestedPath, window.location.origin);
+        var localFile = window.location.protocol === "file:";
+        var baseUrl = new URL(".", window.location.href);
+        presentationUrl = new URL(localFile ? requestedPath.replace(/^\/+/, "") : requestedPath, baseUrl);
 
-        if (presentationUrl.origin !== window.location.origin) {
+        if (presentationUrl.origin !== window.location.origin ||
+            (localFile && !presentationUrl.href.startsWith(baseUrl.href))) {
           throw new Error("Only presentations on this website can be opened.");
         }
 
