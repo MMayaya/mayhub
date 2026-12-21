@@ -2,7 +2,7 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '189-topic-search-and-slide-links';
+const SERVICE_WORKER_VERSION = '191-grade9-term1-revision-links';
 
 const CORE_ASSETS = [
   '/Geography/Term-2/Grade-10/Notes/notes.html',
@@ -494,8 +494,6 @@ const CORE_ASSETS = [
   '/Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/contour-lines-data.js',
   '/Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/topographic-maps-data.js',
   '/Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/orthophoto-maps-data.js',
-  '/Social-Sciences/Term-1/Grade-9/Games/History/Term%201%20Revision/revision-games-data.js',
-  '/Social-Sciences/Term-1/Grade-9/Games/Geography/Term%201%20Revision/revision-games-data.js',
   '/Social-Sciences/Term-1/Grade-8/Games/content-games.css',
   '/Social-Sciences/Term-1/Grade-8/Games/History/1.%20Industrial%20Revolution%20Changes/industrial-revolution-data.js',
   '/Social-Sciences/Term-1/Grade-8/Games/History/2.%20Southern%20Africa%20Before%201860/southern-africa-data.js',
@@ -503,8 +501,6 @@ const CORE_ASSETS = [
   '/Social-Sciences/Term-1/Grade-8/Games/Geography/4.%20Maps%20and%20Atlases/maps-atlases-data.js',
   '/Social-Sciences/Term-1/Grade-8/Games/Geography/5.%20The%20Globe/globe-data.js',
   '/Social-Sciences/Term-1/Grade-8/Games/Geography/6.%20Satellite%20Images/satellite-images-data.js',
-  '/Social-Sciences/Term-1/Grade-8/Games/History/Term%201%20Revision/revision-games-data.js',
-  '/Social-Sciences/Term-1/Grade-8/Games/Geography/Term%201%20Revision/revision-games-data.js',
   '/universal-search.css',
   '/universal-search-index.js',
   '/universal-search.js',
@@ -1106,8 +1102,6 @@ const CORE_NETWORK_FIRST_PATHS = new Set([
   '/Social-Sciences/Term-1/Grade-9/Games/Geography/4.%20Contour%20Lines/contour-lines-data.js',
   '/Social-Sciences/Term-1/Grade-9/Games/Geography/5.%20Topographic%20Maps/topographic-maps-data.js',
   '/Social-Sciences/Term-1/Grade-9/Games/Geography/6.%20Orthophoto%20Maps/orthophoto-maps-data.js',
-  '/Social-Sciences/Term-1/Grade-9/Games/History/Term%201%20Revision/revision-games-data.js',
-  '/Social-Sciences/Term-1/Grade-9/Games/Geography/Term%201%20Revision/revision-games-data.js',
   '/Social-Sciences/Term-1/Grade-8/Games/content-games.css',
   '/Social-Sciences/Term-1/Grade-8/Games/History/1.%20Industrial%20Revolution%20Changes/industrial-revolution-data.js',
   '/Social-Sciences/Term-1/Grade-8/Games/History/2.%20Southern%20Africa%20Before%201860/southern-africa-data.js',
@@ -1115,8 +1109,6 @@ const CORE_NETWORK_FIRST_PATHS = new Set([
   '/Social-Sciences/Term-1/Grade-8/Games/Geography/4.%20Maps%20and%20Atlases/maps-atlases-data.js',
   '/Social-Sciences/Term-1/Grade-8/Games/Geography/5.%20The%20Globe/globe-data.js',
   '/Social-Sciences/Term-1/Grade-8/Games/Geography/6.%20Satellite%20Images/satellite-images-data.js',
-  '/Social-Sciences/Term-1/Grade-8/Games/History/Term%201%20Revision/revision-games-data.js',
-  '/Social-Sciences/Term-1/Grade-8/Games/Geography/Term%201%20Revision/revision-games-data.js',
   '/',
   '/index.html',
   '/lesson-plans-data.js',

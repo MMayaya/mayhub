@@ -9917,7 +9917,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Games Page",
     "topic": "",
     "description": "May Learning Hub Grade 8 Social Sciences Games - Interactive revision for History and Geography.",
-    "keywords": "Social Sciences Grade 8 Term 1 Games Page May Learning Hub Grade 8 Social Sciences Games - Interactive revision for History and Geography. Social Sciences Games Page Games grade 8 term 1 Grade 8 Social Sciences Games 📜 History 1. Industrial Revolution Changes 2. Southern Africa Before 1860 3. Kimberly Diamond Mining History Term 1 Revision 🧭 Geography 4. Maps & Atlases 5. The Globe 6. Satellite Images Geography Term 1 Revision May Learning Hub Social Sciences Term 1 Grade 8 Games games"
+    "keywords": "Social Sciences Grade 8 Term 1 Games Page May Learning Hub Grade 8 Social Sciences Games - Interactive revision for History and Geography. Social Sciences Games Page Games grade 8 term 1 Grade 8 Social Sciences Games 📜 History 1. Industrial Revolution Changes 2. Southern Africa Before 1860 3. Kimberly Diamond Mining History Term 1 Revision 🧭 Geography 4. Maps & Atlases 5. The Globe 6. Satellite Images May Learning Hub Social Sciences Term 1 Grade 8 Games games"
   },
   {
     "id": 764,
@@ -10191,19 +10191,6 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "Satellite Images",
     "description": "Social Sciences · Grade 8 · Term 1 · Satellite Images · Spin the Wheel",
     "keywords": "Satellite Images: Spin the Wheel Social Sciences · Grade 8 · Term 1 · Satellite Images · Spin the Wheel Social Sciences Satellite Images Spin the Wheel Games grade 8 term 1 Geography Quiz: Satellite Images Step 1: Choose a Category Category: None Social Sciences Term 1 Grade 8 Games Geography Satellite Images spin1"
-  },
-  {
-    "id": 785,
-    "title": "Term 1 Revision: Spin the Wheel",
-    "href": "Social-Sciences/Term-1/Grade-8/Games/Geography/Term%201%20Revision/Spin%20the%20Wheel/SpinTheWheel.html",
-    "subject": "Social Sciences",
-    "grade": 8,
-    "term": 1,
-    "category": "Games",
-    "type": "Spin the Wheel",
-    "topic": "Term 1 Revision",
-    "description": "Social Sciences · Grade 8 · Term 1 · Term 1 Revision · Spin the Wheel",
-    "keywords": "Term 1 Revision: Spin the Wheel Social Sciences · Grade 8 · Term 1 · Term 1 Revision · Spin the Wheel Social Sciences Term 1 Revision Spin the Wheel Games grade 8 term 1 Social Sciences Term 1 Grade 8 Games Geography Term 1 Revision Spin the Wheel Spin The Wheel"
   },
   {
     "id": 786,
@@ -10645,7 +10632,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Games Page",
     "topic": "",
     "description": "May Learning Hub Grade 9 Social Sciences Games - Interactive revision for History and Geography.",
-    "keywords": "Social Sciences Grade 9 Term 1 Games Page May Learning Hub Grade 9 Social Sciences Games - Interactive revision for History and Geography. Social Sciences Games Page Games grade 9 term 1 Grade 9 Social Sciences Games 📜 History 1. The Rise of Nazi Germany 2. World War II in Europe 3. World War II In The Pacific History Term 1 Revision 🧭 Geography 4. Contour Lines 5. Topographic Maps 6. Orthophoto Maps Geography Term 1 Revision May Learning Hub Social Sciences Term 1 Grade 9 Games games"
+    "keywords": "Social Sciences Grade 9 Term 1 Games Page May Learning Hub Grade 9 Social Sciences Games - Interactive revision for History and Geography. Social Sciences Games Page Games grade 9 term 1 Grade 9 Social Sciences Games 📜 History 1. The Rise of Nazi Germany 2. World War II in Europe 3. World War II In The Pacific History Term 1 Revision 🧭 Geography 4. Contour Lines 5. Topographic Maps 6. Orthophoto Maps May Learning Hub Social Sciences Term 1 Grade 9 Games games"
   },
   {
     "id": 820,
@@ -10919,19 +10906,6 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "Orthophoto Maps",
     "description": "Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Spin the Wheel",
     "keywords": "Orthophoto Maps: Spin the Wheel Social Sciences · Grade 9 · Term 1 · Orthophoto Maps · Spin the Wheel Social Sciences Orthophoto Maps Spin the Wheel Games grade 9 term 1 Geography Quiz: Orthophoto Maps Step 1: Choose a Category Category: None Social Sciences Term 1 Grade 9 Games Geography Orthophoto Maps spin1"
-  },
-  {
-    "id": 841,
-    "title": "Term 1 Revision: Spin the Wheel",
-    "href": "Social-Sciences/Term-1/Grade-9/Games/Geography/Term%201%20Revision/Spin%20the%20Wheel/SpinTheWheel.html",
-    "subject": "Social Sciences",
-    "grade": 9,
-    "term": 1,
-    "category": "Games",
-    "type": "Spin the Wheel",
-    "topic": "Term 1 Revision",
-    "description": "Social Sciences · Grade 9 · Term 1 · Term 1 Revision · Spin the Wheel",
-    "keywords": "Term 1 Revision: Spin the Wheel Social Sciences · Grade 9 · Term 1 · Term 1 Revision · Spin the Wheel Social Sciences Term 1 Revision Spin the Wheel Games grade 9 term 1 Social Sciences Term 1 Grade 9 Games Geography Term 1 Revision Spin the Wheel Spin The Wheel"
   },
   {
     "id": 842,
