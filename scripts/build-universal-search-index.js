@@ -169,7 +169,9 @@ function getPathContext(relativePath) {
   let category = 'Pages';
   let type = 'Page';
 
-  if (/\/Notes\/notes\.html$/i.test(normalisedPath)) {
+  if (/\/Grade-12\/revision\.html$/i.test(normalisedPath)) {
+    type = 'Revision';
+  } else if (/\/Notes\/notes\.html$/i.test(normalisedPath)) {
     category = 'Notes';
     type = 'Presentation';
   } else if (/\/Activities\//i.test(normalisedPath)) {
@@ -220,6 +222,8 @@ function shouldInclude(relativePath) {
   const normalisedPath = relativePath.replace(/\\/g, '/');
   const rootName = normalisedPath.toLowerCase();
   if (!normalisedPath.includes('/') && skippedRootPages.has(rootName)) return false;
+  // The Grade 12 Term 4 revision hubs replace these placeholder links.
+  if (/^(?:Geography|Life-Sciences)\/Term-4\/Grade-12\/(?:Activities\/activities|Games\/games|Notes\/notes)\.html$/i.test(normalisedPath)) return false;
   if (/html5-unsupported\.html$/i.test(normalisedPath)) return false;
   if (/\/Notes\/presentation-player\.html$/i.test(normalisedPath)) return false;
   if (/\.backup|before-simplification/i.test(normalisedPath)) return false;
@@ -267,6 +271,7 @@ function chooseTitle(metadata, context) {
   let title = usefulHeading || metadata.title || humanise(context.fileName);
 
   if (genericTitles.test(title) && context.topic) title = context.topic;
+  if (context.type === 'Revision') return `Grade ${context.grade} ${context.subject} ${title}`;
   if (context.type && gameNames[context.fileName.toLowerCase()] && context.topic) {
     title = `${context.topic}: ${context.type}`;
   } else if (context.type === 'Presentation' && context.grade && context.term) {

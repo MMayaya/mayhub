@@ -2,7 +2,7 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '207-term3-grade9-human-contributions-erosion-games';
+const SERVICE_WORKER_VERSION = '213-grade12-life-sciences-revision';
 
 const CORE_ASSETS = [
   '/Geography/Term-2/Grade-10/Notes/notes.html',
@@ -479,6 +479,9 @@ const CORE_ASSETS = [
   '/Social-Sciences/Term-3/Grade-9/Games/content-games.css',
   '/Social-Sciences/Term-3/Grade-8/Games/content-games.css',
   '/presentation-launcher.html',
+  '/Geography/Term-4/Grade-12/revision.html',
+  '/Geography/Term-4/Grade-12/revision.css',
+  '/Life-Sciences/Term-4/Grade-12/revision.html',
   '/Geography/Term-1/Grade-10/Notes/notes.html',
   '/Geography/Term-1/Grade-10/Notes/presentation-player.html',
   '/Geography/Term-1/Grade-11/Notes/notes.html',
@@ -1140,6 +1143,9 @@ const CORE_NETWORK_FIRST_PATHS = new Set([
   '/Social-Sciences/Term-3/Grade-9/Games/content-games.css',
   '/Social-Sciences/Term-3/Grade-8/Games/content-games.css',
   '/presentation-launcher.html',
+  '/Geography/Term-4/Grade-12/revision.html',
+  '/Geography/Term-4/Grade-12/revision.css',
+  '/Life-Sciences/Term-4/Grade-12/revision.html',
   '/Geography/Term-1/Grade-10/Notes/notes.html',
   '/Geography/Term-1/Grade-10/Notes/presentation-player.html',
   '/Geography/Term-1/Grade-11/Notes/notes.html',

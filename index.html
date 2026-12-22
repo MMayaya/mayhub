@@ -6286,7 +6286,24 @@ const searchableLinks = [];
 
 
 
+function isFinalExamRevision(subjectName, grade, term) {
+    return grade === 12 && term === 4 && ['Geography', 'Life Sciences'].includes(subjectName);
+}
+
 function createTermLinks(subjectName, basePath, grade, term) {
+if (isFinalExamRevision(subjectName, grade, term)) {
+    const href = `${basePath}/Term-4/Grade-12/revision.html`;
+    searchableLinks.push({
+        subject: subjectName,
+        grade,
+        term,
+        type: 'Revision',
+        label: `Grade 12 ${subjectName} Final Exam Revision`,
+        href
+    });
+    return `<li><a href="${href}" class="icon-notes">Open Final Exam Revision</a></li>`;
+}
+
 
 
 
@@ -6801,7 +6818,7 @@ html += `
 
 
 
-<summary class="term-heading">Term ${term}</summary>
+<summary class="term-heading">Term ${term}${isFinalExamRevision(subject.subjectName, grade, term) ? ' – Final Exam Revision' : ''}</summary>
 
 
 
