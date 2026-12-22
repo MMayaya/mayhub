@@ -1415,7 +1415,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Games Page",
     "topic": "",
     "description": "May Learning Hub Grade 10 Geography Games - Interactive revision for Atmosphere, Heating, Moisture, and Weather Maps.",
-    "keywords": "Geography Grade 10 Term 1 Games Page May Learning Hub Grade 10 Geography Games - Interactive revision for Atmosphere, Heating, Moisture, and Weather Maps. Geography Games Page Games grade 10 term 1 Grade 10 Geography Games Select a Topic 1. Composition and Structure of the Atmosphere 2. Atmospheric Heating 1 3. Atmospheric Heating 2 4. Atmospheric Moisture 1 5. Atmospheric Moisture 2 6. Synoptic Weather Maps 7. Geography Revision May Learning Hub Geography Term 1 Grade 10 Games games"
+    "keywords": "Geography Grade 10 Term 1 Games Page May Learning Hub Grade 10 Geography Games - Interactive revision for Atmosphere, Heating, Moisture, and Weather Maps. Geography Games Page Games grade 10 term 1 Grade 10 Geography Games Select a Topic 1. Composition and Structure of the Atmosphere 2. Atmospheric Heating 1 3. Atmospheric Heating 2 4. Atmospheric Moisture 1 5. Atmospheric Moisture 2 6. Synoptic Weather Maps May Learning Hub Geography Term 1 Grade 10 Games games"
   },
   {
     "id": 110,
@@ -1939,29 +1939,29 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 150,
-    "title": "Grade 11 Term 1 Jeopardy Game",
+    "title": "Grade 11 Geography Term 1 Revision: Jeopardy",
     "href": "Geography/Term-1/Grade-11/Games/PowerPoint%20Games/Jeopardy/Jeopardy.html",
     "subject": "Geography",
     "grade": 11,
     "term": 1,
     "category": "Games",
-    "type": "Learning Game",
-    "topic": "Jeopardy",
-    "description": "Geography · Grade 11 · Term 1 · Jeopardy · Learning Game",
-    "keywords": "Grade 11 Term 1 Jeopardy Game Geography · Grade 11 · Term 1 · Jeopardy · Learning Game Geography Jeopardy Learning Game Games grade 11 term 1 Geography Term 1 Grade 11 Games Power Point Games Jeopardy Jeopardy"
+    "type": "Jeopardy",
+    "topic": "Geography Revision",
+    "description": "Geography · Grade 11 · Term 1 · Geography Revision · Jeopardy",
+    "keywords": "Grade 11 Geography Term 1 Revision: Jeopardy Geography Revision Games Grade 11 Geography Term 1 Jeopardy"
   },
   {
     "id": 151,
-    "title": "Power Point Games: Spin the Wheel",
+    "title": "Grade 11 Geography Term 1 Revision: Spin the Wheel",
     "href": "Geography/Term-1/Grade-11/Games/PowerPoint%20Games/Spin%20The%20Wheel/SpinTheWheel.html",
     "subject": "Geography",
     "grade": 11,
     "term": 1,
     "category": "Games",
     "type": "Spin the Wheel",
-    "topic": "Power Point Games",
-    "description": "Geography · Grade 11 · Term 1 · Power Point Games · Spin the Wheel",
-    "keywords": "Power Point Games: Spin the Wheel Geography · Grade 11 · Term 1 · Power Point Games · Spin the Wheel Geography Power Point Games Spin the Wheel Games grade 11 term 1 Geography Term 1 Grade 11 Games Power Point Games Spin The Wheel Spin The Wheel"
+    "topic": "Geography Revision",
+    "description": "Geography · Grade 11 · Term 1 · Geography Revision · Spin the Wheel",
+    "keywords": "Grade 11 Geography Term 1 Revision: Spin the Wheel Geography Revision Games Grade 11 Geography Term 1 Spin the Wheel"
   },
   {
     "id": 152,
@@ -2754,7 +2754,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Games Page",
     "topic": "",
     "description": "May Learning Hub Grade 12 Geography Games - Interactive revision for Climatology and Geomorphology.",
-    "keywords": "Geography Grade 12 Term 1 Games Page May Learning Hub Grade 12 Geography Games - Interactive revision for Climatology and Geomorphology. Geography Games Page Games grade 12 term 1 Grade 12 Geography Games Select a Topic 1. Mid-Latitude Cyclones 2. Tropical Cyclones 3. Sub-Tropical Anticyclones 4. Valley Climates 5. Urban Climates 6. Drainage Systems in SA 7. Fluvial Processes Geography Term 1 Revision May Learning Hub Geography Term 1 Grade 12 Games games"
+    "keywords": "Geography Grade 12 Term 1 Games Page May Learning Hub Grade 12 Geography Games - Interactive revision for Climatology and Geomorphology. Geography Games Page Games grade 12 term 1 Grade 12 Geography Games Select a Topic 1. Mid-Latitude Cyclones 2. Tropical Cyclones 3. Sub-Tropical Anticyclones 4. Valley Climates 5. Urban Climates 6. Drainage Systems in SA 7. Fluvial Processes May Learning Hub Geography Term 1 Grade 12 Games games"
   },
   {
     "id": 213,
@@ -7031,7 +7031,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Games Page",
     "topic": "",
     "description": "May Learning Hub Grade 10 Life Sciences Games - Interactive revision for The Chemistry of Life, Cell Structure, and Mitosis.",
-    "keywords": "Life Sciences Grade 10 Term 1 Games Page May Learning Hub Grade 10 Life Sciences Games - Interactive revision for The Chemistry of Life, Cell Structure, and Mitosis. Life Sciences Games Page Games grade 10 term 1 Grade 10 Life Sciences Games Select a Topic 1. The Chemistry of Life 2. Tour of The Cell 3. The Cell Cycle (Mitosis) Life Sciences Revision May Learning Hub Life Sciences Term 1 Grade 10 Games games"
+    "keywords": "Life Sciences Grade 10 Term 1 Games Page May Learning Hub Grade 10 Life Sciences Games - Interactive revision for The Chemistry of Life, Cell Structure, and Mitosis. Life Sciences Games Page Games grade 10 term 1 Grade 10 Life Sciences Games Select a Topic 1. The Chemistry of Life 2. Tour of The Cell 3. The Cell Cycle (Mitosis) May Learning Hub Life Sciences Term 1 Grade 10 Games games"
   },
   {
     "id": 542,
@@ -7798,7 +7798,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Games Page",
     "topic": "",
     "description": "May Learning Hub Grade 11 Life Sciences Games - Interactive revision for Microorganisms, Plant Divisions, and Animal Phyla.",
-    "keywords": "Life Sciences Grade 11 Term 1 Games Page May Learning Hub Grade 11 Life Sciences Games - Interactive revision for Microorganisms, Plant Divisions, and Animal Phyla. Life Sciences Games Page Games grade 11 term 1 Grade 11 Life Sciences Games Select a Topic 1. Bacteria and Viruses 2. Protista and Fungi 3. Roles of Micro-organisms 4. Micro-organism Diseases 5. Immunity 6. Bryophyta vs Pterophyta 7. Gymnosperms vs Angiosperms 8. Types of Phyla Life Sciences Revision May Learning Hub Life Sciences Term 1 Grade 11 Games games"
+    "keywords": "Life Sciences Grade 11 Term 1 Games Page May Learning Hub Grade 11 Life Sciences Games - Interactive revision for Microorganisms, Plant Divisions, and Animal Phyla. Life Sciences Games Page Games grade 11 term 1 Grade 11 Life Sciences Games Select a Topic 1. Bacteria and Viruses 2. Protista and Fungi 3. Roles of Micro-organisms 4. Micro-organism Diseases 5. Immunity 6. Bryophyta vs Pterophyta 7. Gymnosperms vs Angiosperms 8. Types of Phyla May Learning Hub Life Sciences Term 1 Grade 11 Games games"
   },
   {
     "id": 601,
@@ -8474,7 +8474,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Games Page",
     "topic": "",
     "description": "May Learning Hub Grade 12 Life Sciences Games - Interactive revision for DNA, Meiosis, and Human Reproduction.",
-    "keywords": "Life Sciences Grade 12 Term 1 Games Page May Learning Hub Grade 12 Life Sciences Games - Interactive revision for DNA, Meiosis, and Human Reproduction. Life Sciences Games Page Games grade 12 term 1 Grade 12 Life Sciences Games Select a Topic 1. DNA: The Code of Life 2. Protein Synthesis 3. Meiosis 4. Abnormal Meiosis 5. Reproductive Strategies 6. Human Reproduction 7. Menstrual Cycle Term 1 Revision May Learning Hub Life Sciences Term 1 Grade 12 Games games"
+    "keywords": "Life Sciences Grade 12 Term 1 Games Page May Learning Hub Grade 12 Life Sciences Games - Interactive revision for DNA, Meiosis, and Human Reproduction. Life Sciences Games Page Games grade 12 term 1 Grade 12 Life Sciences Games Select a Topic 1. DNA: The Code of Life 2. Protein Synthesis 3. Meiosis 4. Abnormal Meiosis 5. Reproductive Strategies 6. Human Reproduction 7. Menstrual Cycle May Learning Hub Life Sciences Term 1 Grade 12 Games games"
   },
   {
     "id": 653,
@@ -12599,7 +12599,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 972,
-    "title": "Social Sciences Grade 9 Term 3 Games Page",
+    "title": "Grade 9 Social Sciences Term 3 Content Games",
     "href": "Social-Sciences/Term-3/Grade-9/Games/games.html",
     "subject": "Social Sciences",
     "grade": 9,
@@ -12607,8 +12607,99 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "category": "Games",
     "type": "Games Page",
     "topic": "",
-    "description": "Social Sciences · Grade 9 · Term 3 · Games Page",
-    "keywords": "Social Sciences Grade 9 Term 3 Games Page Social Sciences · Grade 9 · Term 3 · Games Page Social Sciences Games Page Games grade 9 term 3 Content in Progress Social Sciences Term 3 Grade 9 Games games"
+    "description": "Grade 9 Term 3 History and Geography content games on apartheid resistance, weathering, river landforms and human contributions to erosion.",
+    "keywords": "Grade 9 Social Sciences Term 3 History Content Games UDHR Universal Declaration of Human Rights Apartheid Play Games Repression Non-Violent Resistance Defiance Campaign Freedom Charter Treason Trial Women March Lilian Ngoyi PAC Pan-Africanist Congress Sharpeville Langa March Rivonia Trial Geography Concept Weathering Erosion Deposition Features River Landforms Meanders Oxbow Lakes Levees Deltas Human Contributions to Erosion Soil Erosion Overgrazing Deforestation Runoff Construction Mining"
+  },
+  {
+    "id": 1141,
+    "title": "The UDHR (Intro) Games",
+    "href": "Social-Sciences/Term-3/Grade-9/Games/History/1.%20The%20UDHR%20(Intro)/UDHRIntro.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The UDHR (Intro)",
+    "description": "Six Grade 9 History games on the UDHR, segregation, apartheid laws, Sophiatown and the Bantustans.",
+    "keywords": "The UDHR Intro Universal Declaration of Human Rights Apartheid Sophiatown Bantustans Grade 9 Social Sciences History Term 3 Games"
+  },
+  {
+    "id": 1142,
+    "title": "Repression & Non-Violent Resistance Games",
+    "href": "Social-Sciences/Term-3/Grade-9/Games/History/2.%20Repression%20&%20Non-Violent%20Resistance/RepressionNonViolentResistance.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Repression & Non-Violent Resistance",
+    "description": "Six Grade 9 History games on the ANC Youth League, Luthuli, Gandhi and the Defiance Campaign.",
+    "keywords": "Repression Non-Violent Resistance ANC Youth League Satyagraha Albert Luthuli Gandhi Programme of Action Defiance Campaign Grade 9 Social Sciences History Term 3 Games"
+  },
+  {
+    "id": 1143,
+    "title": "The Freedom Charter Games",
+    "href": "Social-Sciences/Term-3/Grade-9/Games/History/3.%20The%20Freedom%20Charter/FreedomCharter.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Freedom Charter",
+    "description": "Six Grade 9 History games on the Congress Alliance, the Treason Trial, the Women’s March and Lilian Ngoyi.",
+    "keywords": "Freedom Charter Congress of the People Kliptown Congress Alliance Treason Trial Women March Women Day Lilian Ngoyi Grade 9 Social Sciences History Term 3 Games"
+  },
+  {
+    "id": 1144,
+    "title": "Formation of PAC Games",
+    "href": "Social-Sciences/Term-3/Grade-9/Games/History/4.%20Formation%20of%20PAC/FormationOfPAC.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Formation of PAC",
+    "description": "Six Grade 9 History games about the formation of the Pan-Africanist Congress, Sharpeville, the Langa March and the Rivonia Trial.",
+    "keywords": "Formation of PAC Pan-Africanist Congress Robert Sobukwe Sharpeville Philip Kgosana Langa March Rivonia Trial Grade 9 Social Sciences Term 3 History Content Games"
+  },
+  {
+    "id": 1145,
+    "title": "The Concept of Weathering Games",
+    "href": "Social-Sciences/Term-3/Grade-9/Games/Geography/5.%20The%20Concept%20of%20Weathering/ConceptOfWeathering.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "The Concept of Weathering",
+    "description": "Six Grade 9 Geography games on physical, chemical and biological weathering, erosion and deposition.",
+    "keywords": "The Concept of Weathering Grade 9 Geography Social Sciences Term 3 Games Freeze Thaw Exfoliation Carbonation Oxidation Biological Weathering Erosion Deposition"
+  },
+  {
+    "id": 1146,
+    "title": "Features of Erosion & Deposition Games",
+    "href": "Social-Sciences/Term-3/Grade-9/Games/Geography/6.%20Features%20of%20Erosion%20&%20Deposition/FeaturesOfErosionAndDeposition.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Features of Erosion & Deposition",
+    "description": "Six Grade 9 Geography games on meanders, oxbow lakes, natural levees and deltas.",
+    "keywords": "Features of Erosion Deposition Meanders Oxbow Lakes Natural Levees Deltas Point Bars Distributaries Grade 9 Social Sciences Geography Term 3 Content Games"
+  },
+  {
+    "id": 1147,
+    "title": "Human Contributions to Erosion Games",
+    "href": "Social-Sciences/Term-3/Grade-9/Games/Geography/7.%20Human%20Contributions%20to%20Erosion/HumanContributionsToErosion.html",
+    "subject": "Social Sciences",
+    "grade": 9,
+    "term": 3,
+    "category": "Games",
+    "type": "Topic Games",
+    "topic": "Human Contributions to Erosion",
+    "description": "Six Grade 9 Geography games on how people cause and reduce soil erosion, with examples from farming, construction and mining.",
+    "keywords": "Human Contributions to Erosion Soil Erosion Overgrazing Deforestation Agriculture Runoff Construction Mining Soil Conservation Grade 9 Geography Social Sciences Term 3 Content Games"
   },
   {
     "id": 973,

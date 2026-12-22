@@ -56,3 +56,60 @@
         animation: none !important;
     }
 }
+
+.topic-review {
+    display: flex;
+    justify-content: center;
+    margin: 0.85rem 0 1.15rem;
+}
+
+.topic-review-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 0.37rem 0.85rem 0.37rem 0.45rem;
+    border: 1px solid #7ac6ff;
+    border-radius: 999px;
+    background: linear-gradient(112deg, #075ecf, #064395);
+    box-shadow: 0 4px 12px rgba(0, 70, 161, 0.27);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.topic-review-link:hover {
+    background: linear-gradient(112deg, #0869df, #004092);
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(0, 70, 161, 0.35);
+}
+
+.topic-review-link:focus-visible {
+    outline: 3px solid #003f86;
+    outline-offset: 3px;
+}
+
+.topic-review-icon {
+    display: grid;
+    flex: 0 0 auto;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #dff2ff;
+    color: #064797;
+}
+
+.topic-review-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+.topic-review-arrow {
+    flex: 0 0 auto;
+    color: #dbf1ff;
+}

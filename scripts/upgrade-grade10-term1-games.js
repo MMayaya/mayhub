@@ -392,44 +392,6 @@ for (const { config, data } of loaded) {
     console.log('Updated six content games: ' + config.title);
 }
 
-function sampleTopics(groups, count) {
-    const records = [];
-    const seen = new Set();
-    for (let index = 0; records.length < count; index++) {
-        let found = false;
-        for (const group of groups) {
-            const record = group[index];
-            if (!record) continue;
-            found = true;
-            const key = String(record.q).toLowerCase().replace(/\W/g, '');
-            if (!seen.has(key)) {
-                seen.add(key);
-                records.push(JSON.parse(JSON.stringify(record)));
-                if (records.length === count) break;
-            }
-        }
-        if (!found) throw new Error('Not enough distinct revision questions');
-    }
-    return records;
-}
-
-const revisionData = normaliseTopic({
-    spin: {
-        ...Object.fromEntries(['definitions', 'terms', 'multipleChoice'].map(category => [category, sampleTopics(loaded.map(item => item.data.spin[category]), 20)])),
-        trueFalse: [...sampleTopics(loaded.map(item => item.data.spin.trueFalse.filter(question => question.a === 'True')), 10), ...sampleTopics(loaded.map(item => item.data.spin.trueFalse.filter(question => question.a === 'False')), 10)]
-    },
-    jeopardy: sampleTopics(loaded.map(item => item.data.jeopardy), 40)
-});
-const revisionDirectory = path.join(gamesRoot, '7. PowerPoint Games');
-fs.mkdirSync(revisionDirectory, { recursive: true });
-saveData(path.join(revisionDirectory, 'revision-games-data.js'), revisionData);
-for (const [folder, filename, template] of [['Spin The Wheel', 'SpinTheWheel.html', 'spin1.html'], ['Jeopardy', 'Jeopardy.html', 'jeopardy1.html']]) {
-    const directory = path.join(revisionDirectory, folder);
-    fs.mkdirSync(directory, { recursive: true });
-    const config = { side: 'Geography', title: 'Geography Term 1 Revision', subtitle: 'Revise all six atmosphere topics with sounds and a certificate on completion.', landing: path.relative(directory, path.join(gamesRoot, 'games.html')).split(path.sep).join('/') };
-    fs.writeFileSync(path.join(directory, filename), gamePage(template, config, revisionData, directory, '../revision-games-data.js'), 'utf8');
-}
-console.log('Updated Geography term revision: Spin the Wheel and Jeopardy');
 const menuFile = path.join(gamesRoot, 'games.html');
 let menu = fs.readFileSync(menuFile, 'utf8').replace(/\r\n/g, '\n')
     .replace('Grade 10 Geography Games</h1>', 'Grade 10 Geography Term 1 Content Games</h1>')

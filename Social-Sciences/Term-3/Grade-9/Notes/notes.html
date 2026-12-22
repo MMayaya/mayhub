@@ -511,11 +511,20 @@
   const fullscreenControlToggle = document.getElementById('fullscreenControlToggle');
   const fullscreenExit = document.getElementById('presentationFullscreenExit');
   const presentationStage = document.querySelector('.presentation-stage');
+  const presentationFrame = document.querySelector('.presentation-frame');
   const compactLayout = window.matchMedia('(max-width: 1120px)');
   let autoHideTimer = 0;
   let fullscreenControlTimer = 0;
 
   if (!button || !nav || !belt || !restoreButton || !fullscreenButton || !fullscreenControl || !fullscreenControlToggle || !fullscreenExit || !presentationStage) return;
+
+  const startSlide = new URLSearchParams(window.location.search).get('startslide');
+  if (presentationFrame && startSlide !== null && /^\d+$/.test(startSlide) && Number.isSafeInteger(Number(startSlide))) {
+    const playerUrl = new URL(presentationFrame.getAttribute('src'), window.location.href);
+    playerUrl.searchParams.set('startslide', startSlide);
+    playerUrl.searchParams.set('resume', '0');
+    presentationFrame.src = playerUrl.href;
+  }
 
   function fullscreenElement() {
     return document.fullscreenElement || document.webkitFullscreenElement || null;

@@ -360,6 +360,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="../../../topic-review.css">
 </head>
 <body>
 
@@ -373,16 +374,23 @@
 
     <main class="game-container">
         <h1 class="game-title">Drag or Tap Match: Population Movements</h1>
-        <p class="game-subtitle">Revise development terminology, inequality, health, GDP, sustainability and human-development indicators.</p>
+        <p class="game-subtitle">Compare movements within and between countries, including rural-to-urban, forced, voluntary and seasonal migration.</p>
         <p style="font-size: 0.78rem; color: #52606d; margin-top: 0.45rem;">Grade 10 Geography Term 3 revision</p>
+        <div class="topic-review">
+            <a class="topic-review-link" href="../../../../../presentation-launcher.html?path=/Geography/Term-3/Grade-10/Notes/notes.html&amp;slide=63" target="_blank" rel="noopener" aria-label="Review the topic in a new tab">
+                <span class="topic-review-icon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7a4 4 0 0 0-4-4H3v15h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5V3h-5a4 4 0 0 0-4 4Zm0 0v14"/></svg></span>
+                <span>Review the Topic</span>
+                <span class="topic-review-arrow" aria-hidden="true">↗</span>
+            </a>
+        </div>
 
         <div class="category-selection">
             <h2>Step 1: Choose a Topic</h2>
             <div class="cat-buttons" id="catButtons">
-                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Development Concepts</button>
-                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Country Categories</button>
-                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Development Indicators</button>
-                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Environmental Indicators</button>
+                <button class="cat-btn" onclick="selectCategory('unit1', this)">1. Migration Across Countries and Regions</button>
+                <button class="cat-btn" onclick="selectCategory('unit2', this)">2. Internal and Rural-to-Urban Movements</button>
+                <button class="cat-btn" onclick="selectCategory('unit3', this)">3. Origins, Destinations and Reasons</button>
+                <button class="cat-btn" onclick="selectCategory('unit4', this)">4. Choice, Force and Duration</button>
             </div>
         </div>
 
@@ -518,10 +526,10 @@
 };
 
         const categoryTitles = {
-    "unit1": "Recall",
-    "unit2": "Interpret",
-    "unit3": "Apply",
-    "unit4": "Evaluate"
+    "unit1": "Migration Across Countries and Regions",
+    "unit2": "Internal and Rural-to-Urban Movements",
+    "unit3": "Origins, Destinations and Reasons",
+    "unit4": "Choice, Force and Duration"
 };
 
         const categoryOrder = ["unit1", "unit2", "unit3", "unit4"];
@@ -727,8 +735,8 @@
             const feedbackTitle = document.getElementById('feedbackTitle');
             const feedbackMessage = document.getElementById('feedbackMessage');
 
-            feedbackTitle.innerText = "Development Master!";
-            feedbackMessage.innerText = `You correctly identified all terms for the "${categoryTitles[currentCategoryKey]}" topic!`;
+            feedbackTitle.innerText = "Set Complete!";
+            feedbackMessage.innerText = `You matched all the terms in ${categoryTitles[currentCategoryKey]}!`;
             feedbackBox.style.display = 'block';
         }
 
