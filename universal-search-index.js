@@ -829,8 +829,8 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "category": "Activities",
     "type": "Activities Page",
     "topic": "",
-    "description": "Geography · Grade 10 · Term 1 · Activities Page",
-    "keywords": "Geography Grade 10 Term 1 Activities Page Geography · Grade 10 · Term 1 · Activities Page Geography Activities Page Activities grade 10 term 1 Content in Progress Geography Term 1 Grade 10 Activities activities"
+    "description": "Choose from six Grade 10 Geography Term 1 activity topics: the atmosphere, atmospheric heating, atmospheric moisture and synoptic weather maps.",
+    "keywords": "Geography Grade 10 Term 1 Activities Page Choose from six Grade 10 Geography Term 1 activity topics: the atmosphere, atmospheric heating, atmospheric moisture and synoptic weather maps. Geography Activities Page Activities grade 10 term 1 Grade 10 Geography Choose a Topic Composition and Structure of the Atmosphere Atmospheric Heating 1 Atmospheric Heating 2 Atmospheric Moisture 1 Atmospheric Moisture 2 Synoptic Weather Maps Geography Term 1 Grade 10 Activities activities"
   },
   {
     "id": 65,
@@ -14832,5 +14832,83 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "Food Resources",
     "description": "Food security, local-to-global support, farming technology and sustainable food production.",
     "keywords": "Food Resources Food security, local-to-global support, farming technology and sustainable food production. Social Sciences Games Grade 9 Term 4"
+  },
+  {
+    "id": 1148,
+    "title": "Composition and Structure of the Atmosphere",
+    "href": "Geography/Term-1/Grade-10/Activities/1.%20Composition%20and%20Structure%20of%20the%20Atmosphere.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 1 · Activity",
+    "keywords": "Composition and Structure of the Atmosphere Geography · Grade 10 · Term 1 · Activity Geography Activity Activities grade 10 term 1 Composition and Structure of the Atmosphere Geography Term 1 Grade 10 Activities Composition and Structure of the Atmosphere"
+  },
+  {
+    "id": 1149,
+    "title": "Atmospheric Heating 1",
+    "href": "Geography/Term-1/Grade-10/Activities/2.%20Atmospheric%20Heating%201.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 1 · Activity",
+    "keywords": "Atmospheric Heating 1 Geography · Grade 10 · Term 1 · Activity Geography Activity Activities grade 10 term 1 Atmospheric Heating 1 Geography Term 1 Grade 10 Activities Atmospheric Heating 1"
+  },
+  {
+    "id": 1150,
+    "title": "Atmospheric Heating 2",
+    "href": "Geography/Term-1/Grade-10/Activities/3.%20Atmospheric%20Heating%202.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 1 · Activity",
+    "keywords": "Atmospheric Heating 2 Geography · Grade 10 · Term 1 · Activity Geography Activity Activities grade 10 term 1 Atmospheric Heating 2 Geography Term 1 Grade 10 Activities Atmospheric Heating 2"
+  },
+  {
+    "id": 1151,
+    "title": "Atmospheric Moisture 1",
+    "href": "Geography/Term-1/Grade-10/Activities/4.%20Atmospheric%20Moisture%201.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 1 · Activity",
+    "keywords": "Atmospheric Moisture 1 Geography · Grade 10 · Term 1 · Activity Geography Activity Activities grade 10 term 1 Atmospheric Moisture 1 Geography Term 1 Grade 10 Activities Atmospheric Moisture 1"
+  },
+  {
+    "id": 1152,
+    "title": "Atmospheric Moisture 2",
+    "href": "Geography/Term-1/Grade-10/Activities/5.%20Atmospheric%20Moisture%202.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 1 · Activity",
+    "keywords": "Atmospheric Moisture 2 Geography · Grade 10 · Term 1 · Activity Geography Activity Activities grade 10 term 1 Atmospheric Moisture 2 Geography Term 1 Grade 10 Activities Atmospheric Moisture 2"
+  },
+  {
+    "id": 1153,
+    "title": "Synoptic Weather Maps",
+    "href": "Geography/Term-1/Grade-10/Activities/6.%20Synoptic%20Weather%20Maps.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 1 · Activity",
+    "keywords": "Synoptic Weather Maps Geography · Grade 10 · Term 1 · Activity Geography Activity Activities grade 10 term 1 Synoptic Weather Maps Geography Term 1 Grade 10 Activities Synoptic Weather Maps"
   }
 ]);
