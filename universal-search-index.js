@@ -2779,8 +2779,8 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "category": "Activities",
     "type": "Activities Page",
     "topic": "",
-    "description": "Geography · Grade 10 · Term 2 · Activities Page",
-    "keywords": "Geography Grade 10 Term 2 Activities Page Geography · Grade 10 · Term 2 · Activities Page Geography Activities Page Activities grade 10 term 2 Content in Progress Geography Term 2 Grade 10 Activities activities"
+    "description": "Choose Grade 10 Geography Term 2 activities on Earth",
+    "keywords": "Geography Grade 10 Term 2 Activities Page Choose Grade 10 Geography Term 2 activities on Earth Geography Activities Page Activities grade 10 term 2 Grade 10 Geography Choose a Topic Layers of the Earth Plate Tectonics Folding and Faulting Earthquakes Volcanoes Mapwork and GIS: Paper 1 Geography Term 2 Grade 10 Activities activities"
   },
   {
     "id": 215,
@@ -14910,5 +14910,83 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "",
     "description": "Geography · Grade 10 · Term 1 · Activity",
     "keywords": "Synoptic Weather Maps Geography · Grade 10 · Term 1 · Activity Geography Activity Activities grade 10 term 1 Synoptic Weather Maps Geography Term 1 Grade 10 Activities Synoptic Weather Maps"
+  },
+  {
+    "id": 1154,
+    "title": "Layers of the Earth",
+    "href": "Geography/Term-2/Grade-10/Activities/7.%20Layers%20of%20the%20Earth.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 2 · Activity",
+    "keywords": "Layers of the Earth Geography · Grade 10 · Term 2 · Activity Geography Activity Activities grade 10 term 2 Layers of the Earth Geography Term 2 Grade 10 Activities Layers of the Earth"
+  },
+  {
+    "id": 1155,
+    "title": "Plate Tectonics",
+    "href": "Geography/Term-2/Grade-10/Activities/8.%20Plate%20Tectonics.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 2 · Activity",
+    "keywords": "Plate Tectonics Geography · Grade 10 · Term 2 · Activity Geography Activity Activities grade 10 term 2 Plate Tectonics Geography Term 2 Grade 10 Activities Plate Tectonics"
+  },
+  {
+    "id": 1156,
+    "title": "Folding and Faulting",
+    "href": "Geography/Term-2/Grade-10/Activities/9.%20Folding%20and%20Faulting.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 2 · Activity",
+    "keywords": "Folding and Faulting Geography · Grade 10 · Term 2 · Activity Geography Activity Activities grade 10 term 2 Folding and Faulting Geography Term 2 Grade 10 Activities Folding and Faulting"
+  },
+  {
+    "id": 1157,
+    "title": "Earthquakes",
+    "href": "Geography/Term-2/Grade-10/Activities/10.%20Earthquakes.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 2 · Activity",
+    "keywords": "Earthquakes Geography · Grade 10 · Term 2 · Activity Geography Activity Activities grade 10 term 2 Earthquakes Geography Term 2 Grade 10 Activities Earthquakes"
+  },
+  {
+    "id": 1158,
+    "title": "Volcanoes",
+    "href": "Geography/Term-2/Grade-10/Activities/11.%20Volcanoes.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 2 · Activity",
+    "keywords": "Volcanoes Geography · Grade 10 · Term 2 · Activity Geography Activity Activities grade 10 term 2 Volcanoes Geography Term 2 Grade 10 Activities Volcanoes"
+  },
+  {
+    "id": 1159,
+    "title": "Mapwork and GIS - Paper 1",
+    "href": "Geography/Term-2/Grade-10/Activities/Mapwork%20and%20GIS%20-%20Paper%201.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 2 · Activity",
+    "keywords": "Mapwork and GIS - Paper 1 Geography · Grade 10 · Term 2 · Activity Geography Activity Activities grade 10 term 2 Mapwork and GIS - Paper 1 Geography Term 2 Grade 10 Activities Mapwork and GIS Paper 1"
   }
 ]);
