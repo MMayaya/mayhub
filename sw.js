@@ -2,9 +2,10 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '215-grade10-geography-term2-activities';
+const SERVICE_WORKER_VERSION = '216-grade10-geography-term3-activities';
 
 const CORE_ASSETS = [
+  '/Geography/Term-3/Grade-10/Activities/activities.html',
   '/Geography/Term-2/Grade-10/Activities/activities.html',
   '/Geography/Term-1/Grade-10/Activities/activities.html',
   '/Geography/Term-2/Grade-10/Notes/notes.html',
@@ -671,6 +672,7 @@ const CORE_ASSETS = [
 ];
 
 const CORE_NETWORK_FIRST_PATHS = new Set([
+  '/Geography/Term-3/Grade-10/Activities/activities.html',
   '/Geography/Term-2/Grade-10/Activities/activities.html',
   '/Geography/Term-1/Grade-10/Activities/activities.html',
   '/Geography/Term-2/Grade-10/Notes/notes.html',

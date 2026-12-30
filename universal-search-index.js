@@ -3039,8 +3039,8 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "category": "Activities",
     "type": "Activities Page",
     "topic": "",
-    "description": "Grade 10 Geography Term 3 classroom activities from May Learning Hub.",
-    "keywords": "Geography Grade 10 Term 3 Activities Page Grade 10 Geography Term 3 classroom activities from May Learning Hub. Geography Activities Page Activities grade 10 term 3 Geography Term 3 Grade 10 Activities activities"
+    "description": "Choose Grade 10 Geography Term 3 activities on population distribution, indicators, structure and growth, overpopulation, population movements and migration.",
+    "keywords": "Geography Grade 10 Term 3 Activities Page Choose Grade 10 Geography Term 3 activities on population distribution, indicators, structure and growth, overpopulation, population movements and migration. Geography Activities Page Activities grade 10 term 3 Grade 10 Geography Choose a Topic Population Distribution and Density Population Indicators Population Structure and Growth Overpopulation Population Movements Causes and Patterns of Migration Geography Term 3 Grade 10 Activities activities"
   },
   {
     "id": 235,
@@ -14988,5 +14988,83 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "",
     "description": "Geography · Grade 10 · Term 2 · Activity",
     "keywords": "Mapwork and GIS - Paper 1 Geography · Grade 10 · Term 2 · Activity Geography Activity Activities grade 10 term 2 Mapwork and GIS - Paper 1 Geography Term 2 Grade 10 Activities Mapwork and GIS Paper 1"
+  },
+  {
+    "id": 1160,
+    "title": "Population Distribution and Density",
+    "href": "Geography/Term-3/Grade-10/Activities/12.%20Population%20Distribution%20and%20Density.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 3 · Activity",
+    "keywords": "Population Distribution and Density Geography · Grade 10 · Term 3 · Activity Geography Activity Activities grade 10 term 3 Population Distribution and Density Geography Term 3 Grade 10 Activities Population Distribution and Density"
+  },
+  {
+    "id": 1161,
+    "title": "Population Indicators",
+    "href": "Geography/Term-3/Grade-10/Activities/13.%20Population%20Indicators.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 3 · Activity",
+    "keywords": "Population Indicators Geography · Grade 10 · Term 3 · Activity Geography Activity Activities grade 10 term 3 Population Indicators Geography Term 3 Grade 10 Activities Population Indicators"
+  },
+  {
+    "id": 1162,
+    "title": "Population Structure and Growth",
+    "href": "Geography/Term-3/Grade-10/Activities/14.%20Population%20Structure%20and%20Growth.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 3 · Activity",
+    "keywords": "Population Structure and Growth Geography · Grade 10 · Term 3 · Activity Geography Activity Activities grade 10 term 3 Population Structure and Growth Geography Term 3 Grade 10 Activities Population Structure and Growth"
+  },
+  {
+    "id": 1163,
+    "title": "Overpopulation",
+    "href": "Geography/Term-3/Grade-10/Activities/15.%20Overpopulation.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 3 · Activity",
+    "keywords": "Overpopulation Geography · Grade 10 · Term 3 · Activity Geography Activity Activities grade 10 term 3 Overpopulation Geography Term 3 Grade 10 Activities Overpopulation"
+  },
+  {
+    "id": 1164,
+    "title": "Population Movements",
+    "href": "Geography/Term-3/Grade-10/Activities/16.%20Population%20Movements.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 3 · Activity",
+    "keywords": "Population Movements Geography · Grade 10 · Term 3 · Activity Geography Activity Activities grade 10 term 3 Population Movements Geography Term 3 Grade 10 Activities Population Movements"
+  },
+  {
+    "id": 1165,
+    "title": "Causes and Patterns of Migration",
+    "href": "Geography/Term-3/Grade-10/Activities/17.%20Causes%20and%20Patterns%20of%20Migration.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 3 · Activity",
+    "keywords": "Causes and Patterns of Migration Geography · Grade 10 · Term 3 · Activity Geography Activity Activities grade 10 term 3 Causes and Patterns of Migration Geography Term 3 Grade 10 Activities Causes and Patterns of Migration"
   }
 ]);
