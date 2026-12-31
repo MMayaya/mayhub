@@ -18,6 +18,8 @@ const vm = require('node:vm');
 const rootDir = path.resolve(__dirname, '..');
 const outputPath = path.join(rootDir, 'universal-search-index.js');
 const lessonPlans = require('../lesson-plans-data.js');
+const learningGuides = require('../learning-guides-data.js');
+const learningGuidesByPath = new Map(learningGuides.map(guide => [decodeURIComponent(guide.href), guide]));
 const lessonPlansByPath = new Map(lessonPlans.map(plan => [decodeURIComponent(plan.href), plan]));
 
 const skippedDirectories = new Set([
@@ -286,7 +288,9 @@ function chooseTitle(metadata, context) {
 function buildEntry(absolutePath, index) {
   const relativePath = path.relative(rootDir, absolutePath);
   const context = getPathContext(relativePath);
-  const lesson = lessonPlansByPath.get(relativePath.replace(/\\/g, '/'));
+  const normalisedPath = relativePath.replace(/\\/g, '/');
+  const lesson = lessonPlansByPath.get(normalisedPath);
+  const guide = learningGuidesByPath.get(normalisedPath);
   if (lesson) {
     context.subject = lesson.subject;
     context.grade = lesson.grade;
@@ -301,7 +305,7 @@ function buildEntry(absolutePath, index) {
     metadata.title = lesson.label;
     metadata.description = `${lesson.subjectArea} lesson plan for Grade ${lesson.grade}, Term ${lesson.term}. ${lesson.description}`;
   }
-  const title = chooseTitle(metadata, context);
+  const title = guide ? guide.title : chooseTitle(metadata, context);
   const descriptors = [
     context.subject,
     context.grade ? `Grade ${context.grade}` : '',
@@ -319,6 +323,7 @@ function buildEntry(absolutePath, index) {
     context.category,
     context.grade ? `grade ${context.grade}` : '',
     context.term ? `term ${context.term}` : '',
+    guide?.subjectArea,
     ...metadata.headings,
     ...context.normalisedPath.split('/').map(humanise)
   ].filter(Boolean).join(' ');
