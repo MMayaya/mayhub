@@ -2,9 +2,19 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '217-grade10-geography-term4-activities';
+const SERVICE_WORKER_VERSION = '218-activities-search-and-menus';
 
 const CORE_ASSETS = [
+  '/Geography/Term-1/Grade-11/Activities/activities.html',
+  '/Geography/Term-2/Grade-11/Activities/activities.html',
+  '/Geography/Term-3/Grade-11/Activities/activities.html',
+  '/Geography/Term-4/Grade-11/Activities/activities.html',
+  '/Geography/Term-1/Grade-12/Activities/activities.html',
+  '/Geography/Term-2/Grade-12/Activities/activities.html',
+  '/Geography/Term-3/Grade-12/Activities/activities.html',
+  '/Life-Sciences/Term-1/Grade-12/Activities/activities.html',
+  '/Life-Sciences/Term-2/Grade-12/Activities/activities.html',
+  '/Life-Sciences/Term-3/Grade-12/Activities/activities.html',
   '/Geography/Term-4/Grade-10/Activities/activities.html',
   '/Geography/Term-3/Grade-10/Activities/activities.html',
   '/Geography/Term-2/Grade-10/Activities/activities.html',
@@ -673,6 +683,16 @@ const CORE_ASSETS = [
 ];
 
 const CORE_NETWORK_FIRST_PATHS = new Set([
+  '/Geography/Term-1/Grade-11/Activities/activities.html',
+  '/Geography/Term-2/Grade-11/Activities/activities.html',
+  '/Geography/Term-3/Grade-11/Activities/activities.html',
+  '/Geography/Term-4/Grade-11/Activities/activities.html',
+  '/Geography/Term-1/Grade-12/Activities/activities.html',
+  '/Geography/Term-2/Grade-12/Activities/activities.html',
+  '/Geography/Term-3/Grade-12/Activities/activities.html',
+  '/Life-Sciences/Term-1/Grade-12/Activities/activities.html',
+  '/Life-Sciences/Term-2/Grade-12/Activities/activities.html',
+  '/Life-Sciences/Term-3/Grade-12/Activities/activities.html',
   '/Geography/Term-4/Grade-10/Activities/activities.html',
   '/Geography/Term-3/Grade-10/Activities/activities.html',
   '/Geography/Term-2/Grade-10/Activities/activities.html',
