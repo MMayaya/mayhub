@@ -290,6 +290,24 @@ body.drawer-open #activityDrawer{transform:translateX(0);visibility:visible}
   }
   @media(max-width:360px){.mast .brand{gap:6px}.mast .brand strong{font-size:16px}.mast .logo{width:30px;height:30px}.reader-menu-toggle{padding:6px 8px;font-size:12px}}
 }
+
+@media screen{
+  /* Compact activity drawer */
+  #activityDrawer{box-sizing:border-box;width:min(255px,25vw);padding:10px 8px;overflow-x:hidden}
+  #closeDrawer{float:none;display:block;width:100%;margin:0 0 10px;text-align:center;padding:7px 3px}
+  #activityDrawer .side-label{margin:0 0 8px;text-align:center;font-size:10px;letter-spacing:.05em}
+  #activityDrawer .nav{gap:4px}
+  #activityDrawer .nav button{gap:6px;padding:7px 5px;min-height:38px;line-height:1.2;box-sizing:border-box}
+  #activityDrawer .nav button .num{flex:0 0 24px;width:24px;height:24px}
+  #activityDrawer .aside-note{margin:12px 2px}
+  @media(max-width:700px){
+    #activityDrawer{padding:7px 3px}
+    #closeDrawer{font-size:11px;min-height:32px;margin-bottom:7px}
+    #activityDrawer .side-label{font-size:9px;letter-spacing:0}
+    #activityDrawer .nav button{justify-content:center;text-align:center;gap:0;padding:7px 2px;font-size:11px;min-height:40px}
+    #activityDrawer .nav button .num,#activityDrawer .aside-note{display:none}
+  }
+}
 </style></head><body>
 
 
