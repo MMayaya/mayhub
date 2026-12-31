@@ -5860,8 +5860,8 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "category": "Activities",
     "type": "Activities Page",
     "topic": "",
-    "description": "Geography · Grade 10 · Term 4 · Activities Page",
-    "keywords": "Geography Grade 10 Term 4 Activities Page Geography · Grade 10 · Term 4 · Activities Page Geography Activities Page Activities grade 10 term 4 Content in Progress Geography Term 4 Grade 10 Activities activities"
+    "description": "Choose Grade 10 Geography Term 4 activities on rivers, lakes and dams, free basic water, floods, flood management, Mapwork and GIS for Paper 2.",
+    "keywords": "Geography Grade 10 Term 4 Activities Page Choose Grade 10 Geography Term 4 activities on rivers, lakes and dams, free basic water, floods, flood management, Mapwork and GIS for Paper 2. Geography Activities Page Activities grade 10 term 4 Grade 10 Geography Choose a Topic Rivers, Lakes and Dams Providing Free Basic Water Floods Flood Management Mapwork and GIS: Paper 2 Geography Term 4 Grade 10 Activities activities"
   },
   {
     "id": 452,
@@ -15066,5 +15066,70 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "",
     "description": "Geography · Grade 10 · Term 3 · Activity",
     "keywords": "Causes and Patterns of Migration Geography · Grade 10 · Term 3 · Activity Geography Activity Activities grade 10 term 3 Causes and Patterns of Migration Geography Term 3 Grade 10 Activities Causes and Patterns of Migration"
+  },
+  {
+    "id": 1166,
+    "title": "Rivers, Lakes and Dams",
+    "href": "Geography/Term-4/Grade-10/Activities/18.%20Rivers%2C%20Lakes%20and%20Dams.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 4 · Activity",
+    "keywords": "Rivers, Lakes and Dams Geography · Grade 10 · Term 4 · Activity Geography Activity Activities grade 10 term 4 Rivers, Lakes and Dams Geography Term 4 Grade 10 Activities Rivers, Lakes and Dams"
+  },
+  {
+    "id": 1167,
+    "title": "Providing Free Basic Water",
+    "href": "Geography/Term-4/Grade-10/Activities/19.%20Providing%20Free%20Basic%20Water.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 4 · Activity",
+    "keywords": "Providing Free Basic Water Geography · Grade 10 · Term 4 · Activity Geography Activity Activities grade 10 term 4 Providing Free Basic Water Geography Term 4 Grade 10 Activities Providing Free Basic Water"
+  },
+  {
+    "id": 1168,
+    "title": "Floods",
+    "href": "Geography/Term-4/Grade-10/Activities/20.%20Floods.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 4 · Activity",
+    "keywords": "Floods Geography · Grade 10 · Term 4 · Activity Geography Activity Activities grade 10 term 4 Floods Geography Term 4 Grade 10 Activities Floods"
+  },
+  {
+    "id": 1169,
+    "title": "Flood Management",
+    "href": "Geography/Term-4/Grade-10/Activities/21.%20Flood%20Management.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 4 · Activity",
+    "keywords": "Flood Management Geography · Grade 10 · Term 4 · Activity Geography Activity Activities grade 10 term 4 Flood Management Geography Term 4 Grade 10 Activities Flood Management"
+  },
+  {
+    "id": 1170,
+    "title": "Mapwork and GIS - Paper 2",
+    "href": "Geography/Term-4/Grade-10/Activities/Mapwork%20and%20GIS%20-%20Paper%202.html",
+    "subject": "Geography",
+    "grade": 10,
+    "term": 4,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "",
+    "description": "Geography · Grade 10 · Term 4 · Activity",
+    "keywords": "Mapwork and GIS - Paper 2 Geography · Grade 10 · Term 4 · Activity Geography Activity Activities grade 10 term 4 Mapwork and GIS - Paper 2 Geography Term 4 Grade 10 Activities Mapwork and GIS Paper 2"
   }
 ]);
