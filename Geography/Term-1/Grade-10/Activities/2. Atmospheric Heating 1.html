@@ -327,7 +327,15 @@ body.drawer-open #activityDrawer{transform:translateX(0);visibility:visible}
     #activityDrawer .nav button .num,#activityDrawer .aside-note{display:none}
   }
 }
-</style></head><body>
+</style><style>
+/* MLH casual image-menu protection; screen only */
+@media screen {
+#stage,#stage .page-wrap,#stage .spread{ -webkit-touch-callout:none; -webkit-user-select:none; user-select:none }
+#stage img{pointer-events:none;-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none}
+#stage .spread::before{content:"";position:absolute;inset:0;z-index:9;background:transparent;pointer-events:auto;-webkit-touch-callout:none;user-select:none}
+}
+</style>
+</head><body>
 
 
 
@@ -463,4 +471,11 @@ const use=document.createElement('div');use.className='print-use';use.innerHTML=
 
 
 
-</script></body></html>
+</script><script>
+(()=>{const stage=document.getElementById('stage');if(!stage)return;
+stage.addEventListener('contextmenu',e=>e.preventDefault(),true);
+stage.addEventListener('dragstart',e=>e.preventDefault(),true);
+stage.querySelectorAll('img').forEach(img=>img.draggable=false);
+})();
+</script>
+</body></html>
