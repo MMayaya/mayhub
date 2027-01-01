@@ -226,6 +226,8 @@ function shouldInclude(relativePath) {
   if (!normalisedPath.includes('/') && skippedRootPages.has(rootName)) return false;
   // The Grade 12 Term 4 revision hubs replace these placeholder links.
   if (/^(?:Geography|Life-Sciences)\/Term-4\/Grade-12\/(?:Activities\/activities|Games\/games|Notes\/notes)\.html$/i.test(normalisedPath)) return false;
+  // Skip the legacy spelling of the Activities menu. It redirects to activities.html.
+  if (/\/Activities\/activites\.html$/i.test(normalisedPath)) return false;
   if (/html5-unsupported\.html$/i.test(normalisedPath)) return false;
   if (/\/Notes\/presentation-player\.html$/i.test(normalisedPath)) return false;
   if (/\.backup|before-simplification/i.test(normalisedPath)) return false;
