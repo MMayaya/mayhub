@@ -75,16 +75,25 @@
       .topic-icon { width: 46px; height: 46px; font-size: 1.6rem; }
       .activity-count { margin-bottom: 16px; }
     }
+    /* Games-style entrance motion; start only after the activity sign-in guard reveals the menu. */
     @media (prefers-reduced-motion: no-preference) {
-      @keyframes activity-rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
-      .hero-inner { animation: activity-rise .45s ease-out both; }
-      .activity-card { animation: activity-rise .45s ease-out both; }
-      .activity-card:nth-child(2) { animation-delay: .06s; }
-      .activity-card:nth-child(3) { animation-delay: .12s; }
-      .activity-card:nth-child(4) { animation-delay: .18s; }
-      .activity-card:nth-child(5) { animation-delay: .24s; }
-      .activity-card:nth-child(6) { animation-delay: .30s; }
-      .activity-card:focus-visible { animation: none; }
+      @keyframes mlh-slide-down { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes mlh-slide-right { from { opacity: 0; transform: translateX(50px); } to { opacity: 1; transform: translateX(0); } }
+      @keyframes mlh-fade-up { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes mlh-fade-in { from { opacity: 0; } to { opacity: 1; } }
+      html.mlh-menu-animate .site-nav { animation: mlh-slide-down .6s ease-out backwards; }
+      html.mlh-menu-animate .hero-inner { animation: mlh-slide-right .8s ease-out .2s backwards; }
+      html.mlh-menu-animate .activity-card { animation: mlh-fade-up .8s ease-out .1s backwards; }
+      html.mlh-menu-animate .activity-card:nth-child(2) { animation-delay: .2s; }
+      html.mlh-menu-animate .activity-card:nth-child(3) { animation-delay: .3s; }
+      html.mlh-menu-animate .activity-card:nth-child(4) { animation-delay: .4s; }
+      html.mlh-menu-animate .activity-card:nth-child(5) { animation-delay: .5s; }
+      html.mlh-menu-animate .activity-card:nth-child(6) { animation-delay: .6s; }
+      html.mlh-menu-animate .activity-card:nth-child(7) { animation-delay: .7s; }
+      html.mlh-menu-animate .activity-card:nth-child(8) { animation-delay: .8s; }
+      html.mlh-menu-animate .activity-card:nth-child(9) { animation-delay: .9s; }
+      html.mlh-menu-animate footer { animation: mlh-fade-in 1s ease-out 1s backwards; }
+      html.mlh-menu-animate .activity-card:focus-visible { animation: none; }
     }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
   </style>
@@ -170,6 +179,21 @@
       if (typeof mobile.addEventListener === 'function') mobile.addEventListener('change', syncNavigation);
       else mobile.addListener(syncNavigation);
       syncNavigation();
+    })();
+  </script>
+  <script>
+    // Start the same entrance animation as Games only when the activity menu is visible.
+    (() => {
+      const root = document.documentElement;
+      function start() {
+        if (document.getElementById('activity-auth-guard-style')) return false;
+        root.classList.add('mlh-menu-animate');
+        return true;
+      }
+      if (!start()) {
+        const observer = new MutationObserver(() => { if (start()) observer.disconnect(); });
+        observer.observe(document.head, { childList: true });
+      }
     })();
   </script>
 </body>
