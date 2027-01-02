@@ -173,7 +173,8 @@ function getPathContext(relativePath) {
 
   if (/\/Grade-12\/revision\.html$/i.test(normalisedPath)) {
     type = 'Revision';
-  } else if (/\/Notes\/notes\.html$/i.test(normalisedPath)) {
+  } else if (/(?:\/Notes\/notes|\/Presentation\/presentation)\.html$/i.test(normalisedPath)
+    || /^Collaboration Hub\/Maths\/Grade 12\/(?:Algebra\/algebra|Finance\/finance|Sequences and Series\/SeqSeries)\.html$/i.test(normalisedPath)) {
     category = 'Notes';
     type = 'Presentation';
   } else if (/\/Activities\//i.test(normalisedPath)) {
@@ -201,7 +202,7 @@ function getPathContext(relativePath) {
     else type = 'Document';
   }
 
-  const ignoredTopicFolders = /^(notes|games|activities|assessment games|history assessment games|learningguides|documents|revisionq|spin the wheel)$/i;
+  const ignoredTopicFolders = /^(notes|games|activities|assessment games|history assessment games|learningguides|documents|revisionq|spin the wheel|presentation)$/i;
   const candidateFolders = segments
     .slice(0, -1)
     .filter(segment => !ignoredTopicFolders.test(segment))
@@ -229,7 +230,7 @@ function shouldInclude(relativePath) {
   // Skip the legacy spelling of the Activities menu. It redirects to activities.html.
   if (/\/Activities\/activites\.html$/i.test(normalisedPath)) return false;
   if (/html5-unsupported\.html$/i.test(normalisedPath)) return false;
-  if (/\/Notes\/presentation-player\.html$/i.test(normalisedPath)) return false;
+  if (/(?:^|\/)presentation-player\.html$/i.test(normalisedPath)) return false;
   if (/\.backup|before-simplification/i.test(normalisedPath)) return false;
   return true;
 }
@@ -280,6 +281,8 @@ function chooseTitle(metadata, context) {
     title = `${context.topic}: ${context.type}`;
   } else if (context.type === 'Presentation' && context.grade && context.term) {
     title = `${context.subject} Grade ${context.grade} Term ${context.term} Presentation`;
+  } else if (context.type === 'Presentation' && context.grade && context.topic) {
+    title = `Grade ${context.grade} ${context.subject} ${context.topic} Presentation`;
   } else if (/^(games|activities)\.html$/i.test(context.fileName) && context.grade && context.term) {
     title = `${context.subject} Grade ${context.grade} Term ${context.term} ${context.type}`;
   }

@@ -400,7 +400,8 @@
             font-size: 0.95rem;
         }
         .maths-term .content-links li a:hover { border-left-color: #3385ff; padding-inline-start: 1.2rem; }
-        .maths-term .content-links a::before { content: "🛠️ "; }
+        .maths-term .content-links a:not(.maths-presentation-link)::before { content: "🛠️ "; }
+        .maths-presentation-link::before { content: "\1f4dd  "; }
         .icon-games::before { content: "🎮 "; }
         .icon-pdf::before { content: "📄 "; }
 
@@ -503,19 +504,19 @@
                                         <span class="paper-toggle" aria-hidden="true"></span>
                                     </summary>
                                     <div class="paper-content">
-                                        <h4 class="paper-topic-title">Algebra</h4>
+                                        <h4 class="paper-topic-title" id="maths-algebra" tabindex="-1">Algebra</h4>
                                         <ul class="content-links">
                                             <li><a href="Collaboration Hub/Maths/Grade 12/Algebra/algebra.html">📝 Presentation</a></li>
                                             <li><a href="Collaboration Hub/Maths/Grade 12/Algebra/games.html" class="icon-games">Games</a></li>
                                             <li><a href="Collaboration Hub/Maths/Grade 12/Algebra/RevisionQ/MLHAlgebra.pdf" class="icon-pdf">Revision Questions</a></li>
                                         </ul>
-                                        <h4 class="paper-topic-title">Finance</h4>
+                                        <h4 class="paper-topic-title" id="maths-finance" tabindex="-1">Finance</h4>
                                         <ul class="content-links">
                                             <li><a href="Collaboration Hub/Maths/Grade 12/Finance/finance.html">📝 Presentation</a></li>
                                             <li><a href="Collaboration Hub/Maths/Grade 12/Finance/games.html" class="icon-games">Games</a></li>
                                             <li><a href="Collaboration Hub/Maths/Grade 12/Finance/RevisionQ/MLHFinance.pdf" class="icon-pdf">Revision Questions</a></li>
                                         </ul>
-                                        <h4 class="paper-topic-title">Sequences &amp; Series</h4>
+                                        <h4 class="paper-topic-title" id="maths-sequences-and-series" tabindex="-1">Sequences &amp; Series</h4>
                                         <ul class="content-links">
                                             <li><a href="Collaboration Hub/Maths/Grade 12/Sequences and Series/SeqSeries.html">Presentation</a></li>
                                             <li><a href="Collaboration Hub/Maths/Grade 12/Sequences and Series/games.html" class="icon-games">Games</a></li>
@@ -571,6 +572,7 @@
                                     <p class="maths-term-meta">18 activities &middot; 2 topics</p>
                                     <p class="maths-term-topics">Algebra &middot; Trigonometry</p>
                                     <ul class="content-links">
+                                        <li><a class="maths-presentation-link" href="Collaboration Hub/Maths/Grade 11/Term-1/Presentation/presentation.html">Algebra Presentation</a></li>
                                         <li><a href="Collaboration Hub/Maths/Grade 11/Term-1/Activities/activities.html">Activities</a></li>
                                     </ul>
                                 </div>

@@ -119,16 +119,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 10,
-    "title": "Maths Grade 12 Algebra",
+    "title": "Grade 12 Mathematics Algebra Presentation",
     "href": "Collaboration%20Hub/Maths/Grade%2012/Algebra/algebra.html",
     "subject": "Mathematics",
     "grade": 12,
     "term": null,
-    "category": "Pages",
-    "type": "Page",
+    "category": "Notes",
+    "type": "Presentation",
     "topic": "Algebra",
-    "description": "Mathematics · Grade 12 · Algebra · Page",
-    "keywords": "Maths Grade 12 Algebra Mathematics · Grade 12 · Algebra · Page Mathematics Algebra Page Pages grade 12 Collaboration Hub Maths Grade 12 Algebra algebra"
+    "description": "Explore Algebra in the Grade 12 Mathematics presentation from May Learning Hub.",
+    "keywords": "Grade 12 Mathematics Algebra Presentation Explore Algebra in the Grade 12 Mathematics presentation from May Learning Hub. Mathematics Algebra Presentation Notes grade 12 Collaboration Hub Maths Grade 12 Algebra algebra"
   },
   {
     "id": 11,
@@ -275,16 +275,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 22,
-    "title": "Maths Grade 12 Finance",
+    "title": "Grade 12 Mathematics Finance Presentation",
     "href": "Collaboration%20Hub/Maths/Grade%2012/Finance/finance.html",
     "subject": "Mathematics",
     "grade": 12,
     "term": null,
-    "category": "Pages",
-    "type": "Page",
+    "category": "Notes",
+    "type": "Presentation",
     "topic": "Finance",
-    "description": "Mathematics · Grade 12 · Finance · Page",
-    "keywords": "Maths Grade 12 Finance Mathematics · Grade 12 · Finance · Page Mathematics Finance Page Pages grade 12 Collaboration Hub Maths Grade 12 Finance finance"
+    "description": "Explore Finance in the Grade 12 Mathematics presentation from May Learning Hub.",
+    "keywords": "Grade 12 Mathematics Finance Presentation Explore Finance in the Grade 12 Mathematics presentation from May Learning Hub. Mathematics Finance Presentation Notes grade 12 Collaboration Hub Maths Grade 12 Finance finance"
   },
   {
     "id": 23,
@@ -496,16 +496,16 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
   },
   {
     "id": 39,
-    "title": "Maths Grade 12 Sequences & Series",
+    "title": "Grade 12 Mathematics Sequences and Series Presentation",
     "href": "Collaboration%20Hub/Maths/Grade%2012/Sequences%20and%20Series/SeqSeries.html",
     "subject": "Mathematics",
     "grade": 12,
     "term": null,
-    "category": "Pages",
-    "type": "Page",
+    "category": "Notes",
+    "type": "Presentation",
     "topic": "Sequences and Series",
-    "description": "Mathematics · Grade 12 · Sequences and Series · Page",
-    "keywords": "Maths Grade 12 Sequences & Series Mathematics · Grade 12 · Sequences and Series · Page Mathematics Sequences and Series Page Pages grade 12 Collaboration Hub Maths Grade 12 Sequences and Series Seq Series"
+    "description": "Explore Sequences and Series in the Grade 12 Mathematics presentation from May Learning Hub.",
+    "keywords": "Grade 12 Mathematics Sequences and Series Presentation Explore Sequences and Series in the Grade 12 Mathematics presentation from May Learning Hub. Mathematics Sequences and Series Presentation Notes grade 12 Collaboration Hub Maths Grade 12 Sequences and Series Seq Series"
   },
   {
     "id": 40,
@@ -17159,5 +17159,18 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "",
     "description": "Practise Grade 11 Mathematics Term 4: 1 chapter topics and 12 complete activities from provincial examination papers.",
     "keywords": "Mathematics Grade 11 Term 4 Activities Page Practise Grade 11 Mathematics Term 4: 1 chapter topics and 12 complete activities from provincial examination papers. Mathematics Activities Page Activities grade 11 term 4 Grade 11 Mathematics Choose a Topic Number Patterns Collaboration Hub Maths Grade 11 Term 4 Activities activities"
+  },
+  {
+    "id": 1327,
+    "title": "Mathematics Grade 11 Term 1 Presentation",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-1/Presentation/presentation.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 1,
+    "category": "Notes",
+    "type": "Presentation",
+    "topic": "",
+    "description": "Work through Grade 11 Mathematics Term 1 Algebra exam questions and solutions in this May Learning Hub presentation.",
+    "keywords": "Mathematics Grade 11 Term 1 Presentation Work through Grade 11 Mathematics Term 1 Algebra exam questions and solutions in this May Learning Hub presentation. Mathematics Presentation Notes grade 11 term 1 Collaboration Hub Maths Grade 11 Term 1 Presentation presentation"
   }
 ]);
