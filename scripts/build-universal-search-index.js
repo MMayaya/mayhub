@@ -307,6 +307,9 @@ function buildEntry(absolutePath, index) {
     metadata.title = lesson.label;
     metadata.description = `${lesson.subjectArea} lesson plan for Grade ${lesson.grade}, Term ${lesson.term}. ${lesson.description}`;
   }
+  if (context.subject === 'Mathematics' && context.type === 'Activity' && isHtml && !context.topic) {
+    context.topic = metadata.headings[0] || humanise(context.fileName);
+  }
   const title = guide ? guide.title : chooseTitle(metadata, context);
   const descriptors = [
     context.subject,

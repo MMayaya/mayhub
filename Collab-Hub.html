@@ -114,11 +114,6 @@
             0% { opacity: 0; }
             100% { opacity: 1; }
         }
-        @keyframes pulseGlowRed {
-            0% { box-shadow: 0 0 0 rgba(255, 59, 59, 0), 0 5px 14px rgba(0,0,0,0.08); }
-            50% { box-shadow: 0 0 18px rgba(255, 59, 59, 0.35), 0 8px 18px rgba(0,0,0,0.12); }
-            100% { box-shadow: 0 0 0 rgba(255, 59, 59, 0), 0 5px 14px rgba(0,0,0,0.08); }
-        }
 
         nav {
             background-color: #002b5e;
@@ -222,71 +217,9 @@
             animation: fadeInUp 0.8s ease-out 0.3s forwards;
         }
 
-        .whats-new-panel {
-            position: relative;
-            overflow: hidden;
-            color: #fff;
-            background: radial-gradient(circle at 92% 0%, rgba(255, 232, 235, 0.42), transparent 31%),
-                linear-gradient(135deg, #b00018 0%, #e3062c 52%, #ff2347 100%);
-            border: 1px solid #ffd3d8;
-            border-left: 5px solid #ffc7ce;
-            border-radius: 22px;
-            box-shadow: 0 10px 26px rgba(91, 0, 14, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.3);
-            padding: 0.9rem 1.15rem 1rem;
-            margin-bottom: 1.5rem;
-        }
-        .whats-new-panel .section-title { color: #fff; font-size: clamp(1.45rem, 3vw, 1.85rem); margin-bottom: 0.1rem; }
-        .whats-new-panel .section-subtitle { color: #fff; font-size: 0.92rem; margin: 0; }
-        .whats-new-grid { display: grid; gap: 0.65rem; margin-top: 0.65rem; align-items: start; }
-        .whats-new-games { grid-column: 1 / -1; }
-        .whats-new-details {
-            min-width: 0;
-            padding: 0.62rem 0.75rem;
-            border: 1px solid rgba(255, 255, 255, 0.4);
-            border-radius: 14px;
-            background: rgba(50, 0, 7, 0.22);
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
-        }
-        .whats-new-details[open] { background: rgba(255, 255, 255, 0.13); }
-        .whats-new-details > summary { color: #fff; font-size: 1.05rem; padding: 0.18rem 0; }
-        .whats-new-details > summary::before { color: #fff; }
-        .whats-new-list { list-style: none; display: grid; gap: 0.42rem; margin-top: 0.45rem; }
-        .whats-new-list a {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 0.6rem;
-            color: #451019;
-            background: linear-gradient(135deg, #fff, #fff0f2);
-            border: 1px solid #ffe1e5;
-            border-left: 4px solid #d30f2e;
-            border-radius: 9px;
-            padding: 0.54rem 0.74rem;
-            font-size: 0.94rem;
-            font-weight: 650;
-            line-height: 1.35;
-            text-decoration: none;
-            box-shadow: 0 4px 12px rgba(69, 0, 10, 0.18);
-            transition: background-color 0.2s, box-shadow 0.2s;
-        }
-        .whats-new-list a:hover { background: #fff; box-shadow: 0 0 15px rgba(255, 219, 224, 0.58); }
-        .whats-new-list a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
-        .new-badge {
-            flex: 0 0 auto;
-            color: #fff;
-            background: linear-gradient(135deg, #ff2347, #d40020);
-            border-radius: 999px;
-            padding: 0.18rem 0.58rem;
-            font-size: 0.7rem;
-            font-weight: 850;
-        }
-        @media (min-width: 780px) {
-            .whats-new-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        }
-
         .subjects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
             gap: 2rem;
             margin-bottom: 2rem;
         }
@@ -409,6 +342,32 @@
             scroll-margin-top: 7rem;
         }
         .paper-topic-title:target { background: var(--paper-tint); color: var(--paper-ink); }
+        #maths-grade11 { max-inline-size: 22.8333rem; }
+        #maths-grade11[open], #maths-grade11 .maths-term[open] { background: #fafbfc; }
+        #maths-grade11 > summary { padding: 0.5rem 0; }
+        .maths-term {
+            margin-top: 1rem;
+            padding-inline-start: 1.5rem;
+        }
+        .maths-term > summary {
+            padding: 0.5rem 0.8rem;
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+            color: #fff;
+            background: linear-gradient(115deg, #002b5e, #0863ae);
+        }
+        .maths-term > summary::before { color: #fff; font-size: 0.9em; }
+        .maths-term > summary::-webkit-details-marker { display: none; }
+        .maths-term > summary:hover { background: linear-gradient(115deg, #003c79, #0871bc); }
+        .maths-term-meta { color: #526477; font-size: 0.82rem; }
+        .maths-term-topics { color: #334e6a; font-size: 0.9rem; }
+        @media (max-width: 480px) {
+            #subjects .subject-card:has(#maths-grade11) {
+                margin-inline: -6px;
+            }
+            .maths-term { padding-inline-start: 0.4rem; }
+        }
+        #maths-grade11, #maths-grade11 .maths-term { scroll-margin-top: 7rem; }
         .paper-section .content-links { margin-top: 0; }
         .paper-section .content-links a {
             color: var(--paper-ink);
@@ -417,7 +376,7 @@
         }
         .paper-section .content-links a:hover { background: var(--paper-border); }
         @media (prefers-reduced-motion: reduce) {
-            .paper-section > summary, .paper-toggle::before, .paper-toggle::after { transition: none; }
+            .paper-section > summary, .paper-toggle::before, .paper-toggle::after, .maths-term > summary::before { transition: none; }
         }
 
         .content-links { list-style: none; margin-top: 10px; }
@@ -433,6 +392,15 @@
             transition: 0.2s;
         }
         .content-links li a:hover { background-color: #e6f0fa; padding-left: 1.3rem; }
+        .maths-term .content-links { margin: 0.5rem 0 1rem; }
+        .maths-term .content-links li a {
+            margin-bottom: 0;
+            padding-block: 0.55rem;
+            border-left-color: transparent;
+            font-size: 0.95rem;
+        }
+        .maths-term .content-links li a:hover { border-left-color: #3385ff; padding-inline-start: 1.2rem; }
+        .maths-term .content-links a::before { content: "🛠️ "; }
         .icon-games::before { content: "🎮 "; }
         .icon-pdf::before { content: "📄 "; }
 
@@ -511,36 +479,6 @@
             <p>
                 Find Mathematics presentations, interactive games and revision questions, organised by grade and exam paper. This dedicated space is the collaboration wing of May Learning Hub, bringing together learning resources shared by fellow educators.
             </p>
-        </section>
-
-        <section class="whats-new-panel" id="whats-new" aria-labelledby="whats-new-title">
-            <h2 class="section-title" id="whats-new-title">What&rsquo;s New</h2>
-            <p class="section-subtitle">New Mathematics games and revision questions.</p>
-            <div class="whats-new-grid">
-                <details class="whats-new-details whats-new-games" open>
-                    <summary>Grade 10 Mathematics Games</summary>
-                    <ul class="whats-new-list">
-                        <li><a href="Collaboration Hub/Maths/Grade 10/Algebraic Expressions/games.html"><span>🎮 Algebraic Expressions: 6 Games</span><span class="new-badge">New</span></a></li>
-                    </ul>
-                </details>
-                <details class="whats-new-details" open>
-                    <summary>Grade 12: Paper 1</summary>
-                    <ul class="whats-new-list">
-                        <li><a href="#maths-calculus"><span>Calculus</span><span class="new-badge">New</span></a></li>
-                        <li><a href="#maths-probability"><span>Probability</span><span class="new-badge">New</span></a></li>
-                        <li><a href="#maths-functions-inverses"><span>Functions and Inverses</span><span class="new-badge">New</span></a></li>
-                    </ul>
-                </details>
-                <details class="whats-new-details" open>
-                    <summary>Grade 12: Paper 2</summary>
-                    <ul class="whats-new-list">
-                        <li><a href="#maths-analytical-geometry"><span>Analytical Geometry</span><span class="new-badge">New</span></a></li>
-                        <li><a href="#maths-euclidean-geometry"><span>Euclidean Geometry</span><span class="new-badge">New</span></a></li>
-                        <li><a href="#maths-statistics"><span>Statistics</span><span class="new-badge">New</span></a></li>
-                        <li><a href="#maths-trigonometry"><span>Trigonometry</span><span class="new-badge">New</span></a></li>
-                    </ul>
-                </details>
-            </div>
         </section>
 
         <section id="subjects">
@@ -625,9 +563,48 @@
                             </div>
                         </details>
 
-                        <details>
+                        <details id="maths-grade11">
                             <summary>Grade 11</summary>
-                            <p style="padding: 1rem; color: #888; font-style: italic;">Content currently being prepared...</p>
+                            <details class="maths-term" id="maths-grade11-term-1">
+                                <summary>Term 1</summary>
+                                <div>
+                                    <p class="maths-term-meta">18 activities &middot; 2 topics</p>
+                                    <p class="maths-term-topics">Algebra &middot; Trigonometry</p>
+                                    <ul class="content-links">
+                                        <li><a href="Collaboration Hub/Maths/Grade 11/Term-1/Activities/activities.html">Activities</a></li>
+                                    </ul>
+                                </div>
+                            </details>
+                            <details class="maths-term" id="maths-grade11-term-2">
+                                <summary>Term 2</summary>
+                                <div>
+                                    <p class="maths-term-meta">55 activities &middot; 4 topics</p>
+                                    <p class="maths-term-topics">Euclidean Geometry &middot; Analytical Geometry &middot; Functions &middot; Trigonometric Functions</p>
+                                    <ul class="content-links">
+                                        <li><a href="Collaboration Hub/Maths/Grade 11/Term-2/Activities/activities.html">Activities</a></li>
+                                    </ul>
+                                </div>
+                            </details>
+                            <details class="maths-term" id="maths-grade11-term-3">
+                                <summary>Term 3</summary>
+                                <div>
+                                    <p class="maths-term-meta">64 activities &middot; 5 topics</p>
+                                    <p class="maths-term-topics">Trigonometry: Sine, Cosine and Area Rules &middot; Statistics &middot; Probability &middot; Finance, Growth and Decay &middot; Measurement</p>
+                                    <ul class="content-links">
+                                        <li><a href="Collaboration Hub/Maths/Grade 11/Term-3/Activities/activities.html">Activities</a></li>
+                                    </ul>
+                                </div>
+                            </details>
+                            <details class="maths-term" id="maths-grade11-term-4">
+                                <summary>Term 4</summary>
+                                <div>
+                                    <p class="maths-term-meta">12 activities &middot; 1 topic</p>
+                                    <p class="maths-term-topics">Number Patterns</p>
+                                    <ul class="content-links">
+                                        <li><a href="Collaboration Hub/Maths/Grade 11/Term-4/Activities/activities.html">Activities</a></li>
+                                    </ul>
+                                </div>
+                            </details>
                         </details>
                         <details>
                             <summary>Grade 10</summary>
@@ -681,11 +658,33 @@
             });
         }
 
+        const mathsGrade = document.getElementById('maths-grade11');
+        for (const section of [mathsGrade, ...mathsGrade.querySelectorAll('.maths-term')]) {
+            const stateKey = `details-${section.id}`;
+            try {
+                section.open = sessionStorage.getItem(stateKey) === 'true';
+            } catch { /* The sections can still expand without session storage. */ }
+            section.addEventListener('toggle', () => {
+                try {
+                    sessionStorage.setItem(stateKey, String(section.open));
+                } catch { /* Ignore unavailable session storage. */ }
+            });
+        }
+
         function revealRevisionTopic() {
             let topicId;
             try { topicId = decodeURIComponent(window.location.hash.slice(1)); }
             catch { return; }
             const topic = document.getElementById(topicId);
+            if (topic === mathsGrade || (topic?.matches('.maths-term') && mathsGrade.contains(topic))) {
+                mathsGrade.open = true;
+                topic.open = true;
+                requestAnimationFrame(() => {
+                    topic.querySelector(':scope > summary')?.focus({ preventScroll: true });
+                    topic.scrollIntoView({ block: 'start' });
+                });
+                return;
+            }
             if (!topic || !topic.matches('.paper-topic-title')) return;
 
             for (let parent = topic.parentElement; parent; parent = parent.parentElement) {
@@ -698,10 +697,6 @@
         }
 
         window.addEventListener('hashchange', revealRevisionTopic);
-        document.querySelector('.whats-new-panel').addEventListener('click', event => {
-            const link = event.target.closest('a[href^="#maths-"]');
-            if (link && link.hash === window.location.hash) revealRevisionTopic();
-        });
         revealRevisionTopic();
     </script>
 </body>

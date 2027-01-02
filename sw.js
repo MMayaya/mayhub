@@ -2,9 +2,13 @@ const CORE_CACHE_NAME = 'may-learning-core-v69-grade12-geography-september-exams
 const RUNTIME_CACHE_NAME = 'may-learning-runtime-pages';
 const CERTIFICATE_DOWNLOAD_CACHE = 'may-learning-certificate-downloads';
 const CERTIFICATE_DOWNLOAD_PATH = '/certificate-download/';
-const SERVICE_WORKER_VERSION = '220-grade9-social-sciences-activities';
+const SERVICE_WORKER_VERSION = '221-grade11-mathematics-activities';
 
 const CORE_ASSETS = [
+  '/Collaboration%20Hub/Maths/Grade%2011/Term-1/Activities/activities.html',
+  '/Collaboration%20Hub/Maths/Grade%2011/Term-2/Activities/activities.html',
+  '/Collaboration%20Hub/Maths/Grade%2011/Term-3/Activities/activities.html',
+  '/Collaboration%20Hub/Maths/Grade%2011/Term-4/Activities/activities.html',
   '/Social-Sciences/Term-1/Grade-9/Activities/activities.html',
   '/Social-Sciences/Term-2/Grade-9/Activities/activities.html',
   '/Social-Sciences/Term-3/Grade-9/Activities/activities.html',
@@ -688,6 +692,10 @@ const CORE_ASSETS = [
 ];
 
 const CORE_NETWORK_FIRST_PATHS = new Set([
+  '/Collaboration%20Hub/Maths/Grade%2011/Term-1/Activities/activities.html',
+  '/Collaboration%20Hub/Maths/Grade%2011/Term-2/Activities/activities.html',
+  '/Collaboration%20Hub/Maths/Grade%2011/Term-3/Activities/activities.html',
+  '/Collaboration%20Hub/Maths/Grade%2011/Term-4/Activities/activities.html',
   '/Social-Sciences/Term-1/Grade-9/Activities/activities.html',
   '/Social-Sciences/Term-2/Grade-9/Activities/activities.html',
   '/Social-Sciences/Term-3/Grade-9/Activities/activities.html',

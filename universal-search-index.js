@@ -24,7 +24,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Page",
     "topic": "",
     "description": "Explore Maths games, presentations and revision questions by grade and exam paper. The Mathematics Hub is the collaboration wing of May Learning Hub, featuring resources shared by educators.",
-    "keywords": "Mathematics Hub Explore Maths games, presentations and revision questions by grade and exam paper. The Mathematics Hub is the collaboration wing of May Learning Hub, featuring resources shared by educators. May Learning Hub Page Pages Mathematics Hub Your Mathematics Learning Space What’s New Browse Mathematics Resources Mathematics Make Your Practice Count Want to share a resource? May Learning Hub Collab Hub"
+    "keywords": "Mathematics Hub Explore Maths games, presentations and revision questions by grade and exam paper. The Mathematics Hub is the collaboration wing of May Learning Hub, featuring resources shared by educators. May Learning Hub Page Pages Mathematics Hub Your Mathematics Learning Space Browse Mathematics Resources Mathematics Make Your Practice Count Want to share a resource? May Learning Hub Collab Hub"
   },
   {
     "id": 3,
@@ -570,7 +570,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Page",
     "topic": "",
     "description": "May Learning Hub Exam Archive. Past question papers and memorandums for Social Sciences, Geography, and Life Sciences.",
-    "keywords": "Past Exam Papers Hub May Learning Hub Exam Archive. Past question papers and memorandums for Social Sciences, Geography, and Life Sciences. May Learning Hub Page Pages Past Exam Papers Hub What’s New Social Sciences Geography Life Sciences exam hub"
+    "keywords": "Past Exam Papers Hub May Learning Hub Exam Archive. Past question papers and memorandums for Social Sciences, Geography, and Life Sciences. May Learning Hub Page Pages Past Exam Papers Hub Social Sciences Geography Life Sciences exam hub"
   },
   {
     "id": 45,
@@ -6706,7 +6706,7 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "type": "Page",
     "topic": "",
     "description": "May Learning Hub provides CAPS-aligned presentations, educational games, activities, and revision support for Social Sciences, Geography, and Life Sciences learners and teachers.",
-    "keywords": "Edit Profile May Learning Hub provides CAPS-aligned presentations, educational games, activities, and revision support for Social Sciences, Geography, and Life Sciences learners and teachers. May Learning Hub Page Pages Edit Profile Welcome to May Learning Hub Comprehensive Educational Framework What’s New History Geography Search May Learning Hub Browse by Subject, Grade, and Term Social Sciences Life Sciences Need help or want to explore the learning app? Feedback, Support, or Resource Requests index"
+    "keywords": "Edit Profile May Learning Hub provides CAPS-aligned presentations, educational games, activities, and revision support for Social Sciences, Geography, and Life Sciences learners and teachers. May Learning Hub Page Pages Edit Profile Welcome to May Learning Hub Comprehensive Educational Framework Search May Learning Hub Browse by Subject, Grade, and Term Social Sciences Life Sciences Need help or want to explore the learning app? Feedback, Support, or Resource Requests index"
   },
   {
     "id": 519,
@@ -16951,5 +16951,213 @@ window.MAY_UNIVERSAL_SEARCH_INDEX = Object.freeze([
     "topic": "",
     "description": "Social Sciences · Grade 9 · Term 4 · Activity",
     "keywords": "Food Resources Social Sciences · Grade 9 · Term 4 · Activity Social Sciences Activity Activities grade 9 term 4 Food Resources Social Sciences Term 4 Grade 9 Activities Food Resources"
+  },
+  {
+    "id": 1311,
+    "title": "Algebra",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-1/Activities/1.%20Algebra.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Algebra",
+    "description": "Mathematics · Grade 11 · Term 1 · Algebra · Activity",
+    "keywords": "Algebra Mathematics · Grade 11 · Term 1 · Algebra · Activity Mathematics Algebra Activity Activities grade 11 term 1 Algebra Collaboration Hub Maths Grade 11 Term 1 Activities Algebra"
+  },
+  {
+    "id": 1312,
+    "title": "Trigonometry",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-1/Activities/2.%20Trigonometry.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Trigonometry",
+    "description": "Mathematics · Grade 11 · Term 1 · Trigonometry · Activity",
+    "keywords": "Trigonometry Mathematics · Grade 11 · Term 1 · Trigonometry · Activity Mathematics Trigonometry Activity Activities grade 11 term 1 Trigonometry Collaboration Hub Maths Grade 11 Term 1 Activities Trigonometry"
+  },
+  {
+    "id": 1313,
+    "title": "Mathematics Grade 11 Term 1 Activities Page",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-1/Activities/activities.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 1,
+    "category": "Activities",
+    "type": "Activities Page",
+    "topic": "",
+    "description": "Practise Grade 11 Mathematics Term 1: 2 chapter topics and 18 complete activities from provincial examination papers.",
+    "keywords": "Mathematics Grade 11 Term 1 Activities Page Practise Grade 11 Mathematics Term 1: 2 chapter topics and 18 complete activities from provincial examination papers. Mathematics Activities Page Activities grade 11 term 1 Grade 11 Mathematics Choose a Topic Algebra Trigonometry Collaboration Hub Maths Grade 11 Term 1 Activities activities"
+  },
+  {
+    "id": 1314,
+    "title": "Euclidean Geometry",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-2/Activities/3.%20Euclidean%20Geometry.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Euclidean Geometry",
+    "description": "Mathematics · Grade 11 · Term 2 · Euclidean Geometry · Activity",
+    "keywords": "Euclidean Geometry Mathematics · Grade 11 · Term 2 · Euclidean Geometry · Activity Mathematics Euclidean Geometry Activity Activities grade 11 term 2 Euclidean Geometry Collaboration Hub Maths Grade 11 Term 2 Activities Euclidean Geometry"
+  },
+  {
+    "id": 1315,
+    "title": "Analytical Geometry",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-2/Activities/4.%20Analytical%20Geometry.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Analytical Geometry",
+    "description": "Mathematics · Grade 11 · Term 2 · Analytical Geometry · Activity",
+    "keywords": "Analytical Geometry Mathematics · Grade 11 · Term 2 · Analytical Geometry · Activity Mathematics Analytical Geometry Activity Activities grade 11 term 2 Analytical Geometry Collaboration Hub Maths Grade 11 Term 2 Activities Analytical Geometry"
+  },
+  {
+    "id": 1316,
+    "title": "Functions",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-2/Activities/5.%20Functions.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Functions",
+    "description": "Mathematics · Grade 11 · Term 2 · Functions · Activity",
+    "keywords": "Functions Mathematics · Grade 11 · Term 2 · Functions · Activity Mathematics Functions Activity Activities grade 11 term 2 Functions Collaboration Hub Maths Grade 11 Term 2 Activities Functions"
+  },
+  {
+    "id": 1317,
+    "title": "Trigonometric Functions",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-2/Activities/6.%20Trigonometric%20Functions.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Trigonometric Functions",
+    "description": "Mathematics · Grade 11 · Term 2 · Trigonometric Functions · Activity",
+    "keywords": "Trigonometric Functions Mathematics · Grade 11 · Term 2 · Trigonometric Functions · Activity Mathematics Trigonometric Functions Activity Activities grade 11 term 2 Trigonometric Functions Collaboration Hub Maths Grade 11 Term 2 Activities Trigonometric Functions"
+  },
+  {
+    "id": 1318,
+    "title": "Mathematics Grade 11 Term 2 Activities Page",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-2/Activities/activities.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 2,
+    "category": "Activities",
+    "type": "Activities Page",
+    "topic": "",
+    "description": "Practise Grade 11 Mathematics Term 2: 4 chapter topics and 55 complete activities from provincial examination papers.",
+    "keywords": "Mathematics Grade 11 Term 2 Activities Page Practise Grade 11 Mathematics Term 2: 4 chapter topics and 55 complete activities from provincial examination papers. Mathematics Activities Page Activities grade 11 term 2 Grade 11 Mathematics Choose a Topic Euclidean Geometry Analytical Geometry Functions Trigonometric Functions Collaboration Hub Maths Grade 11 Term 2 Activities activities"
+  },
+  {
+    "id": 1319,
+    "title": "Finance, Growth and Decay",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-3/Activities/10.%20Finance%2C%20Growth%20and%20Decay.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Finance, Growth and Decay",
+    "description": "Mathematics · Grade 11 · Term 3 · Finance, Growth and Decay · Activity",
+    "keywords": "Finance, Growth and Decay Mathematics · Grade 11 · Term 3 · Finance, Growth and Decay · Activity Mathematics Finance, Growth and Decay Activity Activities grade 11 term 3 Finance, Growth and Decay Collaboration Hub Maths Grade 11 Term 3 Activities Finance, Growth and Decay"
+  },
+  {
+    "id": 1320,
+    "title": "Measurement",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-3/Activities/11.%20Measurement.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Measurement",
+    "description": "Mathematics · Grade 11 · Term 3 · Measurement · Activity",
+    "keywords": "Measurement Mathematics · Grade 11 · Term 3 · Measurement · Activity Mathematics Measurement Activity Activities grade 11 term 3 Measurement Collaboration Hub Maths Grade 11 Term 3 Activities Measurement"
+  },
+  {
+    "id": 1321,
+    "title": "Trigonometry: Sine, Cosine and Area Rules",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-3/Activities/7.%20Trigonometry%20-%20Sine%2C%20Cosine%20and%20Area%20Rules.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Trigonometry: Sine, Cosine and Area Rules",
+    "description": "Mathematics · Grade 11 · Term 3 · Trigonometry: Sine, Cosine and Area Rules · Activity",
+    "keywords": "Trigonometry: Sine, Cosine and Area Rules Mathematics · Grade 11 · Term 3 · Trigonometry: Sine, Cosine and Area Rules · Activity Mathematics Trigonometry: Sine, Cosine and Area Rules Activity Activities grade 11 term 3 Trigonometry: Sine, Cosine and Area Rules Collaboration Hub Maths Grade 11 Term 3 Activities Trigonometry Sine, Cosine and Area Rules"
+  },
+  {
+    "id": 1322,
+    "title": "Statistics",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-3/Activities/8.%20Statistics.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Statistics",
+    "description": "Mathematics · Grade 11 · Term 3 · Statistics · Activity",
+    "keywords": "Statistics Mathematics · Grade 11 · Term 3 · Statistics · Activity Mathematics Statistics Activity Activities grade 11 term 3 Statistics Collaboration Hub Maths Grade 11 Term 3 Activities Statistics"
+  },
+  {
+    "id": 1323,
+    "title": "Probability",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-3/Activities/9.%20Probability.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Probability",
+    "description": "Mathematics · Grade 11 · Term 3 · Probability · Activity",
+    "keywords": "Probability Mathematics · Grade 11 · Term 3 · Probability · Activity Mathematics Probability Activity Activities grade 11 term 3 Probability Collaboration Hub Maths Grade 11 Term 3 Activities Probability"
+  },
+  {
+    "id": 1324,
+    "title": "Mathematics Grade 11 Term 3 Activities Page",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-3/Activities/activities.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 3,
+    "category": "Activities",
+    "type": "Activities Page",
+    "topic": "",
+    "description": "Practise Grade 11 Mathematics Term 3: 5 chapter topics and 64 complete activities from provincial examination papers.",
+    "keywords": "Mathematics Grade 11 Term 3 Activities Page Practise Grade 11 Mathematics Term 3: 5 chapter topics and 64 complete activities from provincial examination papers. Mathematics Activities Page Activities grade 11 term 3 Grade 11 Mathematics Choose a Topic Trigonometry: Sine, Cosine and Area Rules Statistics Probability Finance, Growth and Decay Measurement Collaboration Hub Maths Grade 11 Term 3 Activities activities"
+  },
+  {
+    "id": 1325,
+    "title": "Number Patterns",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-4/Activities/12.%20Number%20Patterns.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 4,
+    "category": "Activities",
+    "type": "Activity",
+    "topic": "Number Patterns",
+    "description": "Mathematics · Grade 11 · Term 4 · Number Patterns · Activity",
+    "keywords": "Number Patterns Mathematics · Grade 11 · Term 4 · Number Patterns · Activity Mathematics Number Patterns Activity Activities grade 11 term 4 Number Patterns Collaboration Hub Maths Grade 11 Term 4 Activities Number Patterns"
+  },
+  {
+    "id": 1326,
+    "title": "Mathematics Grade 11 Term 4 Activities Page",
+    "href": "Collaboration%20Hub/Maths/Grade%2011/Term-4/Activities/activities.html",
+    "subject": "Mathematics",
+    "grade": 11,
+    "term": 4,
+    "category": "Activities",
+    "type": "Activities Page",
+    "topic": "",
+    "description": "Practise Grade 11 Mathematics Term 4: 1 chapter topics and 12 complete activities from provincial examination papers.",
+    "keywords": "Mathematics Grade 11 Term 4 Activities Page Practise Grade 11 Mathematics Term 4: 1 chapter topics and 12 complete activities from provincial examination papers. Mathematics Activities Page Activities grade 11 term 4 Grade 11 Mathematics Choose a Topic Number Patterns Collaboration Hub Maths Grade 11 Term 4 Activities activities"
   }
 ]);

@@ -92,7 +92,7 @@ export function getResourceAccessRequirement(urlValue = window.location.href) {
     }
 
     const requiresProfile = /\/(Activities|Chat|LearningForum)\//i.test(pathname);
-    const gradeMatch = pathname.match(/\/Grade-(\d+)(?:\/|$)/i);
+    const gradeMatch = pathname.match(/\/Grade[- ](\d+)(?:\/|$)/i);
     let subject = "";
 
     if (/\/Social-Sciences\//i.test(pathname)) {
